@@ -1,0 +1,110 @@
+{
+  "reviewed_sheets": [
+    473,
+    488
+  ],
+  "reviewed_frames": [
+    7552,
+    7807
+  ],
+  "actions_added": [
+    {
+      "start_frame": 7558,
+      "end_frame": 7565,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007552_007567.jpg"
+      ],
+      "note": "Mano corta al cuerpo durante el acercamiento; el otro brazo hace contacto alto.",
+      "annotated_at": "2026-11-18T16:30:32.196890+00:00",
+      "action_id": "fc3286f007c048fca82d775566312b86",
+      "label": "punch_body",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7578,
+      "end_frame": 7586,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007568_007583.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007584_007599.jpg"
+      ],
+      "note": "Puño recto largo dirigido a la cabeza al separarse.",
+      "annotated_at": "2026-11-18T16:30:32.218408+00:00",
+      "action_id": "84d4bace6e984a6991c9139233cae217",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7610,
+      "end_frame": 7619,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007600_007615.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007616_007631.jpg"
+      ],
+      "note": "Recto a la cabeza de Max.",
+      "annotated_at": "2026-11-18T16:30:32.241041+00:00",
+      "action_id": "3fa4e5d0604c4260a0e896fe945997cf",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7618,
+      "end_frame": 7630,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007616_007631.jpg"
+      ],
+      "note": "Patada baja enlazada al recto; coincide con la respuesta de Holloway.",
+      "annotated_at": "2026-11-18T16:30:32.264396+00:00",
+      "action_id": "06a581f5328d4625bc5aca74abe4a4ed",
+      "label": "kick_leg",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7618,
+      "end_frame": 7628,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007616_007631.jpg"
+      ],
+      "note": "Respuesta con puño dirigida arriba mientras Volkanovski lanza la patada.",
+      "annotated_at": "2026-11-18T16:30:32.281590+00:00",
+      "action_id": "59c4d60174954d12a6cad257ff3f9c8a",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7731,
+      "end_frame": 7740,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007728_007743.jpg"
+      ],
+      "note": "Recto a la cabeza; el video cambia de plano al inicio del movimiento.",
+      "annotated_at": "2026-11-18T16:30:32.305526+00:00",
+      "action_id": "9a80743053dc4adcb637bd8ff91d6686",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    }
+  ],
+  "total_actions": 172,
+  "class_counts": {
+    "kick_body": 8,
+    "ambiguous": 1,
+    "punch_head": 121,
+    "kick_leg": 12,
+    "punch_body": 20,
+    "other_strike": 8,
+    "kick_head": 2
+  },
+  "fighter_counts": {
+    "Alexander Volkanovski": 78,
+    "Max Holloway": 94
+  },
+  "simultaneous_overlap_count": 51,
+  "annotation_revision": 216,
+  "next_sheet": 489,
+  "note": "Hojas 473-488 revisadas cuadro por cuadro. En 7567-7576 hay lucha de manos y agarre al cuello, sin separar como golpe adicional incierto; en 7742-7747 Holloway coloca la mano sobre la cabeza mientras Volkanovski entra a derribo, sin anotar como puño no confirmado. El clinch posterior no se convierte en strike."
+}

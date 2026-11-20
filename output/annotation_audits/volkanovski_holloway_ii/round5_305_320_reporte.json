@@ -1,0 +1,210 @@
+{
+  "fight": "Alexander Volkanovski vs Max Holloway II, UFC 251",
+  "round": 5,
+  "reviewed_sheets": [
+    305,
+    320
+  ],
+  "reviewed_frames": [
+    4864,
+    5119
+  ],
+  "actions_added": [
+    {
+      "start_frame": 4924,
+      "end_frame": 4934,
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "note": "Jab de Holloway a la cabeza/guardia; la extensión azul aparece y cruza la línea de la cabeza de Volkanovski.",
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004912_004927.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004928_004943.jpg"
+      ],
+      "action_id": "4eaa310e8bcc4f9f83a43df8fafa6d68"
+    },
+    {
+      "start_frame": 4928,
+      "end_frame": 4935,
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "note": "Jab alto de Volkanovski iniciado durante la entrada de Holloway; ambas trayectorias se cruzan en la guardia/cabeza.",
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004928_004943.jpg"
+      ],
+      "action_id": "9f329bacbb264c7dadf5b28a0bf75e09"
+    },
+    {
+      "start_frame": 4935,
+      "end_frame": 4940,
+      "label": "punch_body",
+      "fighter": "Max Holloway",
+      "note": "Contra al cuerpo de Holloway en la salida del cruce; se distingue la mano azul extendiéndose hacia el tronco.",
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004928_004943.jpg"
+      ],
+      "action_id": "b05b4047be034657b18ccfecbd3d48f6"
+    },
+    {
+      "start_frame": 4935,
+      "end_frame": 4940,
+      "label": "punch_body",
+      "fighter": "Alexander Volkanovski",
+      "note": "Golpe al cuerpo de Volkanovski en el mismo intercambio; la mano roja entra a la zona media mientras Holloway contraataca.",
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004928_004943.jpg"
+      ],
+      "action_id": "9073f65f8b1f4115aa67c4637a2b42d8"
+    },
+    {
+      "start_frame": 4943,
+      "end_frame": 4948,
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "note": "Golpe alto corto de Holloway hacia la cabeza/guardia durante el siguiente cruce.",
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004928_004943.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004944_004959.jpg"
+      ],
+      "action_id": "801e3ec8d5774033aaed5adb7924adc1"
+    },
+    {
+      "start_frame": 4943,
+      "end_frame": 4948,
+      "label": "punch_body",
+      "fighter": "Alexander Volkanovski",
+      "note": "Nuevo golpe de Volkanovski dirigido al tronco; trayectoria baja y diferenciada de su jab alto previo.",
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004928_004943.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004944_004959.jpg"
+      ],
+      "action_id": "f454d7f98d4c47b886ed4105f8658464"
+    },
+    {
+      "start_frame": 5041,
+      "end_frame": 5050,
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "note": "Entrada con golpe recto alto de Volkanovski; alcanza la cabeza/guardia de Holloway.",
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005040_005055.jpg"
+      ],
+      "action_id": "4a5995d5a7dd4b13a7ec122b67baa6de"
+    },
+    {
+      "start_frame": 5048,
+      "end_frame": 5057,
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "note": "Contra alta de Holloway durante la entrada de Volkanovski; el guante azul se extiende hacia la cabeza/guardia.",
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005040_005055.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005056_005071.jpg"
+      ],
+      "action_id": "2eb36ee923f14a868c82aa26e2bd276e"
+    },
+    {
+      "start_frame": 5115,
+      "end_frame": 5123,
+      "label": "kick_body",
+      "fighter": "Max Holloway",
+      "note": "Patada frontal de Holloway hacia el tronco/guardia de Volkanovski. La cámara y los cuerpos ocultan parte del contacto; la extensión de la pierna sí es visible en 5116–5123.",
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005104_005119.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005120_005135.jpg"
+      ],
+      "action_id": "ebc009000c5f4596af5ed1d37ed43bd3"
+    }
+  ],
+  "annotation_revision": 164,
+  "total_actions": 130,
+  "class_counts": {
+    "kick_body": 8,
+    "ambiguous": 1,
+    "punch_head": 88,
+    "kick_leg": 7,
+    "punch_body": 18,
+    "other_strike": 6,
+    "kick_head": 2
+  },
+  "fighter_counts": {
+    "Alexander Volkanovski": 57,
+    "Max Holloway": 73
+  },
+  "simultaneous_overlap_count": 39,
+  "new_simultaneous_pairs": [
+    {
+      "fighters": [
+        "Max Holloway",
+        "Alexander Volkanovski"
+      ],
+      "actions": [
+        "punch_head",
+        "punch_head"
+      ],
+      "overlap_frames": [
+        4928,
+        4934
+      ]
+    },
+    {
+      "fighters": [
+        "Alexander Volkanovski",
+        "Max Holloway"
+      ],
+      "actions": [
+        "punch_head",
+        "punch_body"
+      ],
+      "overlap_frames": [
+        4935,
+        4935
+      ]
+    },
+    {
+      "fighters": [
+        "Max Holloway",
+        "Alexander Volkanovski"
+      ],
+      "actions": [
+        "punch_body",
+        "punch_body"
+      ],
+      "overlap_frames": [
+        4935,
+        4940
+      ]
+    },
+    {
+      "fighters": [
+        "Max Holloway",
+        "Alexander Volkanovski"
+      ],
+      "actions": [
+        "punch_head",
+        "punch_body"
+      ],
+      "overlap_frames": [
+        4943,
+        4948
+      ]
+    },
+    {
+      "fighters": [
+        "Alexander Volkanovski",
+        "Max Holloway"
+      ],
+      "actions": [
+        "punch_head",
+        "punch_head"
+      ],
+      "overlap_frames": [
+        5048,
+        5050
+      ]
+    }
+  ],
+  "next_sheet": 321,
+  "next_frame": 5120,
+  "total_sheets": 546,
+  "status": "in_progress"
+}

@@ -1,0 +1,79 @@
+{
+  "fight": "Alexander Volkanovski vs Max Holloway II, UFC 251",
+  "round": 5,
+  "batch_sheets": [
+    161,
+    176
+  ],
+  "batch_frames_inclusive": [
+    2560,
+    2815
+  ],
+  "frames_reviewed": 256,
+  "batch_actions_added": 5,
+  "batch_classes": {
+    "other_strike": 1,
+    "kick_leg": 1,
+    "punch_head": 2,
+    "punch_body": 1
+  },
+  "cumulative_actions": 68,
+  "cumulative_class_counts": {
+    "kick_body": 6,
+    "ambiguous": 1,
+    "punch_head": 46,
+    "kick_leg": 4,
+    "punch_body": 6,
+    "other_strike": 4,
+    "kick_head": 1
+  },
+  "cumulative_fighter_counts": {
+    "Alexander Volkanovski": 29,
+    "Max Holloway": 39
+  },
+  "simultaneous_overlaps_definition": "parejas de acciones de peleadores distintos cuyos intervalos inclusivos se intersecan",
+  "cumulative_simultaneous_overlaps": 18,
+  "ambiguous_actions": 1,
+  "annotation_revision": 90,
+  "next_sheet": 177,
+  "next_frame": 2816,
+  "status": "in_progress",
+  "pdf_generated": false,
+  "batch_actions": [
+    {
+      "start_frame": 2560,
+      "end_frame": 2575,
+      "label": "other_strike",
+      "fighter": "Max Holloway",
+      "note": "Rodilla al cuerpo durante la entrada de nivel de Volkanovski; el contacto se distingue en la secuencia aunque parte de la pierna quede ocluida."
+    },
+    {
+      "start_frame": 2576,
+      "end_frame": 2581,
+      "label": "kick_leg",
+      "fighter": "Max Holloway",
+      "note": "Patada baja de Holloway hacia la pierna de Volkanovski al salir de la entrada; la pierna se extiende y vuelve a la guardia."
+    },
+    {
+      "start_frame": 2584,
+      "end_frame": 2591,
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "note": "Volkanovski responde con mano recta hacia la cabeza de Holloway; se ve la extensión y la reacción de cabeza/guardia."
+    },
+    {
+      "start_frame": 2722,
+      "end_frame": 2735,
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "note": "Ráfaga de manos de Holloway dirigida a la cabeza y guardia mientras Volkanovski retrocede y baja el nivel."
+    },
+    {
+      "start_frame": 2740,
+      "end_frame": 2743,
+      "label": "punch_body",
+      "fighter": "Alexander Volkanovski",
+      "note": "Golpe corto de Volkanovski al tronco de Holloway durante el intercambio cercano; no se añaden los contactos de control de cabeza como golpes."
+    }
+  ]
+}

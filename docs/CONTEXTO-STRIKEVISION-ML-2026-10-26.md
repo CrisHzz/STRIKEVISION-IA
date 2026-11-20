@@ -6,6 +6,8 @@ Este documento sirve para continuar el trabajo en otra conversación sin perder
 las decisiones, resultados y restricciones importantes. La fuente detallada del
 reconocimiento de acciones sigue siendo `docs/PLAN-ACTION-RECOGNITION.md`.
 
+Para delegar el flujo de un round, usar el [prompt operativo del agente](PROMPT-AGENTE-STRIKEVISION.md). Ahí están las lecturas obligatorias y los pasos de ejecución. Las entradas fechadas de este contexto son históricas. Para reanudar, usar la entrada más reciente del round y contrastarla con los artefactos persistidos.
+
 ## Instrucciones del usuario que se deben respetar
 
 - El entorno Conda de trabajo es `strikevision_ML` y no debe borrarse.
@@ -1068,7 +1070,7 @@ Revisadas cuadro por cuadro cinco ventanas (18 hojas y 156 cuadros únicos de co
 
 `round1_refinement/joint_exclusions.json` registra las exclusiones por atleta, articulación y cuadro, con motivo y evidencia. Entre ellas están la rodilla y el tobillo de Holloway proyectados sobre Volkanovski en 8943–8945, y puntos del cuerpo de Volkanovski colapsados sobre su cabeza cuando el árbitro tapa el resto en 8878. Las exclusiones se aplican también cuando ese mismo cuadro aparece en otra ventana. El renderizador deja las leyendas fuera del cuadro para que los pies y los puntos de la parte inferior se puedan revisar.
 
-La prueba técnica de v4 tras regenerar las máscaras se mantiene en 136 acciones, seis positivos excluidos y 13 ambiguos. **Revisión visual en curso.** Retomar por la ventana 1 (600–636), con las hojas del manifiesto identificado por el SHA-256 vigente de `v4_validation.json`. Quedan 150 ventanas por pasar por esta revisión y la integración al corpus. `training_ready=false`.
+La prueba técnica de v4 tras regenerar las máscaras se mantiene en 136 acciones, seis positivos excluidos y 13 ambiguos. **Revisión visual en curso.** La primera tanda cubrió cinco de las 162 ventanas; las siguientes priorizaron diez `kick_body`, dos `kick_leg` del solape 7640–7673 y diez `kick_leg` adicionales. El estado acumulado vigente se actualizó a 27/162 revisadas y 135 pendientes, como se detalla abajo. `training_ready=false`.
 
 
 ### Piloto del round 1 conectado al corpus de v4
@@ -1131,3 +1133,365 @@ Los cinco rounds configuran `supervised_classes: [punch_head]`. El corpus oficia
 
 El cargador oficial leyó los 610 positivos en 20 lotes. El fold 0 selecciona 6.295 muestras de entrenamiento y las mismas 1.149 muestras de validación de la referencia `tcn-women-v4-fold0-cachefix`. Nunes–Shevchenko II permanece fuera del corpus. El reporte está en `round5_refinement/v4_punch_head_only/official_loader_validation.json`. No se ejecutó entrenamiento.
 
+## 2026-11-12 - Corrección geométrica de Volkanovski–Holloway II, round 1
+
+La revisión visual confirmó una pose fusionada en las ventanas 32–34, cuadros 2110–2127: la cabeza y los brazos siguen al peleador del fondo mientras torso y caderas siguen al del frente. Se excluyeron conservadoramente las 17 articulaciones de Volkanovski en ese intervalo; no se interpolaron ni inventaron coordenadas. `joint_exclusions.json` guarda el motivo, el hash de las decisiones de identidad y las hojas de evidencia. Las fuentes `pose.jsonl`, `tracking.jsonl`, anotaciones RGB e `identity_decisions.json` permanecen intactas.
+
+Se amplió `prepare_round2_refinement.py` y los scripts de construcción, validación y render para seleccionar explícitamente `--fight ii`; el valor predeterminado `i` conserva las rutas de Volkanovski–Holloway I. Para el round 1 de Holloway II se reconstruyó `geometry_masks.npz`, se repitió la comprobación técnica del extractor v4/TCN sin entrenar y se generaron 510 hojas bajo `masked_overlays/5fd5030caaae9a536628b7a14288c40d81307d6cdae79cb607926b1bcab2af39/`. Las nuevas hojas muestran 0/17 articulaciones en el intervalo fusionado.
+
+La comprobación abarcó 162 acciones: 142 pasan la comprobación técnica, 16 son ambiguas y 4 `punch_head` no tienen pose utilizable del atacante durante la acción. Dos de estas cuatro son las acciones simultáneas anotadas de Holloway (2112–2122) y Volkanovski (2114–2124); ambas etiquetas permanecen en la anotación, pero se excluyen de entrenamiento porque sus poses no son fiables. Las otras dos acciones sin pose están en 254–262 y 7320–7327. `training_ready=false`: falta resolver las ventanas marcadas para inspección a resolución completa, completar la aprobación visual y conectar solo ejemplos aprobados al corpus v4. No se entrenó.
+
+El reporte de la revisión está en `output/annotation_audits/volkanovski_holloway_ii/round1_refinement/geometry_mask_visual_review.md`. Se conservaron los archivos anteriores de geometría con el sufijo `.pre_fusion_correction_20261112`.
+
+### Actualización 2026-11-12 — segunda corrección geométrica y carga v4 aislada
+
+La segunda pasada priorizada revisó los tramos de alto riesgo listados en `geometry_mask_visual_review.md`. En la ventana 155 se renderizaron y revisaron individualmente los 42 cuadros 8248–8289. Se confirmó que las caderas, rodillas y tobillos de Holloway quedaban proyectados sobre Volkanovski en el clinch de 8276–8289. Se excluyeron solo esas seis articulaciones para Holloway en ese rango; cabeza, tronco y brazos verificables se conservaron. No se cambió pose/tracking fuente ni anotación RGB.
+
+`joint_exclusions.json` ahora tiene 23 exclusiones: 17 articulaciones de Volkanovski en 2110–2127 y seis de Holloway en 8276–8289. Las máscaras se reconstruyeron, validaron y renderizaron bajo el SHA `7afd08d15653d83b460c2b7ff3d5ae5654df7855665105dd25a81a2e0162fd31`. La comprobación v4 mantuvo 142 `model_smoke_pass`, 16 `ambiguous` y 4 `no_usable_attacker_during_action`. `training_ready=false`; no se entrenó.
+
+Se ejecutó el cargador real de corpus en un scratch aislado: 162 acciones leídas, con 142 positivas, 16 ambiguas excluidas y 4 sin pose utilizable; extracción v4 de 32 pasos, contexto 0,8 s y 206 características. Configuración, muestras y reporte diagnósticos: `output/annotation_audits/volkanovski_holloway_ii/round1_refinement/v4_loader_validation_20261112/`. No se cambió la configuración oficial de v4 ni su corpus y no se ejecutó entrenamiento. El scratch no es publicable: para construirlo se omitieron sus cinco entradas directas de Volkanovski–Holloway I.
+
+**Incidencia de reproducibilidad:** la configuración `configs/models/action_recognition_v4.yaml` aún apunta a manifiestos de Volkanovski–Holloway I bajo `output/annotation_audits/volkanovski_holloway_i/`, pero ese directorio no está presente en este checkout. Antes de regenerar el corpus oficial, restaurar esas auditorías o corregir las rutas verificando hashes y equivalencia de fuentes.
+
+**Punto de continuación:** resolver las rutas faltantes del corpus oficial; completar la aprobación visual de las articulaciones que se vayan a entrenar y decidir el alcance de supervisión de Holloway II R1. Solo entonces integrarlo a la configuración definitiva. Mantener `training_ready=false`, `training_mask=false` y no entrenar.
+
+### Avance 2026-11-12 — primera tanda de revisión visual de poses, Holloway II R1
+
+Se inspeccionaron en mosaicos RGB con máscara los contextos completos de cinco eventos: `77b9f3ef` (98–107), `09015095` (271–284), `d93ae105` (353–365), `df4dcb9c` (7550–7567) y `dbd2ada8` (8422–8439). Los tres primeros también se contrastaron contra pose/tracking fuente. La revisión cubrió los cuadros consecutivos de cada contexto, pero los mosaicos muestran cada cuadro a 480×270; no se declara revisión nativa individual de cada cuadro.
+
+Los tres `kick_leg` no se aprueban para pose: el primero pierde la identidad del atacante en 103–107 y además carece del tobillo izquierdo desde 98; los otros dos tienen tobillos ausentes en tramos del evento desde la fuente. Los dos `kick_head` conservan visualmente cabeza, rodillas y tobillos del atacante durante el evento y quedan como candidatos geométricos; el segundo pierde solo el codo izquierdo en el último cuadro. Ninguna de estas decisiones cambia etiquetas ni `training_mask`; los cinco eventos no se superponen con otra acción anotada.
+
+Registro exacto: `output/annotation_audits/volkanovski_holloway_ii/round1_refinement/visual_pose_review_batch_20261112.json`; resumen integrado en `geometry_mask_visual_review.md`. Restan 157 de 162 ventanas por revisar con este criterio. El round sigue con `training_ready=false`. Para reconstruir el corpus oficial también siguen faltando los cinco manifiestos de Volkanovski–Holloway I apuntados por la configuración v4.
+
+
+### Avance 2026-11-12 — segunda tanda visual de poses, Holloway II R1
+
+Se amplió la pasada a diez acciones `kick_body` (ventanas 15, 40, 60, 69, 83, 84, 122, 145, 152 y 156 del manifiesto). Se contrastaron todos los cuadros de sus mosaicos consecutivos con las decisiones de identidad y las máscaras por articulación. La nueva tanda elevó el total a **15/162 ventanas**: ocho candidatos geométricos y siete eventos retenidos por gaps de pose, identidad u oclusión. Ningún candidato está aprobado todavía, `training_mask` sigue en falso y `training_ready=false`.
+
+Se confirmaron y conservaron dos solapes simultáneos entre rivales: Holloway `kick_body` / Volkanovski `kick_leg` en 7640–7655, y Holloway `kick_body` / Volkanovski `punch_head` en 7904–7908. También se registraron los solapes internos de acciones de Holloway (2551–2564 y 3325–3328) sin fusionarlas, y el cruce con un `ambiguous` de Volkanovski (3729–3738). No se cambió el JSON de anotaciones ni las máscaras.
+
+El desglose y los IDs están en `output/annotation_audits/volkanovski_holloway_ii/round1_refinement/visual_pose_review_batch_20261112.json`; resumen de ventanas en `geometry_mask_visual_review.md`. Restan **147 ventanas** para esta revisión. Mantener todas las poses dudosas enmascaradas, no publicar el round al corpus oficial y no entrenar.
+
+
+### Avance 2026-11-12 — auditoría de ambos lados del solape, Holloway II R1
+
+Al revisar `kick_body` de Holloway en 7639–7658, inspeccioné además las dos acciones solapadas `kick_leg` de Volkanovski. La primera, 7640–7655, coincide en todo el intervalo: Volkanovski queda ausente en 7648 y pierde el tobillo derecho en 7645; Holloway presenta su gap inferior en 7646. Se conservan ambas acciones con sus máscaras vacías en los cuadros dudosos. La segunda `kick_leg`, 7658–7673, mantiene las articulaciones de pierna pero se solapa con `kick_body` un solo cuadro; se registra por separado para revisión antes de aprobación.
+
+El total de la revisión visual acumulada llega a **17/162 ventanas**: 10 candidatos de geometría y 7 retenidas; **ninguna** aprobada para entrenamiento. Restan 145 ventanas. Los IDs, rangos, hallazgos y hashes están en el manifiesto `visual_pose_review_batch_20261112.json` y el resumen está en `geometry_mask_visual_review.md`. La anotación RGB y las máscaras no cambiaron; `training_mask=false`, `training_ready=false` y no se entrena.
+
+
+### Avance 2026-11-12 — tercera tanda visual de poses, Holloway II R1
+
+Se inspeccionaron diez ventanas `kick_leg` (11, 21, 23, 31, 37, 44, 45, 51, 54 y 62) con sus secuencias consecutivas y se contrastaron identidades y máscaras de las articulaciones críticas. Siete quedaron como candidatas geométricas y tres retenidas; ninguna se aprobó para entrenamiento. La leyenda de las hojas usa verde para el actor del evento y azul para el rival; con esa lectura, el `kick_leg` de Volkanovski en 2966–2979 es coherente. Se retira la sospecha anterior de actor invertido. El JSON fuente sigue sin cambios. El solape de 3443–3448 entre `kick_leg` de Volkanovski y `punch_head` de Holloway se conserva por separado.
+
+El estado total de la pasada es 27/162 ventanas revisadas (17 candidatas, 10 retenidas, 0 aprobadas); restan 135. Informe y registro: `output/annotation_audits/volkanovski_holloway_ii/round1_refinement/geometry_mask_visual_review.md` y `visual_pose_review_batch_20261112.json`. No se alteraron acciones, poses, tracking ni máscaras, no se activó `training_mask` y el round sigue `training_ready=false`.
+
+
+### Avance 2026-11-12 — cuarta tanda visual de poses, Holloway II R1
+
+Se revisaron otras diez ventanas `kick_leg` (64, 66, 71, 75, 86, 87, 88, 89, 95 y 103), incluidas las secuencias consecutivas y la geometría inferior. Seis quedaron como candidatas y cuatro se retuvieron por faltantes o errores de identidad. Se confirmó el par simultáneo de `kick_leg` entre Volkanovski y Holloway en 4836–4847: se conservan ambos IDs, pero la pose de Holloway se retiene por `wrong_person` en 4842–4843 y tobillos ausentes en 4844. También se conservan separados los solapes con `punch_head`/`punch_body` en 3683–3685, 3823–3836, 5125 y 5548–5556.
+
+La leyenda cromática de los mosaicos es relativa al evento: verde para el actor y azul para el rival. La revisión previa interpretó de forma incorrecta los colores en 2966–2979; una vez aclarada la leyenda, se confirma que Volkanovski ejecuta el kick anotado y el evento queda como candidato geométrico. El conteo total vigente es 37/162 ventanas revisadas (24 candidatas, 13 retenidas y 0 aprobadas); restan 125. No se alteraron las fuentes ni se activó `training_mask`; `training_ready=false`.
+
+
+### Avance 2026-11-12 — quinta tanda visual de poses, Holloway II R1
+
+Se inspeccionaron cinco ventanas `kick_leg` (117, 121, 131, 139 y 149) cuadro a cuadro en hojas RGB consecutivas a 480×270. Dos quedan como candidatas geométricas y tres se retienen por tracking o falta de articulaciones de pierna. Se conservan los solapes simultáneos: `kick_leg` de Volkanovski con dos `punch_head` de Holloway en 6276–6286, el solape con su `punch_head` en 6274, y la concurrencia con `other_strike` de Holloway en 7027–7033. El solape `punch_head` de Volkanovski de 7831–7834 también permanece separado.
+
+El acumulado de esta pasada llega a **42/162 ventanas: 26 candidatas, 16 retenidas, 0 aprobadas; restan 120**. Detalle por frame e IDs: `output/annotation_audits/volkanovski_holloway_ii/round1_refinement/visual_pose_review_batch_20261112.json`; resumen: `geometry_mask_visual_review.md`. Se mantienen intactos el JSON de acciones, tracking y `geometry_masks.npz`; `training_mask=false`, `training_ready=false`, sin publicación ni entrenamiento. La próxima tanda debe continuar con las acciones de mayor riesgo restantes y registrar por separado cualquier solape o error de identidad.
+
+
+### Avance 2026-11-12 — sexta tanda visual, pares de `punch_head` de alto riesgo
+
+Se inspeccionaron siete ventanas priorizadas por pérdidas de identidad, máscara vacía o simultaneidad (acciones 3, 33, 34, 46, 78, 97 y 98). Todas quedan retenidas para pose. Se identificaron cruces de tracking en 254–262, máscaras vacías en el bloque 2112–2124 y pérdidas de pose durante intercambios simultáneos en 5162–5177. Se conservaron todos los IDs de `punch_head` y de `ambiguous`, sin fusionar acciones ni reconstruir cuadros ausentes.
+
+El acumulado visual es **49/162: 26 candidatas, 23 retenidas, 0 aprobadas; quedan 113 ventanas**. Revisión y evidencia: `output/annotation_audits/volkanovski_holloway_ii/round1_refinement/visual_pose_review_batch_20261112.json` y `geometry_mask_visual_review.md`. No se modificaron anotaciones, tracking ni geometría/máscaras; `training_mask=false`, `training_ready=false`, sin entrenamiento.
+
+
+### Avance 2026-11-12 — séptima tanda visual, secuencias con cambio de identidad
+
+Se revisaron tres `punch_head` (ventanas 126, 141 y 142). Los tres se retienen: el actor queda `wrong_person` y enmascarado durante casi todo o todo el evento, y en 7313–7327 también falla la pose/identidad del rival. Se conservan separados los pares de puños simultáneos en 6729–6736 y los dos eventos que comparten el cuadro 7320; no se corrigen IDs por inferencia visual.
+
+Avance acumulado: **52/162 ventanas revisadas, 26 candidatas, 26 retenidas, 0 aprobadas; quedan 110**. Evidencia y decisiones por ventana constan en el registro de pose y el reporte de máscaras. Anotaciones fuente, tracking y máscaras siguen sin cambios; no se activa `training_mask` ni se entrena.
+
+
+### Avance 2026-11-12 — octava tanda visual, pares simultáneos
+
+Se revisaron las ventanas 47, 77, 79 y 80. Se retienen las tres poses de `punch_head` por codo/muñeca incompletos o por huecos de identidad/máscara del oponente. La ventana 80 sigue como `ambiguous`, fuera de positivos. Se conservaron los solapes entre los golpes de ambos peleadores y los registros `ambiguous` como acciones separadas.
+
+Acumulado visual: **56/162 ventanas, 26 candidatas, 30 retenidas, 0 aprobadas; restan 106**. Registro detallado: `output/annotation_audits/volkanovski_holloway_ii/round1_refinement/visual_pose_review_batch_20261112.json`; reporte visual: `output/annotation_audits/volkanovski_holloway_ii/round1_refinement/geometry_mask_visual_review.md`. No se cambiaron el JSON de acción, tracking ni las máscaras; `training_mask=false`, `training_ready=false`, sin entrenamiento.
+
+
+### Avance 2026-11-12 — novena tanda visual, cruce simultáneo temprano
+
+Se revisaron la ventana `ambiguous` 249–257 y los dos `punch_head` simultáneos de 569–583. Se mantienen las etiquetas e IDs fuente; los tres registros quedan sin pose de entrenamiento por máscara/identidad incompleta o falta de puntos de brazo.
+
+Acumulado: **59/162 ventanas, 26 candidatas, 33 retenidas, 0 aprobadas; quedan 103**. Registro: `output/annotation_audits/volkanovski_holloway_ii/round1_refinement/visual_pose_review_batch_20261112.json`; reporte: `output/annotation_audits/volkanovski_holloway_ii/round1_refinement/geometry_mask_visual_review.md`. No se cambió el JSON de acciones, tracking ni máscaras; `training_mask=false`, `training_ready=false`.
+
+
+### Avance 2026-11-12 — décima tanda visual, ventana 4
+
+La ventana 4 queda retenida: identidades y máscaras de ambos peleadores están vacías en 263–267; solo vuelven a verificarse en 268–269. No se rellenaron poses ni se cambiaron anotaciones.
+
+Punto de parada solicitado: **60/162 ventanas visualmente revisadas, 26 candidatas, 34 retenidas, 0 aprobadas; quedan 102**. El registro JSON y el reporte `geometry_mask_visual_review.md` reflejan el conteo. `training_mask=false`, `training_ready=false`, sin entrenamiento.
+
+
+### Avance 2026-11-13 — undécima tanda visual
+
+Se inspeccionaron las ventanas 7, 10, 12, 13 y 14. Las ventanas 10, 13 y 14 quedan como candidatas geométricas con los huecos por cuadro anotados; la ventana 7 continúa `ambiguous`, y la 12 se retiene por ausencia de ambas muñecas en la mayor parte del evento.
+
+Total: **65/162 revisadas, 29 candidatas, 36 retenidas, 0 aprobadas; restan 97**. El registro JSON y el reporte de auditoría reflejan el avance. No se editaron las anotaciones de acción, identidades ni máscaras fuente; `training_mask=false` y no se entrenó.
+
+
+### Avance 2026-11-13 — duodécima tanda visual
+
+Se inspeccionaron las ventanas 16–20. La ambigua permanece excluida; tres `punch_head` se retienen por huecos de brazo; una queda como candidata geométrica del atacante con máscara del oponente vacía.
+
+Avance: **70/162 revisadas, 30 candidatas, 40 retenidas, 0 aprobadas; quedan 92**. JSON y reporte visual actualizados. Las anotaciones de acción, identidad y geometría fuente permanecen intactas; no se habilitó `training_mask`.
+
+
+### Avance 2026-11-13 — decimotercera tanda visual
+
+Se inspeccionaron ocho ventanas, incluidas las dos etiquetas simultáneas de Holloway (puño y patada) en 1379–1381. Ambas se mantienen por separado; el puño queda retenido por falta de codo/muñeca. Dos etiquetas `ambiguous` siguen excluidas. Las demás poses `punch_head` se retienen por huecos críticos o máscara insuficiente.
+
+Avance: **78/162 revisadas, 30 candidatas, 48 retenidas, 0 aprobadas; quedan 84**. El reporte y el registro JSON están actualizados; no se modificaron acciones, tracking ni geometría fuente.
+
+
+### Avance 2026-11-13 — decimocuarta tanda visual
+
+Se revisaron ocho ventanas. Se conservaron por separado los cruces de Holloway `kick_body`/`punch_head` (2563–2564) y los puños simultáneos de ambos peleadores (2567–2572), además del solape `punch_head`/`kick_leg` de Volkanovski (2659–2662). La mayoría de las poses queda retenida por falta de codo/muñeca; una ventana se mantiene como candidata del atacante con oponente incompleto.
+
+Avance: **86/162 revisadas, 31 candidatas, 55 retenidas, 0 aprobadas; quedan 76**. Reporte y JSON actualizados. No se alteraron las anotaciones fuente, tracking o máscaras.
+
+
+### Avance 2026-11-13 — decimoquinta tanda visual
+
+Se revisaron diez ventanas (48–59 en el inventario; frames 2862–3341). Ocho quedaron como candidatas geométricas del atacante cuando el brazo de golpeo se conserva, aunque el brazo contrario tenga huecos; dos se retienen por falta del codo de golpeo o por seguir `ambiguous`. Se registraron explícitamente la patada de Volkanovski simultánea al puño de Holloway en 2966–2967, los puños solapados de Holloway en 3237–3245 y el puño/patada del mismo peleador en 3325–3328. Los huecos de tracking/identidad en 3244 y las articulaciones faltantes siguen sin interpolar.
+
+Avance acumulado: **96/162 ventanas, 39 candidatas, 57 retenidas, 0 aprobadas; restan 66**. Registro JSON y reporte `geometry_mask_visual_review.md` actualizados. No se modificaron las anotaciones fuente, las decisiones de identidad ni `geometry_masks.npz`; `training_mask=false` y no se entrenó.
+
+
+### Avance 2026-11-13 — decimosexta tanda visual
+
+Se inspeccionaron diez eventos (61, 63, 65, 67, 68, 70, 72, 73, 74 y 76) con láminas de todos sus cuadros. Se anotaron por separado los golpes simultáneos de Holloway y Volkanovski en 3443–3448 y 3827–3836, los eventos solapados de Holloway en 3683–3685 y los dos puños que coinciden en 4001. Los casos con identidad rival `wrong_person`/`unresolved` y los cuadros sin articulaciones permanecen enmascarados. Seis ventanas son candidatas geométricas del atacante y cuatro quedan retenidas por ambigüedad o brazo de golpeo incompleto; ninguna se aprueba para entrenamiento.
+
+Acumulado: **106/162 revisadas, 45 candidatas, 61 retenidas, 0 aprobadas; quedan 56**. Registro y reporte actualizados. No se modificaron anotaciones, identidad ni máscaras fuente; `training_mask=false` y no se entrenó.
+
+
+### Avance 2026-11-13 — decimoséptima tanda visual
+
+Se revisaron diez ventanas (81, 82, 85, 90, 91, 92, 93, 94, 96 y 99), inspeccionando todos los cuadros de cada evento. Se mantuvo `ambiguous` en las ventanas 82 y 90, donde también hay pose/identidad incompleta. Se conservaron por separado el intercambio simultáneo de puños 92/93 en 5057–5060 y el puño/patada de Volkanovski 94/95 en 5125. En los otros eventos se documentaron huecos de brazos contrarios, oclusión y pérdida temporal de articulaciones; las poses candidatas siguen sin aprobación para entrenamiento.
+
+Avance: **116/162 revisadas, 53 candidatas, 63 retenidas, 0 aprobadas; quedan 46**. JSON y reporte actualizados; no se modificaron acción, identidad ni geometría fuente y `training_mask=false`.
+
+
+### Avance 2026-11-13 — decimoctava tanda visual y punto de parada
+
+Se revisaron las seis ventanas finales acordadas (100, 101, 102, 104, 105 y 106), inspeccionando todos los cuadros de cada evento. Se retuvieron el primer puño 101 por falta de su codo derecho de golpeo y la ventana 105 por `ambiguous`/`wrong_person` con máscara vacía. Se preservaron por separado los puños 101/102, el puño/patada de Volkanovski 102/103 y el intercambio opuesto de Holloway/Volkanovski 104/103. Ningún hueco se interpoló.
+
+Punto de parada solicitado: **122/162 ventanas visualmente revisadas; 57 candidatas geométricas, 65 retenidas, 0 aprobadas; quedan 40**. La tanda nueva contiene exactamente 62 ventanas desde el punto inicial de 60/162. JSON y reporte visual están actualizados; anotaciones, identidad y máscaras fuente no se modificaron; `training_mask=false`, `training_ready=false`, sin entrenamiento.
+
+
+## Cierre de auditoría visual de pose — 162/162 ventanas (2026-11-13)
+
+- Se completó la revisión visual de las 40 ventanas pendientes; el total de la pasada queda en 162/162. Se inspeccionaron consecutivamente los cuadros de evento de cada ventana mediante hojas RGB con pose y máscara.
+- Resultado acumulado tras la corrección posterior de la ventana 124: 82 candidatas geométricas, 80 retenidas por huecos de articulaciones, oclusión, identidad/tracking o etiqueta `ambiguous`; 0 aprobadas para entrenamiento.
+- Se mantuvieron separados los pares simultáneos de ambos peleadores y las combinaciones de acciones del mismo peleador. Los detalles por ventana, cuadros, articulaciones ausentes y solapes están en `output/annotation_audits/volkanovski_holloway_ii/round1_refinement/visual_pose_review_batch_20261112.json` y el reporte `geometry_mask_visual_review.md`.
+- No se modificaron las anotaciones, decisiones de identidad ni máscaras geométricas. `training_mask` sigue en falso para las 162 ventanas y `training_ready=false`; no se entrenó el modelo.
+
+### Corrección de evidencia y validación posterior — ventana 124 (2026-11-13)
+
+La hoja de revisión 124 etiquetó el primer mosaico como frame 6703, pero colocó las filas de pose 13402/13401 de frame 6700; eso creó una falsa asignación de Volkanovski al árbitro. Lo verifiqué contra `identity_decisions.json` y `geometry_masks.npz`: en el frame 6703 las referencias correctas son 13408 para Volkanovski y 13407 para Holloway, con ambas identidades verificadas y 17/17 puntos del atacante. La hoja alineada con los diez cuadros 6703–6712 es `output/annotation_audits/volkanovski_holloway_ii/round1_refinement/review_contact_sheets_20261113_correction/124_b1a5b47d_6703_6712_aligned.jpg`.
+
+El hallazgo falso se retiró; la ventana 124 pasa de retenida a candidata geométrica del atacante. Los huecos del codo y muñeca derechos de Holloway se mantienen; no se inventaron puntos. No se cambiaron las etiquetas de acciones, el tracking, las decisiones de identidad ni las máscaras. El recuento vigente queda en **82 candidatas, 80 retenidas y 0 aprobadas**. `training_mask=false`.
+
+Se ejecutó `scripts/annotation/validate_refinement_v4.py 1 --fight ii` con el cargador y extractor v4: **142 `model_smoke_pass`, 16 `ambiguous`, 4 `no_usable_attacker_during_action`**, sobre las 162 acciones. La comprobación técnica no es aprobación de entrenamiento; `training_ready=false` y no se entrenó. La anotación conserva su SHA-256 `37dc0b3adafad370b177d6cb07b8aa6feaaad35acfecdb661d69b1a504300cc5`; las decisiones de identidad y la máscara activa siguen con SHA `b3367141480d501e29879f641df2e0d24d00e92ad4eb53b1b49614bb96b0dd07` y `7afd08d15653d83b460c2b7ff3d5ae5654df7855665105dd25a81a2e0162fd31`, respectivamente.
+
+**Siguiente etapa:** decidir explícitamente qué candidatas geométricas reciben aprobación de pose para el subconjunto de entrenamiento y registrar cada decisión. Hasta entonces no publicar este round en el corpus oficial ni activar `training_mask`.
+
+### Revisión de preparación de las 82 candidatas — 2026-11-13
+
+Se cruzaron las 82 candidatas con identidad, máscara y cuadros de evento. La auditoría anterior ya cubría visualmente todas las ventanas; en esta segunda pasada se revisaron otra vez los 17 casos raros o con huecos críticos. El informe reproducible es `output/annotation_audits/volkanovski_holloway_ii/round1_refinement/candidate_pose_readiness_review_20261113.md`; sus láminas están en `candidate_review_20261113/`.
+
+Resultado de priorización: **58** con ambas identidades estables y cadena de golpe disponible; **13** con pose del atacante utilizable pero algún cuadro de identidad del rival dudoso; **11** que deben retenerse por pérdida de identidad/pose del atacante o huecos en la extremidad de golpe. Por clase, el orden es `punch_head` 40/7/5; `punch_body` 2/2/0; `kick_leg` 13/2/3; `kick_body` 2/1/3; `kick_head` 1/1/0 (prioridad A/condicional/retener). En dos condicionales el rival está mal identificado durante todo el evento (ventanas 84 y 127), por lo que no sirven como ejemplos pareados.
+
+No se marcaron acciones como aprobadas. Las 82 conservan `training_approved=false`, `training_mask=false` y `training_ready=false`; anotaciones, identidad y máscaras siguen intactas. La recomendación es presentar las 58 de prioridad A para aprobación final, tratar las 13 condicionales por separado y mantener retenidas las 11 señaladas hasta resolver los huecos.
+
+### Política permanente de limpieza de artefactos por round — 2026-11-16
+
+Después de cerrar por completo la autoanotación y el refinamiento visual de un round, eliminar las hojas RGB renderizadas, overlays, crops, mosaicos/contact sheets, imágenes a resolución completa, renders de máscaras, PDFs ya entregados, scratch de validación/corpus, cachés temporales, inventarios exclusivos de esos renders y copias de respaldo `.pre_*` obsoletas. Confirmar rutas bajo el workspace antes de borrar y registrar fecha, conteos, bytes liberados y hashes en `output/annotation_audits/<pelea>/roundN_cleanup_YYYYMMDD.json`.
+
+Conservar siempre el MP4 original, anotación JSON canónica, manifiesto compacto frame/hoja, tracking/pose fuente y metadatos, decisiones de identidad y exclusiones vigentes, NPZ final, reportes geométrico/v4, auditorías finales JSON/Markdown, conteos y registro de limpieza. No borrar etiquetas ni fuentes canónicas. Las rutas `evidence` que apuntaban a JPG purgados permanecen como referencias históricas; si se reabre el round, regenerar los JPG desde el video original y el manifiesto antes de usar una herramienta que los requiera. La purga no significa aprobación del dataset.
+
+**Aplicación en Holloway II R1:** el 16-11-2026 se eliminaron 2.708 imágenes (hojas RGB y renders de revisión), ocho respaldos anteriores, un scratch de validación v4 y el inventario temporal de overlays; no había PDF de esta pelea. Se liberaron 1.635.879.630 bytes (1.560,1 MiB). Se preservaron el JSON de acciones (SHA-256 `37dc0b3adafad370b177d6cb07b8aa6feaaad35acfecdb661d69b1a504300cc5`), manifiesto RGB (SHA-256 `98334676d55e9e472f537805cc757d4e81b87f4eaba59fe6a18266759a927b82`), video original, poses/tracking, máscara final y auditorías. Registro: `output/annotation_audits/volkanovski_holloway_ii/round1_cleanup_20261116.json`.
+
+**Continuación:** la siguiente pelea/round autorizada en el orden operativo es Volkanovski–Holloway II R2. Aún no hay anotación directa ni pose/tracking procesados para R2; preparar el video, contar cuadros/hojas y continuar en tandas con la revisión visual completa, anotando por separado acciones simultáneas. No inferir etiquetas con v4 ni entrenar como parte de la anotación.
+
+## Cierre de anotación directa — Volkanovski–Holloway II R2 (2026-11-16)
+
+Esta entrada **reemplaza el estado de continuación anterior** para el round 2. La anotación directa quedó completa: se revisaron las 538/538 hojas y los 8602 cuadros (índices 0–8601), sin huecos de cobertura. El registro de progreso está en `output/annotation_audits/volkanovski_holloway_ii/round2_progress.json` (revisión 490); las acciones canónicas están en `data/annotations/action_strikes_direct_v1/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round2.json`.
+
+Conteo final: 218 acciones — `punch_head` 127, `punch_body` 45, `kick_leg` 17, `kick_body` 19, `kick_head` 2 y `other_strike` 8. Se preservan 65 intervalos de acciones simultáneas; las tres parejas añadidas al cerrar las hojas 520–538 están en 7690–7712, 7790–7812 y 7876–7884, con cada peleador registrado como acción independiente. El contacto cercano de los cuadros 7415–7423 quedó como ambiguo y no se etiquetó como golpe por falta de evidencia visual suficiente.
+
+La anotación del round está completa, pero **no está lista para entrenamiento**: los 218 registros aún tienen `track_slot` sin vincular y falta ejecutar el refinamiento post-autoanotación de poses/tracking, auditoría de identidad, geometría y máscaras, validación visual y validación con el cargador de v4. No se entrenó el modelo. Continuar con el plan `docs/Plan de refinamiento post Autoanotacion.md`; limpiar los artefactos temporales únicamente al concluir el refinamiento y preservar antes sus reportes finales.
+
+## Refinamiento parcial y conservador — Volkanovski–Holloway II R2 (2026-11-17)
+
+Se procesaron tracking y pose sobre los 8.602 cuadros (16.499 registros visibles; 16.218 poses válidas; 98,3 % de cobertura por ranura visible; CPU, 659,3 s). Esa cobertura no demuestra identidad física. La asociación global experimental por color/shorts se rechazó porque contradijo la evidencia entre ángulos; no se propagó identidad por `fighter_id`, `track_id` ni continuidad.
+
+Se sustituyeron esas decisiones por 18 anclas visuales de cuadro único tomadas de las láminas de acciones 01–02. Las restantes 3.813 decisiones por peleadora (7.626 en total) quedaron `unresolved`, sin enlace de pose. El archivo `output/annotation_audits/volkanovski_holloway_ii/round2_refinement/identity_decisions.json` conserva líneas, ranuras, tracks y hashes de evidencia para las anclas. El JSON canónico de acciones no cambió.
+
+Se regeneraron geometría y máscaras conservadoras: 218 acciones, 17 articulaciones, 0 ventanas con ambas identidades enlazadas durante todo el contexto y `training_mask=false` para todas. La prueba v4 quedó bloqueada con 218 `identity_unresolved`; no ejecutó un forward de modelo ni entrenamiento. La clase y simultaneidad se mantienen en 127 `punch_head`, 45 `punch_body`, 17 `kick_leg`, 19 `kick_body`, 2 `kick_head`, 8 `other_strike` y 65 intervalos simultáneos.
+
+Reportes: `output/annotation_audits/volkanovski_holloway_ii/round2_refinement/round2_refinement_final.md` y `.json`. **R2 sigue sin estar listo para entrenamiento.** La revisión visual exhaustiva de las ventanas/contexto no se completó; por eso se retienen las hojas RGB y overlays para continuar, en vez de purgarlos. Se descartaron únicamente el script y el JSON de la heurística de color que se comprobó no fiable. Próximo paso: resolver visualmente las 3.813 decisiones restantes por peleadora, regenerar las máscaras y repetir la validación v4.
+
+## Cierre de auditoría de identidad y validación técnica — Volkanovski–Holloway II R2 (2026-11-17)
+
+Este cierre sustituye el punto de reanudación anterior de R2. El JSON RGB conserva la revisión 490 y sus 218 acciones. La auditoría de identidad cubrió **3.831/3.831 cuadros de contexto y 218/218 ventanas de acción**. Se descartaron referencias al árbitro y quedaron registradas las ausencias y correcciones de ranura. Una decisión de Volkanovski en el cuadro 2295 quedó sin resolver y enmascarada.
+
+La prueba técnica sobre las máscaras vigentes obtuvo **91 ventanas con `model_smoke_pass` y 127 con `identity_unresolved`**. La segunda cifra expresa falta de enlace suficiente para el criterio técnico de la ventana completa, aunque sus cuadros se hayan revisado. El round sigue con `training_ready=false` y cero acciones aprobadas en `training_mask`. Si se autoriza preparar un corpus de este round, el trabajo pendiente es validar los ejemplos elegibles con el cargador real y, si se requiere recuperar ventanas excluidas, comprobar una política de máscaras parciales o reparar la pose con evidencia.
+
+Se retiraron 3.640 derivados temporales (1.996,7 MiB). Se conservaron el video, la anotación, el manifiesto RGB, pose y tracking, las decisiones de identidad, las máscaras y los informes. Consultar `output/annotation_audits/volkanovski_holloway_ii/round2_refinement/` para `round2_refinement_final.md`, `v4_validation.json` y `round2_cleanup_20261117.json`. La evidencia borrada puede regenerarse con el video y manifiesto retenidos. El siguiente encargo se determina por la instrucción del usuario.
+
+## Seguimiento: máscaras parciales explícitas para las 127 ventanas de R2 (2026-11-17)
+
+Se cerró la validación técnica de las 127 ventanas que el criterio de enlace completo dejaba como `identity_unresolved`. No se inventaron identidades: `geometry_masks.npz` ahora añade `identity_verified_mask`, separado de `point_mask`. Cada cuadro-persona sin identidad verificada conserva la ranura con máscara falsa y coordenadas cero; la máscara de entrenamiento sigue falsa para las 218 acciones.
+
+El validador ahora puede reconstruir su inventario a partir de la anotación canónica después de purgar los overlays. El modo estricto sigue reportando 91 ventanas con contexto completamente enlazado y 127 sin enlace completo. El modo `--allow-partial-identity` ejecutó el forward técnico del v4 con las 218 ventanas: 121 de las 127 restantes tenían pose verificada del atacante en parte del evento; seis conservaron al atacante completamente enmascarado durante el golpe. Esas seis no se cuentan como acciones utilizables. El pase demuestra compatibilidad técnica con máscaras por cuadro, no calidad predictiva ni aprobación de entrenamiento.
+
+Conteo explícito de `identity_verified_mask` dentro de ventanas no-padding: 13.353 pares identidad-cuadro verificados de 14.610; 1.257 quedan enmascarados. Informe: `output/annotation_audits/volkanovski_holloway_ii/round2_refinement/v4_validation_masked_context.json`; resumen final: `round2_refinement_final.md` y `.json`. Scripts actualizados: `scripts/annotation/build_round2_refinement_masks.py` y `scripts/annotation/validate_refinement_v4.py`. R2 continúa con `training_ready=false`; no se entrenó.
+
+## Avance — Volkanovski–Holloway II R5, hojas 145–160 (2026-11-17)
+
+Se revisaron en RGB, en orden y cuadro por cuadro, las hojas 145–160 (frames 2304–2559; 256 cuadros). La anotación canónica está en `output/annotation_audits/volkanovski_holloway_ii/round5_direct_actions.json`, revisión 84. El siguiente punto es la hoja 161, frame 2560; acumulado 160/546 hojas y 2560/8722 cuadros. Progreso: `output/annotation_audits/volkanovski_holloway_ii/round5_progress.json`; reporte de tanda: `round5_145_160_reporte.md` y `.json` en la misma carpeta de auditoría.
+
+Conteo acumulado: `punch_head` 44, `punch_body` 5, `kick_leg` 3, `kick_body` 6, `kick_head` 1, `other_strike` 3 y `ambiguous` 1 (63 registros). Hay 18 pares de intervalos solapados entre peleadores distintos, calculados con intersección de rangos inclusivos; esto cuenta solapamientos temporales, no necesariamente 18 intercambios únicos. En esta tanda se añadieron ataques simultáneos en los cruces de frames 2438–2444 y 2550–2559. El clinch de 2448–2463 quedó revisado; no se forzaron etiquetas cuando el movimiento de brazos no se distinguía de agarre/control.
+
+El SHA-256 del MP4 coincide con el punto de progreso; el manifiesto confirma 8722 cuadros a 29.97002997 FPS y la evidencia de las 16 hojas está presente. El round sigue en anotación RGB incompleta; poses, tracking, refinamiento v4, limpieza y PDF no se han ejecutado. No entrenar ni declarar listo.
+
+## Avance — Volkanovski–Holloway II R5, hojas 161–176 (2026-11-17)
+
+Se revisaron consecutivamente las hojas 161–176 (frames 2560–2815; 256 cuadros). Se añadieron cinco secuencias: rodilla de Holloway al cuerpo (`other_strike`, 2560–2575), patada baja de Holloway (`kick_leg`, 2576–2581), respuesta de Volkanovski a la cabeza (`punch_head`, 2584–2591), ráfaga alta de Holloway (`punch_head`, 2722–2735) y golpe corto al cuerpo de Volkanovski (`punch_body`, 2740–2743). No se etiquetaron como golpes los contactos de control de manos/clinch revisados en 2664–2689 ni el marco de cabeza posterior.
+
+El JSON canónico queda en revisión 90, con 68 acciones: `punch_head` 46, `punch_body` 6, `kick_leg` 4, `kick_body` 6, `kick_head` 1, `other_strike` 4 y `ambiguous` 1. Por peleador: Volkanovski 29, Holloway 39. Se mantienen 18 pares de intervalos simultáneos inclusivos; no aumentaron en esta tanda. Avance: 176/546 hojas (2816/8722 cuadros); reanudar en hoja 177, cuadro 2816. Reportes: `output/annotation_audits/volkanovski_holloway_ii/round5_161_176_reporte.md` y `.json`. RGB sigue incompleto; no hay PDF, refinamiento, limpieza ni entrenamiento.
+
+## Avance — Volkanovski–Holloway II R5, hojas 177–192 (2026-11-17)
+
+Se revisaron consecutivamente las hojas 177–192 (frames 2816–3071; 256 cuadros). Quedaron ocho secuencias: golpes a la cabeza de Volkanovski en 2864–2868 y Holloway en 2872–2876; un intercambio simultáneo de manos a la cabeza en 2916–2923; patada alta de Volkanovski (`kick_head`, 2924–2938); jab de Holloway (2964–2971), contra alta simultánea de Volkanovski (2970–2979) y patada al cuerpo simultánea de Holloway (2972–2983). No se anotaron los contactos de control de cabeza/manos previos al clinch como golpes.
+
+En la revisión 101 se corrigió la atribución visual del jab de 2864–2868 a Volkanovski, se extendió el jab de Holloway hasta 2876 y se retiró el contacto 3052–3055, que corresponde a control de cabeza y no a golpe. El JSON canónico queda en revisión 101, con 76 acciones: `punch_head` 52, `punch_body` 6, `kick_leg` 4, `kick_body` 7, `kick_head` 2, `other_strike` 4 y `ambiguous` 1. Por peleador: Volkanovski 33, Holloway 43. Se mantienen 21 pares de intervalos simultáneos inclusivos, tres añadidos en esta tanda.
+
+Avance: 192/546 hojas (3072/8722 cuadros); reanudar en hoja 193, cuadro 3072. Reportes: `output/annotation_audits/volkanovski_holloway_ii/round5_177_192_reporte.md` y `.json`. El round continúa incompleto; no hay PDF, refinamiento, limpieza ni entrenamiento.
+
+## Avance — Volkanovski–Holloway II R5, hojas 193–208 (2026-11-17)
+
+Se revisaron cuadro por cuadro las hojas 193–208 (frames 3072–3327; 256 cuadros) en RGB. Se añadieron 12 acciones: cinco golpes de mano entre frames 3148–3203, una patada baja de Holloway (3220–3235), cuatro golpes de mano del intercambio 3274–3292, una rodilla al cuerpo de Holloway (3296–3301) y un golpe alto simultáneo de Volkanovski (3296–3305). Los cuadros originales confirman la zona de impacto de la patada en la pierna; el contacto de mano extendida de 3204–3214 se dejó como tanteo/control.
+
+El JSON canónico queda en revisión 114, con 88 acciones: `punch_head` 60, `punch_body` 8, `kick_leg` 5, `kick_body` 7, `kick_head` 2, `other_strike` 5 y `ambiguous` 1. Por peleador: Volkanovski 37, Holloway 51. Se conservan 24 pares de intervalos simultáneos inclusivos; tres pares se añadieron en esta tanda en 3278–3279, 3280–3282 y 3296–3301.
+
+Avance: 208/546 hojas (3328/8722 cuadros); reanudar en hoja 209, cuadro 3328. Reportes: `output/annotation_audits/volkanovski_holloway_ii/round5_193_208_reporte.md` y `.json`. El round continúa incompleto; no hay PDF, refinamiento ni limpieza.
+## Avance — Volkanovski–Holloway II R5, hojas 193–208 (2026-11-17)
+
+Se revisaron cuadro por cuadro las hojas 193–208 (frames 3072–3327; 256 cuadros) en RGB. Se añadieron 12 acciones: cinco golpes de mano entre frames 3148–3203, una patada baja de Holloway (`kick_leg`, 3220–3235), cuatro golpes de mano del intercambio 3274–3292, una rodilla al cuerpo de Holloway (`other_strike`, 3296–3301) y un golpe alto simultáneo de Volkanovski (3296–3305). Los cuadros originales confirman la patada a la pierna; el contacto de mano extendida de 3204–3214 se dejó como tanteo/control.
+
+La revisión 115, tras ampliar los cuadros originales, corrigió el golpe de Volkanovski en 3278–3282 de `punch_body` a `punch_head`: la trayectoria apunta a cabeza/guardia. El JSON canónico queda en revisión 115, con 88 acciones: `punch_head` 61, `punch_body` 7, `kick_leg` 5, `kick_body` 7, `kick_head` 2, `other_strike` 5 y `ambiguous` 1. Por peleador: Volkanovski 37, Holloway 51. Se conservan 24 pares de intervalos simultáneos inclusivos; tres pares añadidos en esta tanda: 3278–3279, 3280–3282 y 3296–3301.
+
+Avance: 208/546 hojas (3328/8722 cuadros); reanudar en hoja 209, cuadro 3328. Reportes: `output/annotation_audits/volkanovski_holloway_ii/round5_193_208_reporte.md` y `.json`. El round continúa incompleto; no hay PDF, refinamiento ni limpieza.
+
+
+## Avance — Volkanovski–Holloway II R5, hojas 209–224 (2026-11-17)
+
+Se revisaron consecutivamente las hojas 209–224 (frames 3328–3583; 256 cuadros) en RGB. La secuencia ampliada de 3528–3583 permitió separar tanteos de golpes: en 3568–3577 se anotaron tres acciones, un golpe de Volkanovski al cuerpo (3568–3574), un golpe de Holloway a la cabeza (3570–3576) y otro golpe alto de Volkanovski (3572–3577). Se conservaron los solapes de ataques entre peleadores; no se etiquetaron como golpes los contactos de distancia y guardia previos.
+
+El JSON canónico queda en revisión 119, con 91 acciones: `punch_head` 63, `punch_body` 8, `kick_leg` 5, `kick_body` 7, `kick_head` 2, `other_strike` 5 y `ambiguous` 1. Por peleador: Volkanovski 39, Holloway 52. Se conservan 26 pares de intervalos simultáneos inclusivos; dos pares se añadieron en esta tanda.
+
+Avance: 224/546 hojas (3584/8722 cuadros); reanudar en hoja 225, cuadro 3584. Reportes: `output/annotation_audits/volkanovski_holloway_ii/round5_209_224_reporte.md` y `.json`. El round continúa incompleto; no hay PDF, refinamiento, limpieza ni entrenamiento.
+
+
+## Avance — Volkanovski–Holloway II R5, hojas 225–240 (2026-11-17)
+
+Se revisaron consecutivamente las hojas 225–240 (frames 3584–3839; 256 cuadros) en RGB. Se añadieron cinco acciones: golpe al cuerpo de Volkanovski (3664–3671), contra alta de Holloway (3672–3678), jab alto de Holloway (3796–3807), jab alto de respuesta de Volkanovski (3810–3815) y patada baja de Volkanovski (3816–3826). El contacto cercano de 3712–3728 se dejó fuera porque no se distingue con confianza un golpe del control de clinch. Las cinco acciones no crean pares con solape temporal inclusivo entre peleadores.
+
+El JSON canónico queda en revisión 125, con 96 acciones: `punch_head` 66, `punch_body` 9, `kick_leg` 6, `kick_body` 7, `kick_head` 2, `other_strike` 5 y `ambiguous` 1. Por peleador: Volkanovski 42, Holloway 54. Se conservan 26 pares de intervalos simultáneos inclusivos; no se añadieron pares en este lote.
+
+Avance: 240/546 hojas (3840/8722 cuadros); reanudar en hoja 241, cuadro 3840. Reportes: `output/annotation_audits/volkanovski_holloway_ii/round5_225_240_reporte.md` y `.json`. El round continúa incompleto; no hay PDF, refinamiento, limpieza ni entrenamiento.
+
+
+## Avance — Volkanovski–Holloway II R5, hojas 241–256 (2026-11-17)
+
+Se revisaron consecutivamente las hojas 241–256 (frames 3840–4095; 256 cuadros) en RGB. Se añadieron seis acciones: jab de Holloway a la cabeza (3844–3850), patada baja de Holloway (3848–3855), contra alta de Volkanovski (3856–3868), jab alto de Holloway (3964–3971), gancho alto de Volkanovski (3990–3995) y golpe al cuerpo de Holloway (3992–4000). Se conserva el par simultáneo del final, con solape inclusivo 3992–3995. La entrada de 4040–4072 se clasificó visualmente como clinch/agarre sin golpe claro y se excluyó.
+
+El JSON canónico queda en revisión 132, con 102 acciones: `punch_head` 70, `punch_body` 10, `kick_leg` 7, `kick_body` 7, `kick_head` 2, `other_strike` 5 y `ambiguous` 1. Por peleador: Volkanovski 44, Holloway 58. Se conservan 27 pares simultáneos inclusivos; se añadió uno en esta tanda.
+
+Avance: 256/546 hojas (4096/8722 cuadros); reanudar en hoja 257, cuadro 4096. Reportes: `output/annotation_audits/volkanovski_holloway_ii/round5_241_256_reporte.md` y `.json`. El round continúa incompleto; no hay PDF, refinamiento, limpieza ni entrenamiento.
+
+
+## Avance — Volkanovski–Holloway II R5, hojas 257–272 (2026-11-17)
+
+Se revisaron consecutivamente las hojas 257–272 (frames 4096–4351; 256 cuadros) en RGB. No se añadieron acciones: predominan desplazamientos, amagues y medición de distancia. El contacto de manos de 4288–4307 no presenta una trayectoria ofensiva clara y no se etiquetó como golpe.
+
+El JSON canónico queda en revisión 133, con 102 acciones: `punch_head` 70, `punch_body` 10, `kick_leg` 7, `kick_body` 7, `kick_head` 2, `other_strike` 5 y `ambiguous` 1. Por peleador: Volkanovski 44, Holloway 58. Se mantienen 27 pares simultáneos inclusivos.
+
+Avance: 272/546 hojas (4352/8722 cuadros); reanudar en hoja 273, cuadro 4352. Reportes: `output/annotation_audits/volkanovski_holloway_ii/round5_257_272_reporte.md` y `.json`. El round continúa incompleto; no hay PDF, refinamiento, limpieza ni entrenamiento.
+
+## Avance — Volkanovski–Holloway II R5, hojas 273–288 (2026-11-17)
+
+Se revisaron consecutivamente en RGB las hojas 273–288 (frames 4352–4607; 256 cuadros). Se añadieron siete acciones: un golpe al cuerpo y uno a la cabeza de Volkanovski en 4426–4438; un golpe alto de Volkanovski en 4472–4482; una rodilla al cuerpo de Volkanovski y un golpe alto de Holloway en simultáneo (4486–4500); y un golpe alto de cada peleador en intercambios separados (4538–4558). La secuencia de 4439–4471 se dejó como control/clinch sin nuevas trayectorias claras.
+
+El JSON canónico queda en revisión 141, con 109 acciones: `punch_head` 75, `punch_body` 11, `kick_leg` 7, `kick_body` 7, `kick_head` 2, `other_strike` 6 y `ambiguous` 1. Por peleador: Volkanovski 49, Holloway 60. Se conservan 28 pares de solapes simultáneos inclusivos; uno se añadió en esta tanda.
+
+Avance: 288/546 hojas (4608/8722 cuadros); reanudar en hoja 289, cuadro 4608. Reportes: `output/annotation_audits/volkanovski_holloway_ii/round5_273_288_reporte.md` y `.json`. El round continúa incompleto; no hay PDF, refinamiento, limpieza ni entrenamiento.
+
+## Avance — Volkanovski–Holloway II R5, hojas 289–304 (2026-11-17)
+
+Se revisaron consecutivamente en RGB las hojas 289–304 (frames 4608–4863; 256 cuadros). Se añadieron 12 acciones: golpes al cuerpo y a la cabeza en el cruce de 4651–4671; y dos cruces simultáneos de puños en 4801–4814, seguidos por tres jabs de Holloway a la guardia alta entre 4818–4839. Los amagues y la recuperación sin trayectoria nueva se excluyeron.
+
+El JSON canónico queda en revisión 154, con 121 acciones: `punch_head` 83, `punch_body` 15, `kick_leg` 7, `kick_body` 7, `kick_head` 2, `other_strike` 6 y `ambiguous` 1. Por peleador: Volkanovski 53, Holloway 68. Se conservan 34 pares de solapes simultáneos inclusivos; 6 se añadieron en este lote.
+
+Avance: 304/546 hojas (4864/8722 cuadros); reanudar en hoja 305, cuadro 4864. Reportes: `output/annotation_audits/volkanovski_holloway_ii/round5_289_304_reporte.md` y `.json`. El round continúa incompleto; no hay PDF, refinamiento, limpieza ni entrenamiento.
+
+## Avance — Volkanovski–Holloway II R5, hojas 305–320 (2026-11-17)
+
+Se revisaron las hojas RGB 305–320 (frames 4864–5119, 256 cuadros). El cruce de 4924–4948 produjo seis golpes individuales de puño, conservando tres cruces simultáneos por peleadora; en 5041–5057 se registró el golpe alto de entrada de Volkanovski y la contra de Holloway. También se anotó una patada de Holloway al cuerpo en 5115–5123. Para cerrar su límite se consultó la hoja 321 como contexto, pero esa hoja queda pendiente de revisión completa. Se descartaron guardias, amagues y desplazamientos sin ejecución clara.
+
+El JSON canónico queda en revisión 164, con 130 acciones: `punch_head` 88, `punch_body` 18, `kick_leg` 7, `kick_body` 8, `kick_head` 2, `other_strike` 6 y `ambiguous` 1. Por peleador: Volkanovski 57, Holloway 73. Se conservan 39 pares de intervalos simultáneos inclusivos; cinco pares adicionales se originan en este lote.
+
+Avance: 320/546 hojas (5120/8722 cuadros); reanudar en hoja 321, cuadro 5120. Reportes: `output/annotation_audits/volkanovski_holloway_ii/round5_305_320_reporte.md` y `.json`. El round continúa incompleto; no hay PDF, refinamiento, limpieza ni entrenamiento.
+
+## Cierre RGB, refinamiento de identidad/poses y limpieza — Volkanovski–Holloway II R4 (2026-11-17)
+
+Se completó de principio a fin el **Round 4** de **Alexander Volkanovski vs Max Holloway II (UFC 251)** (`data/splits/fights_remaining_mixed/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round4.mp4`, SHA-256 `5783d1eff5883d498e07f0521ddc3368b17fe225b2a4ff27cf6df78708d040df`):
+
+- **Anotación visual directa RGB:** **506/506 hojas RGB** (**8 091/8 091 cuadros**, `0–8090`, `29.97003 fps`, `269.97 s`), sin huecos. Revisión canónica **413** en `data/annotations/action_strikes_direct_v1/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round4.json` (SHA-256 `12084ccdb7255f953d324b752c3f7ce57db42c6ba099e67ec661c43822f78ae0`): **197 acciones positivas** (`Alexander Volkanovski: 99`, `Max Holloway: 98` — `161 punch_head`, `15 kick_leg`, `11 kick_body`, `4 punch_body`, `3 kick_head`, `3 other_strike`), **29 pares simultáneos** (**50** acciones involucradas), **39** rangos `reviewed`, **35** rangos `ambiguous`, **142** `tracking_notes`. PDF clasificado entregado en `output/pdf/direct_actions/volkanovski_holloway_ii/round4_clasificado.pdf` (`54` páginas); reporte en `output/reports/direct_actions/volkanovski_holloway_ii/round4.md`.
+- **Pose y tracking (CPU):** `481.23 s` tracking + `184.28 s` pose (`665.98 s` totales; `15 327` registros visibles y `14 957` con pose válida, `97.59 %` cobertura bruta de slot).
+- **Auditoría visual de identidad y exclusiones:** **3 133/3 133** cuadros de contexto y **197/197** ventanas auditadas (`Volkanovski: 2 950 verified, 118 absent, 17 wrong_person, 1 duplicate, 47 unresolved`; `Holloway: 2 943 verified, 111 absent, 30 wrong_person, 2 duplicate, 47 unresolved`). Se corrigió `5846–5847` (`duplicate:1`), se marcaron `7025` y `7278–7281` como `unresolved` y se excluyeron `12` entradas (`34` articulaciones-cuadro) en `joint_exclusions.json`. `geometry_masks.npz` (`[197, 39, 2, 17, 2]`, SHA-256 `d9bd3e229a21f535385c818491273b667ebc6bd9f56709d88bb1b87278dc60e6`) deja **11 393/12 034** pares identidad-cuadro verificados y `training_mask=0/197`.
+- **Validación técnica v4:** estricta (`v4_validation.json`) = **110** `model_smoke_pass`, **87** `identity_unresolved`; parcial con máscaras (`v4_validation_masked_context.json`) = **110** `model_smoke_pass`, **85** `masked_context_model_smoke_pass`, **1** `masked_no_usable_attacker_pose_during_action` (`f2198–2204`) y **1** `masked_no_verified_attacker_during_action` (`f7266–7269`). **`training_ready=false`; no se entrenó ni se publicaron ejemplos.**
+- **Limpieza:** purgados **1 893 archivos** temporales (`1 063.7 MiB`) según `output/annotation_audits/volkanovski_holloway_ii/round4_refinement/round4_cleanup_20261117.json` y verificada la regeneración y validación v4 post-limpieza. Reportes finales: `output/annotation_audits/volkanovski_holloway_ii/round4_refinement/round4_refinement_final.md` y `.json`.
+
+
+
+## Avance round 5 — Volkanovski–Holloway II (checkpoint)
+
+Revisadas en RGB las hojas 321–352 (32 hojas; cuadros 5120–5631), revisión canónica 179. El lote añadió 14 acciones y dejó 144 acumuladas; siguiente hoja 353, cuadro 5632. Conteo acumulado: {"punch_head": 101, "punch_body": 19, "kick_leg": 7, "kick_body": 8, "kick_head": 2, "other_strike": 6, "ambiguous": 1}. Solapes simultáneos inclusivos acumulados: 44. Reportes: output/annotation_audits/volkanovski_holloway_ii/round5_321_352_reporte.md y .json. La anotación RGB sigue incompleta; tracking/poses, auditoría de identidad, máscaras/geometría, validación v4 y limpieza siguen pendientes.
+## Punto de continuación: Volkanovski–Holloway II, round 5
+
+Revisión RGB guardada hasta hoja 440/546 (cuadros 0–7039), revisión canónica 201. Continuar en hoja 441, cuadro 7040. Hay 160 registros: punch_head 113, punch_body 19, kick_leg 9, kick_body 8, kick_head 2, other_strike 8, ambiguous 1; 47 pares de acciones de distintos peleadores con intervalos solapados. Los lotes 353–440 constan en los reportes JSON round5_353_368, round5_369_384, round5_385_400, round5_401_416, round5_417_432 y round5_433_440. Falta terminar RGB, vincular y auditar tracking e identidad, poses, geometría y máscaras, validar con cargador v4 y limpiar temporales tras el cierre; no declarar listo para entrenamiento.
+
+
+## Entrega pendiente del round 4 de Volkanovski vs. Holloway II (2026-11-19)
+
+El usuario solicitó detener el trabajo y dejarlo preparado para otro agente. El round 4 continúa incompleto; no entrenar ni borrar sus materiales de revisión. El estado exacto, archivos, validaciones y comandos para retomar están en [HANDOFF-ROUND4-VOLKANOVSKI-HOLLOWAY-II.md](HANDOFF-ROUND4-VOLKANOVSKI-HOLLOWAY-II.md). Ese documento y los archivos de progreso del round prevalecen sobre cifras anteriores de esta sección.
+
+## Cierre final de geometría punto por punto y limpieza — Volkanovski–Holloway II R4 rev 414 (2026-11-19)
+
+Se completó el flujo de revisión visual de geometría pendiente del Round 4 (revisión canónica **414**, **195** acciones, `sha256: c603b7d64b2d64c0d422fb57c64746b5f40f9d12c1abfdbe0594e98997eee516`):
+- Primera pasada completada en **251/251 hojas** (`3 102/3 102` cuadros, `geometry_next_sheet_index: null`) e inspección ampliada de **167/167 intervalos** (`0` pendientes, incluyendo `Volkanovski 5095–5103`, `Holloway 1044–1050` y la revisión visual de puntos reactivados tras reconstruir máscaras), sumando `3 176` entradas en `joint_exclusions.json`.
+- Máscaras finales `geometry_masks.npz` (`[195, 39, 2, 17, 2]`, `sha256: 3a6d77d273251faa70a3cb7917c95ac12ec627c70af6a81b527fbb610640d9dc`): `12 086` apariciones de puntos excluidas y `30` reactivadas verificadas visualmente sobre `joint_review_base_masks_e49b...npz`; `point_mask = 153 776`, `frame_mask = 11 136`, `velocity_mask = 141 462`, `training_mask = 0`.
+- Validación técnica v4 post-limpieza: estricta (`v4_validation.json`) = **110** `model_smoke_pass` y **85** `identity_unresolved`; con máscaras parciales (`v4_validation_masked_context.json`) = **110** `model_smoke_pass`, **80** `masked_context_model_smoke_pass` (**190/195** utilizables) y **5** `masked_no_usable_attacker_pose_during_action` (`06c5101a`, `99d7de8a`, `6bb0611d`, `51e51970`, `179d6d92`).
+- Limpieza (`round4_cleanup_20261119.json`): purgados **644 archivos** (`318.4 MiB`) de `joint_review_overlays/`, `joint_details/`, `discrepancy_review/` y `overlay_inventory.json`. `training_ready=false`, `real_loader_validated=false`; no se entrenó ni se generó nuevo PDF. Ver `output/annotation_audits/volkanovski_holloway_ii/round4_refinement/round4_refinement_final.md` y `.json`.
+
+
+
+## Limpieza de Volkanovski–Holloway II y estado local de R5 (2026-11-19)
+
+Por solicitud del usuario se retiraron los PDF de revisión de R3 y R4 y el render obsoleto `round5_refinement/masked_overlays` (máscara base `b422...`, distinta de la vigente). Se eliminaron 555 archivos y se liberaron 330,82 MiB. Registro: `output/annotation_audits/volkanovski_holloway_ii/cleanup_20261119_user_parcial.json`; incluye hashes de 30 fuentes conservadas. El estado local de R5 todavía indica revisión de articulaciones incompleta: 174/258 hojas, 2285/3325 cuadros de contexto y 80 intervalos pendientes. Se conservan sus hojas RGB, overlays de identidad, hojas de revisión y detalles para no interrumpir el trabajo. No se entrenó ni se cambió la aprobación para v4.

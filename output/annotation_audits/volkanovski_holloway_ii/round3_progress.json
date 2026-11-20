@@ -1,0 +1,118 @@
+{
+  "fight": "Alexander Volkanovski vs Max Holloway II, UFC 251",
+  "round": 3,
+  "status": "completed",
+  "video": "data/splits/fights_remaining_mixed/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round3.mp4",
+  "video_sha256": "437f9e679d665209260a80963745fd3aa7feeeccdf89383667feabacf84d02dc",
+  "manifest_path": "output/annotation_audits/volkanovski_holloway_ii/round3_all_frames/manifest.json",
+  "manifest_sha256": "6000ef757b398e64f5adf2fd8041692cd9b5a2d51073186d8368b9468d902c85",
+  "annotation_path": "data/annotations/action_strikes_direct_v1/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round3.json",
+  "annotation_sha256": "1b826726a824c14f0b35f542c159694e3f11334b5697988646e2051db49ab56b",
+  "pdf_path": "output/pdf/direct_actions/volkanovski_holloway_ii/round3_clasificado.pdf",
+  "revision": 380,
+  "fps": 29.97002997002997,
+  "frame_count": 7703,
+  "sheets_total": 482,
+  "sheets_reviewed": 482,
+  "unreviewed_frames": 0,
+  "actions_total": 145,
+  "counts_by_class": {
+    "punch_head": 104,
+    "kick_leg": 26,
+    "kick_body": 5,
+    "other_strike": 5,
+    "punch_body": 3,
+    "kick_head": 2
+  },
+  "counts_by_fighter": {
+    "Alexander Volkanovski": {
+      "punch_head": 54,
+      "punch_body": 1,
+      "kick_leg": 18,
+      "kick_body": 0,
+      "kick_head": 0,
+      "other_strike": 0,
+      "total": 73
+    },
+    "Max Holloway": {
+      "punch_head": 50,
+      "punch_body": 2,
+      "kick_leg": 8,
+      "kick_body": 5,
+      "kick_head": 2,
+      "other_strike": 5,
+      "total": 72
+    }
+  },
+  "simultaneous_definition": "Pares de acciones positivas de peleadores distintos cuyos intervalos de cuadros se solapan (start_a <= end_b y start_b <= end_a).",
+  "simultaneous_overlapping_pairs": 21,
+  "simultaneous_actions_involved": 40,
+  "reviewed_ranges_total": 589,
+  "reviewed_intervals": 512,
+  "ambiguous_intervals": 77,
+  "tracking_notes_total": 97,
+  "batches_completed": [
+    {
+      "batch": "001_016",
+      "sheets": [
+        1,
+        16
+      ],
+      "frames": [
+        0,
+        255
+      ],
+      "status": "completed"
+    },
+    {
+      "batch": "017_150",
+      "sheets": [
+        17,
+        150
+      ],
+      "frames": [
+        256,
+        2399
+      ],
+      "status": "completed"
+    },
+    {
+      "batch": "151_300",
+      "sheets": [
+        151,
+        300
+      ],
+      "frames": [
+        2400,
+        4799
+      ],
+      "status": "completed"
+    },
+    {
+      "batch": "301_450",
+      "sheets": [
+        301,
+        450
+      ],
+      "frames": [
+        4800,
+        7199
+      ],
+      "status": "completed"
+    },
+    {
+      "batch": "451_482",
+      "sheets": [
+        451,
+        482
+      ],
+      "frames": [
+        7200,
+        7702
+      ],
+      "status": "completed"
+    }
+  ],
+  "pdf_status": "removed_cleanup_20261119",
+  "pdf_cleanup_record": "output/annotation_audits/volkanovski_holloway_ii/cleanup_20261119_user_parcial.json"
+}

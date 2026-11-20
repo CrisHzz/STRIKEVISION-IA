@@ -4,6 +4,8 @@ Creado: 5 de noviembre de 2026. Actualizado: 6 de noviembre de 2026. Estado: met
 
 Este es el plan de autoanotación directa vigente. La clasificación se realiza mediante revisión visual de cuadros consecutivos por el asistente; no significa etiquetado automático por el modelo v4.
 
+Para delegar una ejecución, usar el [prompt del agente](PROMPT-AGENTE-STRIKEVISION.md).
+
 ## 1. Objetivo y control del usuario
 
 Anotar las peleas de `data/splits/fights_remaining_mixed` directamente con
@@ -16,7 +18,7 @@ El usuario autoriza la pelea y dirige el avance por rounds y tandas. Retomar el 
 Reglas operativas obligatorias:
 
 1. Una sola pelea activa. Procesar sus rounds en orden numérico.
-2. Trabajar un round a la vez y completar la tanda solicitada. Al cerrar el round, entregar resultados y PDF salvo que el usuario indique omitirlo. Respetar el control del usuario sobre el siguiente round o tanda; una instrucción posterior tiene prioridad.
+2. Trabajar un round a la vez. Si el usuario autoriza el round completo, completar las tandas consecutivas y el refinamiento sin pedir permiso entre etapas. Si autoriza una tanda o etapa, respetar ese límite. Al cerrar el round, entregar resultados y PDF salvo indicación de omitirlo.
 3. Al terminar la pelea, entregar el consolidado y detenerse. La siguiente pelea
    requiere una orden expresa del usuario. Tampoco preparar sus videos por lote
    mientras se espera esa orden.
@@ -83,7 +85,9 @@ revancha, evento y round. No se asumirá que toda pelea tiene cinco rounds.
 2. Extraer todos los cuadros en hojas 4 x 4 de **16 cuadros consecutivos**, identificados por frame absoluto y timestamp. Generar desde el original, sin saltos ni dependencia de Gradio.
 3. Para N cuadros, el total de hojas es `ceil(N/16)`. Hoja h (numeración de usuario desde 1): inicio `16*(h-1)`, final `min(16*h-1, N-1)`, ambos inclusivos. La última hoja puede tener menos de 16 cuadros.
 4. Comprobar que no falten hojas o cuadros y guardar manifiesto con fuentes, FPS, resolución, hashes y correspondencias de hoja/rango.
-5. Informar el total antes de anotar y seguir la tanda ordenada por el usuario. Ejemplo real R1: 8.991 cuadros → 562 hojas; última hoja 8976-8990, con 15 cuadros.
+5. Informar el total antes de anotar y seguir el alcance autorizado. Ejemplo real R1: 8.991 cuadros → 562 hojas; última hoja 8976-8990, con 15 cuadros.
+
+Desde la raíz del repositorio, en el entorno `strikevision_ML`, usar `python scripts/annotation/extract_direct_review_sheets.py "<ruta al MP4>" "output/annotation_audits/<fight_id>/round<N>_all_frames"`, sustituyendo los campos por rutas reales. Si ya existe un manifiesto vinculado a una anotación, conservarlo: el JSON canónico referencia su hash. Para recuperar evidencia purgada, generar hojas en un directorio temporal y cotejar sus nombres, rangos y video con el manifiesto retenido antes de restaurar las imágenes necesarias.
 
 La detección, tracking y pose se reutilizan cuando sus fuentes están verificadas. Su ausencia o mala calidad no impide etiquetar una acción visible en RGB. La vinculación con poses se valida en la fase posterior.
 
@@ -109,6 +113,8 @@ Si la pose sigue al árbitro o al público, descartar esa referencia y continuar
 ### 3.4 Guardado, reanudación y entrega de tanda
 
 Usar `DirectActionStore` para el JSON `direct_strike_actions_v1`, con revisión, `action_id`, frames originales inclusivos, peleador, clase, notas y evidencia realmente inspeccionada. Guardar decisiones de revisión por separado de las acciones. Una decisión `reviewed` no significa `no_strike`.
+
+El punto de entrada de escritura es `src/ufc_tracker/annotations/direct_actions.py`. Instanciar `DirectActionStore(manifest, destination)`, leer `read()` y pasar su revisión vigente a `commit(revision, kind=..., start=..., end=..., evidence=...)`. Usar `kind="action"` con `label` y `fighter`, `kind="review"` con el estado revisado en `label`, y `kind="tracking"` para incidencias con `note`. Usar la revisión que devuelve cada escritura para la siguiente. Centralizar la escritura en un solo proceso por round. Si el entorno no tiene el paquete instalado, añadir `src` a `PYTHONPATH` durante la ejecución local.
 
 Persistir periódicamente las acciones y hojas revisadas. Antes de retomar, leer el JSON canónico, manifiesto y progreso; comprobar la última hoja continua revisada, no confiar solo en lo dicho en el chat. Evitar duplicados al reejecutar y no marcar como revisadas hojas aún no vistas.
 
@@ -138,7 +144,7 @@ contra esa fuente binaria. Por tanto, la anotación directa requiere un contrato
 explícito nuevo; marcar propuestas como `strike` para engañar esos validadores
 contaminaría la procedencia de las etiquetas.
 
-Estado vigente: la campaña usa `annotations/direct_actions.py::DirectActionStore` y el esquema `direct_strike_actions_v1`. La escritura de acciones y revisión por hojas está implementada. El adaptador de dataset directo a v4 y la aprobación de sus máscaras siguen pendientes; no confundir esta lista original de desarrollo con una certificación de implementación.
+Estado vigente: la campaña usa `annotations/direct_actions.py::DirectActionStore` y el esquema `direct_strike_actions_v1`. El adaptador directo a v4 se probó y se usó para publicar Volkanovski–Holloway I. Consultar el plan de refinamiento para validar y aprobar nuevas fuentes por round.
 
 Diseño original de referencia:
 
@@ -283,6 +289,23 @@ conservados, ningún `no_strike` confirmado en conflicto con acción/ambigüedad
 identidad reconciliada o marcada incierta, fuente verificable y todas las hojas
 realmente inspeccionadas. Si falta revisión o evidencia, informar el pendiente;
 un contador completo o un PDF bonito no sustituyen la inspección visual.
+
+### 8.1 Limpieza de derivados al cerrar autoanotación y refinamiento
+
+Tras completar las dos etapas de un round y guardar el reporte final, purgar hojas
+RGB, overlays, crops, mosaicos, renders de máscaras, PDFs entregados, scratch,
+cachés temporales y respaldos `.pre_*` obsoletos. Hacerlo por round, con rutas
+verificadas dentro del workspace, y registrar cantidades, bytes y fecha en
+`roundN_cleanup_YYYYMMDD.json`.
+
+Conservar el video fuente, JSON de acciones, manifiesto compacto de frames,
+tracking/pose y metadatos originales, identidad/exclusiones vigentes, máscara NPZ
+final, reportes y auditorías finales, más el registro de limpieza. Las referencias
+`evidence` del JSON pueden quedar apuntando a JPG purgados: son históricas y se
+regeneran desde el video/manifiesto si se reabre el round. No presentar esas
+imágenes como disponibles ni modificar las etiquetas para eliminar sus rutas.
+La limpieza no equivale a aprobación para entrenamiento; el estado v4 se conserva
+tal cual en el reporte final.
 
 ## 9. Referencias del proyecto
 

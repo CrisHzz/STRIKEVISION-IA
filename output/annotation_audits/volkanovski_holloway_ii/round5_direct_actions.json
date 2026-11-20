@@ -1,0 +1,3417 @@
+{
+  "schema_version": "direct_strike_actions_v1",
+  "source_type": "frame_review_manifest",
+  "source_sha256": "533243e6c4f06a968d8669dd2ecaf2bd6ceaceae6088729fd738c53a2d875554",
+  "video": "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\data\\splits\\fights_remaining_mixed\\alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round5.mp4",
+  "fps": 29.97002997002997,
+  "frame_count": 8722,
+  "revision": 230,
+  "actions": [
+    {
+      "start_frame": 21,
+      "end_frame": 38,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000016_000031.jpg"
+      ],
+      "note": "Patada al tronco: elevación, extensión/contacto y recuperación visibles en la secuencia.",
+      "annotated_at": "2026-11-18T02:45:34.165051+00:00",
+      "action_id": "a8785c72a2cc4207b156c5f3ff6352db",
+      "label": "kick_body",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 48,
+      "end_frame": 59,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000048_000063.jpg"
+      ],
+      "note": "Intercambio cercano con una acción ofensiva probable; las extremidades se cruzan y el desenfoque impide distinguir con confianza si es puño, patada baja o dos acciones simultáneas. Se conserva como ambigua, sin forzar clase.",
+      "annotated_at": "2026-11-18T02:45:34.176941+00:00",
+      "action_id": "594793b1618f460d8b6bcb05d3df1b09",
+      "label": "ambiguous",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 88,
+      "end_frame": 104,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000080_000095.jpg"
+      ],
+      "note": "Patada al cuerpo: elevación, extensión hacia el tronco y retracción visibles cuadro por cuadro.",
+      "annotated_at": "2026-11-18T02:45:34.187342+00:00",
+      "action_id": "2e62a59e684f4964b822415fe1c98c1c",
+      "label": "kick_body",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 169,
+      "end_frame": 184,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000160_000175.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000176_000191.jpg"
+      ],
+      "note": "Patada frontal al cuerpo: rodilla sube, pierna se extiende al tronco de Volkanovski y regresa.",
+      "annotated_at": "2026-11-18T02:48:08.652280+00:00",
+      "action_id": "bd6dd459c8624993878bf2c7593e469a",
+      "label": "kick_body",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 218,
+      "end_frame": 226,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000208_000223.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000224_000239.jpg"
+      ],
+      "note": "Jab a la cabeza visible mientras inicia el intercambio de patadas.",
+      "annotated_at": "2026-11-18T02:48:08.665614+00:00",
+      "action_id": "faf9c64c47f54e20b53926e2e8febbcd",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 221,
+      "end_frame": 237,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000208_000223.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000224_000239.jpg"
+      ],
+      "note": "Patada de Holloway al cuerpo durante el intercambio simultáneo.",
+      "annotated_at": "2026-11-18T02:48:08.673808+00:00",
+      "action_id": "b3b686ff716c413f8f91886987503b25",
+      "label": "kick_body",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 221,
+      "end_frame": 239,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000208_000223.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000224_000239.jpg"
+      ],
+      "note": "Patada baja de Volkanovski hacia la pierna de apoyo de Holloway, en simultáneo con el golpe y la patada de Max.",
+      "annotated_at": "2026-11-18T02:48:08.683033+00:00",
+      "action_id": "06cb45ba7f0d4affb1ff934895dac166",
+      "label": "kick_leg",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 286,
+      "end_frame": 305,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000272_000287.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000288_000303.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000304_000319.jpg"
+      ],
+      "note": "Golpe de mano hacia la cabeza de Volkanovski; extensión y contacto/guardia visibles antes de entrar al clinch.",
+      "annotated_at": "2026-11-18T02:48:08.692830+00:00",
+      "action_id": "65fe4eded373421da0e721b12336f5e3",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 289,
+      "end_frame": 304,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000272_000287.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000288_000303.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000304_000319.jpg"
+      ],
+      "note": "Patada al cuerpo de Holloway en el mismo intercambio: cámara de rodilla, extensión hacia el tronco y retorno.",
+      "annotated_at": "2026-11-18T02:48:08.704866+00:00",
+      "action_id": "6616e41636b2431196dff496d3a631b2",
+      "label": "kick_body",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 361,
+      "end_frame": 370,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000352_000367.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000368_000383.jpg"
+      ],
+      "note": "Golpe de mano de Holloway a la cabeza; extensión hacia Volkanovski visible en la secuencia.",
+      "annotated_at": "2026-11-18T02:50:39.331579+00:00",
+      "action_id": "b133c98087ed40be9915d7830c8b9a03",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 363,
+      "end_frame": 371,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000352_000367.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000368_000383.jpg"
+      ],
+      "note": "Contraataque de mano de Volkanovski hacia la cabeza, simultáneo con el golpe de Holloway.",
+      "annotated_at": "2026-11-18T02:50:39.342253+00:00",
+      "action_id": "17cac86aad634508a078e438c8da6415",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 444,
+      "end_frame": 451,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000432_000447.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000448_000463.jpg"
+      ],
+      "note": "Golpe de Holloway a la cabeza durante el intercambio frente a la reja.",
+      "annotated_at": "2026-11-18T02:50:39.349480+00:00",
+      "action_id": "63a60c705e1746a7a33168ce22dede3f",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 444,
+      "end_frame": 454,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000432_000447.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000448_000463.jpg"
+      ],
+      "note": "Golpe de mano a la cabeza simultáneo con la acción de Holloway.",
+      "annotated_at": "2026-11-18T02:50:39.359287+00:00",
+      "action_id": "4c020af0dd9f45b784936bfefe6c7b0c",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 455,
+      "end_frame": 463,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000448_000463.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000464_000479.jpg"
+      ],
+      "note": "Seguimiento de Volkanovski con otro golpe de mano a la cabeza mientras Holloway se desplaza y cubre.",
+      "annotated_at": "2026-11-18T02:50:39.368284+00:00",
+      "action_id": "5d711f3fb339415598c55b4348d24f23",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 490,
+      "end_frame": 493,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000480_000495.jpg"
+      ],
+      "note": "Jab de la mano adelantada dirigido a la cabeza; alcanza la guardia de Volkanovski.",
+      "annotated_at": "2026-11-18T02:55:42.685010+00:00",
+      "action_id": "2c2ee0995f744978aa1bac239e5f0bc9",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 496,
+      "end_frame": 500,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000496_000511.jpg"
+      ],
+      "note": "Golpe corto de mano a la cabeza durante la entrada a corta distancia.",
+      "annotated_at": "2026-11-18T02:55:42.698652+00:00",
+      "action_id": "7909373c5b01488e83935ee1dfcea63f",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 501,
+      "end_frame": 505,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000496_000511.jpg"
+      ],
+      "note": "Golpe corto de mano dirigido al torso en el intercambio antes del clinch.",
+      "annotated_at": "2026-11-18T02:55:42.706650+00:00",
+      "action_id": "70529afe278a4e84b6e9490ee9dc5646",
+      "label": "punch_body",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 516,
+      "end_frame": 520,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000512_000527.jpg"
+      ],
+      "note": "Golpe de mano a la cabeza al separarse; el guante azul cruza la zona de la sien/cara.",
+      "annotated_at": "2026-11-18T02:55:42.715990+00:00",
+      "action_id": "930cbb0213694ab2a75aaf5d7ed8ff5b",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 594,
+      "end_frame": 606,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000592_000607.jpg"
+      ],
+      "note": "Jab recto de Volkanovski a la cabeza; Holloway extiende la mano azul para desviar/bloquear, no se anota como golpe simultáneo.",
+      "annotated_at": "2026-11-18T02:57:12.205181+00:00",
+      "action_id": "4964d9a0f9924e88a8d2e9dcc5e82e1e",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 622,
+      "end_frame": 627,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000608_000623.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000624_000639.jpg"
+      ],
+      "note": "Segundo jab de Volkanovski a la cabeza; Holloway vuelve a cubrir y desviar con la mano adelantada.",
+      "annotated_at": "2026-11-18T02:57:12.212180+00:00",
+      "action_id": "ed97df0c22884220a850f5878daa4534",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 640,
+      "end_frame": 643,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000640_000655.jpg"
+      ],
+      "note": "Jab de Volkanovski hacia cabeza/guardia: extensión del guante rojo y respuesta defensiva de Holloway visibles en la secuencia.",
+      "annotated_at": "2026-11-18T03:01:33.739857+00:00",
+      "action_id": "f26a64d1330a4d7cb15919d96c388b8a",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 644,
+      "end_frame": 650,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000640_000655.jpg"
+      ],
+      "note": "Patada baja de Volkanovski dirigida a la pierna adelantada. Holloway levanta la pierna para bloquear/check; no se registra como patada ofensiva simultánea porque no se confirma extensión de ataque.",
+      "annotated_at": "2026-11-18T03:01:33.747439+00:00",
+      "action_id": "692252250046421ab52cf0b40244f1c8",
+      "label": "kick_leg",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 710,
+      "end_frame": 715,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000704_000719.jpg"
+      ],
+      "note": "Jab de Holloway a cabeza/guardia: inicia la extensión alrededor del cuadro 710, llega a la línea de la cabeza y se retrae antes del 716.",
+      "annotated_at": "2026-11-18T03:01:33.759489+00:00",
+      "action_id": "6e176f0558194247bed13c8422626578",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 730,
+      "end_frame": 746,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000720_000735.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000736_000751.jpg"
+      ],
+      "note": "Jab largo de Volkanovski hacia la cabeza/guardia de Holloway; extensión y contacto sobre los guantes azules visibles entre los cuadros 732–744, con retirada al final.",
+      "annotated_at": "2026-11-18T03:03:33.990992+00:00",
+      "action_id": "340109148c024a908b098ef4ff882ebb",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 760,
+      "end_frame": 774,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000752_000767.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000768_000783.jpg"
+      ],
+      "note": "Jab de Holloway a la cabeza/guardia; el guante azul sale desde la guardia, se extiende hacia Volkanovski en 764–770 y se retrae después. La mano roja permanece defensiva, sin contraataque simultáneo confirmado.",
+      "annotated_at": "2026-11-18T03:03:34.001470+00:00",
+      "action_id": "693863a912fd436083af20fd51afc3cd",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 834,
+      "end_frame": 847,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000832_000847.jpg"
+      ],
+      "note": "Jab de Holloway a la cabeza; el guante azul se extiende hacia Volkanovski entre los cuadros 836–844 mientras Alex esquiva hacia abajo, y se retrae hacia 846–847. No se observa contraataque simultáneo confirmado.",
+      "annotated_at": "2026-11-18T03:04:36.895219+00:00",
+      "action_id": "9b233e54dcb54ef39582eb17f8480487",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 924,
+      "end_frame": 934,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000912_000927.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000928_000943.jpg"
+      ],
+      "note": "Jab de Holloway hacia la cabeza/guardia; extensión y retirada visibles. La mano adelantada de Volkanovski intercepta y se mantiene defensiva, sin golpe simultáneo confirmado.",
+      "annotated_at": "2026-11-18T03:11:54.406089+00:00",
+      "action_id": "c4b614b1270d4f16ad2778d569da78f8",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 942,
+      "end_frame": 956,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000928_000943.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000944_000959.jpg"
+      ],
+      "note": "Jab de Volkanovski hacia la cabeza, visible en la extensión de la mano adelantada y su retorno.",
+      "annotated_at": "2026-11-18T03:11:54.414189+00:00",
+      "action_id": "3c8e2ebf170d4841a5690dec8a1aa1b1",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 944,
+      "end_frame": 963,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000944_000959.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000960_000975.jpg"
+      ],
+      "note": "Jab de Holloway lanzado en simultáneo con el jab de Volkanovski (solapamiento visual aprox. cuadros 944–956); extensión, alcance y recuperación observables.",
+      "annotated_at": "2026-11-18T03:11:54.425087+00:00",
+      "action_id": "673b8411cc934259aa9a66d7bc9fea2e",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 967,
+      "end_frame": 974,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000960_000975.jpg"
+      ],
+      "note": "Golpe recto de Volkanovski hacia la cabeza durante el cruce de manos, simultáneo con el golpe de Holloway.",
+      "annotated_at": "2026-11-18T03:11:54.435392+00:00",
+      "action_id": "f1c439181cfe4534bc96b20c371919a5",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 967,
+      "end_frame": 974,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000960_000975.jpg"
+      ],
+      "note": "Golpe recto de Holloway a la cabeza en el cruce simultáneo con Volkanovski; los guantes se encuentran en la línea alta.",
+      "annotated_at": "2026-11-18T03:11:54.444759+00:00",
+      "action_id": "4b2f07e5be144a2588e7d54ec04e1bec",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 976,
+      "end_frame": 983,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000976_000991.jpg"
+      ],
+      "note": "Volkanovski lanza un golpe corto hacia el tronco mientras baja el nivel; coincide con un golpe de Holloway a la cabeza.",
+      "annotated_at": "2026-11-18T03:11:54.454937+00:00",
+      "action_id": "e0075e54a36647019aa95260fd29da5e",
+      "label": "punch_body",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 976,
+      "end_frame": 990,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000976_000991.jpg"
+      ],
+      "note": "Golpe de Holloway dirigido a la cabeza mientras Volkanovski baja el nivel y cubre; secuencia de extensión y recuperación visible.",
+      "annotated_at": "2026-11-18T03:11:54.464673+00:00",
+      "action_id": "66b533e710bb46c9a9050752568df2ab",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 991,
+      "end_frame": 1002,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000976_000991.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000992_001007.jpg"
+      ],
+      "note": "Segundo golpe recto de Holloway a la cabeza al seguir a Volkanovski; la mano alcanza la zona de cabeza/guardia y Volkanovski desplaza la cabeza hacia atrás.",
+      "annotated_at": "2026-11-18T03:11:54.473194+00:00",
+      "action_id": "d8004ce9ff5a407e9ac7f9b246f540dc",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1041,
+      "end_frame": 1059,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001040_001055.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001056_001071.jpg"
+      ],
+      "note": "Golpes de mano de Holloway dirigidos a la cabeza durante la entrada; extensión, contacto con la guardia/cabeza y recuperación visibles.",
+      "annotated_at": "2026-11-18T03:14:30.814206+00:00",
+      "action_id": "d62f2233d1de47b3abf9bfee8dacb372",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1050,
+      "end_frame": 1058,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001040_001055.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001056_001071.jpg"
+      ],
+      "note": "Golpe corto de Volkanovski hacia el tronco en respuesta mientras Holloway ataca la cabeza; se solapan en el intercambio.",
+      "annotated_at": "2026-11-18T03:14:30.827697+00:00",
+      "action_id": "1c2e5d1b39594581860f80530a2d2eaf",
+      "label": "punch_body",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1062,
+      "end_frame": 1068,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001056_001071.jpg"
+      ],
+      "note": "Rodillazo corto al cuerpo durante la transición a corta distancia; se clasifica como other_strike porque las clases no tienen etiqueta específica de rodilla.",
+      "annotated_at": "2026-11-18T03:14:30.836897+00:00",
+      "action_id": "fe5140b7de55428ab807191ce7340827",
+      "label": "other_strike",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1178,
+      "end_frame": 1201,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001168_001183.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001184_001199.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001200_001215.jpg"
+      ],
+      "note": "Patada circular alta de Holloway hacia la cabeza; trayectoria, extensión y recuperación visibles cuadro a cuadro.",
+      "annotated_at": "2026-11-18T03:15:56.267891+00:00",
+      "action_id": "b15b380c929045da9ce57c6034721430",
+      "label": "kick_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1178,
+      "end_frame": 1189,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001168_001183.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001184_001199.jpg"
+      ],
+      "note": "Golpe de mano de Volkanovski dirigido a la cabeza/guardia durante la patada alta de Holloway; acciones simultáneas en parte de la secuencia.",
+      "annotated_at": "2026-11-18T03:15:56.277894+00:00",
+      "action_id": "2e92274320004c92ac996223a2753eec",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1288,
+      "end_frame": 1295,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001280_001295.jpg"
+      ],
+      "note": "Golpe recto de Volkanovski a la cabeza/guardia al entrar; extensión visible antes de la acción de pierna.",
+      "annotated_at": "2026-11-18T03:17:53.984149+00:00",
+      "action_id": "a05b0c1b973c42a186d3158d80d0fd7c",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1294,
+      "end_frame": 1302,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001280_001295.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001296_001311.jpg"
+      ],
+      "note": "Golpe de rodilla al cuerpo en la entrada corta; la elevación y el descenso de la pierna se distinguen de la recuperación del paso.",
+      "annotated_at": "2026-11-18T03:17:53.996179+00:00",
+      "action_id": "c21c1f69d38e439ca9c7ee6f151b1ed1",
+      "label": "other_strike",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1327,
+      "end_frame": 1334,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001312_001327.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001328_001343.jpg"
+      ],
+      "note": "Jab/recto de Holloway a la cabeza cuando se separan del clinch; el guante azul llega a la zona facial de Volkanovski, que retrae la cabeza.",
+      "annotated_at": "2026-11-18T03:17:54.005184+00:00",
+      "action_id": "5dfa57cee0c9469abf9759f50ce9948d",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1472,
+      "end_frame": 1487,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001472_001487.jpg"
+      ],
+      "note": "Jab recto de Holloway hacia la cabeza/guardia; extensión y recuperación visibles.",
+      "annotated_at": "2026-11-18T03:24:06.577028+00:00",
+      "action_id": "e26bff06237d4e6f8dcbed0eed02d124",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1492,
+      "end_frame": 1500,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001488_001503.jpg"
+      ],
+      "note": "Recto de Volkanovski a la cabeza durante el intercambio de manos.",
+      "annotated_at": "2026-11-18T03:24:06.587598+00:00",
+      "action_id": "1d6c287dd777473c92cfb71e6eb3bb42",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1492,
+      "end_frame": 1499,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001488_001503.jpg"
+      ],
+      "note": "Recto de Holloway a la cabeza/guardia simultáneo con la respuesta de Volkanovski; ambos brazos avanzan en el cruce.",
+      "annotated_at": "2026-11-18T03:24:06.597628+00:00",
+      "action_id": "babc8dc35e1d4889833200c3bc6cc4d0",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1504,
+      "end_frame": 1516,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001504_001519.jpg"
+      ],
+      "note": "Volkanovski extiende otro golpe recto a la cabeza/guardia y recupera la mano.",
+      "annotated_at": "2026-11-18T03:24:06.607666+00:00",
+      "action_id": "849b197c08d84e5a832aba29bf2d2808",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1512,
+      "end_frame": 1534,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001504_001519.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001520_001535.jpg"
+      ],
+      "note": "Secuencia de rectos de Holloway hacia cabeza y guardia; hay solapamiento parcial con el golpe de Volkanovski.",
+      "annotated_at": "2026-11-18T03:24:06.618158+00:00",
+      "action_id": "f8591f0a2db24415b7c8189c328da46c",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1624,
+      "end_frame": 1632,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001616_001631.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001632_001647.jpg"
+      ],
+      "note": "Patada frontal de Holloway al cuerpo; elevación de rodilla, extensión de pierna y contacto en el tronco visibles.",
+      "annotated_at": "2026-11-18T03:24:06.628376+00:00",
+      "action_id": "36e9bfea2acf445eb3106aa83851fca9",
+      "label": "kick_body",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1648,
+      "end_frame": 1666,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001648_001663.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001664_001679.jpg"
+      ],
+      "note": "Volkanovski sigue la entrada con golpes cortos de mano a la cabeza/guardia de Holloway.",
+      "annotated_at": "2026-11-18T03:24:06.637377+00:00",
+      "action_id": "f77341bf52b3428992841e9dab39c058",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1704,
+      "end_frame": 1711,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001696_001711.jpg"
+      ],
+      "note": "Golpe recto de Volkanovski a la cabeza/guardia al acercarse a Holloway antes del clinch.",
+      "annotated_at": "2026-11-18T03:24:06.646788+00:00",
+      "action_id": "899f0736990340b4a8d6d3d2de2acef2",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1840,
+      "end_frame": 1855,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001840_001855.jpg"
+      ],
+      "note": "Rodillazo de Holloway al cuerpo desde el clinch; elevación de la rodilla y contacto al tronco visibles junto a la reja.",
+      "annotated_at": "2026-11-18T03:25:20.380260+00:00",
+      "action_id": "3bc7454740924087918b9f5e28bc1519",
+      "label": "other_strike",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2076,
+      "end_frame": 2088,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002064_002079.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002080_002095.jpg"
+      ],
+      "note": "Holloway extiende un golpe recto hacia la cabeza durante la salida del clinch.",
+      "annotated_at": "2026-11-18T03:26:46.885037+00:00",
+      "action_id": "a239f797d8304c8b8ddd553ed535ba89",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2084,
+      "end_frame": 2092,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002080_002095.jpg"
+      ],
+      "note": "Volkanovski conecta un golpe recto a la cabeza de Holloway mientras ambos intercambian; se solapa con el golpe de Holloway.",
+      "annotated_at": "2026-11-18T03:26:46.897424+00:00",
+      "action_id": "eda0ecec9541404f83fbc3ea1cfafa41",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2172,
+      "end_frame": 2196,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002160_002175.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002176_002191.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002192_002207.jpg"
+      ],
+      "note": "Secuencia de jabs/rectos de Volkanovski hacia cabeza y guardia; se observan varias extensiones y retorno.",
+      "annotated_at": "2026-11-18T03:29:07.274492+00:00",
+      "action_id": "d71225dc3b7e4e3c97e5aa15500ea5d8",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2192,
+      "end_frame": 2200,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002192_002207.jpg"
+      ],
+      "note": "Jab recto de Holloway a la cabeza/guardia que se solapa con la extensión final de Volkanovski.",
+      "annotated_at": "2026-11-18T03:29:07.282882+00:00",
+      "action_id": "02a59a40661d4f329819fdaab7332e2e",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2208,
+      "end_frame": 2218,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002208_002223.jpg"
+      ],
+      "note": "Volkanovski extiende la mano adelantada a la cabeza/guardia durante el nuevo cruce.",
+      "annotated_at": "2026-11-18T03:29:07.294915+00:00",
+      "action_id": "a1dd5d5eb655457bb0d56dafa43bffa7",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2208,
+      "end_frame": 2218,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002208_002223.jpg"
+      ],
+      "note": "Holloway lanza un recto a cabeza/guardia en simultáneo parcial con el golpe de Volkanovski.",
+      "annotated_at": "2026-11-18T03:29:07.306916+00:00",
+      "action_id": "6f6e1395d9b94c75b269a9408f27d5dd",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2218,
+      "end_frame": 2227,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002208_002223.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002224_002239.jpg"
+      ],
+      "note": "Patada baja de Holloway hacia la pierna adelantada; Volkanovski eleva la pierna en defensa, por lo que esa acción no se etiqueta como patada propia.",
+      "annotated_at": "2026-11-18T03:29:07.316281+00:00",
+      "action_id": "0aaa091ef41d491aaf3b441951ae1264",
+      "label": "kick_leg",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2428,
+      "end_frame": 2444,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002416_002431.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002432_002447.jpg"
+      ],
+      "note": "Ráfaga de manos de Holloway dirigida a cabeza y guardia; se ven la extensión hacia Volkanovski y la recuperación. Se registra como secuencia, no como impactos individuales no separables.",
+      "annotated_at": "2026-11-18T03:37:43.982544+00:00",
+      "action_id": "0287174c048c4564ac207372999503c9",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2438,
+      "end_frame": 2443,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002432_002447.jpg"
+      ],
+      "note": "Volkanovski contraataca con mano corta hacia el tronco mientras Holloway mantiene el ataque alto; el cruce se solapa y es visible en cuadros consecutivos.",
+      "annotated_at": "2026-11-18T03:37:43.993588+00:00",
+      "action_id": "d703b41efbaf4a54a712a51ac761aa5b",
+      "label": "punch_body",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2444,
+      "end_frame": 2447,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002432_002447.jpg"
+      ],
+      "note": "Mano de Volkanovski arriba hacia la cabeza durante el cierre del intercambio, antes de que ambos entren al clinch.",
+      "annotated_at": "2026-11-18T03:37:44.006145+00:00",
+      "action_id": "ee06446c7a03438c9ac606c4dc39ebcc",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2548,
+      "end_frame": 2559,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002544_002559.jpg"
+      ],
+      "note": "Holloway extiende la mano adelantada a la cabeza mientras Volkanovski baja el nivel; el golpe queda parcialmente sobre la guardia/cabeza.",
+      "annotated_at": "2026-11-18T03:37:44.016587+00:00",
+      "action_id": "fa70a431de3e44b4b711de3c2630581e",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2550,
+      "end_frame": 2559,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002544_002559.jpg"
+      ],
+      "note": "Desde el nivel bajo, Volkanovski lleva la mano roja al tronco/cintura de Holloway durante el golpe alto simultáneo.",
+      "annotated_at": "2026-11-18T03:37:44.027046+00:00",
+      "action_id": "74e9feaf25234fa784d9deecdcff8a38",
+      "label": "punch_body",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2560,
+      "end_frame": 2575,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002560_002575.jpg"
+      ],
+      "note": "Rodilla al cuerpo durante la entrada de nivel de Volkanovski; el contacto se distingue en la secuencia aunque parte de la pierna quede ocluida.",
+      "annotated_at": "2026-11-18T03:47:54.702417+00:00",
+      "action_id": "725a5be45d6d45e0b428e701c5e50eec",
+      "label": "other_strike",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2576,
+      "end_frame": 2581,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002576_002591.jpg"
+      ],
+      "note": "Patada baja de Holloway hacia la pierna de Volkanovski al salir de la entrada; la pierna se extiende y vuelve a la guardia.",
+      "annotated_at": "2026-11-18T03:47:54.719437+00:00",
+      "action_id": "998859bbd691488498c44edf2958f087",
+      "label": "kick_leg",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2584,
+      "end_frame": 2591,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002576_002591.jpg"
+      ],
+      "note": "Volkanovski responde con mano recta hacia la cabeza de Holloway; se ve la extensión y la reacción de cabeza/guardia.",
+      "annotated_at": "2026-11-18T03:47:54.732426+00:00",
+      "action_id": "2cdae6a577a6402e880e23b0bfef205d",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2722,
+      "end_frame": 2735,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002720_002735.jpg"
+      ],
+      "note": "Ráfaga de manos de Holloway dirigida a la cabeza y guardia mientras Volkanovski retrocede y baja el nivel.",
+      "annotated_at": "2026-11-18T03:47:54.744459+00:00",
+      "action_id": "dc54b90891c34c35ba418ef8dcdc78c3",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2740,
+      "end_frame": 2743,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002736_002751.jpg"
+      ],
+      "note": "Golpe corto de Volkanovski al tronco de Holloway durante el intercambio cercano; no se añaden los contactos de control de cabeza como golpes.",
+      "annotated_at": "2026-11-18T03:47:54.757575+00:00",
+      "action_id": "ec2815dafa0549ebb7e5b889b938212b",
+      "label": "punch_body",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2864,
+      "end_frame": 2868,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002864_002879.jpg"
+      ],
+      "note": "Jab de Volkanovski dirigido a la cabeza/guardia; se distinguen extensión y recuperación.",
+      "annotated_at": "2026-11-18T03:59:07.173278+00:00",
+      "action_id": "5f2cdf4feeba4666a66c5378b3783c0a",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2872,
+      "end_frame": 2876,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002864_002879.jpg"
+      ],
+      "note": "Respuesta de Holloway con mano adelantada hacia la cabeza de Volkanovski; extensión visible.",
+      "annotated_at": "2026-11-18T03:59:07.173278+00:00",
+      "action_id": "7670762a00c44b24894f8958730e26d4",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2916,
+      "end_frame": 2922,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002912_002927.jpg"
+      ],
+      "note": "Mano recta de Holloway hacia la cabeza durante el cruce; se solapa con la respuesta de Volkanovski.",
+      "annotated_at": "2026-11-18T03:54:10.377555+00:00",
+      "action_id": "f23e5ef9b0ad4dd0adc0cb13bb05caa7",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2917,
+      "end_frame": 2923,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002912_002927.jpg"
+      ],
+      "note": "Respuesta de Volkanovski con mano alta hacia cabeza/guardia; simultánea con la mano de Holloway.",
+      "annotated_at": "2026-11-18T03:54:10.391169+00:00",
+      "action_id": "38ccad4775fd48908e71f8713ac25b3f",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2924,
+      "end_frame": 2938,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002912_002927.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002928_002943.jpg"
+      ],
+      "note": "Patada alta de Volkanovski hacia la cabeza; Holloway cubre con ambos brazos y la pierna se retrae.",
+      "annotated_at": "2026-11-18T03:54:10.405718+00:00",
+      "action_id": "ac558924805b4391a403d8ce92d09057",
+      "label": "kick_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2964,
+      "end_frame": 2971,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002960_002975.jpg"
+      ],
+      "note": "Jab de Holloway a la cabeza/guardia; Volkanovski responde en el cierre del intervalo.",
+      "annotated_at": "2026-11-18T03:54:10.423465+00:00",
+      "action_id": "cbf24a9178434cf48d375647de23feb3",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2970,
+      "end_frame": 2979,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002960_002975.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002976_002991.jpg"
+      ],
+      "note": "Contra de Volkanovski dirigida a la cabeza de Holloway; se cruza con la patada de Holloway.",
+      "annotated_at": "2026-11-18T03:54:10.439786+00:00",
+      "action_id": "dd166d16739048089de977c4c8826fc3",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2972,
+      "end_frame": 2983,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002960_002975.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002976_002991.jpg"
+      ],
+      "note": "Patada de Holloway al cuerpo de Volkanovski, con extensión y recuperación; simultánea con la mano alta de Volkanovski.",
+      "annotated_at": "2026-11-18T03:54:10.455307+00:00",
+      "action_id": "e466bbd6a47f4317a36a5abd3c3cb8d1",
+      "label": "kick_body",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3148,
+      "end_frame": 3154,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003136_003151.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003152_003167.jpg"
+      ],
+      "note": "Jab de Volkanovski a la cabeza/guardia; se ven avance y recuperación.",
+      "annotated_at": "2026-11-18T04:11:14.595942+00:00",
+      "action_id": "ddf241179af14101b9ed393ec6bca81a",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3164,
+      "end_frame": 3168,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003152_003167.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003168_003183.jpg"
+      ],
+      "note": "Golpe corto de Holloway hacia la cabeza/guardia durante el intercambio.",
+      "annotated_at": "2026-11-18T04:11:14.608780+00:00",
+      "action_id": "d1c3658e4431479f910641d95862cfd8",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3172,
+      "end_frame": 3183,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003168_003183.jpg"
+      ],
+      "note": "Segundo avance de manos de Holloway hacia la cabeza; se separa del contacto previo por una breve recuperación.",
+      "annotated_at": "2026-11-18T04:11:14.621300+00:00",
+      "action_id": "96740d66a5014f0fa1633f85f2016e0a",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3184,
+      "end_frame": 3191,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003184_003199.jpg"
+      ],
+      "note": "Contra de Volkanovski dirigida a la cabeza de Holloway.",
+      "annotated_at": "2026-11-18T04:11:14.633347+00:00",
+      "action_id": "03b810caf9b84c73aa0ee53581fbb675",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3192,
+      "end_frame": 3203,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003184_003199.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003200_003215.jpg"
+      ],
+      "note": "Recto de Holloway a la cabeza/guardia; la extensión continúa hasta el cuadro 3203.",
+      "annotated_at": "2026-11-18T04:11:14.646623+00:00",
+      "action_id": "053909a492914bc59b60b7c20ea31814",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3220,
+      "end_frame": 3235,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003216_003231.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003232_003247.jpg"
+      ],
+      "note": "Patada frontal baja de Holloway hacia la pierna de apoyo de Volkanovski; extensión y retracción visibles.",
+      "annotated_at": "2026-11-18T04:11:14.660667+00:00",
+      "action_id": "d74967a68d2d4ce4a5d081308e58c5d9",
+      "label": "kick_leg",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3274,
+      "end_frame": 3279,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003264_003279.jpg"
+      ],
+      "note": "Jab de Holloway hacia la cabeza/guardia.",
+      "annotated_at": "2026-11-18T04:11:14.672795+00:00",
+      "action_id": "7b1e1d4e3ea948d8b732d6b10229af9b",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3278,
+      "end_frame": 3282,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003264_003279.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003280_003295.jpg"
+      ],
+      "note": "Jab de Volkanovski hacia la cabeza/guardia de Holloway; el contacto visual queda en la línea alta y es simultáneo con el golpe al cuerpo de Holloway.",
+      "annotated_at": "2026-11-18T04:11:14.686405+00:00",
+      "action_id": "36f88fadda4b4cacaaa5396f18645626",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3280,
+      "end_frame": 3283,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003280_003295.jpg"
+      ],
+      "note": "Golpe de Holloway al cuerpo durante el cruce, coincidente con el golpe al cuerpo de Volkanovski.",
+      "annotated_at": "2026-11-18T04:11:14.698407+00:00",
+      "action_id": "bd89b0001ba349feb62beba94cc075e7",
+      "label": "punch_body",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3284,
+      "end_frame": 3292,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003280_003295.jpg"
+      ],
+      "note": "Golpe recto de Holloway a la cabeza/guardia mientras Volkanovski cubre y retrocede.",
+      "annotated_at": "2026-11-18T04:11:14.709441+00:00",
+      "action_id": "dd0974becc15425ea94c325e3a64e60a",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3296,
+      "end_frame": 3301,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003296_003311.jpg"
+      ],
+      "note": "Rodillazo de Holloway al cuerpo; se distingue la elevación y extensión de la rodilla.",
+      "annotated_at": "2026-11-18T04:11:14.722497+00:00",
+      "action_id": "b22ed5adc58d47b9a815b59631da8e3c",
+      "label": "other_strike",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3296,
+      "end_frame": 3305,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003296_003311.jpg"
+      ],
+      "note": "Golpe alto de Volkanovski a la cabeza de Holloway, simultáneo con la rodilla de Holloway.",
+      "annotated_at": "2026-11-18T04:11:14.734344+00:00",
+      "action_id": "b5a2c0c82fc848c7b20896ed997d1d94",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3568,
+      "end_frame": 3574,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003568_003583.jpg"
+      ],
+      "note": "Recto de Volkanovski dirigido al tronco; extensión hacia el cuerpo visible antes de recoger el brazo.",
+      "annotated_at": "2026-11-18T04:21:14.969522+00:00",
+      "action_id": "b1c01ab2568a4e8ab78abd941f4094dd",
+      "label": "punch_body",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3570,
+      "end_frame": 3576,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003568_003583.jpg"
+      ],
+      "note": "Contra de Holloway con la mano derecha hacia la cabeza/guardia de Volkanovski; extensión y contacto visibles.",
+      "annotated_at": "2026-11-18T04:21:14.981161+00:00",
+      "action_id": "79c33a90fcac4949b66b21cf41cb3945",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3572,
+      "end_frame": 3577,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003568_003583.jpg"
+      ],
+      "note": "Golpe alto de Volkanovski hacia la cabeza/guardia de Holloway mientras Holloway lanza su contra; acción simultánea.",
+      "annotated_at": "2026-11-18T04:21:14.993539+00:00",
+      "action_id": "7c5db5add67541909c3b4ede96576df9",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3664,
+      "end_frame": 3671,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003664_003679.jpg"
+      ],
+      "note": "Golpe recto corto de Volkanovski al tronco; la mano roja se extiende y recupera.",
+      "annotated_at": "2026-11-18T04:25:30.959874+00:00",
+      "action_id": "88c67fc041554a50bc0df8a66d7236ba",
+      "label": "punch_body",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3672,
+      "end_frame": 3678,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003664_003679.jpg"
+      ],
+      "note": "Contra de Holloway hacia la cabeza/guardia durante el avance de Volkanovski; acción simultánea.",
+      "annotated_at": "2026-11-18T04:25:30.973040+00:00",
+      "action_id": "cd2f2e7995f2490fb8240f96faf075a6",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3796,
+      "end_frame": 3807,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003792_003807.jpg"
+      ],
+      "note": "Jab de Holloway a la cabeza/guardia; extensión clara frente a Volkanovski que baja su nivel.",
+      "annotated_at": "2026-11-18T04:25:30.985670+00:00",
+      "action_id": "0358e240101f4fdb976ecf992a5b79e0",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3810,
+      "end_frame": 3815,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003808_003823.jpg"
+      ],
+      "note": "Jab de respuesta de Volkanovski hacia la cabeza/guardia de Holloway.",
+      "annotated_at": "2026-11-18T04:25:30.997777+00:00",
+      "action_id": "afddc43ec72240a28b937e9a12c28821",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3816,
+      "end_frame": 3826,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003808_003823.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003824_003839.jpg"
+      ],
+      "note": "Patada baja de Volkanovski a la pierna adelantada de Holloway; elevación, extensión y recogida visibles.",
+      "annotated_at": "2026-11-18T04:25:31.009694+00:00",
+      "action_id": "4210cac11dc94fa5b0d99b5e37114e74",
+      "label": "kick_leg",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3844,
+      "end_frame": 3850,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003840_003855.jpg"
+      ],
+      "note": "Jab de Holloway dirigido a la cabeza/guardia; la extensión y la respuesta defensiva de Volkanovski son visibles.",
+      "annotated_at": "2026-11-18T04:29:29.856764+00:00",
+      "action_id": "6c575e7d8fb44352b116dc20b7a70575",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3848,
+      "end_frame": 3855,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003840_003855.jpg"
+      ],
+      "note": "Patada baja de Holloway hacia la pierna adelantada de Volkanovski mientras este eleva la rodilla para bloquear.",
+      "annotated_at": "2026-11-18T04:29:29.869788+00:00",
+      "action_id": "d947afc5cdfc4a7eb899f90a524bce21",
+      "label": "kick_leg",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3856,
+      "end_frame": 3868,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003856_003871.jpg"
+      ],
+      "note": "Contra de Volkanovski a la cabeza durante la salida del cruce; el brazo rojo se extiende y Holloway inclina el torso para evadir.",
+      "annotated_at": "2026-11-18T04:29:29.883451+00:00",
+      "action_id": "1b2d2e1f98294feaadcf8943f7d1ca57",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3964,
+      "end_frame": 3971,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003952_003967.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003968_003983.jpg"
+      ],
+      "note": "Jab de Holloway a la cabeza/guardia que inicia el acercamiento; se excluye el posterior control de cabeza en clinch.",
+      "annotated_at": "2026-11-18T04:29:29.897001+00:00",
+      "action_id": "f67654e4732d4ee7b4f949e7c4aaccd9",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3990,
+      "end_frame": 3995,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003984_003999.jpg"
+      ],
+      "note": "Gancho corto de Volkanovski a la cabeza al separarse del clinch.",
+      "annotated_at": "2026-11-18T04:29:29.909149+00:00",
+      "action_id": "4e681cab87164c7885ce5e1accdd5ad6",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3992,
+      "end_frame": 4000,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003984_003999.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004000_004015.jpg"
+      ],
+      "note": "Golpe corto de Holloway al tronco en la misma salida; coincide parcialmente con el golpe alto de Volkanovski.",
+      "annotated_at": "2026-11-18T04:29:29.922184+00:00",
+      "action_id": "e863476136c546059c5bc32e1b076374",
+      "label": "punch_body",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4426,
+      "end_frame": 4431,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004416_004431.jpg"
+      ],
+      "note": "Golpe de mano a la zona media; la extensión llega al tronco de Holloway antes de que suba la siguiente mano.",
+      "annotated_at": "2026-11-18T04:39:22.435555+00:00",
+      "action_id": "42c9e89c157f4ffaa47aadaa29d8d7a1",
+      "label": "punch_body",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4431,
+      "end_frame": 4438,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004416_004431.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004432_004447.jpg"
+      ],
+      "note": "Segundo golpe de mano a la cabeza/guardia de Holloway; trayectoria alta separada del golpe previo al cuerpo.",
+      "annotated_at": "2026-11-18T04:39:22.447732+00:00",
+      "action_id": "8e8dc694489149488ebaf6c5fe49e310",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4472,
+      "end_frame": 4482,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004464_004479.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004480_004495.jpg"
+      ],
+      "note": "Golpe recto a la cabeza; el guante azul llega al rostro y Holloway reacciona hacia atrás.",
+      "annotated_at": "2026-11-18T04:39:22.459118+00:00",
+      "action_id": "b75e6af67e234f5082fd02cbbe28248b",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4486,
+      "end_frame": 4494,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004480_004495.jpg"
+      ],
+      "note": "Golpe recto de Holloway hacia la cabeza de Volkanovski durante el cruce.",
+      "annotated_at": "2026-11-18T04:39:22.470778+00:00",
+      "action_id": "0c201033b7a641fd99063827ce3f72a6",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4486,
+      "end_frame": 4500,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004480_004495.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004496_004511.jpg"
+      ],
+      "note": "Rodilla de Volkanovski al tronco de Holloway; elevación y contacto visibles mientras Max extiende el golpe alto.",
+      "annotated_at": "2026-11-18T04:39:22.483681+00:00",
+      "action_id": "ec6182173dca4ce1a0e0fb69a9c019ed",
+      "label": "other_strike",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4538,
+      "end_frame": 4545,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004528_004543.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004544_004559.jpg"
+      ],
+      "note": "Golpe recto de Holloway a la cabeza; extensión y contacto con el rostro/guardia visibles.",
+      "annotated_at": "2026-11-18T04:39:22.495225+00:00",
+      "action_id": "7d49fbc51603422ab684f3cde61e6009",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4550,
+      "end_frame": 4558,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004544_004559.jpg"
+      ],
+      "note": "Contra de Volkanovski a la cabeza mientras Holloway baja el nivel; trayectoria ofensiva visible hasta el seguimiento.",
+      "annotated_at": "2026-11-18T04:39:22.506170+00:00",
+      "action_id": "23658d8027fa47ca9858579a13a885e0",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4651,
+      "end_frame": 4657,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004640_004655.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004656_004671.jpg"
+      ],
+      "note": "Golpe alto de Volkanovski; la mano roja recorre una trayectoria hacia la cabeza de Holloway y provoca reacción.",
+      "annotated_at": "2026-11-18T04:48:06.822597+00:00",
+      "action_id": "2da701d5762b4dbc9c3de74a8f67f5c1",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4655,
+      "end_frame": 4660,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004640_004655.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004656_004671.jpg"
+      ],
+      "note": "Contra de Holloway al tronco durante la salida del golpe alto de Volkanovski; se distingue el guante azul entrando a la zona media.",
+      "annotated_at": "2026-11-18T04:48:06.836307+00:00",
+      "action_id": "1fa5908905c9468bac9e78779d7b690f",
+      "label": "punch_body",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4658,
+      "end_frame": 4664,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004656_004671.jpg"
+      ],
+      "note": "Golpe de Holloway a la cabeza durante el cruce; el guante azul atraviesa la línea de la cabeza de Volkanovski.",
+      "annotated_at": "2026-11-18T04:48:06.850330+00:00",
+      "action_id": "126d5467aa03464980b2a03164197640",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4658,
+      "end_frame": 4666,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004656_004671.jpg"
+      ],
+      "note": "Golpe de Volkanovski al cuerpo en el intercambio corto; la mano roja entra al tronco de Holloway.",
+      "annotated_at": "2026-11-18T04:48:06.862544+00:00",
+      "action_id": "4ec9f772e0254526820e5c47aa2fe383",
+      "label": "punch_body",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4664,
+      "end_frame": 4671,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004656_004671.jpg"
+      ],
+      "note": "Golpe de continuación de Holloway al cuerpo mientras Volkanovski recupera la guardia.",
+      "annotated_at": "2026-11-18T04:48:06.876121+00:00",
+      "action_id": "c1e7f3a637494398aaebeb71c406fdb1",
+      "label": "punch_body",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4801,
+      "end_frame": 4805,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004800_004815.jpg"
+      ],
+      "note": "Jab de Volkanovski a la cabeza/guardia de Holloway; se cruza con el golpe de Holloway al cuerpo.",
+      "annotated_at": "2026-11-18T04:48:06.889408+00:00",
+      "action_id": "f7d492772f4440789534ca4c49f59451",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4801,
+      "end_frame": 4805,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004800_004815.jpg"
+      ],
+      "note": "Golpe corto de Holloway al cuerpo de Volkanovski mientras este extiende el jab alto.",
+      "annotated_at": "2026-11-18T04:48:06.902921+00:00",
+      "action_id": "790a8ad9cd964191b8b9e1e18ba02fa7",
+      "label": "punch_body",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4806,
+      "end_frame": 4812,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004800_004815.jpg"
+      ],
+      "note": "Segundo golpe alto de Volkanovski en la secuencia; extensión hacia la cabeza y seguimiento visibles.",
+      "annotated_at": "2026-11-18T04:48:06.913953+00:00",
+      "action_id": "a141d7fb7c334049a6dbed2857f30eb1",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4809,
+      "end_frame": 4814,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004800_004815.jpg"
+      ],
+      "note": "Contra alta de Holloway durante la extensión de Volkanovski; las trayectorias se solapan.",
+      "annotated_at": "2026-11-18T04:48:06.928511+00:00",
+      "action_id": "b9ff47b7da6e4283a4fa3cd743fd66ba",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4818,
+      "end_frame": 4824,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004816_004831.jpg"
+      ],
+      "note": "Jab de Holloway dirigido a la cabeza/guardia; el guante azul alcanza la guardia alta de Volkanovski.",
+      "annotated_at": "2026-11-18T04:48:06.941068+00:00",
+      "action_id": "1ee7c542c74b42e890de881b2a1f204f",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4825,
+      "end_frame": 4831,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004816_004831.jpg"
+      ],
+      "note": "Segundo jab alto consecutivo de Holloway; nueva extensión hacia la guardia de Volkanovski.",
+      "annotated_at": "2026-11-18T04:48:06.955063+00:00",
+      "action_id": "17b7901a29ff4b6f8abc239b99cc8c62",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4832,
+      "end_frame": 4839,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004832_004847.jpg"
+      ],
+      "note": "Tercer golpe alto consecutivo de Holloway; trayectoria de entrada y contacto con la guardia visibles.",
+      "annotated_at": "2026-11-18T04:48:06.968072+00:00",
+      "action_id": "783eb704f56f4714a5633679ec276218",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4924,
+      "end_frame": 4934,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004912_004927.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004928_004943.jpg"
+      ],
+      "note": "Jab de Holloway a la cabeza/guardia; la extensión azul aparece y cruza la línea de la cabeza de Volkanovski.",
+      "annotated_at": "2026-11-18T04:58:38.156309+00:00",
+      "action_id": "4eaa310e8bcc4f9f83a43df8fafa6d68",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4928,
+      "end_frame": 4935,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004928_004943.jpg"
+      ],
+      "note": "Jab alto de Volkanovski iniciado durante la entrada de Holloway; ambas trayectorias se cruzan en la guardia/cabeza.",
+      "annotated_at": "2026-11-18T04:58:38.171868+00:00",
+      "action_id": "9f329bacbb264c7dadf5b28a0bf75e09",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4935,
+      "end_frame": 4940,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004928_004943.jpg"
+      ],
+      "note": "Contra al cuerpo de Holloway en la salida del cruce; se distingue la mano azul extendiéndose hacia el tronco.",
+      "annotated_at": "2026-11-18T04:58:38.184890+00:00",
+      "action_id": "b05b4047be034657b18ccfecbd3d48f6",
+      "label": "punch_body",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4935,
+      "end_frame": 4940,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004928_004943.jpg"
+      ],
+      "note": "Golpe al cuerpo de Volkanovski en el mismo intercambio; la mano roja entra a la zona media mientras Holloway contraataca.",
+      "annotated_at": "2026-11-18T04:58:38.200004+00:00",
+      "action_id": "9073f65f8b1f4115aa67c4637a2b42d8",
+      "label": "punch_body",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4943,
+      "end_frame": 4948,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004928_004943.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004944_004959.jpg"
+      ],
+      "note": "Golpe alto corto de Holloway hacia la cabeza/guardia durante el siguiente cruce.",
+      "annotated_at": "2026-11-18T04:58:38.212631+00:00",
+      "action_id": "801e3ec8d5774033aaed5adb7924adc1",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4943,
+      "end_frame": 4948,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004928_004943.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004944_004959.jpg"
+      ],
+      "note": "Nuevo golpe de Volkanovski dirigido al tronco; trayectoria baja y diferenciada de su jab alto previo.",
+      "annotated_at": "2026-11-18T04:58:38.226551+00:00",
+      "action_id": "f454d7f98d4c47b886ed4105f8658464",
+      "label": "punch_body",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5041,
+      "end_frame": 5050,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005040_005055.jpg"
+      ],
+      "note": "Entrada con golpe recto alto de Volkanovski; alcanza la cabeza/guardia de Holloway.",
+      "annotated_at": "2026-11-18T04:58:38.239136+00:00",
+      "action_id": "4a5995d5a7dd4b13a7ec122b67baa6de",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5048,
+      "end_frame": 5057,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005040_005055.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005056_005071.jpg"
+      ],
+      "note": "Contra alta de Holloway durante la entrada de Volkanovski; el guante azul se extiende hacia la cabeza/guardia.",
+      "annotated_at": "2026-11-18T04:58:38.257912+00:00",
+      "action_id": "2eb36ee923f14a868c82aa26e2bd276e",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5115,
+      "end_frame": 5123,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005104_005119.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005120_005135.jpg"
+      ],
+      "note": "Patada frontal de Holloway hacia el tronco/guardia de Volkanovski. La cámara y los cuerpos ocultan parte del contacto; la extensión de la pierna sí es visible en 5116–5123.",
+      "annotated_at": "2026-11-18T04:58:38.271786+00:00",
+      "action_id": "ebc009000c5f4596af5ed1d37ed43bd3",
+      "label": "kick_body",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5125,
+      "end_frame": 5132,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005120_005135.jpg"
+      ],
+      "note": "La mano azul sale hacia la cabeza/guardia durante el cruce; se conserva el solape con el golpe bajo de Volkanovski.",
+      "annotated_at": "2026-11-18T16:16:02.595743+00:00",
+      "action_id": "a0295e990b13416b9435e53f7df046d8",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5126,
+      "end_frame": 5131,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005120_005135.jpg"
+      ],
+      "note": "La mano roja entra a la zona media mientras Holloway ataca arriba; trayectoria corporal distinguible en el intercambio.",
+      "annotated_at": "2026-11-18T16:16:02.608167+00:00",
+      "action_id": "acb8578870fe4c9c8b5afc22b5ac408a",
+      "label": "punch_body",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5130,
+      "end_frame": 5138,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005120_005135.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005136_005151.jpg"
+      ],
+      "note": "Volkanovski sigue con un golpe alto hacia cabeza/guardia tras el primer cruce.",
+      "annotated_at": "2026-11-18T16:16:02.619703+00:00",
+      "action_id": "005625aa9824472695d847ab53a998a6",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5136,
+      "end_frame": 5144,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005136_005151.jpg"
+      ],
+      "note": "Contra alta de Holloway durante la salida; trayectoria azul dirigida a cabeza/guardia.",
+      "annotated_at": "2026-11-18T16:16:02.631053+00:00",
+      "action_id": "59f099deef664f8492a3f64fd9112d5a",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5196,
+      "end_frame": 5200,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005184_005199.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005200_005215.jpg"
+      ],
+      "note": "Jab de Holloway a la cabeza/guardia; el amague de rodilla cercano no se etiqueta como patada.",
+      "annotated_at": "2026-11-18T16:16:02.640052+00:00",
+      "action_id": "82cedf65fe4e45ca8b81d2235322d00b",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5202,
+      "end_frame": 5206,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005200_005215.jpg"
+      ],
+      "note": "Segundo golpe recto alto de Holloway, seguido por la respuesta de Volkanovski.",
+      "annotated_at": "2026-11-18T16:16:02.653464+00:00",
+      "action_id": "dfbf37b53d40430e877b9755b61ee89a",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5205,
+      "end_frame": 5213,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005200_005215.jpg"
+      ],
+      "note": "Contra alta roja de Volkanovski que coincide parcialmente con el segundo golpe de Holloway.",
+      "annotated_at": "2026-11-18T16:16:02.664614+00:00",
+      "action_id": "69fefb048586470eb0f13990183da48d",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5328,
+      "end_frame": 5334,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005328_005343.jpg"
+      ],
+      "note": "Golpe rojo alto hacia la cabeza/guardia; la rodilla levantada de Holloway no muestra extensión ofensiva clara.",
+      "annotated_at": "2026-11-18T16:16:02.674514+00:00",
+      "action_id": "a5e8f056705b4b47b9b17f894e8a6fe8",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5338,
+      "end_frame": 5344,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005328_005343.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005344_005359.jpg"
+      ],
+      "note": "Golpe de Holloway hacia la cabeza/guardia en la respuesta inmediata.",
+      "annotated_at": "2026-11-18T16:16:02.688243+00:00",
+      "action_id": "89fa7ec5828e458686292c0ee83900e8",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5368,
+      "end_frame": 5372,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005360_005375.jpg"
+      ],
+      "note": "Golpe azul a la cabeza/guardia durante el intercambio cerrado; se registra aparte del golpe simultáneo de Volkanovski.",
+      "annotated_at": "2026-11-18T16:16:02.699757+00:00",
+      "action_id": "ab6d9509538b46099571a0e3c31de95c",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5370,
+      "end_frame": 5381,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005360_005375.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005376_005391.jpg"
+      ],
+      "note": "Volkanovski extiende la mano roja hacia la cabeza de Holloway; trayectoria y continuación visibles hasta la recuperación.",
+      "annotated_at": "2026-11-18T16:16:02.710757+00:00",
+      "action_id": "b2336aad5ad84d6b9083beba529c3659",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5384,
+      "end_frame": 5391,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005376_005391.jpg"
+      ],
+      "note": "Contra de Holloway con la mano azul dirigida a la cabeza/guardia, separada del golpe previo de Volkanovski.",
+      "annotated_at": "2026-11-18T16:16:02.722417+00:00",
+      "action_id": "5f2a09383f7745adacd4fdacc5b87156",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5393,
+      "end_frame": 5407,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005392_005407.jpg"
+      ],
+      "note": "Nuevo golpe alto de Holloway en la continuación del cruce; se ve la extensión y el seguimiento mientras Volkanovski se desplaza.",
+      "annotated_at": "2026-11-18T16:16:02.733455+00:00",
+      "action_id": "c291406164fb445ba60793f6939fe08e",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5520,
+      "end_frame": 5524,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005520_005535.jpg"
+      ],
+      "note": "Jab alto de Holloway antes de que Volkanovski cambie de nivel para la entrada de derribo; no se etiqueta el derribo como golpe.",
+      "annotated_at": "2026-11-18T16:16:02.746815+00:00",
+      "action_id": "66aa200a191e45d0a433d52db5be8f9a",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6162,
+      "end_frame": 6175,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006160_006175.jpg"
+      ],
+      "note": "Rodilla elevada hacia el cuerpo de Volkanovski durante el clinch.",
+      "annotated_at": "2026-11-18T16:22:38.881256+00:00",
+      "action_id": "d62226f8124748268b287615066927ed",
+      "label": "other_strike",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6371,
+      "end_frame": 6380,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006368_006383.jpg"
+      ],
+      "note": "Golpe recto hacia la cabeza o guardia de Holloway.",
+      "annotated_at": "2026-11-18T16:22:38.891075+00:00",
+      "action_id": "23ebe6ac45ba41dcae1bfb5cd718a02a",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6390,
+      "end_frame": 6399,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006384_006399.jpg"
+      ],
+      "note": "Jab hacia la cabeza o guardia de Volkanovski.",
+      "annotated_at": "2026-11-18T16:22:38.903345+00:00",
+      "action_id": "4ed50bcb4fbd4e64a863f7ea5c0c6dbf",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6502,
+      "end_frame": 6509,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006496_006511.jpg"
+      ],
+      "note": "Golpe rojo hacia la cabeza de Holloway.",
+      "annotated_at": "2026-11-18T16:23:18.648554+00:00",
+      "action_id": "1f7dec5b71d742b687b9e41d57e9cc4a",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6510,
+      "end_frame": 6519,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006496_006511.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006512_006527.jpg"
+      ],
+      "note": "Patada dirigida a la pierna de Holloway.",
+      "annotated_at": "2026-11-18T16:23:18.661263+00:00",
+      "action_id": "3a9f35a5f234473e9e3a4f59751c0475",
+      "label": "kick_leg",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6518,
+      "end_frame": 6532,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006512_006527.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006528_006543.jpg"
+      ],
+      "note": "Respuesta azul a la cabeza durante la recuperacion de la patada.",
+      "annotated_at": "2026-11-18T16:23:18.672271+00:00",
+      "action_id": "d6e1e3e3f6c445a280f926321644b392",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6522,
+      "end_frame": 6529,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006512_006527.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006528_006543.jpg"
+      ],
+      "note": "Contra roja alta simultanea con el ataque de Holloway.",
+      "annotated_at": "2026-11-18T16:23:18.685527+00:00",
+      "action_id": "37a9cf301b894e5eba0dfb5bf542850b",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6533,
+      "end_frame": 6543,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006528_006543.jpg"
+      ],
+      "note": "Nuevo golpe alto mientras Holloway se inclina y sale.",
+      "annotated_at": "2026-11-18T16:23:18.697584+00:00",
+      "action_id": "ebf44caa35004a7eb890fa752e234d35",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6617,
+      "end_frame": 6625,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006608_006623.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006624_006639.jpg"
+      ],
+      "note": "Recto azul hacia la cabeza de Volkanovski.",
+      "annotated_at": "2026-11-18T16:23:18.711282+00:00",
+      "action_id": "6d2000649a2b4c4da1a23edd6c4b892a",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6688,
+      "end_frame": 6696,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006688_006703.jpg"
+      ],
+      "note": "Recto hacia la cabeza y guardia de Holloway.",
+      "annotated_at": "2026-11-18T16:24:02.367180+00:00",
+      "action_id": "ac2a414eb00543fab0ba70a47909fa46",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6699,
+      "end_frame": 6709,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006688_006703.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006704_006719.jpg"
+      ],
+      "note": "Respuesta alta hacia Volkanovski cuando este se agacha.",
+      "annotated_at": "2026-11-18T16:24:02.379601+00:00",
+      "action_id": "a4b2e1f634bc4153a02e0908f805332b",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6772,
+      "end_frame": 6779,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006768_006783.jpg"
+      ],
+      "note": "Patada baja dirigida a la pierna de Holloway.",
+      "annotated_at": "2026-11-18T16:24:02.393321+00:00",
+      "action_id": "601c082c1c564318a25e34d7380f5626",
+      "label": "kick_leg",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6780,
+      "end_frame": 6789,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006768_006783.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006784_006799.jpg"
+      ],
+      "note": "Golpe alto hacia la cabeza durante la salida de la patada.",
+      "annotated_at": "2026-11-18T16:24:02.404370+00:00",
+      "action_id": "7b2f929189444c8d88c9bdf27b444452",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6781,
+      "end_frame": 6788,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006768_006783.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006784_006799.jpg"
+      ],
+      "note": "Golpe alto simultaneo con Holloway.",
+      "annotated_at": "2026-11-18T16:24:02.416448+00:00",
+      "action_id": "93e05257d93f40499da2109ebb97d50b",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6865,
+      "end_frame": 6873,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006864_006879.jpg"
+      ],
+      "note": "Recto a la cabeza o guardia antes de la entrada de derribo.",
+      "annotated_at": "2026-11-18T16:24:02.428696+00:00",
+      "action_id": "e0ef4b0d030349cca36d6d3440318744",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6934,
+      "end_frame": 6949,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006928_006943.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006944_006959.jpg"
+      ],
+      "note": "Rodilla elevada hacia el cuerpo de Volkanovski durante su entrada al clinch.",
+      "annotated_at": "2026-11-18T16:24:33.297730+00:00",
+      "action_id": "fb1f4d30065042a992fd86162046ffd5",
+      "label": "other_strike",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7075,
+      "end_frame": 7085,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007072_007087.jpg"
+      ],
+      "note": "Golpe curvo alto al salir del clinch; ampliación de cuadros 7072–7089 para distinguir la trayectoria.",
+      "annotated_at": "2026-11-18T16:27:23.980884+00:00",
+      "action_id": "aeba545d2e44451e9f2c9439f86c27e6",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7304,
+      "end_frame": 7316,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007296_007311.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007312_007327.jpg"
+      ],
+      "note": "Patada baja dirigida a la pierna delantera de Holloway; contexto ampliado.",
+      "annotated_at": "2026-11-18T16:28:29.976100+00:00",
+      "action_id": "41b17bc95c0f4ca5b697989f02cbbf7b",
+      "label": "kick_leg",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7313,
+      "end_frame": 7323,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007312_007327.jpg"
+      ],
+      "note": "Jab a la cabeza/guardia de Volkanovski durante la recuperación de la patada.",
+      "annotated_at": "2026-11-18T16:28:29.996611+00:00",
+      "action_id": "ecae3f4b36304e8ba3c0c7672e920f14",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7326,
+      "end_frame": 7338,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007312_007327.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007328_007343.jpg"
+      ],
+      "note": "Segundo golpe alto, solapado con la respuesta de Volkanovski.",
+      "annotated_at": "2026-11-18T16:28:30.018780+00:00",
+      "action_id": "029d1e14b3304007b3820b32ed4a66d8",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7330,
+      "end_frame": 7340,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007328_007343.jpg"
+      ],
+      "note": "Contra recta a la cabeza de Holloway durante el segundo golpe azul; acción independiente.",
+      "annotated_at": "2026-11-18T16:28:30.043480+00:00",
+      "action_id": "9442c1b3f34e41839226d380459f7ad9",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7397,
+      "end_frame": 7408,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007392_007407.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007408_007423.jpg"
+      ],
+      "note": "Patada baja hacia la pierna delantera de Volkanovski.",
+      "annotated_at": "2026-11-18T16:28:30.063968+00:00",
+      "action_id": "7be89f5ac1234c3ca77d1ab2383633f0",
+      "label": "kick_leg",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7558,
+      "end_frame": 7565,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007552_007567.jpg"
+      ],
+      "note": "Mano corta al cuerpo durante el acercamiento; el otro brazo hace contacto alto.",
+      "annotated_at": "2026-11-18T16:30:32.196890+00:00",
+      "action_id": "fc3286f007c048fca82d775566312b86",
+      "label": "punch_body",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7578,
+      "end_frame": 7586,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007568_007583.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007584_007599.jpg"
+      ],
+      "note": "Puño recto largo dirigido a la cabeza al separarse.",
+      "annotated_at": "2026-11-18T16:30:32.218408+00:00",
+      "action_id": "84d4bace6e984a6991c9139233cae217",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7610,
+      "end_frame": 7619,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007600_007615.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007616_007631.jpg"
+      ],
+      "note": "Recto a la cabeza de Max.",
+      "annotated_at": "2026-11-18T16:30:32.241041+00:00",
+      "action_id": "3fa4e5d0604c4260a0e896fe945997cf",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7618,
+      "end_frame": 7630,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007616_007631.jpg"
+      ],
+      "note": "Patada baja enlazada al recto; coincide con la respuesta de Holloway.",
+      "annotated_at": "2026-11-18T16:30:32.264396+00:00",
+      "action_id": "06a581f5328d4625bc5aca74abe4a4ed",
+      "label": "kick_leg",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7618,
+      "end_frame": 7628,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007616_007631.jpg"
+      ],
+      "note": "Respuesta con puño dirigida arriba mientras Volkanovski lanza la patada.",
+      "annotated_at": "2026-11-18T16:30:32.281590+00:00",
+      "action_id": "59c4d60174954d12a6cad257ff3f9c8a",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7731,
+      "end_frame": 7740,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007728_007743.jpg"
+      ],
+      "note": "Recto a la cabeza; el video cambia de plano al inicio del movimiento.",
+      "annotated_at": "2026-11-18T16:30:32.305526+00:00",
+      "action_id": "9a80743053dc4adcb637bd8ff91d6686",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7841,
+      "end_frame": 7853,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007840_007855.jpg"
+      ],
+      "note": "Golpe de mano por encima a la cabeza durante la salida del clinch.",
+      "annotated_at": "2026-11-18T16:30:59.305624+00:00",
+      "action_id": "a7c4291b34f74593b7115f452a5e408c",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7925,
+      "end_frame": 7939,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007920_007935.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007936_007951.jpg"
+      ],
+      "note": "Extensión de la mano delantera hacia la cabeza y guardia de Volkanovski.",
+      "annotated_at": "2026-11-18T16:30:59.325415+00:00",
+      "action_id": "6e6275980f8646d29d9a6760f1446e9e",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8132,
+      "end_frame": 8147,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008128_008143.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008144_008159.jpg"
+      ],
+      "note": "Primer recto a la cara, con cambio de cámara durante el movimiento.",
+      "annotated_at": "2026-11-18T16:31:51.010774+00:00",
+      "action_id": "6b06021a38a14282a17bc06b1c62f946",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8146,
+      "end_frame": 8158,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008144_008159.jpg"
+      ],
+      "note": "Segundo recto hacia la cabeza y guardia; termina con contacto extendido.",
+      "annotated_at": "2026-11-18T16:31:51.030910+00:00",
+      "action_id": "481cc1ec63244da295c23be379838efa",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8157,
+      "end_frame": 8169,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008144_008159.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008160_008175.jpg"
+      ],
+      "note": "Respuesta alta con mano derecha mientras Max mantiene contacto.",
+      "annotated_at": "2026-11-18T16:31:51.055329+00:00",
+      "action_id": "fadb8ccebe8b49fa95652c5b148f5289",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8162,
+      "end_frame": 8172,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008160_008175.jpg"
+      ],
+      "note": "Puño corto dirigido a la cara simultáneo a la respuesta de Volkanovski.",
+      "annotated_at": "2026-11-18T16:31:51.076513+00:00",
+      "action_id": "51c1641f6314431592e5465966c92c78",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8221,
+      "end_frame": 8231,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008208_008223.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008224_008239.jpg"
+      ],
+      "note": "Recto de entrada a la cabeza de Holloway.",
+      "annotated_at": "2026-11-18T16:31:51.099521+00:00",
+      "action_id": "d0090202fc874f11a1453d25ea9e7295",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8229,
+      "end_frame": 8241,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008224_008239.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008240_008255.jpg"
+      ],
+      "note": "Respuesta con puño a la cabeza al finalizar el recto de Volkanovski.",
+      "annotated_at": "2026-11-18T16:31:51.121167+00:00",
+      "action_id": "e87dd993f9824f189e0fe8d4ab1ffcca",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8277,
+      "end_frame": 8296,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008272_008287.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008288_008303.jpg"
+      ],
+      "note": "Rodilla en salto hacia Volkanovski; aterriza y extiende la pierna al finalizar.",
+      "annotated_at": "2026-11-18T16:31:51.135454+00:00",
+      "action_id": "d446d2d2a7e74cad8771622c1d47eda4",
+      "label": "other_strike",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8352,
+      "end_frame": 8364,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008352_008367.jpg"
+      ],
+      "note": "Golpe alto de entrada a la cabeza que desemboca en agarre.",
+      "annotated_at": "2026-11-18T16:32:37.006765+00:00",
+      "action_id": "4be514e15f864b4f863a1fb80ced9caa",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    }
+  ],
+  "reviewed_ranges": [
+    {
+      "start_frame": 0,
+      "end_frame": 159,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000000_000015.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000016_000031.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000032_000047.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000048_000063.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000064_000079.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000080_000095.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000096_000111.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000112_000127.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000128_000143.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000144_000159.jpg"
+      ],
+      "note": "Revisión visual consecutiva de las hojas 1–10 (cuadros 0–159) del video original; identidad basada en vestimenta y continuidad visual.",
+      "annotated_at": "2026-11-18T02:45:34.202198+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 160,
+      "end_frame": 319,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000160_000175.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000176_000191.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000192_000207.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000208_000223.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000224_000239.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000240_000255.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000256_000271.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000272_000287.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000288_000303.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000304_000319.jpg"
+      ],
+      "note": "Revisión consecutiva de hojas 11–20, cuadros 160–319; se inspeccionaron también contactos y recuperaciones.",
+      "annotated_at": "2026-11-18T02:48:08.714484+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 300,
+      "end_frame": 311,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000288_000303.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000304_000319.jpg"
+      ],
+      "note": "Transición a clinch con brazos cruzados; posible contraacción de Volkanovski no separable con certeza de defensa/control, por eso no se inventa un registro ofensivo adicional.",
+      "annotated_at": "2026-11-18T02:48:08.724341+00:00",
+      "status": "ambiguous"
+    },
+    {
+      "start_frame": 320,
+      "end_frame": 479,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000320_000335.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000336_000351.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000352_000367.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000368_000383.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000384_000399.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000400_000415.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000416_000431.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000432_000447.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000448_000463.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000464_000479.jpg"
+      ],
+      "note": "Revisión consecutiva de hojas 21–30, cuadros 320–479; se revisó el intercambio de manos cuadro por cuadro.",
+      "annotated_at": "2026-11-18T02:50:39.375679+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 312,
+      "end_frame": 327,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000304_000319.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000320_000335.jpg"
+      ],
+      "note": "Transición de clinch y manos cruzadas; no se separa un posible golpe al cuerpo de control defensivo sin señal visual suficiente.",
+      "annotated_at": "2026-11-18T02:50:39.384865+00:00",
+      "status": "ambiguous"
+    },
+    {
+      "start_frame": 480,
+      "end_frame": 559,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000480_000495.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000496_000511.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000512_000527.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000528_000543.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000544_000559.jpg"
+      ],
+      "note": "Revisadas secuencialmente las hojas 31–35 (frames 480–559). Se distinguen el jab inicial, el intercambio corto de Holloway y el golpe de salida; los contactos restantes del clinch no se clasifican sin evidencia clara.",
+      "annotated_at": "2026-11-18T02:55:42.724319+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 506,
+      "end_frame": 515,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000496_000511.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000512_000527.jpg"
+      ],
+      "note": "Clincheo y transición de salida; posible golpe corto/knee indistinguible de control y balance en la secuencia, se conserva como ambiguo y no se fuerza una clase.",
+      "annotated_at": "2026-11-18T02:55:42.732316+00:00",
+      "status": "ambiguous"
+    },
+    {
+      "start_frame": 560,
+      "end_frame": 639,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000560_000575.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000576_000591.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000592_000607.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000608_000623.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_000624_000639.jpg"
+      ],
+      "note": "Revisadas secuencialmente las hojas 36–40 (frames 560–639). Se identifican dos jabs de Volkanovski a la cabeza; en ambos Holloway realiza defensa/parry, no un golpe simultáneo confirmado.",
+      "annotated_at": "2026-11-18T02:57:12.224342+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 640,
+      "end_frame": 719,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000640_000655.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000656_000671.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000672_000687.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000688_000703.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000704_000719.jpg"
+      ],
+      "note": "Revisión secuencial de hojas 41–45 (cuadros 640–719). Se anotan un jab de Volkanovski, su patada baja y el jab posterior de Holloway. En 644–651, la elevación de la pierna de Holloway corresponde a defensa/check, sin golpe ofensivo simultáneo confirmado; 672–688 se mantiene como sondeo/feinte de mano sin trayectoria inequívoca de golpe.",
+      "annotated_at": "2026-11-18T03:01:33.768124+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 720,
+      "end_frame": 799,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000720_000735.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000736_000751.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000752_000767.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000768_000783.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000784_000799.jpg"
+      ],
+      "note": "Revisión secuencial de hojas 46–50 (cuadros 720–799). Se registran un jab de Volkanovski y un jab posterior de Holloway; las manos opuestas actúan como cobertura/parry. El resto del bloque es desplazamiento, fintas o recuperación sin golpe adicional confirmado.",
+      "annotated_at": "2026-11-18T03:03:34.008428+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 800,
+      "end_frame": 879,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000800_000815.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000816_000831.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000832_000847.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000848_000863.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000864_000879.jpg"
+      ],
+      "note": "Revisión secuencial de hojas 51–55 (cuadros 800–879). Se registra un jab de Holloway a la cabeza; Volkanovski se desplaza/esquiva. Los demás movimientos son fintas, cambio de nivel o recuperación, sin golpe adicional confirmado.",
+      "annotated_at": "2026-11-18T03:04:36.906445+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 880,
+      "end_frame": 1007,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000880_000895.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000896_000911.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000912_000927.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000928_000943.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000944_000959.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000960_000975.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000976_000991.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_000992_001007.jpg"
+      ],
+      "note": "Revisión consecutiva de hojas 56–63 (cuadros 880–1007) desde las imágenes del video original. Incluye el jab de Holloway en 924–934, los jabs simultáneos cerca de 942–963, el cruce simultáneo alrededor de 967–974 y la secuencia de cabeza/cuerpo de 976–1002. Los cuadros restantes del bloque son desplazamiento, guardia y recuperación; sin golpes ofensivos adicionales confirmados. Identidades estables por vestimenta; sin error de tracking observado.",
+      "annotated_at": "2026-11-18T03:11:54.484703+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 1008,
+      "end_frame": 1087,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001008_001023.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001024_001039.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001040_001055.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001056_001071.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001072_001087.jpg"
+      ],
+      "note": "Revisión secuencial de hojas 64–68 (cuadros 1008–1087). Se registra el intercambio de manos alrededor de 1041–1059, incluido el golpe al cuerpo de Volkanovski que coincide con la ofensiva alta de Holloway, y un rodillazo de Holloway al cuerpo durante la entrada a corta distancia. Los cuadros restantes son desplazamientos, guardia, salida y clinch sin golpe adicional inequívoco. Identidades por vestimenta estables; no se detecta error de tracking.",
+      "annotated_at": "2026-11-18T03:14:30.845003+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 1088,
+      "end_frame": 1167,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001088_001103.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001104_001119.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001120_001135.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001136_001151.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001152_001167.jpg"
+      ],
+      "note": "Revisión secuencial de hojas 69–73 (cuadros 1088–1167). Se observan separación del clinch, desplazamientos y fintas; la extensión breve de mano al final no muestra trayectoria/contacto ofensivo suficientemente inequívocos, por lo que no se añade golpe. Identidades visibles por vestimenta, sin error de tracking detectado.",
+      "annotated_at": "2026-11-18T03:15:10.712778+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 1168,
+      "end_frame": 1247,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001168_001183.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001184_001199.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001200_001215.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001216_001231.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001232_001247.jpg"
+      ],
+      "note": "Revisión secuencial de hojas 74–78 (cuadros 1168–1247). Se registra la patada alta de Holloway y la mano de Volkanovski lanzada simultáneamente; el resto corresponde a separación, pasos y recuperación, sin otros strikes inequívocos. Identidades visuales estables, sin error de tracking detectado.",
+      "annotated_at": "2026-11-18T03:15:56.287174+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 1248,
+      "end_frame": 1343,
+      "evidence": [
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001248_001263.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001264_001279.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001280_001295.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001296_001311.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001312_001327.jpg",
+        "output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001328_001343.jpg"
+      ],
+      "note": "Revisión secuencial de hojas 79–84 (cuadros 1248–1343). Se anotan el golpe de mano y la rodilla de Volkanovski durante la entrada a corta distancia, y el jab de Holloway al salir del clinch. La patada alta anterior ya está anotada. Los cuadros restantes muestran guardias, clinch y desplazamiento sin strike inequívoco adicional. Identidades visibles; no se detectó error de tracking.",
+      "annotated_at": "2026-11-18T03:17:54.012476+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 1344,
+      "end_frame": 1823,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001344_001359.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001360_001375.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001376_001391.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001392_001407.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001408_001423.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001424_001439.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001440_001455.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001456_001471.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001472_001487.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001488_001503.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001504_001519.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001520_001535.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001536_001551.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001552_001567.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001568_001583.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001584_001599.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001600_001615.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001616_001631.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001632_001647.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001648_001663.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001664_001679.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001680_001695.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001696_001711.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001712_001727.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001728_001743.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001744_001759.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001760_001775.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001776_001791.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001792_001807.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001808_001823.jpg"
+      ],
+      "note": "Revisión visual consecutiva de fotogramas 1344–1823; se anotaron golpes confirmables y el clinch sin golpe visible se dejó sin etiqueta negativa.",
+      "annotated_at": "2026-11-18T03:24:06.658990+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 1824,
+      "end_frame": 1903,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001824_001839.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001840_001855.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001856_001871.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001872_001887.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001888_001903.jpg"
+      ],
+      "note": "Revisión visual consecutiva de fotogramas 1824–1903; se anotó el rodillazo confirmado y no se asignó golpe a los intercambios de control del clinch sin impacto discernible.",
+      "annotated_at": "2026-11-18T03:25:20.393702+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 1904,
+      "end_frame": 2143,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001904_001919.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001920_001935.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001936_001951.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001952_001967.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001968_001983.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_001984_001999.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002000_002015.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002016_002031.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002032_002047.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002048_002063.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002064_002079.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002080_002095.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002096_002111.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002112_002127.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002128_002143.jpg"
+      ],
+      "note": "Revisión visual consecutiva de fotogramas 1904–2143; clinch sin golpes distinguibles hasta el intercambio de cabeza simultáneo al separarse.",
+      "annotated_at": "2026-11-18T03:26:46.907588+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 2144,
+      "end_frame": 2303,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002144_002159.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002160_002175.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002176_002191.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002192_002207.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002208_002223.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002224_002239.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002240_002255.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002256_002271.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002272_002287.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002288_002303.jpg"
+      ],
+      "note": "Revisión visual consecutiva 2144–2303; se anotaron las secuencias de manos y la patada baja confirmada; la pierna elevada de Volkanovski funciona como defensa/check.",
+      "annotated_at": "2026-11-18T03:29:07.328891+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 2304,
+      "end_frame": 2559,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002304_002319.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002320_002335.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002336_002351.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002352_002367.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002368_002383.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002384_002399.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002400_002415.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002416_002431.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002432_002447.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002448_002463.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002464_002479.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002480_002495.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002496_002511.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002512_002527.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002528_002543.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002544_002559.jpg"
+      ],
+      "note": "Revisión RGB consecutiva de cuadros 2304–2559 (hojas 145–160). Se revisó el clinch 2448–2463 sin separar como golpe los agarres/manipulación no distinguibles. Se conservaron dos cruces con acciones simultáneas: 2438–2444 y 2550–2559.",
+      "annotated_at": "2026-11-18T03:37:44.038094+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 2560,
+      "end_frame": 2815,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002560_002575.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002576_002591.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002592_002607.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002608_002623.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002624_002639.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002640_002655.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002656_002671.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002672_002687.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002688_002703.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002704_002719.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002720_002735.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002736_002751.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002752_002767.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002768_002783.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002784_002799.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002800_002815.jpg"
+      ],
+      "note": "Revisión RGB consecutiva de hojas 161–176. Los contactos de control de manos/guardia y clinch sin ejecución distinguible se dejaron sin etiqueta; no se infieren negativos en cuadros no revisados.",
+      "annotated_at": "2026-11-18T03:47:54.776782+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 2816,
+      "end_frame": 3071,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002816_002831.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002832_002847.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002848_002863.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002864_002879.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002880_002895.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002896_002911.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002912_002927.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002928_002943.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002944_002959.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002960_002975.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002976_002991.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_002992_003007.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003008_003023.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003024_003039.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003040_003055.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003056_003071.jpg"
+      ],
+      "note": "Revisión RGB consecutiva de hojas 177–192. Se registraron los ataques visibles de ambos peleadores, incluidos los solapes simultáneos; el clinch/control sin trayectoria de golpe distinguible se dejó sin etiqueta.",
+      "annotated_at": "2026-11-18T03:54:10.489658+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 3072,
+      "end_frame": 3327,
+      "evidence": [
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003072_003087.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003088_003103.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003104_003119.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003120_003135.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003136_003151.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003152_003167.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003168_003183.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003184_003199.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003200_003215.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003216_003231.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003232_003247.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003248_003263.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003264_003279.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003280_003295.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003296_003311.jpg",
+        "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\output\\annotation_audits\\volkanovski_holloway_ii\\round5_all_frames\\frames_003312_003327.jpg"
+      ],
+      "note": "Revisión RGB consecutiva, cuadro por cuadro, hojas 193–208; contactos de control y fintas no se etiquetaron como golpes.",
+      "annotated_at": "2026-11-18T04:11:14.756281+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 3328,
+      "end_frame": 3583,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003344_003359.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003360_003375.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003376_003391.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003392_003407.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003408_003423.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003424_003439.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003440_003455.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003456_003471.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003472_003487.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003488_003503.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003504_003519.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003520_003535.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003536_003551.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003552_003567.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003568_003583.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003584_003599.jpg"
+      ],
+      "note": "Revisión RGB consecutiva hoja por hoja y cuadro por cuadro (209–224). Se inspeccionó en original la secuencia 3528–3583; sin golpes confirmables antes del intercambio 3568–3577. Se registraron el golpe al cuerpo de Volkanovski y los golpes altos simultáneos de ambos; tanteos y desplazamientos no se etiquetaron.",
+      "annotated_at": "2026-11-18T04:21:15.005559+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 3584,
+      "end_frame": 3839,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003600_003615.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003616_003631.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003632_003647.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003648_003663.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003664_003679.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003680_003695.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003696_003711.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003712_003727.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003728_003743.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003744_003759.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003760_003775.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003776_003791.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003792_003807.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003808_003823.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003824_003839.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003840_003855.jpg"
+      ],
+      "note": "Revisión RGB consecutiva hoja por hoja y cuadro por cuadro (225–240). Se verificaron secuencias originales 3664–3678 y 3792–3828; se conservaron los golpes simultáneos de 3664–3678 y se distinguieron el jab, la respuesta y la patada baja de 3796–3826. El contacto cercano 3712–3728 se dejó fuera por no distinguir una trayectoria de golpe frente al clinch/handfighting.",
+      "annotated_at": "2026-11-18T04:25:31.021226+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 3840,
+      "end_frame": 4095,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003856_003871.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003872_003887.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003888_003903.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003904_003919.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003920_003935.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003936_003951.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003952_003967.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003968_003983.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_003984_003999.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004000_004015.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004016_004031.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004032_004047.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004048_004063.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004064_004079.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004080_004095.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004096_004111.jpg"
+      ],
+      "note": "Revisión RGB consecutiva hoja por hoja y cuadro por cuadro (241–256). Se ampliaron 3844–3868 y 3964–4008. El intento bajo y agarre de 4040–4072 corresponde a entrada/control de clinch, sin golpe claro; se excluyó.",
+      "annotated_at": "2026-11-18T04:29:29.935314+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 4096,
+      "end_frame": 4351,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004112_004127.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004128_004143.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004144_004159.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004160_004175.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004176_004191.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004192_004207.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004208_004223.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004224_004239.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004240_004255.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004256_004271.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004272_004287.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004288_004303.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004304_004319.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004320_004335.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004336_004351.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004352_004367.jpg"
+      ],
+      "note": "Revisión RGB consecutiva de las hojas 257–272 (4096–4351). Predominan desplazamientos y amagues. El contacto de manos en 4288–4307 es medición/control sin extensión ofensiva clara; no se añade acción.",
+      "annotated_at": "2026-11-18T04:30:48.801931+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 4352,
+      "end_frame": 4607,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004352_004367.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004368_004383.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004384_004399.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004400_004415.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004416_004431.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004432_004447.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004448_004463.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004464_004479.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004480_004495.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004496_004511.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004512_004527.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004528_004543.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004544_004559.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004560_004575.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004576_004591.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004592_004607.jpg"
+      ],
+      "note": "Revisión secuencial de 16 hojas RGB. Sin golpe claro en 4352–4425; se excluyen controles de cabeza y contacto de clinch 4439–4471. Se registran las trayectorias ofensivas claras y el par simultáneo de 4486–4494.",
+      "annotated_at": "2026-11-18T04:39:22.518922+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 4608,
+      "end_frame": 4863,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004608_004623.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004624_004639.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004640_004655.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004656_004671.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004672_004687.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004688_004703.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004704_004719.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004720_004735.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004736_004751.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004752_004767.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004768_004783.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004784_004799.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004800_004815.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004816_004831.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004832_004847.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004848_004863.jpg"
+      ],
+      "note": "Hojas 289–304 revisadas en RGB consecutivo; no marcar como no_strike. Se registraron los golpes claros y sus solapes entre atacantes.",
+      "annotated_at": "2026-11-18T04:48:06.982135+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 4864,
+      "end_frame": 5119,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004864_004879.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004880_004895.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004896_004911.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004912_004927.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004928_004943.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004944_004959.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004960_004975.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004976_004991.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_004992_005007.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005008_005023.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005024_005039.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005040_005055.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005056_005071.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005072_005087.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005088_005103.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005104_005119.jpg"
+      ],
+      "note": "Revisión visual consecutiva de las hojas RGB 305–320 (4864–5119), ambos peleadores y toda la secuencia. La revisión no declara rangos negativos. Se amplió el contexto hasta la hoja 321 para cerrar el límite temporal de la patada de Holloway; esa hoja queda pendiente de revisión completa.",
+      "annotated_at": "2026-11-18T04:58:38.285558+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 5120,
+      "end_frame": 5631,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005120_005135.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005136_005151.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005152_005167.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005168_005183.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005184_005199.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005200_005215.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005216_005231.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005232_005247.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005248_005263.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005264_005279.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005280_005295.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005296_005311.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005312_005327.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005328_005343.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005344_005359.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005360_005375.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005376_005391.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005392_005407.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005408_005423.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005424_005439.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005440_005455.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005456_005471.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005472_005487.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005488_005503.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005504_005519.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005520_005535.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005536_005551.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005552_005567.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005568_005583.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005584_005599.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005600_005615.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005616_005631.jpg"
+      ],
+      "note": "Revisión RGB secuencial, hojas 321–352 (5120–5631). Se inspeccionaron todas las hojas y cuadros consecutivos; se anotaron trayectorias claras por peleador y se conservaron los cruces simultáneos como acciones independientes. Los amagues, contactos de guardia sin golpe distinguible y la entrada de derribo no se etiquetaron como strikes.",
+      "annotated_at": "2026-11-18T16:16:02.762400+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 5632,
+      "end_frame": 5887,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005632_005647.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005648_005663.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005664_005679.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005680_005695.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005696_005711.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005712_005727.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005728_005743.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005744_005759.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005760_005775.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005776_005791.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005792_005807.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005808_005823.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005824_005839.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005840_005855.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005856_005871.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005872_005887.jpg"
+      ],
+      "note": "Hojas 353–368 revisadas cuadro por cuadro: clinch, derribo y control en suelo. El brazo azul alrededor de 5712–5724 se recoloca para control de cuello; no se distingue un golpe inequívoco. No se marcan negativos de entrenamiento.",
+      "annotated_at": "2026-11-18T16:21:26.718715+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 5888,
+      "end_frame": 6143,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005888_005903.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005904_005919.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005920_005935.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005936_005951.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005952_005967.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005968_005983.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_005984_005999.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006000_006015.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006016_006031.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006032_006047.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006048_006063.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006064_006079.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006080_006095.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006096_006111.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006112_006127.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006128_006143.jpg"
+      ],
+      "note": "Hojas 369–384 revisadas cuadro por cuadro. Dominan incorporacion y clinch contra la reja. Movimiento del brazo azul 6064–6076 con destino parcialmente oculto; no se asigna tecnica segura.",
+      "annotated_at": "2026-11-18T16:21:57.749112+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 6144,
+      "end_frame": 6399,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006144_006159.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006160_006175.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006176_006191.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006192_006207.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006208_006223.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006224_006239.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006240_006255.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006256_006271.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006272_006287.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006288_006303.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006304_006319.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006320_006335.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006336_006351.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006352_006367.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006368_006383.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006384_006399.jpg"
+      ],
+      "note": "Hojas 385–400 revisadas cuadro por cuadro. Se registro la rodilla durante el clinch y golpes altos tras la separacion; control de manos sin trayectoria clara no se rotula.",
+      "annotated_at": "2026-11-18T16:22:38.919678+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 6400,
+      "end_frame": 6655,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006400_006415.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006416_006431.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006432_006447.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006448_006463.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006464_006479.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006480_006495.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006496_006511.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006512_006527.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006528_006543.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006544_006559.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006560_006575.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006576_006591.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006592_006607.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006608_006623.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006624_006639.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006640_006655.jpg"
+      ],
+      "note": "Hojas 401–416 revisadas en secuencia. Se guardan la patada baja, golpes altos y acciones simultaneas del intercambio 6518–6529; contactos de medicion no se rotulan.",
+      "annotated_at": "2026-11-18T16:23:18.727654+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 6656,
+      "end_frame": 6911,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006656_006671.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006672_006687.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006688_006703.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006704_006719.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006720_006735.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006736_006751.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006752_006767.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006768_006783.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006784_006799.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006800_006815.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006816_006831.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006832_006847.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006848_006863.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006864_006879.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006880_006895.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006896_006911.jpg"
+      ],
+      "note": "Hojas 417–432 revisadas cuadro por cuadro; se preserva el intercambio simultaneo 6781–6788. La entrada de derribo y el control de cabeza no se rotulan como golpes.",
+      "annotated_at": "2026-11-18T16:24:02.441284+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 6912,
+      "end_frame": 7039,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006912_006927.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006928_006943.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006944_006959.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006960_006975.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006976_006991.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006992_007007.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007008_007023.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007024_007039.jpg"
+      ],
+      "note": "Hojas 433–440 revisadas cuadro por cuadro; clinch y entrada al derribo. La rodilla se conserva como other_strike; los agarres sin golpe claro no se rotulan.",
+      "annotated_at": "2026-11-18T16:24:33.309723+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 7040,
+      "end_frame": 7295,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007040_007055.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007056_007071.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007072_007087.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007088_007103.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007104_007119.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007120_007135.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007136_007151.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007152_007167.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007168_007183.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007184_007199.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007200_007215.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007216_007231.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007232_007247.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007248_007263.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007264_007279.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007280_007295.jpg"
+      ],
+      "note": "Hojas 441–456 revisadas en RGB cuadro por cuadro. El golpe de Volkanovski al salir del clinch se inspeccionó ampliado; el resto muestra agarres, desplazamiento o tanteo sin golpe inequívoco.",
+      "annotated_at": "2026-11-18T16:27:24.000613+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 7296,
+      "end_frame": 7551,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007296_007311.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007312_007327.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007328_007343.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007344_007359.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007360_007375.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007376_007391.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007392_007407.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007408_007423.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007424_007439.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007440_007455.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007456_007471.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007472_007487.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007488_007503.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007504_007519.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007520_007535.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007536_007551.jpg"
+      ],
+      "note": "Hojas 457–472 revisadas cuadro por cuadro; el intercambio 7300–7343 se amplió. El contacto de brazo 7476–7488 no permite distinguir con seguridad golpe de control o separación; se conserva esta observación sin etiqueta positiva.",
+      "annotated_at": "2026-11-18T16:28:30.089253+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 7552,
+      "end_frame": 7807,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007552_007567.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007568_007583.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007584_007599.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007600_007615.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007616_007631.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007632_007647.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007648_007663.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007664_007679.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007680_007695.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007696_007711.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007712_007727.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007728_007743.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007744_007759.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007760_007775.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007776_007791.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007792_007807.jpg"
+      ],
+      "note": "Hojas 473-488 revisadas cuadro por cuadro. En 7567-7576 hay lucha de manos y agarre al cuello, sin separar como golpe adicional incierto; en 7742-7747 Holloway coloca la mano sobre la cabeza mientras Volkanovski entra a derribo, sin anotar como puño no confirmado. El clinch posterior no se convierte en strike.",
+      "annotated_at": "2026-11-18T16:30:32.330117+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 7808,
+      "end_frame": 8063,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007808_007823.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007824_007839.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007840_007855.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007856_007871.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007872_007887.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007888_007903.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007904_007919.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007920_007935.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007936_007951.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007952_007967.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007968_007983.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007984_007999.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008000_008015.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008016_008031.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008032_008047.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008048_008063.jpg"
+      ],
+      "note": "Hojas 489-504 revisadas cuadro por cuadro. El agarre entre 7808 y 7840 y la elevación sin extensión de pierna en 7895-7907 no se anotan como golpes. La vista de 7995-8025 está parcialmente tapada por el cuerpo de Holloway; no se infiere un golpe oculto.",
+      "annotated_at": "2026-11-18T16:30:59.349739+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 8064,
+      "end_frame": 8319,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008064_008079.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008080_008095.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008096_008111.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008112_008127.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008128_008143.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008144_008159.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008160_008175.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008176_008191.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008192_008207.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008208_008223.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008224_008239.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008240_008255.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008256_008271.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008272_008287.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008288_008303.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008304_008319.jpg"
+      ],
+      "note": "Hojas 505-520 revisadas cuadro por cuadro; los intercambios simultáneos se guardan por separado. En la rodilla en salto no se añade un segundo golpe por la mano de apoyo ni por la extensión de la pierna durante la caída.",
+      "annotated_at": "2026-11-18T16:31:51.159997+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 8320,
+      "end_frame": 8575,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008320_008335.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008336_008351.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008352_008367.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008368_008383.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008384_008399.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008400_008415.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008416_008431.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008432_008447.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008448_008463.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008464_008479.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008480_008495.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008496_008511.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008512_008527.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008528_008543.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008544_008559.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008560_008575.jpg"
+      ],
+      "note": "Hojas 521-536 revisadas cuadro por cuadro. La lucha de manos previa y el clinch 8364-8575 no se etiquetan automáticamente como golpes. En 8352-8358 hay contacto bajo de manos parcialmente tapado, insuficiente para confirmar otro puño al cuerpo.",
+      "annotated_at": "2026-11-18T16:32:37.027849+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 8576,
+      "end_frame": 8721,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008576_008591.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008592_008607.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008608_008623.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008624_008639.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008640_008655.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008656_008671.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008672_008687.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008688_008703.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008704_008719.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008720_008721.jpg"
+      ],
+      "note": "Hojas 537-546 revisadas cuadro por cuadro hasta el último cuadro 8721. Predominan clinch, derribo, control y agarre en el suelo. La pierna elevada y los ajustes de brazo son parte del agarre, sin golpe claro que justifique una clase adicional. El árbitro entra al final y no es un peleador.",
+      "annotated_at": "2026-11-18T16:32:55.952978+00:00",
+      "status": "reviewed"
+    }
+  ],
+  "tracking_notes": []
+}

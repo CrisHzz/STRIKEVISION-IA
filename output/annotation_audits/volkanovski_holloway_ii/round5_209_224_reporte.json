@@ -1,0 +1,106 @@
+{
+  "fight": "Alexander Volkanovski vs Max Holloway II, UFC 251",
+  "round": 5,
+  "batch_sheets": [
+    209,
+    224
+  ],
+  "batch_frames_inclusive": [
+    3328,
+    3583
+  ],
+  "frames_reviewed": 256,
+  "batch_actions_added": 3,
+  "batch_classes": {
+    "punch_body": 1,
+    "punch_head": 2
+  },
+  "cumulative_actions": 91,
+  "cumulative_class_counts": {
+    "kick_body": 7,
+    "ambiguous": 1,
+    "punch_head": 63,
+    "kick_leg": 5,
+    "punch_body": 8,
+    "other_strike": 5,
+    "kick_head": 2
+  },
+  "cumulative_fighter_counts": {
+    "Alexander Volkanovski": 39,
+    "Max Holloway": 52
+  },
+  "simultaneous_overlaps_definition": "parejas de acciones de peleadores distintos cuyos intervalos inclusivos se intersecan",
+  "cumulative_simultaneous_overlaps": 26,
+  "new_simultaneous_overlap_pairs": [
+    {
+      "fighters": [
+        "Alexander Volkanovski",
+        "Max Holloway"
+      ],
+      "intervals": [
+        [
+          3568,
+          3574
+        ],
+        [
+          3570,
+          3576
+        ]
+      ],
+      "overlap": [
+        3570,
+        3574
+      ]
+    },
+    {
+      "fighters": [
+        "Max Holloway",
+        "Alexander Volkanovski"
+      ],
+      "intervals": [
+        [
+          3570,
+          3576
+        ],
+        [
+          3572,
+          3577
+        ]
+      ],
+      "overlap": [
+        3572,
+        3576
+      ]
+    }
+  ],
+  "ambiguous_actions": 1,
+  "annotation_revision": 119,
+  "next_sheet": 225,
+  "next_frame": 3584,
+  "status": "in_progress",
+  "pdf_generated": false,
+  "batch_actions": [
+    {
+      "start_frame": 3568,
+      "end_frame": 3574,
+      "label": "punch_body",
+      "fighter": "Alexander Volkanovski",
+      "note": "Recto de Volkanovski dirigido al tronco; extensión hacia el cuerpo visible antes de recoger el brazo."
+    },
+    {
+      "start_frame": 3570,
+      "end_frame": 3576,
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "note": "Contra de Holloway con la mano derecha hacia la cabeza/guardia de Volkanovski; extensión y contacto visibles."
+    },
+    {
+      "start_frame": 3572,
+      "end_frame": 3577,
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "note": "Golpe alto de Volkanovski hacia la cabeza/guardia de Holloway mientras Holloway lanza su contra; acción simultánea."
+    }
+  ],
+  "review_note": "Los cuadros originales 3528–3583 se ampliaron para distinguir golpes de tanteos; la secuencia confirmada ocurre en 3568–3577."
+}

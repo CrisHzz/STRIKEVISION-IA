@@ -1,0 +1,155 @@
+{
+  "status": "completed",
+  "cleaned_at_utc": "2026-11-17T23:32:08.816013+00:00",
+  "round": "round2",
+  "scope": "Generated visual evidence, temporary reviews/logs, and nonpublishable scratch; canonical data and final audits retained.",
+  "deleted_categories": [
+    {
+      "category": "round2_rgb_sheets",
+      "files": 538,
+      "bytes": 324778009
+    },
+    {
+      "category": "temporary_review",
+      "files": 20,
+      "bytes": 11146553
+    },
+    {
+      "category": "temporary_full_resolution_review",
+      "files": 1909,
+      "bytes": 949149566
+    },
+    {
+      "category": "refinement_action_identity_contacts",
+      "files": 20,
+      "bytes": 17778157
+    },
+    {
+      "category": "refinement_identity_audit_contacts",
+      "files": 7,
+      "bytes": 6058679
+    },
+    {
+      "category": "refinement_identity_audit_pages",
+      "files": 78,
+      "bytes": 78017623
+    },
+    {
+      "category": "refinement_masked_overlays",
+      "files": 665,
+      "bytes": 335697315
+    },
+    {
+      "category": "refinement_overlays",
+      "files": 313,
+      "bytes": 278272980
+    },
+    {
+      "category": "refinement_track_segment_review",
+      "files": 68,
+      "bytes": 77781712
+    },
+    {
+      "category": "refinement_unique_track_review",
+      "files": 14,
+      "bytes": 11609729
+    },
+    {
+      "category": "temporary_summary_and_contact_images",
+      "files": 6,
+      "bytes": 3358637
+    },
+    {
+      "category": "temporary_logs",
+      "files": 2,
+      "bytes": 48031
+    }
+  ],
+  "deleted_directories": [
+    "round2_review_temp",
+    "round2_review_temp_fullres",
+    "round2_refinement/action_identity_contacts",
+    "round2_refinement/identity_audit_contacts",
+    "round2_refinement/identity_audit_pages",
+    "round2_refinement/masked_overlays",
+    "round2_refinement/overlays",
+    "round2_refinement/track_segment_review",
+    "round2_refinement/unique_track_review"
+  ],
+  "deleted_files": [
+    "round2_refinement/glove_color_precheck.json",
+    "round2_refinement/identity_anchor_frames.jpg",
+    "round2_refinement/overlay_inventory.json",
+    "round2_refinement/track_glove_color_stats.json",
+    "round2_refinement/transition_zoom_323_327.jpg",
+    "round2_refinement/wrist_samples.jpg",
+    "round2_progress.json",
+    "round2_pose_pipeline.log"
+  ],
+  "retained_round2_rgb_manifest": "output/annotation_audits/volkanovski_holloway_ii/round2_all_frames/manifest.json",
+  "retained_sources": {
+    "video": {
+      "path": "data/splits/fights_remaining_mixed/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round2.mp4",
+      "sha256": "f04690203407c9e4399f6cc6d77fb53eb847d7b583cc14db2c6adcc1fb51386e",
+      "bytes": 512605901
+    },
+    "annotation": {
+      "path": "data/annotations/action_strikes_direct_v1/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round2.json",
+      "sha256": "82f011a7b22eaad934920deaaea2ebe01217194353e9dad206d223eb68da55c6",
+      "bytes": 343726
+    },
+    "frame_manifest": {
+      "path": "output/annotation_audits/volkanovski_holloway_ii/round2_all_frames/manifest.json",
+      "sha256": "f1328ab2d210bf4e418068a9e21a9681492cbf912dbe5efe97ceda6a50d5670c",
+      "bytes": 59880
+    },
+    "pose": {
+      "path": "data/processed/poses_direct_actions/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round2/pose.jsonl",
+      "sha256": "6caffa7b16a5ea2f1c2935d5779e4451fbde20c2859085f8fe285710a71ac1eb",
+      "bytes": 16052589
+    },
+    "tracking": {
+      "path": "data/processed/poses_direct_actions/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round2/tracking.jsonl",
+      "sha256": "d2b8f7b522c151ae87f0eb7e8a46138cf8330f50913afd18af9fc883088a7009",
+      "bytes": 3767063
+    },
+    "run_metadata": {
+      "path": "data/processed/poses_direct_actions/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round2/run_metadata.json",
+      "sha256": "497d6713aa6753767544edd1a7ceecad26f278224e7d0574e3d4eee0ad6aa19b",
+      "bytes": 3287
+    },
+    "pose_metrics": {
+      "path": "data/processed/poses_direct_actions/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round2/pose_metrics.json",
+      "sha256": "da00d8b3ee2da20a1af59ae49fdba1faa403b0bbad038434ddb0ca2fcaf7f0fc",
+      "bytes": 3514
+    }
+  },
+  "retained_final_artifacts": [
+    "data/annotations/action_strikes_direct_v1/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round2.json",
+    "data/processed/poses_direct_actions/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round2/pose.jsonl",
+    "data/processed/poses_direct_actions/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round2/tracking.jsonl",
+    "output/annotation_audits/volkanovski_holloway_ii/round2_all_frames/manifest.json",
+    "output/annotation_audits/volkanovski_holloway_ii/round2_refinement/identity_decisions.json",
+    "output/annotation_audits/volkanovski_holloway_ii/round2_refinement/geometry_masks.npz",
+    "output/annotation_audits/volkanovski_holloway_ii/round2_refinement/geometry_report.json",
+    "output/annotation_audits/volkanovski_holloway_ii/round2_refinement/v4_validation.json",
+    "output/annotation_audits/volkanovski_holloway_ii/round2_refinement/round2_refinement_final.json",
+    "output/annotation_audits/volkanovski_holloway_ii/round2_refinement/round2_refinement_final.md",
+    "output/annotation_audits/volkanovski_holloway_ii/round2_refinement/v4_validation_masked_context.json"
+  ],
+  "pdfs_deleted": 0,
+  "total_freed_files": 3640,
+  "total_freed_bytes": 2093696991,
+  "total_freed_mebibytes": 1996.7,
+  "note": "Evidence references in the canonical action JSON remain historical. Regenerate visual sheets from the retained video and manifest if the round is reopened.",
+  "post_cleanup_updates": [
+    {
+      "date": "2026-11-17",
+      "summary": "Se regeneró geometry_masks.npz con identity_verified_mask explícita y se añadieron validación v4 con máscaras parciales, informe final actualizado y scripts compatibles con la eliminación de overlay_inventory.json. No se conservaron imágenes temporales.",
+      "new_final_artifacts": [
+        "output/annotation_audits/volkanovski_holloway_ii/round2_refinement/v4_validation_masked_context.json"
+      ]
+    }
+  ],
+  "updated_after_cleanup_utc": "2026-11-17T23:57:20+00:00"
+}

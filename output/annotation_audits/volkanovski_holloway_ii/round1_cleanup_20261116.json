@@ -1,0 +1,64 @@
+{
+  "status": "completed",
+  "cleaned_at_utc": "2026-11-16T20:50:31.3781943Z",
+  "round": "round1",
+  "scope": "generated visual evidence, obsolete backups, and nonpublishable v4 loader scratch",
+  "deleted_visual_evidence": {
+    "round1_rgb_sheets": 568,
+    "refinement_files": 2140,
+    "refinement_directories": [
+      "candidate_review_20261113",
+      "fullres_geometry_review_4306_4340",
+      "fullres_geometry_review_4919_4927",
+      "fullres_geometry_review_5156_5177",
+      "fullres_geometry_review_5664_5678",
+      "fullres_geometry_review_5953_5974",
+      "fullres_geometry_review_6703_6756",
+      "fullres_geometry_review_8248_8289",
+      "fullres_geometry_review_8461_8513",
+      "masked_overlays",
+      "overlays",
+      "review_contact_sheets_20261113_batch2",
+      "review_contact_sheets_20261113_batch3",
+      "review_contact_sheets_20261113_batch4",
+      "review_contact_sheets_20261113_batch5",
+      "review_contact_sheets_20261113_correction",
+      "review_crops",
+      "v4_loader_validation_20261112"
+    ],
+    "pdfs": 0
+  },
+  "deleted_obsolete_files": [
+    "geometry_mask_visual_review.pre_evidence_alignment_correction_20261113.md",
+    "geometry_masks.pre_fusion_correction_20261112.npz",
+    "geometry_masks.pre_lowerbody_correction_20261112.npz",
+    "geometry_report.pre_fusion_correction_20261112.json",
+    "geometry_report.pre_lowerbody_correction_20261112.json",
+    "joint_exclusions.pre_lowerbody_correction_20261112.json",
+    "v4_validation.pre_lowerbody_correction_20261112.json",
+    "visual_pose_review_batch_20261112.pre_evidence_alignment_correction_20261113.json",
+    "overlay_inventory.json"
+  ],
+  "retained_sources": {
+    "video": "alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round1.mp4",
+    "video_sha256": "fe4f75b2cf2e9fab17383e1794fd7e21be00fa64751b1dfe143b0e1bb010c574",
+    "annotation": "alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round1.json",
+    "annotation_sha256": "37dc0b3adafad370b177d6cb07b8aa6feaaad35acfecdb661d69b1a504300cc5",
+    "frame_manifest": "round1_all_frames/manifest.json",
+    "frame_manifest_sha256": "98334676d55e9e472f537805cc757d4e81b87f4eaba59fe6a18266759a927b82"
+  },
+  "retained_final_artifacts": [
+    "identity_decisions.json",
+    "joint_exclusions.json",
+    "geometry_masks.npz",
+    "geometry_report.json",
+    "v4_validation.json",
+    "visual_pose_review_batch_20261112.json",
+    "geometry_mask_visual_review.md",
+    "candidate_pose_readiness_review_20261113.md",
+    "round1_all_frames/manifest.json"
+  ],
+  "note": "Las rutas evidence del JSON de acciones quedan como referencias históricas. Si se reabre la revisión, regenerar las hojas desde el video original usando el manifiesto conservado.",
+  "total_freed_bytes": 1635879630,
+  "total_freed_mebibytes": 1560.1
+}

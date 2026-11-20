@@ -1,0 +1,55 @@
+{
+  "source_revision": 230,
+  "annotations_sha256": "3d1d1864bff79850a17c678e19f7f9a2a79dd97bb3aa34de5015ac1cc11f9aaa",
+  "manifest_sha256": "533243e6c4f06a968d8669dd2ecaf2bd6ceaceae6088729fd738c53a2d875554",
+  "video_sha256": "a11efb4bedff6f4d67c3461950c74c8f3b1d0c15974597324938f84ba7d1e5e6",
+  "fps": 29.97002997002997,
+  "frame_count": 8722,
+  "reviewed_sheets": 546,
+  "review_range_status_counts": {
+    "reviewed": 42,
+    "ambiguous": 3
+  },
+  "frames_covered_by_review_ranges": 8722,
+  "frames_covered_by_actions": 1504,
+  "frames_covered_by_both": 1504,
+  "coverage_gaps": 0,
+  "class_counts": {
+    "kick_body": 8,
+    "ambiguous": 1,
+    "punch_head": 130,
+    "kick_leg": 12,
+    "punch_body": 20,
+    "other_strike": 9,
+    "kick_head": 2
+  },
+  "fighter_counts": {
+    "Alexander Volkanovski": {
+      "kick_body": 1,
+      "kick_leg": 7,
+      "punch_head": 59,
+      "punch_body": 12,
+      "other_strike": 2,
+      "kick_head": 1
+    },
+    "Max Holloway": {
+      "ambiguous": 1,
+      "kick_body": 7,
+      "punch_head": 71,
+      "punch_body": 8,
+      "other_strike": 7,
+      "kick_head": 1,
+      "kick_leg": 5
+    }
+  },
+  "simultaneous_positive_pairs": 54,
+  "candidate_overlay_sheets": 258,
+  "context_margin_frames": 12,
+  "visual_annotation_complete": true,
+  "identity_audit_complete": false,
+  "training_ready": false,
+  "positive_actions": 181,
+  "simultaneous_definition": "Dos acciones positivas de peleadores distintos con intervalos inclusivos solapados.",
+  "overlap_same_fighter_review": "Las dos acciones de Max de 8132-8147 y 8146-8158 son puños consecutivos distintos, verificados visualmente.",
+  "pdf_requested": false
+}

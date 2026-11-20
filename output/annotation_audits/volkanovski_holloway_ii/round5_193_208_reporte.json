@@ -1,0 +1,192 @@
+{
+  "fight": "Alexander Volkanovski vs Max Holloway II, UFC 251",
+  "round": 5,
+  "batch_sheets": [
+    193,
+    208
+  ],
+  "batch_frames_inclusive": [
+    3072,
+    3327
+  ],
+  "frames_reviewed": 256,
+  "batch_actions_added": 12,
+  "batch_classes": {
+    "punch_head": 9,
+    "kick_leg": 1,
+    "punch_body": 1,
+    "other_strike": 1
+  },
+  "cumulative_actions": 88,
+  "cumulative_class_counts": {
+    "kick_body": 7,
+    "ambiguous": 1,
+    "punch_head": 61,
+    "kick_leg": 5,
+    "punch_body": 7,
+    "other_strike": 5,
+    "kick_head": 2
+  },
+  "cumulative_fighter_counts": {
+    "Alexander Volkanovski": 37,
+    "Max Holloway": 51
+  },
+  "simultaneous_overlaps_definition": "parejas de acciones de peleadores distintos cuyos intervalos inclusivos se intersecan",
+  "cumulative_simultaneous_overlaps": 24,
+  "new_simultaneous_overlap_pairs": [
+    {
+      "fighters": [
+        "Max Holloway",
+        "Alexander Volkanovski"
+      ],
+      "intervals": [
+        [
+          3274,
+          3279
+        ],
+        [
+          3278,
+          3282
+        ]
+      ],
+      "overlap": [
+        3278,
+        3279
+      ]
+    },
+    {
+      "fighters": [
+        "Alexander Volkanovski",
+        "Max Holloway"
+      ],
+      "intervals": [
+        [
+          3278,
+          3282
+        ],
+        [
+          3280,
+          3283
+        ]
+      ],
+      "overlap": [
+        3280,
+        3282
+      ]
+    },
+    {
+      "fighters": [
+        "Max Holloway",
+        "Alexander Volkanovski"
+      ],
+      "intervals": [
+        [
+          3296,
+          3301
+        ],
+        [
+          3296,
+          3305
+        ]
+      ],
+      "overlap": [
+        3296,
+        3301
+      ]
+    }
+  ],
+  "ambiguous_actions": 1,
+  "annotation_revision": 115,
+  "next_sheet": 209,
+  "next_frame": 3328,
+  "status": "in_progress",
+  "pdf_generated": false,
+  "batch_actions": [
+    {
+      "start_frame": 3148,
+      "end_frame": 3154,
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "note": "Jab de Volkanovski a la cabeza/guardia; se ven avance y recuperación."
+    },
+    {
+      "start_frame": 3164,
+      "end_frame": 3168,
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "note": "Golpe corto de Holloway hacia la cabeza/guardia durante el intercambio."
+    },
+    {
+      "start_frame": 3172,
+      "end_frame": 3183,
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "note": "Segundo avance de manos de Holloway hacia la cabeza; se separa del contacto previo por una breve recuperación."
+    },
+    {
+      "start_frame": 3184,
+      "end_frame": 3191,
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "note": "Contra de Volkanovski dirigida a la cabeza de Holloway."
+    },
+    {
+      "start_frame": 3192,
+      "end_frame": 3203,
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "note": "Recto de Holloway a la cabeza/guardia; la extensión continúa hasta el cuadro 3203."
+    },
+    {
+      "start_frame": 3220,
+      "end_frame": 3235,
+      "label": "kick_leg",
+      "fighter": "Max Holloway",
+      "note": "Patada frontal baja de Holloway hacia la pierna de apoyo de Volkanovski; extensión y retracción visibles."
+    },
+    {
+      "start_frame": 3274,
+      "end_frame": 3279,
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "note": "Jab de Holloway hacia la cabeza/guardia."
+    },
+    {
+      "start_frame": 3278,
+      "end_frame": 3282,
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "note": "Jab de Volkanovski hacia la cabeza/guardia de Holloway; el contacto visual queda en la línea alta y es simultáneo con el golpe al cuerpo de Holloway."
+    },
+    {
+      "start_frame": 3280,
+      "end_frame": 3283,
+      "label": "punch_body",
+      "fighter": "Max Holloway",
+      "note": "Golpe de Holloway al cuerpo durante el cruce, coincidente con el golpe al cuerpo de Volkanovski."
+    },
+    {
+      "start_frame": 3284,
+      "end_frame": 3292,
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "note": "Golpe recto de Holloway a la cabeza/guardia mientras Volkanovski cubre y retrocede."
+    },
+    {
+      "start_frame": 3296,
+      "end_frame": 3301,
+      "label": "other_strike",
+      "fighter": "Max Holloway",
+      "note": "Rodillazo de Holloway al cuerpo; se distingue la elevación y extensión de la rodilla."
+    },
+    {
+      "start_frame": 3296,
+      "end_frame": 3305,
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "note": "Golpe alto de Volkanovski a la cabeza de Holloway, simultáneo con la rodilla de Holloway."
+    }
+  ],
+  "correction_revision": 115,
+  "correction_note": "La inspección ampliada de los cuadros originales reclasificó 3278–3282 de punch_body a punch_head: el guante rojo apunta a cabeza/guardia, no al tronco."
+}

@@ -1,0 +1,107 @@
+{
+  "reviewed_sheets": [
+    401,
+    416
+  ],
+  "reviewed_frames": [
+    6400,
+    6655
+  ],
+  "actions_added": [
+    {
+      "start_frame": 6502,
+      "end_frame": 6509,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006496_006511.jpg"
+      ],
+      "note": "Golpe rojo hacia la cabeza de Holloway.",
+      "annotated_at": "2026-11-18T16:23:18.648554+00:00",
+      "action_id": "1f7dec5b71d742b687b9e41d57e9cc4a",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6510,
+      "end_frame": 6519,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006496_006511.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006512_006527.jpg"
+      ],
+      "note": "Patada dirigida a la pierna de Holloway.",
+      "annotated_at": "2026-11-18T16:23:18.661263+00:00",
+      "action_id": "3a9f35a5f234473e9e3a4f59751c0475",
+      "label": "kick_leg",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6518,
+      "end_frame": 6532,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006512_006527.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006528_006543.jpg"
+      ],
+      "note": "Respuesta azul a la cabeza durante la recuperacion de la patada.",
+      "annotated_at": "2026-11-18T16:23:18.672271+00:00",
+      "action_id": "d6e1e3e3f6c445a280f926321644b392",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6522,
+      "end_frame": 6529,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006512_006527.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006528_006543.jpg"
+      ],
+      "note": "Contra roja alta simultanea con el ataque de Holloway.",
+      "annotated_at": "2026-11-18T16:23:18.685527+00:00",
+      "action_id": "37a9cf301b894e5eba0dfb5bf542850b",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6533,
+      "end_frame": 6543,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006528_006543.jpg"
+      ],
+      "note": "Nuevo golpe alto mientras Holloway se inclina y sale.",
+      "annotated_at": "2026-11-18T16:23:18.697584+00:00",
+      "action_id": "ebf44caa35004a7eb890fa752e234d35",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6617,
+      "end_frame": 6625,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006608_006623.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006624_006639.jpg"
+      ],
+      "note": "Recto azul hacia la cabeza de Volkanovski.",
+      "annotated_at": "2026-11-18T16:23:18.711282+00:00",
+      "action_id": "6d2000649a2b4c4da1a23edd6c4b892a",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    }
+  ],
+  "total_actions": 153,
+  "class_counts": {
+    "kick_body": 8,
+    "ambiguous": 1,
+    "punch_head": 108,
+    "kick_leg": 8,
+    "punch_body": 19,
+    "other_strike": 7,
+    "kick_head": 2
+  },
+  "simultaneous_overlap_count": 46,
+  "annotation_revision": 192,
+  "next_sheet": 417
+}

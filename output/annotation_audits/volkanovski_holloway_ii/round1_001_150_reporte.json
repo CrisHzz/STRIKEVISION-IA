@@ -1,0 +1,97 @@
+{
+  "annotation": "data/annotations/action_strikes_direct_v1/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round1.json",
+  "revision": 187,
+  "source_sha256": "98334676d55e9e472f537805cc757d4e81b87f4eaba59fe6a18266759a927b82",
+  "manifest": "output/annotation_audits/volkanovski_holloway_ii/round1_all_frames/manifest.json",
+  "manifest_sha256": "98334676d55e9e472f537805cc757d4e81b87f4eaba59fe6a18266759a927b82",
+  "reviewed_sheets": 150,
+  "round_sheets": 568,
+  "reviewed_frames": [
+    0,
+    2399
+  ],
+  "remaining_sheets": 418,
+  "next_sheet": 151,
+  "next_frame": 2400,
+  "counts": {
+    "punch_head": {
+      "Alexander Volkanovski": 15,
+      "Max Holloway": 7
+    },
+    "punch_body": {
+      "Alexander Volkanovski": 0,
+      "Max Holloway": 0
+    },
+    "kick_leg": {
+      "Alexander Volkanovski": 5,
+      "Max Holloway": 3
+    },
+    "kick_body": {
+      "Alexander Volkanovski": 1,
+      "Max Holloway": 0
+    },
+    "kick_head": {
+      "Alexander Volkanovski": 0,
+      "Max Holloway": 0
+    },
+    "other_strike": {
+      "Alexander Volkanovski": 0,
+      "Max Holloway": 0
+    },
+    "ambiguous": {
+      "Alexander Volkanovski": 4,
+      "Max Holloway": 2
+    }
+  },
+  "simultaneous_pairs": [
+    {
+      "start_frame": 254,
+      "end_frame": 257,
+      "actions": [
+        {
+          "action_id": "75bb619147844de781bab0bf6ddbc70c",
+          "fighter": "Max Holloway",
+          "label": "ambiguous"
+        },
+        {
+          "action_id": "39973b976ac84825b9a0994d09e6e228",
+          "fighter": "Alexander Volkanovski",
+          "label": "punch_head"
+        }
+      ]
+    },
+    {
+      "start_frame": 573,
+      "end_frame": 581,
+      "actions": [
+        {
+          "action_id": "4800fbdf5a46401dbff686dde8a977ed",
+          "fighter": "Alexander Volkanovski",
+          "label": "punch_head"
+        },
+        {
+          "action_id": "b671d023a8474c00b667c7f72981aa75",
+          "fighter": "Max Holloway",
+          "label": "punch_head"
+        }
+      ]
+    },
+    {
+      "start_frame": 2114,
+      "end_frame": 2122,
+      "actions": [
+        {
+          "action_id": "e75ae94261ee43b7a53350ca848396f2",
+          "fighter": "Max Holloway",
+          "label": "punch_head"
+        },
+        {
+          "action_id": "5bb983047c204a39a177ab772528f100",
+          "fighter": "Alexander Volkanovski",
+          "label": "punch_head"
+        }
+      ]
+    }
+  ],
+  "pose_linked": false
+}

@@ -39,10 +39,34 @@ def masked_records(frame_indices, references, coordinates, confidence, rows):
     return records
 
 
-def validate(round_number):
-    pose_dir, _, destination, annotations = round_paths(round_number)
+def validate(round_number, fight='i', allow_partial_identity=False, output_name=None):
+    pose_dir, _, destination, annotations = round_paths(round_number, fight)
     pose_file = pose_dir / 'pose.jsonl'
-    inventory = read(destination / 'overlay_inventory.json')
+    inventory_path = destination / 'overlay_inventory.json'
+    if inventory_path.is_file():
+        inventory = read(inventory_path)
+    else:
+        # The overlay inventory is a disposable visual derivative. Rebuild its
+        # small validation subset from canonical annotation and pose metadata.
+        source = read(annotations)
+        margin = round(float(source['fps']) * .8 / 2)
+        inventory = {
+            'source_revision': source['revision'],
+            'annotations_sha256': sha(annotations),
+            'pose_sha256': sha(pose_file),
+            'fps': source['fps'],
+            'fighter_counts': {fighter: {} for fighter in sorted({a['fighter'] for a in source['actions']})},
+            'actions': [
+                {
+                    **{key: action[key] for key in ('action_id', 'label', 'fighter', 'start_frame', 'end_frame')},
+                    'review_window': [
+                        max(0, action['start_frame'] - margin),
+                        min(source['frame_count'] - 1, action['end_frame'] + margin),
+                    ],
+                }
+                for action in source['actions']
+            ],
+        }
     report = read(destination / 'geometry_report.json')
     audit_path = destination / 'identity_decisions.json'
     mask_path = destination / 'geometry_masks.npz'
@@ -70,6 +94,8 @@ def validate(round_number):
         assert arrays['action_ids'].tolist() == [action['action_id'] for action in inventory['actions']]
         assert np.array_equal(arrays['point_mask'], arrays['confidence'] > 0)
         assert np.array_equal(arrays['frame_mask'], arrays['point_mask'].any(axis=-1))
+        identity_mask = arrays['identity_verified_mask']
+        assert identity_mask.shape == arrays['pose_line_1based'].shape
         for index, (action, result) in enumerate(zip(inventory['actions'], report['results'], strict=True)):
             first, last = action['review_window']
             frames = arrays['frame_indices'][index]
@@ -87,7 +113,11 @@ def validate(round_number):
                 for slot, name in enumerate((athlete, opponent)):
                     choice = choices.get(name, {})
                     line = references[offset, slot]
-                    assert line == choice.get('line_1based', -1)
+                    expected_line = choice.get('line_1based')
+                    if expected_line is None:
+                        expected_line = -1
+                    assert bool(identity_mask[index, offset, slot]) == (choice.get('status') == 'verified')
+                    assert line == expected_line
                     if line >= 0:
                         assert str(rows[line]['fighter_id']) == str(choice['fighter_id'])
                         assert rows[line]['track_id'] == choice['track_id']
@@ -104,6 +134,31 @@ def validate(round_number):
                 dispositions['ambiguous'] += 1
                 results_by_class[action['label']]['ambiguous'] += 1
                 details.append({'action_id': action['action_id'], 'label': action['label'], 'result': 'ambiguous'})
+                continue
+            review_frames = range(first, last + 1)
+            fully_linked = all(
+                decisions.get(frame, {}).get(name, {}).get('status') == 'verified'
+                for frame in review_frames for name in (athlete, opponent)
+            )
+            actor_verified = sum(
+                decisions.get(frame, {}).get(athlete, {}).get('status') == 'verified'
+                for frame in range(action['start_frame'], action['end_frame'] + 1)
+            )
+            opponent_verified = sum(
+                decisions.get(frame, {}).get(opponent, {}).get('status') == 'verified'
+                for frame in range(action['start_frame'], action['end_frame'] + 1)
+            )
+            if not fully_linked and not allow_partial_identity:
+                dispositions['identity_unresolved'] += 1
+                results_by_class[action['label']]['identity_unresolved'] += 1
+                details.append({
+                    'action_id': action['action_id'], 'label': action['label'],
+                    'result': 'identity_unresolved',
+                    'actor_verified_event_frames': actor_verified,
+                    'opponent_verified_event_frames': opponent_verified,
+                    'actor_event_frames': action['end_frame'] - action['start_frame'] + 1,
+                    'review_window_fully_linked': False,
+                })
                 continue
             records = masked_records(
                 frames, references, arrays['coordinates_px'][index], arrays['confidence'][index], rows,
@@ -123,15 +178,27 @@ def validate(round_number):
                     assert np.all(velocities[step] <= np.logical_and.reduce([edges[f] for f in range(start + 1, end + 1)]))
             attacker_mask = sequence['frame_mask'][:, 0]
             active = (sequence['frame_indices'] >= action['start_frame']) & (sequence['frame_indices'] <= action['end_frame'])
-            disposition = 'model_smoke_pass' if attacker_mask[active].any() else 'no_usable_attacker_during_action'
+            has_attacker_pose = bool(attacker_mask[active].any())
+            if fully_linked:
+                disposition = 'model_smoke_pass' if has_attacker_pose else 'no_usable_attacker_during_action'
+            elif has_attacker_pose:
+                disposition = 'masked_context_model_smoke_pass'
+            elif actor_verified == 0:
+                disposition = 'masked_no_verified_attacker_during_action'
+            else:
+                disposition = 'masked_no_usable_attacker_pose_during_action'
             dispositions[disposition] += 1
             results_by_class[action['label']][disposition] += 1
             details.append({
                 'action_id': action['action_id'], 'label': action['label'], 'result': disposition,
                 'attacker_active_steps': int(attacker_mask[active].sum()),
                 'attacker_point_coverage': float(sequence['pose_coverage']),
+                'actor_verified_event_frames': actor_verified,
+                'opponent_verified_event_frames': opponent_verified,
+                'actor_event_frames': action['end_frame'] - action['start_frame'] + 1,
+                'review_window_fully_linked': fully_linked,
             })
-            if disposition == 'model_smoke_pass':
+            if disposition == 'model_smoke_pass' or allow_partial_identity:
                 features.append(values)
                 frame_masks.append(attacker_mask)
     if features:
@@ -142,19 +209,35 @@ def validate(round_number):
             logits = model(batch, torch.from_numpy(np.stack(frame_masks)))
         assert logits.shape == (len(features), len(classes))
         assert torch.isfinite(logits).all()
-    save(destination / 'v4_validation.json', {
+    model_forward_ran = bool(features)
+    output_path = destination / (output_name or ('v4_validation_masked_context.json' if allow_partial_identity else 'v4_validation.json'))
+    save(output_path, {
         'scope': 'Technical check with an untrained v4 model. Visual approval and training publication are separate.',
         'source_revision': inventory['source_revision'], 'masks_sha256': sha(mask_path),
         'identity_decisions_sha256': report['identity_decisions_sha256'],
         'steps': spec.steps, 'context_seconds': spec.context_seconds, 'results': dict(dispositions),
         'results_by_class': {label: dict(results) for label, results in sorted(results_by_class.items())},
+        'model_forward_ran': model_forward_ran,
+        'allow_partial_identity_masks': allow_partial_identity,
+        'partial_identity_policy': (
+            'Verified person poses are retained; absent, wrong-person, duplicate, and unresolved slots remain zero-masked. '
+            'No identity is propagated or guessed. Samples with no verified attacker pose during the action are reported separately.'
+            if allow_partial_identity else None
+        ),
+        'validation_status': 'technical_model_forward_complete' if model_forward_ran else 'blocked_no_fully_linked_action_windows',
+        'validation_blocker': None if model_forward_ran else 'No action has verified identities for both fighters throughout its review window.',
         'training_ready': False, 'actions': details,
     })
-    print(f'Round {round_number}: {dict(dispositions)}')
+    print(f'Round {round_number}: {dict(dispositions)} -> {output_path}')
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('rounds', type=int, choices=range(1, 6), nargs='+')
-    for number in parser.parse_args().rounds:
-        validate(number)
+    parser.add_argument('--fight', choices=('i', 'ii'), default='i')
+    parser.add_argument('--allow-partial-identity', action='store_true',
+                        help='Run v4 with explicit per-frame missing-pose masks; never infer identity.')
+    parser.add_argument('--output-name', help='Optional report filename under the refinement directory.')
+    args = parser.parse_args()
+    for number in args.rounds:
+        validate(number, args.fight, args.allow_partial_identity, args.output_name)

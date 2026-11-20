@@ -1,0 +1,126 @@
+{
+  "reviewed_sheets": [
+    505,
+    520
+  ],
+  "reviewed_frames": [
+    8064,
+    8319
+  ],
+  "actions_added": [
+    {
+      "start_frame": 8132,
+      "end_frame": 8147,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008128_008143.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008144_008159.jpg"
+      ],
+      "note": "Primer recto a la cara, con cambio de cámara durante el movimiento.",
+      "annotated_at": "2026-11-18T16:31:51.010774+00:00",
+      "action_id": "6b06021a38a14282a17bc06b1c62f946",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8146,
+      "end_frame": 8158,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008144_008159.jpg"
+      ],
+      "note": "Segundo recto hacia la cabeza y guardia; termina con contacto extendido.",
+      "annotated_at": "2026-11-18T16:31:51.030910+00:00",
+      "action_id": "481cc1ec63244da295c23be379838efa",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8157,
+      "end_frame": 8169,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008144_008159.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008160_008175.jpg"
+      ],
+      "note": "Respuesta alta con mano derecha mientras Max mantiene contacto.",
+      "annotated_at": "2026-11-18T16:31:51.055329+00:00",
+      "action_id": "fadb8ccebe8b49fa95652c5b148f5289",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8162,
+      "end_frame": 8172,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008160_008175.jpg"
+      ],
+      "note": "Puño corto dirigido a la cara simultáneo a la respuesta de Volkanovski.",
+      "annotated_at": "2026-11-18T16:31:51.076513+00:00",
+      "action_id": "51c1641f6314431592e5465966c92c78",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8221,
+      "end_frame": 8231,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008208_008223.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008224_008239.jpg"
+      ],
+      "note": "Recto de entrada a la cabeza de Holloway.",
+      "annotated_at": "2026-11-18T16:31:51.099521+00:00",
+      "action_id": "d0090202fc874f11a1453d25ea9e7295",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8229,
+      "end_frame": 8241,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008224_008239.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008240_008255.jpg"
+      ],
+      "note": "Respuesta con puño a la cabeza al finalizar el recto de Volkanovski.",
+      "annotated_at": "2026-11-18T16:31:51.121167+00:00",
+      "action_id": "e87dd993f9824f189e0fe8d4ab1ffcca",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8277,
+      "end_frame": 8296,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008272_008287.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008288_008303.jpg"
+      ],
+      "note": "Rodilla en salto hacia Volkanovski; aterriza y extiende la pierna al finalizar.",
+      "annotated_at": "2026-11-18T16:31:51.135454+00:00",
+      "action_id": "d446d2d2a7e74cad8771622c1d47eda4",
+      "label": "other_strike",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    }
+  ],
+  "total_actions": 181,
+  "class_counts": {
+    "kick_body": 8,
+    "ambiguous": 1,
+    "punch_head": 129,
+    "kick_leg": 12,
+    "punch_body": 20,
+    "other_strike": 9,
+    "kick_head": 2
+  },
+  "fighter_counts": {
+    "Alexander Volkanovski": 81,
+    "Max Holloway": 100
+  },
+  "simultaneous_overlap_count": 54,
+  "annotation_revision": 227,
+  "next_sheet": 521,
+  "note": "Hojas 505-520 revisadas cuadro por cuadro; los intercambios simultáneos se guardan por separado. En la rodilla en salto no se añade un segundo golpe por la mano de apoyo ni por la extensión de la pierna durante la caída."
+}

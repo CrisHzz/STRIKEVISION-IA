@@ -1,0 +1,30 @@
+{
+  "scope": "Subset rebase only; no source annotation or pose was altered.",
+  "old_annotation_sha256": "1b826726a824c14f0b35f542c159694e3f11334b5697988646e2051db49ab56b",
+  "new_annotation_sha256": "b0d0ba60133eefc3ca1aef4537594a8fdd28935893485f540983e553b4a29518",
+  "old_revision": 380,
+  "new_revision": 381,
+  "old_actions": 145,
+  "new_actions": 140,
+  "removed_action_ids": [
+    "17800e380038403f952626c554a46c7a",
+    "442b7e97425f4cfa8aed93ce70306076",
+    "8f43e7a7134c4a9985a4530ac9d526e7",
+    "9c6bb746963a4dea88d4db9a05a7fb88",
+    "eab97dad231e44af962fe8dd541fe637"
+  ],
+  "previously_audited_frames": 2947,
+  "needed_audited_frames": 2837,
+  "new_identity_sha256": "b2a8ef148c34cac9aab0bec359cbca291551f5e9e3fac0ed9daffb4efaf05ac3",
+  "new_masks_sha256": "ce232d280d7f1ccc2362c2e240b9024229d63631c9fdc69a6fc2145928e97697",
+  "old_derivative_hashes": {
+    "identity_decisions.json": "cc5350fa4b8dcbef38c35fa6b073d0efe79b7e42d5c4a8723df1b928954d8464",
+    "joint_exclusions.json": "bfb08fb03c8dd3f9a2a9971bb3a637b4aae14daa8833f6032218b97fc0704724",
+    "geometry_report.json": "5e38a730010d59acd888f17f2b06c1f3000d08c0a53cfbe0b4a5c212d300821f",
+    "geometry_masks.npz": "f0cc0b2a330325b7ab216b84acafdd598bbf4ebcc929e77e76b39e2a68e8e115",
+    "v4_validation.json": "472ec422d508170ecfdfb5b8f3138f9eb54ad4935a0e05e18aad74f04c16c896",
+    "v4_validation_masked_context.json": "3822070ce1c72b640db2ead7920b0847a3f1eff1816d6c026e1fed57a4e37508"
+  },
+  "mask_arrays_equal_for_retained_actions": true,
+  "training_ready": false
+}

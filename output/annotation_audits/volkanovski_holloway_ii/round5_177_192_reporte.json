@@ -1,0 +1,163 @@
+{
+  "fight": "Alexander Volkanovski vs Max Holloway II, UFC 251",
+  "round": 5,
+  "batch_sheets": [
+    177,
+    192
+  ],
+  "batch_frames_inclusive": [
+    2816,
+    3071
+  ],
+  "frames_reviewed": 256,
+  "batch_actions_added": 8,
+  "batch_classes": {
+    "punch_head": 6,
+    "kick_head": 1,
+    "kick_body": 1
+  },
+  "cumulative_actions": 76,
+  "cumulative_class_counts": {
+    "kick_body": 7,
+    "ambiguous": 1,
+    "punch_head": 52,
+    "kick_leg": 4,
+    "punch_body": 6,
+    "other_strike": 4,
+    "kick_head": 2
+  },
+  "cumulative_fighter_counts": {
+    "Alexander Volkanovski": 33,
+    "Max Holloway": 43
+  },
+  "simultaneous_overlaps_definition": "parejas de acciones de peleadores distintos cuyos intervalos inclusivos se intersecan",
+  "cumulative_simultaneous_overlaps": 21,
+  "new_simultaneous_overlap_pairs": [
+    {
+      "fighters": [
+        "Max Holloway",
+        "Alexander Volkanovski"
+      ],
+      "intervals": [
+        [
+          2916,
+          2922
+        ],
+        [
+          2917,
+          2923
+        ]
+      ],
+      "overlap": [
+        2917,
+        2922
+      ]
+    },
+    {
+      "fighters": [
+        "Max Holloway",
+        "Alexander Volkanovski"
+      ],
+      "intervals": [
+        [
+          2964,
+          2971
+        ],
+        [
+          2970,
+          2979
+        ]
+      ],
+      "overlap": [
+        2970,
+        2971
+      ]
+    },
+    {
+      "fighters": [
+        "Alexander Volkanovski",
+        "Max Holloway"
+      ],
+      "intervals": [
+        [
+          2970,
+          2979
+        ],
+        [
+          2972,
+          2983
+        ]
+      ],
+      "overlap": [
+        2972,
+        2979
+      ]
+    }
+  ],
+  "ambiguous_actions": 1,
+  "annotation_revision": 101,
+  "correction_revision": 101,
+  "correction_note": "Se reasignó el jab de 2864–2868 a Volkanovski, se ajustó el final del jab de Holloway a 2876 y se retiró 3052–3055 al corresponder a control/mano extendida, no a golpe.",
+  "next_sheet": 193,
+  "next_frame": 3072,
+  "status": "in_progress",
+  "pdf_generated": false,
+  "batch_actions": [
+    {
+      "start_frame": 2864,
+      "end_frame": 2868,
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "note": "Jab de Volkanovski dirigido a la cabeza/guardia; extensión y recuperación visibles."
+    },
+    {
+      "start_frame": 2872,
+      "end_frame": 2876,
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "note": "Respuesta de Holloway con mano adelantada hacia la cabeza de Volkanovski."
+    },
+    {
+      "start_frame": 2916,
+      "end_frame": 2922,
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "note": "Mano recta de Holloway durante el cruce, simultánea con la respuesta de Volkanovski."
+    },
+    {
+      "start_frame": 2917,
+      "end_frame": 2923,
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "note": "Mano alta de Volkanovski hacia cabeza/guardia, simultánea con la de Holloway."
+    },
+    {
+      "start_frame": 2924,
+      "end_frame": 2938,
+      "label": "kick_head",
+      "fighter": "Alexander Volkanovski",
+      "note": "Patada alta; Holloway cubre con ambos brazos y la pierna se retrae."
+    },
+    {
+      "start_frame": 2964,
+      "end_frame": 2971,
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "note": "Jab de Holloway a la cabeza/guardia."
+    },
+    {
+      "start_frame": 2970,
+      "end_frame": 2979,
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "note": "Contra de Volkanovski hacia cabeza/guardia, simultánea con ataques de Holloway."
+    },
+    {
+      "start_frame": 2972,
+      "end_frame": 2983,
+      "label": "kick_body",
+      "fighter": "Max Holloway",
+      "note": "Patada de Holloway al cuerpo, simultánea con la mano alta de Volkanovski."
+    }
+  ]
+}

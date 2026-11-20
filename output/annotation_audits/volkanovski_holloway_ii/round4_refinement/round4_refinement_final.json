@@ -1,0 +1,113 @@
+{
+  "generated_at_utc": "2026-11-19T23:43:46.130820+00:00",
+  "fight": "Alexander Volkanovski vs Max Holloway II, UFC 251",
+  "round": 4,
+  "status": "geometry_visual_review_complete_v4_technical_validated",
+  "annotation_revision": 414,
+  "annotation_sha256": "c603b7d64b2d64c0d422fb57c64746b5f40f9d12c1abfdbe0594e98997eee516",
+  "actions": 195,
+  "counts_by_class": {
+    "punch_head": 159,
+    "kick_head": 3,
+    "kick_body": 11,
+    "other_strike": 3,
+    "punch_body": 4,
+    "kick_leg": 15
+  },
+  "simultaneous_pairs": 29,
+  "rgb_sheets_reviewed": 506,
+  "decoded_frames": 8091,
+  "ambiguous_intervals": 35,
+  "identity_context_frames_reviewed": 3102,
+  "identity_windows_reviewed": 195,
+  "identity_status_counts": {
+    "Alexander Volkanovski": {
+      "verified": 2928,
+      "wrong_person": 17,
+      "absent": 113,
+      "duplicate": 1,
+      "unresolved": 43
+    },
+    "Max Holloway": {
+      "verified": 2919,
+      "wrong_person": 30,
+      "absent": 108,
+      "unresolved": 43,
+      "duplicate": 2
+    }
+  },
+  "strict_technical_results": {
+    "model_smoke_pass": 110,
+    "identity_unresolved": 85
+  },
+  "masked_technical_results": {
+    "model_smoke_pass": 110,
+    "masked_context_model_smoke_pass": 80,
+    "masked_no_usable_attacker_pose_during_action": 5
+  },
+  "current_masks_sha256": "3a6d77d273251faa70a3cb7917c95ac12ec627c70af6a81b527fbb610640d9dc",
+  "identity_decisions_sha256": "28aea510997614207c46c985c5ac34bdbdc05d34344b97478b8e26b5fb8cd2b0",
+  "geometry_visual_review_complete": true,
+  "real_loader_validated": false,
+  "training_ready": false,
+  "training_mask_true": 0,
+  "prior_report_note": "Revision 413 report and PDF describe 197 actions; they are historical and do not represent revision 414. Reason for prior removal of two records is not documented here.",
+  "old_report_archive": "output/annotation_audits/volkanovski_holloway_ii/round4_refinement/history_revision_413_12084ccdb725",
+  "geometry_reviewed_frames": 3102,
+  "geometry_required_frames": 3102,
+  "geometry_reviewed_sheets": 251,
+  "geometry_required_sheets": 251,
+  "joint_mask_appearances_removed_since_rebase": 12086,
+  "joint_mask_appearances_added_since_rebase": 30,
+  "geometry_next_sheet_index": null,
+  "geometry_pending_flagged_intervals": 0,
+  "v4_technical_strict_pass": 110,
+  "v4_technical_masked_pass": 190,
+  "v4_technical_no_usable_attacker_pose": 5,
+  "pdf_status": "removed_cleanup_20261119",
+  "masked_results_by_class": {
+    "kick_body": {
+      "model_smoke_pass": 8,
+      "masked_context_model_smoke_pass": 3
+    },
+    "kick_head": {
+      "model_smoke_pass": 1,
+      "masked_context_model_smoke_pass": 2
+    },
+    "kick_leg": {
+      "model_smoke_pass": 7,
+      "masked_context_model_smoke_pass": 8
+    },
+    "other_strike": {
+      "masked_context_model_smoke_pass": 3
+    },
+    "punch_body": {
+      "model_smoke_pass": 3,
+      "masked_context_model_smoke_pass": 1
+    },
+    "punch_head": {
+      "model_smoke_pass": 91,
+      "masked_context_model_smoke_pass": 63,
+      "masked_no_usable_attacker_pose_during_action": 5
+    }
+  },
+  "coordinate_shape": [
+    195,
+    39,
+    2,
+    17,
+    2
+  ],
+  "mask_counts": {
+    "point_mask": 153776,
+    "frame_mask": 11136,
+    "velocity_mask": 141462,
+    "training_mask": 0
+  },
+  "geometry_resolved_flagged_intervals": 167,
+  "joint_exclusion_entries": 3176,
+  "cleanup_20261119": "output/annotation_audits/volkanovski_holloway_ii/round4_refinement/round4_cleanup_20261119.json",
+  "purged_files_20261119": 644,
+  "purged_mebibytes_20261119": 318.4,
+  "pdf_cleanup_record": "output/annotation_audits/volkanovski_holloway_ii/cleanup_20261119_user_parcial.json"
+}

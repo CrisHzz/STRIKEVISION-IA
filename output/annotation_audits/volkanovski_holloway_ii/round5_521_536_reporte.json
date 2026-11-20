@@ -1,0 +1,43 @@
+{
+  "reviewed_sheets": [
+    521,
+    536
+  ],
+  "reviewed_frames": [
+    8320,
+    8575
+  ],
+  "actions_added": [
+    {
+      "start_frame": 8352,
+      "end_frame": 8364,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_008352_008367.jpg"
+      ],
+      "note": "Golpe alto de entrada a la cabeza que desemboca en agarre.",
+      "annotated_at": "2026-11-18T16:32:37.006765+00:00",
+      "action_id": "4be514e15f864b4f863a1fb80ced9caa",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    }
+  ],
+  "total_actions": 182,
+  "class_counts": {
+    "kick_body": 8,
+    "ambiguous": 1,
+    "punch_head": 130,
+    "kick_leg": 12,
+    "punch_body": 20,
+    "other_strike": 9,
+    "kick_head": 2
+  },
+  "fighter_counts": {
+    "Alexander Volkanovski": 82,
+    "Max Holloway": 100
+  },
+  "simultaneous_overlap_count": 54,
+  "annotation_revision": 229,
+  "next_sheet": 537,
+  "note": "Hojas 521-536 revisadas cuadro por cuadro. La lucha de manos previa y el clinch 8364-8575 no se etiquetan automáticamente como golpes. En 8352-8358 hay contacto bajo de manos parcialmente tapado, insuficiente para confirmar otro puño al cuerpo."
+}

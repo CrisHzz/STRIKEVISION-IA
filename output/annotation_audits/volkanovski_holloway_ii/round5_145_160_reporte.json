@@ -1,0 +1,39 @@
+{
+  "fight": "Alexander Volkanovski vs Max Holloway II, UFC 251",
+  "round": 5,
+  "batch_sheets": [
+    145,
+    160
+  ],
+  "batch_frames_inclusive": [
+    2304,
+    2559
+  ],
+  "frames_reviewed": 256,
+  "batch_actions_added": 5,
+  "batch_classes": {
+    "punch_head": 3,
+    "punch_body": 2
+  },
+  "cumulative_actions": 63,
+  "cumulative_class_counts": {
+    "kick_body": 6,
+    "ambiguous": 1,
+    "punch_head": 44,
+    "kick_leg": 3,
+    "punch_body": 5,
+    "other_strike": 3,
+    "kick_head": 1
+  },
+  "cumulative_fighter_counts": {
+    "Alexander Volkanovski": 27,
+    "Max Holloway": 36
+  },
+  "simultaneous_overlaps_definition": "parejas de acciones de peleadores distintos cuyos intervalos inclusivos se intersecan",
+  "cumulative_simultaneous_overlaps": 18,
+  "ambiguous_actions": 1,
+  "annotation_revision": 84,
+  "next_sheet": 161,
+  "next_frame": 2560,
+  "status": "in_progress"
+}

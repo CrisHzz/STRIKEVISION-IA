@@ -1,0 +1,1142 @@
+{
+  "scope": "Technical check with an untrained v4 model. Visual approval and training publication are separate.",
+  "source_revision": 730,
+  "masks_sha256": "7afd08d15653d83b460c2b7ff3d5ae5654df7855665105dd25a81a2e0162fd31",
+  "identity_decisions_sha256": "b3367141480d501e29879f641df2e0d24d00e92ad4eb53b1b49614bb96b0dd07",
+  "steps": 32,
+  "context_seconds": 0.8,
+  "results": {
+    "model_smoke_pass": 142,
+    "ambiguous": 16,
+    "no_usable_attacker_during_action": 4
+  },
+  "results_by_class": {
+    "ambiguous": {
+      "ambiguous": 16
+    },
+    "kick_body": {
+      "model_smoke_pass": 10
+    },
+    "kick_head": {
+      "model_smoke_pass": 2
+    },
+    "kick_leg": {
+      "model_smoke_pass": 30
+    },
+    "other_strike": {
+      "model_smoke_pass": 1
+    },
+    "punch_body": {
+      "model_smoke_pass": 4
+    },
+    "punch_head": {
+      "no_usable_attacker_during_action": 4,
+      "model_smoke_pass": 95
+    }
+  },
+  "training_ready": false,
+  "actions": [
+    {
+      "action_id": "77b9f3ef9879458c968abf50839413b4",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 5,
+      "attacker_point_coverage": 0.4944852888584137
+    },
+    {
+      "action_id": "75bb619147844de781bab0bf6ddbc70c",
+      "label": "ambiguous",
+      "result": "ambiguous"
+    },
+    {
+      "action_id": "39973b976ac84825b9a0994d09e6e228",
+      "label": "punch_head",
+      "result": "no_usable_attacker_during_action",
+      "attacker_active_steps": 0,
+      "attacker_point_coverage": 0.25183823704719543
+    },
+    {
+      "action_id": "7b35f302f18a4a388c5e246926c8aea2",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 2,
+      "attacker_point_coverage": 0.31617647409439087
+    },
+    {
+      "action_id": "090150952e6e4e30b202aa62ab3d559a",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.7150735259056091
+    },
+    {
+      "action_id": "d93ae10508264abea427ed3a76f708d9",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.7444853186607361
+    },
+    {
+      "action_id": "a3fc7b6b9b1048a781f617ba0bb6e5bc",
+      "label": "ambiguous",
+      "result": "ambiguous"
+    },
+    {
+      "action_id": "4800fbdf5a46401dbff686dde8a977ed",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.9632353186607361
+    },
+    {
+      "action_id": "b671d023a8474c00b667c7f72981aa75",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.8823529481887817
+    },
+    {
+      "action_id": "a8c724675cde40c7b146178f89d9c76a",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.9761029481887817
+    },
+    {
+      "action_id": "3bbcb0d8311342bea1e7006c8e55f040",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.8180146813392639
+    },
+    {
+      "action_id": "03a02a678ce84a159c36809de5e5fa55",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.8970588445663452
+    },
+    {
+      "action_id": "ee2729d4c30644c39b38c995773caef6",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 1.0
+    },
+    {
+      "action_id": "2026b6e797b34be3b71a5148eacfb9f5",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.9577205777168274
+    },
+    {
+      "action_id": "b39dd1796f044420b46b1927c79765f7",
+      "label": "kick_body",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.7738970518112183
+    },
+    {
+      "action_id": "5ec3c55fba2342718489fc81abfa0c71",
+      "label": "ambiguous",
+      "result": "ambiguous"
+    },
+    {
+      "action_id": "2b59b17c612043c190adfccd62febb4a",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.7647058963775635
+    },
+    {
+      "action_id": "570b0e8b88484ade959b486a4b1a9900",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.8823529481887817
+    },
+    {
+      "action_id": "7269e04de36f4e7aa22358cfdc840ec7",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.8400735259056091
+    },
+    {
+      "action_id": "cf2514094e3f4166a5b20113b50a1c29",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.9025735259056091
+    },
+    {
+      "action_id": "d0ba875a965947c6a88df3ead61f4262",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.8897058963775635
+    },
+    {
+      "action_id": "af8f2f3be06e4f8faa5aacde7d7ea4f0",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.8823529481887817
+    },
+    {
+      "action_id": "29904cd07b424971864b608294e6b91b",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 14,
+      "attacker_point_coverage": 0.90625
+    },
+    {
+      "action_id": "7d021feb1a194afca821fea5b27376bd",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.8823529481887817
+    },
+    {
+      "action_id": "483af79146064f089c2a7cb78fb09ab6",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.9025735259056091
+    },
+    {
+      "action_id": "1afd3e7f2e3449b2989c783d7aa9f0f2",
+      "label": "ambiguous",
+      "result": "ambiguous"
+    },
+    {
+      "action_id": "7669650ac3ea4abdb4b281dd58bbf283",
+      "label": "ambiguous",
+      "result": "ambiguous"
+    },
+    {
+      "action_id": "4a741f0c17b04a40b0df01226de6c164",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.8823529481887817
+    },
+    {
+      "action_id": "ff083a146a3c4bb58018f12ec13a4dfb",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.8823529481887817
+    },
+    {
+      "action_id": "4e789e60c5e4446f8bea9f19587c483b",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 9,
+      "attacker_point_coverage": 0.84375
+    },
+    {
+      "action_id": "054c22d9dd654f28a34dfccb315ee497",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.935661792755127
+    },
+    {
+      "action_id": "959d4de7ae2b4c509c68b4828d206107",
+      "label": "ambiguous",
+      "result": "ambiguous"
+    },
+    {
+      "action_id": "e75ae94261ee43b7a53350ca848396f2",
+      "label": "punch_head",
+      "result": "no_usable_attacker_during_action",
+      "attacker_active_steps": 0,
+      "attacker_point_coverage": 0.34375
+    },
+    {
+      "action_id": "5bb983047c204a39a177ab772528f100",
+      "label": "punch_head",
+      "result": "no_usable_attacker_during_action",
+      "attacker_active_steps": 0,
+      "attacker_point_coverage": 0.26286765933036804
+    },
+    {
+      "action_id": "cdcc2271fd39446ba25d7abf879470b1",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 11,
+      "attacker_point_coverage": 0.9007353186607361
+    },
+    {
+      "action_id": "934317b98d35442c9236aadd0e12c37d",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.8823529481887817
+    },
+    {
+      "action_id": "2ba10f9dd7cf4cbbb4db19731fbfe0fc",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 14,
+      "attacker_point_coverage": 0.8952205777168274
+    },
+    {
+      "action_id": "d6ddebe7de86440a866184438dce717e",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.8345588445663452
+    },
+    {
+      "action_id": "b3efea2e065349df81c896e19103c8a1",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.8786764740943909
+    },
+    {
+      "action_id": "6df7b8c696ae43a08d62cac8f83441f8",
+      "label": "kick_body",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.9724264740943909
+    },
+    {
+      "action_id": "fe66bdca1b3d4dd7891bd4d6abed4ac7",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.9411764740943909
+    },
+    {
+      "action_id": "c9bf462908e74696b4337a42a3d82fda",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.8676470518112183
+    },
+    {
+      "action_id": "a62171a7f6404137bb593ff69b597e49",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.8823529481887817
+    },
+    {
+      "action_id": "96ef6036cd6946c1a11b09b7d12eb5d1",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 14,
+      "attacker_point_coverage": 0.8786764740943909
+    },
+    {
+      "action_id": "d3cc9b225cb94a73a05fd1d668f6d0da",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.8823529481887817
+    },
+    {
+      "action_id": "55938bb4ae4b4d16984aee7b11ba2bad",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 4,
+      "attacker_point_coverage": 0.5625
+    },
+    {
+      "action_id": "fae68ee50e874e75a52c9cf84775466f",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.841911792755127
+    },
+    {
+      "action_id": "ea4b3c8288ef48d0826785d20b9eef77",
+      "label": "punch_body",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.9301470518112183
+    },
+    {
+      "action_id": "ea2c0dc7ae7f4fa6b9be2c39b265dd83",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 1.0
+    },
+    {
+      "action_id": "d323c0470aa8446db12e410333efaed5",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.9577205777168274
+    },
+    {
+      "action_id": "10e3a361ec5c4c70a520fd99d9e92a8f",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.8713235259056091
+    },
+    {
+      "action_id": "d9635fc6da2d4f36be01641a6229d88c",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.904411792755127
+    },
+    {
+      "action_id": "a8d8e42473be4388abc1e3ec5fc9da0f",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.8897058963775635
+    },
+    {
+      "action_id": "642399a48cbd403e8dd692c95427fd95",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.9963235259056091
+    },
+    {
+      "action_id": "86caa3a73a25400e9646c73425fd5c9d",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.8786764740943909
+    },
+    {
+      "action_id": "728bab96883148528650ed2d9f47c959",
+      "label": "punch_body",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.8786764740943909
+    },
+    {
+      "action_id": "ab64affacf154a0e83ec53c7b90bd93c",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.875
+    },
+    {
+      "action_id": "c4e89ee0ed26487bb50d323b0e0bf204",
+      "label": "ambiguous",
+      "result": "ambiguous"
+    },
+    {
+      "action_id": "282912d408234e579e0e53dfd1ce1259",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.8621323704719543
+    },
+    {
+      "action_id": "1c69eea0ef574344b7ee05af3a3fd1bd",
+      "label": "kick_body",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 13,
+      "attacker_point_coverage": 0.8988970518112183
+    },
+    {
+      "action_id": "b4124c2845c144bdb9d6b8c25ecd4d0f",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.9908088445663452
+    },
+    {
+      "action_id": "624462889dc648359f136fde77e5d969",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.8805146813392639
+    },
+    {
+      "action_id": "dbcf309ffbe6458284c317acbedf62a3",
+      "label": "ambiguous",
+      "result": "ambiguous"
+    },
+    {
+      "action_id": "7cf00ef4becd47b99b69ab7a20e8652c",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.8272058963775635
+    },
+    {
+      "action_id": "db3e0e14407f49b89d53bc6d38ebd18b",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.7904411554336548
+    },
+    {
+      "action_id": "b2279cec0f284d6dbaeb9fe99b11e7b2",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.7867646813392639
+    },
+    {
+      "action_id": "f8bfdc7ec7764979aba465c070f0a721",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.8988970518112183
+    },
+    {
+      "action_id": "3d4e9cbbab4244abb35275ca65737126",
+      "label": "ambiguous",
+      "result": "ambiguous"
+    },
+    {
+      "action_id": "1bcc838ac17d42f287264ca1c31ce838",
+      "label": "kick_body",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 14,
+      "attacker_point_coverage": 0.8823529481887817
+    },
+    {
+      "action_id": "96faa370275e4879888d1418bdd1df0b",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.7867646813392639
+    },
+    {
+      "action_id": "1c22ee58ff73491098a5efb8903c0b08",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.8088235259056091
+    },
+    {
+      "action_id": "518d50294ade4f4baca0739b06871d77",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.9503676295280457
+    },
+    {
+      "action_id": "5d3e52ca04e94602a00119e99188e83d",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.90625
+    },
+    {
+      "action_id": "05066bac0d1c48a88a9ffae6d3b37810",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.9375
+    },
+    {
+      "action_id": "e2d5c40419684a92acd0e2d229f27a21",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.8933823704719543
+    },
+    {
+      "action_id": "30eb6294834a44beb6a22e13f135854d",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.8786764740943909
+    },
+    {
+      "action_id": "a4a8f5f1a9914850bd2f1617a7c4a20c",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.7647058963775635
+    },
+    {
+      "action_id": "0551c366b3f340c3985feee4970f94cf",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 6,
+      "attacker_point_coverage": 0.720588207244873
+    },
+    {
+      "action_id": "9dfab3e254cb4f66884a2b78ccc89569",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.7922794222831726
+    },
+    {
+      "action_id": "89c503dad27d47f887f7e7e0a1acdee7",
+      "label": "ambiguous",
+      "result": "ambiguous"
+    },
+    {
+      "action_id": "1d4b79e00ab74fc1bdc51df07c88256e",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.6488970518112183
+    },
+    {
+      "action_id": "17cac28b314441c986f9ff171334d512",
+      "label": "ambiguous",
+      "result": "ambiguous"
+    },
+    {
+      "action_id": "0806fa291e0a4d53818bf612ff162df2",
+      "label": "kick_body",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.8805146813392639
+    },
+    {
+      "action_id": "770df29f29a04be2b16bc5060fb7351c",
+      "label": "kick_body",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.9430146813392639
+    },
+    {
+      "action_id": "a6abecac469a4940b6c37ca3dbaeb5c5",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.5808823704719543
+    },
+    {
+      "action_id": "9ae838acb1cc4ac29b9988771ea3b878",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.8878676295280457
+    },
+    {
+      "action_id": "24786f228a2c467b96932098b4c556b7",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 14,
+      "attacker_point_coverage": 0.8823529481887817
+    },
+    {
+      "action_id": "e070d89e799e43daaf6ac135fb5d54eb",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.8198529481887817
+    },
+    {
+      "action_id": "9feca841be26445b97617a39e701f2b3",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.8823529481887817
+    },
+    {
+      "action_id": "d83cd16f00834a588c43daec837f1efc",
+      "label": "ambiguous",
+      "result": "ambiguous"
+    },
+    {
+      "action_id": "a50d922e3b4844569632ea7ea9340fab",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.9136029481887817
+    },
+    {
+      "action_id": "c76a2267a64d46639f2035cfcedecbc0",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.939338207244873
+    },
+    {
+      "action_id": "637e7fa9afc04de3b0ff145d3915935e",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.8786764740943909
+    },
+    {
+      "action_id": "c1cc01311bac4de5a737669f640ee8c3",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.8933823704719543
+    },
+    {
+      "action_id": "151efca2d53f4042a15272d5d9b94312",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 14,
+      "attacker_point_coverage": 0.8823529481887817
+    },
+    {
+      "action_id": "7ca4f6f1a2ed4b67ac3b0ce8bc47bb96",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.7610294222831726
+    },
+    {
+      "action_id": "ebec29d3cf394ea7a47dbc47da02c860",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 9,
+      "attacker_point_coverage": 0.7022058963775635
+    },
+    {
+      "action_id": "a80ac227cf524fbcac221b3b4f563e32",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 5,
+      "attacker_point_coverage": 0.5698529481887817
+    },
+    {
+      "action_id": "259f8a1075c948a8bc1fa78006c66e05",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.9834558963775635
+    },
+    {
+      "action_id": "089ef97e7ad04e0cb7d759b701c47595",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.8915441036224365
+    },
+    {
+      "action_id": "d598273f3a7b4b328595de2e3b1d4d9a",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 6,
+      "attacker_point_coverage": 0.7058823704719543
+    },
+    {
+      "action_id": "fbb17ff232134ad4b0481619597d2baa",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.6783088445663452
+    },
+    {
+      "action_id": "ddba1a6e734740f38f18a88145acb36b",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.6819853186607361
+    },
+    {
+      "action_id": "483af01533ce410baa77ddb61f60cee1",
+      "label": "punch_body",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.6341911554336548
+    },
+    {
+      "action_id": "ccd75ffddfc1424d9d9b6b13da945c15",
+      "label": "ambiguous",
+      "result": "ambiguous"
+    },
+    {
+      "action_id": "1959c17c70954fd9b6c3e9127baeab8d",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.8823529481887817
+    },
+    {
+      "action_id": "59703ca579e042e2a9aa472e25337219",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.8823529481887817
+    },
+    {
+      "action_id": "ab5492502a534632a07c8c95a30274ee",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 11,
+      "attacker_point_coverage": 0.8584558963775635
+    },
+    {
+      "action_id": "faf95ea9619f42ed97096fc3c6553194",
+      "label": "ambiguous",
+      "result": "ambiguous"
+    },
+    {
+      "action_id": "d1ae3130ea9e47f4ab16867e1af64bff",
+      "label": "ambiguous",
+      "result": "ambiguous"
+    },
+    {
+      "action_id": "22375620217f4cf0a938d7a9b0f8e839",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.9099264740943909
+    },
+    {
+      "action_id": "7830eaf8489540a0a762d148f1ea23cc",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.8658088445663452
+    },
+    {
+      "action_id": "a467f9512b3b4c8a877af96aa7ea4956",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 1.0
+    },
+    {
+      "action_id": "bec56bd9989f47efa8169113cefc3fdb",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 14,
+      "attacker_point_coverage": 0.8970588445663452
+    },
+    {
+      "action_id": "b80e1f4e94b3465480cd307afbb0b8f4",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.8860294222831726
+    },
+    {
+      "action_id": "2c803b9ac7b54524a4997a89ef21237f",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 1.0
+    },
+    {
+      "action_id": "6bc3d428a20c4661abebc6697f3bf388",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 1.0
+    },
+    {
+      "action_id": "35b0a8867b1a409db53e73713d82ffda",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.9117646813392639
+    },
+    {
+      "action_id": "3eab56e3d9514cec8e759e4f8b54205d",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.904411792755127
+    },
+    {
+      "action_id": "cb0c53fb9a094bae8eacebd57894b407",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.8970588445663452
+    },
+    {
+      "action_id": "c690ab1e036a41539bd31957559ddb2f",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.845588207244873
+    },
+    {
+      "action_id": "57012edaf8fe4379849e066741c151c8",
+      "label": "kick_body",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 11,
+      "attacker_point_coverage": 0.8327205777168274
+    },
+    {
+      "action_id": "c07ec016caf24ebdb010283626f0334a",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 14,
+      "attacker_point_coverage": 0.9191176295280457
+    },
+    {
+      "action_id": "b1a5b47d38c1409f9dc1f7770ea74888",
+      "label": "punch_body",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.90625
+    },
+    {
+      "action_id": "cd55ecb5a21b4ea59f0e6896a164a562",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 7,
+      "attacker_point_coverage": 0.53125
+    },
+    {
+      "action_id": "566be34172284d88b54b430a17573adb",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 1,
+      "attacker_point_coverage": 0.25
+    },
+    {
+      "action_id": "905a5f39712f464c97e1d500a9e91a93",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.8823529481887817
+    },
+    {
+      "action_id": "284723e2348e4cd19de3ad7872a30ea5",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 3,
+      "attacker_point_coverage": 0.15257352590560913
+    },
+    {
+      "action_id": "9b1c9f3da42a476aacafb07c713afec1",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 2,
+      "attacker_point_coverage": 0.2242647111415863
+    },
+    {
+      "action_id": "1af424c9f0854d288aacfd7087aa9ae3",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.5165441036224365
+    },
+    {
+      "action_id": "d5077eebbd0c4fb6950bbd0f2cd7cf08",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 5,
+      "attacker_point_coverage": 0.45036765933036804
+    },
+    {
+      "action_id": "d22108a911db49848e07ddb566dea7eb",
+      "label": "other_strike",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 13,
+      "attacker_point_coverage": 0.6801470518112183
+    },
+    {
+      "action_id": "db12406d319c4232828b07b3598d1cce",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 6,
+      "attacker_point_coverage": 0.658088207244873
+    },
+    {
+      "action_id": "0168cdd1fc094728a929fa4713b483d1",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.5459558963775635
+    },
+    {
+      "action_id": "5b5001df863d446db0f06927a75ed512",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.7389705777168274
+    },
+    {
+      "action_id": "17650340fb3840ba8fd0e0eb29994c9d",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.7463235259056091
+    },
+    {
+      "action_id": "70403616605044538ecf0a0939b45a79",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.810661792755127
+    },
+    {
+      "action_id": "484e9849abe84581a6a93b08c73d8fef",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.8125
+    },
+    {
+      "action_id": "4879aa8d98d24234ac5fe369b8ba2535",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.9283088445663452
+    },
+    {
+      "action_id": "7312e0cbeeab46ae888483327fed212f",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.5165441036224365
+    },
+    {
+      "action_id": "66b6d79b73224fdeb383c5e8d68b0601",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 1,
+      "attacker_point_coverage": 0.2555147111415863
+    },
+    {
+      "action_id": "a85fbc653b4d4083b6afc15c574d10e3",
+      "label": "punch_head",
+      "result": "no_usable_attacker_during_action",
+      "attacker_active_steps": 0,
+      "attacker_point_coverage": 0.08455882221460342
+    },
+    {
+      "action_id": "a4ede6a2116f4565989880f3baf6b6fd",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.9007353186607361
+    },
+    {
+      "action_id": "df4dcb9cf4c0434daea98a18c97c7f50",
+      "label": "kick_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 14,
+      "attacker_point_coverage": 1.0
+    },
+    {
+      "action_id": "b846806317d44eed8be513abfdeae7a2",
+      "label": "kick_body",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 14,
+      "attacker_point_coverage": 0.8676470518112183
+    },
+    {
+      "action_id": "a911a9bacf6f43fe8d669431b16bf000",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 11,
+      "attacker_point_coverage": 0.8602941036224365
+    },
+    {
+      "action_id": "fcced43771c34b94b09bd5557a9e8b12",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.9117646813392639
+    },
+    {
+      "action_id": "9936f55091fc444e990d6bbfa80d0022",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.810661792755127
+    },
+    {
+      "action_id": "c1b60604b0e94ebea13adedc43b8f646",
+      "label": "kick_leg",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.7665441036224365
+    },
+    {
+      "action_id": "4dc6ef744dcb40c9bca752e4218410ab",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.7022058963775635
+    },
+    {
+      "action_id": "8dd8efd5d31849f1b37f6ac0eece4d30",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.716911792755127
+    },
+    {
+      "action_id": "617db4c6dba040c3b3f8f5cf3cb6364e",
+      "label": "kick_body",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 12,
+      "attacker_point_coverage": 0.779411792755127
+    },
+    {
+      "action_id": "e6509889dd0e4ebfadfa666a146fdf98",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.7077205777168274
+    },
+    {
+      "action_id": "5c3cd6ca6c1f4943ab4f85577df160dd",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.7040441036224365
+    },
+    {
+      "action_id": "b4ea937827c2472cb964ae11713060b4",
+      "label": "ambiguous",
+      "result": "ambiguous"
+    },
+    {
+      "action_id": "4968d06f5c6e4182b708e9b26507b7ab",
+      "label": "kick_body",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 13,
+      "attacker_point_coverage": 0.908088207244873
+    },
+    {
+      "action_id": "84a3ff2a575f4ab7b5adc6ae9e956ac1",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.9871323704719543
+    },
+    {
+      "action_id": "dbd2ada8b1a44fae972dfdc079a35bdd",
+      "label": "kick_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 14,
+      "attacker_point_coverage": 0.9816176295280457
+    },
+    {
+      "action_id": "1161190b62aa40aeaeaa690d4bb84db2",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.9319853186607361
+    },
+    {
+      "action_id": "19d1a491d9154eb4b05963cf9d0d6d13",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.8621323704719543
+    },
+    {
+      "action_id": "df1e4a6ecd13405082f44d91c3224d31",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.9595588445663452
+    },
+    {
+      "action_id": "f6a2165a64f34b87a226a915fee49295",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 9,
+      "attacker_point_coverage": 0.8492646813392639
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "reviewed_sheets": [
+    457,
+    472
+  ],
+  "reviewed_frames": [
+    7296,
+    7551
+  ],
+  "actions_added": [
+    {
+      "start_frame": 7304,
+      "end_frame": 7316,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007296_007311.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007312_007327.jpg"
+      ],
+      "note": "Patada baja dirigida a la pierna delantera de Holloway; contexto ampliado.",
+      "annotated_at": "2026-11-18T16:28:29.976100+00:00",
+      "action_id": "41b17bc95c0f4ca5b697989f02cbbf7b",
+      "label": "kick_leg",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7313,
+      "end_frame": 7323,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007312_007327.jpg"
+      ],
+      "note": "Jab a la cabeza/guardia de Volkanovski durante la recuperación de la patada.",
+      "annotated_at": "2026-11-18T16:28:29.996611+00:00",
+      "action_id": "ecae3f4b36304e8ba3c0c7672e920f14",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7326,
+      "end_frame": 7338,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007312_007327.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007328_007343.jpg"
+      ],
+      "note": "Segundo golpe alto, solapado con la respuesta de Volkanovski.",
+      "annotated_at": "2026-11-18T16:28:30.018780+00:00",
+      "action_id": "029d1e14b3304007b3820b32ed4a66d8",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7330,
+      "end_frame": 7340,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007328_007343.jpg"
+      ],
+      "note": "Contra recta a la cabeza de Holloway durante el segundo golpe azul; acción independiente.",
+      "annotated_at": "2026-11-18T16:28:30.043480+00:00",
+      "action_id": "9442c1b3f34e41839226d380459f7ad9",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7397,
+      "end_frame": 7408,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007392_007407.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007408_007423.jpg"
+      ],
+      "note": "Patada baja hacia la pierna delantera de Volkanovski.",
+      "annotated_at": "2026-11-18T16:28:30.063968+00:00",
+      "action_id": "7be89f5ac1234c3ca77d1ab2383633f0",
+      "label": "kick_leg",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    }
+  ],
+  "total_actions": 166,
+  "class_counts": {
+    "kick_body": 8,
+    "ambiguous": 1,
+    "punch_head": 117,
+    "kick_leg": 11,
+    "punch_body": 19,
+    "other_strike": 8,
+    "kick_head": 2
+  },
+  "fighter_counts": {
+    "Alexander Volkanovski": 74,
+    "Max Holloway": 92
+  },
+  "simultaneous_overlap_count": 49,
+  "annotation_revision": 209,
+  "next_sheet": 473,
+  "note": "Hojas 457–472 revisadas cuadro por cuadro; el intercambio 7300–7343 se amplió. El contacto de brazo 7476–7488 no permite distinguir con seguridad golpe de control o separación; se conserva esta observación sin etiqueta positiva."
+}

@@ -1,0 +1,57 @@
+{
+  "reviewed_sheets": [
+    489,
+    504
+  ],
+  "reviewed_frames": [
+    7808,
+    8063
+  ],
+  "actions_added": [
+    {
+      "start_frame": 7841,
+      "end_frame": 7853,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007840_007855.jpg"
+      ],
+      "note": "Golpe de mano por encima a la cabeza durante la salida del clinch.",
+      "annotated_at": "2026-11-18T16:30:59.305624+00:00",
+      "action_id": "a7c4291b34f74593b7115f452a5e408c",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7925,
+      "end_frame": 7939,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007920_007935.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007936_007951.jpg"
+      ],
+      "note": "Extensión de la mano delantera hacia la cabeza y guardia de Volkanovski.",
+      "annotated_at": "2026-11-18T16:30:59.325415+00:00",
+      "action_id": "6e6275980f8646d29d9a6760f1446e9e",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    }
+  ],
+  "total_actions": 174,
+  "class_counts": {
+    "kick_body": 8,
+    "ambiguous": 1,
+    "punch_head": 123,
+    "kick_leg": 12,
+    "punch_body": 20,
+    "other_strike": 8,
+    "kick_head": 2
+  },
+  "fighter_counts": {
+    "Alexander Volkanovski": 79,
+    "Max Holloway": 95
+  },
+  "simultaneous_overlap_count": 51,
+  "annotation_revision": 219,
+  "next_sheet": 505,
+  "note": "Hojas 489-504 revisadas cuadro por cuadro. El agarre entre 7808 y 7840 y la elevación sin extensión de pierna en 7895-7907 no se anotan como golpes. La vista de 7995-8025 está parcialmente tapada por el cuerpo de Holloway; no se infiere un golpe oculto."
+}

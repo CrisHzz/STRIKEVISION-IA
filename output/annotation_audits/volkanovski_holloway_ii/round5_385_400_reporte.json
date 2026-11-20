@@ -1,0 +1,64 @@
+{
+  "reviewed_sheets": [
+    385,
+    400
+  ],
+  "reviewed_frames": [
+    6144,
+    6399
+  ],
+  "actions_added": [
+    {
+      "start_frame": 6162,
+      "end_frame": 6175,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006160_006175.jpg"
+      ],
+      "note": "Rodilla elevada hacia el cuerpo de Volkanovski durante el clinch.",
+      "annotated_at": "2026-11-18T16:22:38.881256+00:00",
+      "action_id": "d62226f8124748268b287615066927ed",
+      "label": "other_strike",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6371,
+      "end_frame": 6380,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006368_006383.jpg"
+      ],
+      "note": "Golpe recto hacia la cabeza o guardia de Holloway.",
+      "annotated_at": "2026-11-18T16:22:38.891075+00:00",
+      "action_id": "23ebe6ac45ba41dcae1bfb5cd718a02a",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6390,
+      "end_frame": 6399,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006384_006399.jpg"
+      ],
+      "note": "Jab hacia la cabeza o guardia de Volkanovski.",
+      "annotated_at": "2026-11-18T16:22:38.903345+00:00",
+      "action_id": "4ed50bcb4fbd4e64a863f7ea5c0c6dbf",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    }
+  ],
+  "total_actions": 147,
+  "class_counts": {
+    "kick_body": 8,
+    "ambiguous": 1,
+    "punch_head": 103,
+    "kick_leg": 7,
+    "punch_body": 19,
+    "other_strike": 7,
+    "kick_head": 2
+  },
+  "simultaneous_overlap_count": 44,
+  "annotation_revision": 185,
+  "next_sheet": 401
+}

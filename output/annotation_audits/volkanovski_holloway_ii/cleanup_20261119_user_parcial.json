@@ -1,0 +1,177 @@
+{
+  "schema_version": "strikevision_cleanup_v1",
+  "status": "completed",
+  "date": "2026-11-19",
+  "fight": "Alexander Volkanovski vs Max Holloway II, UFC 251",
+  "scope": "R3/R4 PDFs de inspeccion y R5 render obsoleto; R5 tiene geometria pendiente",
+  "removed": [
+    {
+      "path": "output/annotation_audits/volkanovski_holloway_ii/round5_refinement/masked_overlays",
+      "files": 553,
+      "bytes": 299839961,
+      "old_masks_sha256": "b422162c79f179bd74f0bcc3ef92cd51bbe19720691dfc632216ef60241796a6",
+      "current_masks_sha256": "c4ce1eab267c25bc32755b222b69517c2b0fdc4bab8008e55431975b96a8a8e1"
+    },
+    {
+      "paths": [
+        "output/pdf/direct_actions/volkanovski_holloway_ii/round3_clasificado.pdf",
+        "output/pdf/direct_actions/volkanovski_holloway_ii/round4_clasificado.pdf"
+      ],
+      "files": 2,
+      "bytes": 47055120
+    }
+  ],
+  "retained_sources": [
+    {
+      "path": "data/splits/fights_remaining_mixed/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round1.mp4",
+      "bytes": 547161998,
+      "sha256": "fe4f75b2cf2e9fab17383e1794fd7e21be00fa64751b1dfe143b0e1bb010c574"
+    },
+    {
+      "path": "data/annotations/action_strikes_direct_v1/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round1.json",
+      "bytes": 263975,
+      "sha256": "37dc0b3adafad370b177d6cb07b8aa6feaaad35acfecdb661d69b1a504300cc5"
+    },
+    {
+      "path": "data/processed/poses_direct_actions/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round1/pose.jsonl",
+      "bytes": 17068142,
+      "sha256": "2ef4d0b6ded13504777d316d0e72e02a6061d444ed1bc17ead6446df176b7f9a"
+    },
+    {
+      "path": "data/processed/poses_direct_actions/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round1/tracking.jsonl",
+      "bytes": 3993051,
+      "sha256": "534575dd87d09debe798effdcfaedcacb4427c312ed08f21922d42fe69945f79"
+    },
+    {
+      "path": "output/annotation_audits/volkanovski_holloway_ii/round1_all_frames/manifest.json",
+      "bytes": 63345,
+      "sha256": "98334676d55e9e472f537805cc757d4e81b87f4eaba59fe6a18266759a927b82"
+    },
+    {
+      "path": "output/annotation_audits/volkanovski_holloway_ii/round1_refinement/geometry_masks.npz",
+      "bytes": 1040144,
+      "sha256": "7afd08d15653d83b460c2b7ff3d5ae5654df7855665105dd25a81a2e0162fd31"
+    },
+    {
+      "path": "data/splits/fights_remaining_mixed/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round2.mp4",
+      "bytes": 512605901,
+      "sha256": "f04690203407c9e4399f6cc6d77fb53eb847d7b583cc14db2c6adcc1fb51386e"
+    },
+    {
+      "path": "data/annotations/action_strikes_direct_v1/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round2.json",
+      "bytes": 343726,
+      "sha256": "82f011a7b22eaad934920deaaea2ebe01217194353e9dad206d223eb68da55c6"
+    },
+    {
+      "path": "data/processed/poses_direct_actions/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round2/pose.jsonl",
+      "bytes": 16052589,
+      "sha256": "6caffa7b16a5ea2f1c2935d5779e4451fbde20c2859085f8fe285710a71ac1eb"
+    },
+    {
+      "path": "data/processed/poses_direct_actions/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round2/tracking.jsonl",
+      "bytes": 3767063,
+      "sha256": "d2b8f7b522c151ae87f0eb7e8a46138cf8330f50913afd18af9fc883088a7009"
+    },
+    {
+      "path": "output/annotation_audits/volkanovski_holloway_ii/round2_all_frames/manifest.json",
+      "bytes": 59880,
+      "sha256": "f1328ab2d210bf4e418068a9e21a9681492cbf912dbe5efe97ceda6a50d5670c"
+    },
+    {
+      "path": "output/annotation_audits/volkanovski_holloway_ii/round2_refinement/geometry_masks.npz",
+      "bytes": 1337311,
+      "sha256": "2f9cd4b9d2ae05c2851522dc81118b2a1dec438e78c6f4f0c95224e89287536e"
+    },
+    {
+      "path": "data/splits/fights_remaining_mixed/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round3.mp4",
+      "bytes": 460816291,
+      "sha256": "437f9e679d665209260a80963745fd3aa7feeeccdf89383667feabacf84d02dc"
+    },
+    {
+      "path": "data/annotations/action_strikes_direct_v1/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round3.json",
+      "bytes": 376147,
+      "sha256": "b0d0ba60133eefc3ca1aef4537594a8fdd28935893485f540983e553b4a29518"
+    },
+    {
+      "path": "data/processed/poses_direct_actions/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round3/pose.jsonl",
+      "bytes": 14079914,
+      "sha256": "b0b05078c1a11ae68d59177ca463513b993d650fa04e31bf1d7c1435f02bf425"
+    },
+    {
+      "path": "data/processed/poses_direct_actions/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round3/tracking.jsonl",
+      "bytes": 3321065,
+      "sha256": "5f71de0029e2e74ce4ae848be525eca1c620258a1652a954d1bb795587b94aac"
+    },
+    {
+      "path": "output/annotation_audits/volkanovski_holloway_ii/round3_all_frames/manifest.json",
+      "bytes": 53664,
+      "sha256": "6000ef757b398e64f5adf2fd8041692cd9b5a2d51073186d8368b9468d902c85"
+    },
+    {
+      "path": "output/annotation_audits/volkanovski_holloway_ii/round3_refinement/geometry_masks.npz",
+      "bytes": 789784,
+      "sha256": "f0cc0b2a330325b7ab216b84acafdd598bbf4ebcc929e77e76b39e2a68e8e115"
+    },
+    {
+      "path": "data/splits/fights_remaining_mixed/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round4.mp4",
+      "bytes": 473807926,
+      "sha256": "5783d1eff5883d498e07f0521ddc3368b17fe225b2a4ff27cf6df78708d040df"
+    },
+    {
+      "path": "data/annotations/action_strikes_direct_v1/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round4.json",
+      "bytes": 287174,
+      "sha256": "c603b7d64b2d64c0d422fb57c64746b5f40f9d12c1abfdbe0594e98997eee516"
+    },
+    {
+      "path": "data/processed/poses_direct_actions/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round4/pose.jsonl",
+      "bytes": 14987064,
+      "sha256": "e782df749f915d51c8b46c0910ec176c3ed89f302cdf3c7e1ede366d79fa394c"
+    },
+    {
+      "path": "data/processed/poses_direct_actions/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round4/tracking.jsonl",
+      "bytes": 3526375,
+      "sha256": "bb42bef3ee2a41e786d17d2d5b2549a62fed7c6f0ad34620e4b0bb1f417cc18b"
+    },
+    {
+      "path": "output/annotation_audits/volkanovski_holloway_ii/round4_all_frames/manifest.json",
+      "bytes": 56328,
+      "sha256": "06eb224456837becb0ccca799432f324b06a677ea3b97f8e99a9d90d3aac7a4b"
+    },
+    {
+      "path": "output/annotation_audits/volkanovski_holloway_ii/round4_refinement/geometry_masks.npz",
+      "bytes": 814850,
+      "sha256": "3a6d77d273251faa70a3cb7917c95ac12ec627c70af6a81b527fbb610640d9dc"
+    },
+    {
+      "path": "data/splits/fights_remaining_mixed/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round5.mp4",
+      "bytes": 510290446,
+      "sha256": "a11efb4bedff6f4d67c3461950c74c8f3b1d0c15974597324938f84ba7d1e5e6"
+    },
+    {
+      "path": "data/annotations/action_strikes_direct_v1/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round5.json",
+      "bytes": 191619,
+      "sha256": "3d1d1864bff79850a17c678e19f7f9a2a79dd97bb3aa34de5015ac1cc11f9aaa"
+    },
+    {
+      "path": "data/processed/poses_direct_actions/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round5/pose.jsonl",
+      "bytes": 15825949,
+      "sha256": "ff4cc10c4e60df04095cd60336b3dc92222c75b9adc4da3f10a341ea58669e25"
+    },
+    {
+      "path": "data/processed/poses_direct_actions/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round5/tracking.jsonl",
+      "bytes": 3747827,
+      "sha256": "e6154cb16e588748098cef32e45abf5cc06e9884aab84347c7de7d76716ffb82"
+    },
+    {
+      "path": "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/manifest.json",
+      "bytes": 120622,
+      "sha256": "533243e6c4f06a968d8669dd2ecaf2bd6ceaceae6088729fd738c53a2d875554"
+    },
+    {
+      "path": "output/annotation_audits/volkanovski_holloway_ii/round5_refinement/geometry_masks.npz",
+      "bytes": 914201,
+      "sha256": "c4ce1eab267c25bc32755b222b69517c2b0fdc4bab8008e55431975b96a8a8e1"
+    }
+  ],
+  "round5_review_material_retained": true
+}

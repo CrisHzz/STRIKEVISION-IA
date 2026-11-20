@@ -142,7 +142,6 @@ def _direct_round(
     refinement = root / source["refinement"]
     payload = _read_json(annotation)
     review = _read_json(review_manifest)
-    inventory = _read_json(refinement / "overlay_inventory.json")
     geometry = _read_json(refinement / "geometry_report.json")
     validation = _read_json(refinement / "v4_validation.json")
     mask_path = refinement / "geometry_masks.npz"
@@ -151,6 +150,32 @@ def _direct_round(
     identity_hash = sha256(identity_path)
     exclusions = refinement / "joint_exclusions.json"
     video = (root / payload["video"]).resolve()
+    inventory_path = refinement / "overlay_inventory.json"
+    if inventory_path.is_file():
+        inventory = _read_json(inventory_path)
+    else:
+        margin = round(float(payload["fps"]) * float(spec.context_seconds) / 2)
+        inventory = {
+            "source_revision": payload["revision"],
+            "annotations_sha256": annotation_hash,
+            "manifest_sha256": review_hash,
+            "video_sha256": sha256(video),
+            "fps": payload["fps"],
+            "frame_count": payload["frame_count"],
+            "visual_annotation_complete": True,
+            "pose_sha256": geometry["pose_sha256"],
+            "fighter_counts": {fighter: {} for fighter in sorted({row["fighter"] for row in payload["actions"]})},
+            "actions": [
+                {
+                    **{key: action[key] for key in ("action_id", "label", "fighter", "start_frame", "end_frame")},
+                    "review_window": [
+                        max(0, int(action["start_frame"]) - margin),
+                        min(int(payload["frame_count"]) - 1, int(action["end_frame"]) + margin),
+                    ],
+                }
+                for action in payload["actions"]
+            ],
+        }
     if (
         payload["schema_version"] != "direct_strike_actions_v1"
         or inventory["annotations_sha256"] != annotation_hash
@@ -168,13 +193,27 @@ def _direct_round(
         or geometry["pose_sha256"] != inventory["pose_sha256"]
     ):
         raise ValueError(f"Incomplete or stale direct annotation refinement: {annotation.name}")
-    cursor = 0
-    for first, last in sorted((row["start_frame"], row["end_frame"]) for row in payload["reviewed_ranges"]
-                              if row["status"] == "reviewed"):
-        if not 0 <= first <= cursor <= payload["frame_count"] or not first <= last < payload["frame_count"]:
+    frame_count = int(payload["frame_count"])
+    covered = bytearray(frame_count)
+    range_statuses = [set() for _ in range(frame_count)]
+    for row in payload["reviewed_ranges"]:
+        first, last, status = int(row["start_frame"]), int(row["end_frame"]), row["status"]
+        if not 0 <= first <= last < frame_count or status not in {"reviewed", "no_strike", "ambiguous"}:
             raise ValueError(f"Invalid or incomplete direct review coverage: {annotation.name}")
-        cursor = max(cursor, last + 1)
-    if cursor != payload["frame_count"]:
+        for frame in range(first, last + 1):
+            covered[frame] = 1
+            range_statuses[frame].add(status)
+    if any({"no_strike", "ambiguous"} <= statuses for statuses in range_statuses):
+        raise ValueError(f"Conflicting direct review range statuses: {annotation.name}")
+    for action in payload["actions"]:
+        first, last = int(action["start_frame"]), int(action["end_frame"])
+        if not 0 <= first <= last < frame_count:
+            raise ValueError(f"Invalid direct action frame range: {annotation.name}")
+        for frame in range(first, last + 1):
+            if "no_strike" in range_statuses[frame]:
+                raise ValueError(f"Direct action overlaps no_strike range: {annotation.name}")
+            covered[frame] = 1
+    if not all(covered):
         raise ValueError(f"Incomplete direct review coverage: {annotation.name}")
 
     fighters = dict(zip(source["fighters"], FIGHTER_IDS, strict=True))

@@ -1,0 +1,239 @@
+{
+  "schema_version": "direct_action_round_progress_v1",
+  "fight": "Alexander Volkanovski vs Max Holloway II, UFC 251",
+  "round": 5,
+  "stage": "pose_tracking_and_refinement",
+  "video_path": "data/splits/fights_remaining_mixed/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round5.mp4",
+  "video_sha256": "a11efb4bedff6f4d67c3461950c74c8f3b1d0c15974597324938f84ba7d1e5e6",
+  "manifest_path": "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/manifest.json",
+  "frame_count": 8722,
+  "fps": 29.97002997002997,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "total_sheets": 546,
+  "sheet_size": 16,
+  "last_sheet_frames": [
+    8720,
+    8721
+  ],
+  "reviewed_sheet_ranges": [
+    [
+      1,
+      30
+    ],
+    [
+      31,
+      40
+    ],
+    [
+      41,
+      45
+    ],
+    [
+      46,
+      50
+    ],
+    [
+      51,
+      55
+    ],
+    [
+      56,
+      63
+    ],
+    [
+      64,
+      68
+    ],
+    [
+      69,
+      73
+    ],
+    [
+      74,
+      78
+    ],
+    [
+      79,
+      84
+    ],
+    [
+      85,
+      114
+    ],
+    [
+      115,
+      119
+    ],
+    [
+      120,
+      134
+    ],
+    [
+      135,
+      144
+    ],
+    [
+      145,
+      160
+    ],
+    [
+      161,
+      176
+    ],
+    [
+      177,
+      192
+    ],
+    [
+      193,
+      208
+    ],
+    [
+      209,
+      224
+    ],
+    [
+      225,
+      240
+    ],
+    [
+      241,
+      256
+    ],
+    [
+      257,
+      272
+    ],
+    [
+      273,
+      288
+    ],
+    [
+      289,
+      304
+    ],
+    [
+      305,
+      320
+    ],
+    [
+      321,
+      352
+    ],
+    [
+      353,
+      368
+    ],
+    [
+      369,
+      384
+    ],
+    [
+      385,
+      400
+    ],
+    [
+      401,
+      416
+    ],
+    [
+      417,
+      432
+    ],
+    [
+      433,
+      440
+    ],
+    [
+      441,
+      456
+    ],
+    [
+      457,
+      472
+    ],
+    [
+      473,
+      488
+    ],
+    [
+      489,
+      504
+    ],
+    [
+      505,
+      520
+    ],
+    [
+      521,
+      536
+    ],
+    [
+      537,
+      546
+    ]
+  ],
+  "reviewed_sheets": 546,
+  "next_sheet": null,
+  "next_frame": null,
+  "actions": 182,
+  "class_counts": {
+    "kick_body": 8,
+    "ambiguous": 1,
+    "punch_head": 130,
+    "kick_leg": 12,
+    "punch_body": 20,
+    "other_strike": 9,
+    "kick_head": 2
+  },
+  "fighter_counts": {
+    "Alexander Volkanovski": 82,
+    "Max Holloway": 100
+  },
+  "simultaneous_overlaps": 54,
+  "ambiguous_actions": 1,
+  "confirmed_no_strike_ranges": 0,
+  "annotation_revision": 230,
+  "status": "geometry_visual_review_complete_v4_technical_validated",
+  "note": "RGB 546/546, tracking 8722/8722, auditoría de identidad 3325/3325 y revisión visual de geometría punto por punto 258/258 hojas (196/196 intervalos) completos. Validación técnica v4 ejecutada y artefactos visuales temporales eliminados. Sin publicación ni entrenamiento.",
+  "visual_annotation_complete": true,
+  "identity_audit_complete": true,
+  "training_ready": false,
+  "canonical_annotation": "data/annotations/action_strikes_direct_v1/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round5.json",
+  "annotations_sha256": "3d1d1864bff79850a17c678e19f7f9a2a79dd97bb3aa34de5015ac1cc11f9aaa",
+  "identity_audited_context_frames": 3325,
+  "identity_required_context_frames": 3325,
+  "identity_audited_windows": 182,
+  "joint_review_complete": true,
+  "geometry_visual_review_complete": true,
+  "geometry_reviewed_frames": 3325,
+  "geometry_required_frames": 3325,
+  "geometry_reviewed_sheets": 258,
+  "geometry_required_sheets": 258,
+  "geometry_next_sheet_index": null,
+  "geometry_pending_flagged_intervals": 0,
+  "geometry_resolved_flagged_intervals": 196,
+  "joint_exclusion_entries": 2924,
+  "current_masks_sha256": "a67d3823653fde71648fb038a8486afcc87ef3139c21c3d8e7342d8b39cdc733",
+  "joint_mask_appearances_removed_vs_base": 11933,
+  "joint_mask_appearances_added_vs_base": 39,
+  "v4_technical_strict_pass": 81,
+  "v4_technical_masked_pass": 178,
+  "strict_technical_results": {
+    "model_smoke_pass": 81,
+    "ambiguous": 1,
+    "identity_unresolved": 100
+  },
+  "masked_technical_results": {
+    "model_smoke_pass": 81,
+    "ambiguous": 1,
+    "masked_context_model_smoke_pass": 97,
+    "masked_no_verified_attacker_during_action": 3
+  },
+  "cleanup_manifest": "output/annotation_audits/volkanovski_holloway_ii/round5_refinement/round5_cleanup_20261119.json",
+  "purged_files": 1440,
+  "purged_mebibytes": 838.2
+}

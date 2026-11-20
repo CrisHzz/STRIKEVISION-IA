@@ -1,0 +1,106 @@
+{
+  "reviewed_sheets": [
+    417,
+    432
+  ],
+  "reviewed_frames": [
+    6656,
+    6911
+  ],
+  "actions_added": [
+    {
+      "start_frame": 6688,
+      "end_frame": 6696,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006688_006703.jpg"
+      ],
+      "note": "Recto hacia la cabeza y guardia de Holloway.",
+      "annotated_at": "2026-11-18T16:24:02.367180+00:00",
+      "action_id": "ac2a414eb00543fab0ba70a47909fa46",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6699,
+      "end_frame": 6709,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006688_006703.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006704_006719.jpg"
+      ],
+      "note": "Respuesta alta hacia Volkanovski cuando este se agacha.",
+      "annotated_at": "2026-11-18T16:24:02.379601+00:00",
+      "action_id": "a4b2e1f634bc4153a02e0908f805332b",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6772,
+      "end_frame": 6779,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006768_006783.jpg"
+      ],
+      "note": "Patada baja dirigida a la pierna de Holloway.",
+      "annotated_at": "2026-11-18T16:24:02.393321+00:00",
+      "action_id": "601c082c1c564318a25e34d7380f5626",
+      "label": "kick_leg",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6780,
+      "end_frame": 6789,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006768_006783.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006784_006799.jpg"
+      ],
+      "note": "Golpe alto hacia la cabeza durante la salida de la patada.",
+      "annotated_at": "2026-11-18T16:24:02.404370+00:00",
+      "action_id": "7b2f929189444c8d88c9bdf27b444452",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6781,
+      "end_frame": 6788,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006768_006783.jpg",
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006784_006799.jpg"
+      ],
+      "note": "Golpe alto simultaneo con Holloway.",
+      "annotated_at": "2026-11-18T16:24:02.416448+00:00",
+      "action_id": "93e05257d93f40499da2109ebb97d50b",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6865,
+      "end_frame": 6873,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_006864_006879.jpg"
+      ],
+      "note": "Recto a la cabeza o guardia antes de la entrada de derribo.",
+      "annotated_at": "2026-11-18T16:24:02.428696+00:00",
+      "action_id": "e0ef4b0d030349cca36d6d3440318744",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    }
+  ],
+  "total_actions": 159,
+  "class_counts": {
+    "kick_body": 8,
+    "ambiguous": 1,
+    "punch_head": 113,
+    "kick_leg": 9,
+    "punch_body": 19,
+    "other_strike": 7,
+    "kick_head": 2
+  },
+  "simultaneous_overlap_count": 47,
+  "annotation_revision": 199,
+  "next_sheet": 433
+}

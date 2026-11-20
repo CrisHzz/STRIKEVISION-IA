@@ -1,0 +1,80 @@
+{
+  "fight": "Alexander Volkanovski vs Max Holloway II, UFC 251",
+  "round": 5,
+  "batch_sheets": [
+    225,
+    240
+  ],
+  "batch_frames_inclusive": [
+    3584,
+    3839
+  ],
+  "frames_reviewed": 256,
+  "batch_actions_added": 5,
+  "batch_classes": {
+    "punch_body": 1,
+    "punch_head": 3,
+    "kick_leg": 1
+  },
+  "cumulative_actions": 96,
+  "cumulative_class_counts": {
+    "kick_body": 7,
+    "ambiguous": 1,
+    "punch_head": 66,
+    "kick_leg": 6,
+    "punch_body": 9,
+    "other_strike": 5,
+    "kick_head": 2
+  },
+  "cumulative_fighter_counts": {
+    "Alexander Volkanovski": 42,
+    "Max Holloway": 54
+  },
+  "simultaneous_overlaps_definition": "parejas de acciones de peleadores distintos cuyos intervalos inclusivos se intersecan",
+  "cumulative_simultaneous_overlaps": 26,
+  "new_simultaneous_overlap_pairs": [],
+  "ambiguous_actions": 1,
+  "annotation_revision": 125,
+  "next_sheet": 241,
+  "next_frame": 3840,
+  "status": "in_progress",
+  "pdf_generated": false,
+  "batch_actions": [
+    {
+      "start_frame": 3664,
+      "end_frame": 3671,
+      "label": "punch_body",
+      "fighter": "Alexander Volkanovski",
+      "note": "Golpe recto corto de Volkanovski al tronco; la mano roja se extiende y recupera."
+    },
+    {
+      "start_frame": 3672,
+      "end_frame": 3678,
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "note": "Contra de Holloway hacia la cabeza/guardia durante el avance de Volkanovski; acción simultánea."
+    },
+    {
+      "start_frame": 3796,
+      "end_frame": 3807,
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "note": "Jab de Holloway a la cabeza/guardia; extensión clara frente a Volkanovski que baja su nivel."
+    },
+    {
+      "start_frame": 3810,
+      "end_frame": 3815,
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "note": "Jab de respuesta de Volkanovski hacia la cabeza/guardia de Holloway."
+    },
+    {
+      "start_frame": 3816,
+      "end_frame": 3826,
+      "label": "kick_leg",
+      "fighter": "Alexander Volkanovski",
+      "note": "Patada baja de Volkanovski a la pierna adelantada de Holloway; elevación, extensión y recogida visibles."
+    }
+  ],
+  "review_note": "El posible contacto en 3712–3728 se excluyó porque los cuadros no separan con confianza un golpe del control de clinch."
+}

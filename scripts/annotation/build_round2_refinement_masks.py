@@ -1,4 +1,4 @@
-"""Build geometry masks from explicit, visually audited R2 pose references."""
+"""Build geometry masks from explicit, visually audited pose references."""
 import argparse
 import json
 import sys
@@ -48,12 +48,37 @@ def filter_pose(row, width, height):
     return coordinates, confidence, body_height, reasons
 
 
-def build(round_number=2):
-    POSE, _, DEST, SOURCE = round_paths(round_number)
-    inventory = read(DEST / 'overlay_inventory.json')
+def build(round_number=2, fight='i'):
+    POSE, _, DEST, SOURCE = round_paths(round_number, fight)
     pose_file = POSE / 'pose.jsonl'
     audit_file = DEST / 'identity_decisions.json'
     audit = read(audit_file)
+    inventory_path = DEST / 'overlay_inventory.json'
+    if inventory_path.is_file():
+        inventory = read(inventory_path)
+    else:
+        # Visual overlays are disposable; reconstruct action windows from the
+        # canonical annotation after cleanup.
+        source = read(SOURCE)
+        margin = round(float(source['fps']) * .8 / 2)
+        fighters = sorted({action['fighter'] for action in source['actions']})
+        inventory = {
+            'source_revision': source['revision'],
+            'annotations_sha256': sha(SOURCE),
+            'pose_sha256': sha(pose_file),
+            'tracking_sha256': sha(POSE / 'tracking.jsonl'),
+            'fighter_counts': {fighter: {} for fighter in fighters},
+            'actions': [
+                {
+                    **{key: action[key] for key in ('action_id', 'label', 'fighter', 'start_frame', 'end_frame')},
+                    'review_window': [
+                        max(0, action['start_frame'] - margin),
+                        min(source['frame_count'] - 1, action['end_frame'] + margin),
+                    ],
+                }
+                for action in source['actions']
+            ],
+        }
     assert sha(SOURCE) == inventory['annotations_sha256'] == audit['annotations_sha256']
     assert sha(pose_file) == inventory['pose_sha256'] == audit['pose_sha256']
     assert sha(POSE / 'tracking.jsonl') == inventory['tracking_sha256'] == audit['tracking_sha256']
@@ -87,6 +112,30 @@ def build(round_number=2):
                 assert choice.get('line_1based') is None
         decisions[frame] = item['fighters']
 
+    reviewed_frames = {
+        item['frame_index'] for item in audit['frames']
+        if item.get('review_status') in {'anchor_inspected', 'visually_reviewed'}
+    }
+    identity_status_counts = {
+        fighter: dict(Counter(
+            item['fighters'][fighter]['status'] for item in audit['frames']
+            if item['frame_index'] in reviewed_frames
+        ))
+        for fighter in sorted(athletes)
+    }
+    verified_frame_counts = {
+        fighter: sum(
+            item['fighters'][fighter]['status'] == 'verified' and item['frame_index'] in reviewed_frames
+            for item in audit['frames']
+        )
+        for fighter in sorted(athletes)
+    }
+    unresolved_decisions = sum(
+        choice['status'] == 'unresolved'
+        for item in audit['frames'] if item['frame_index'] in reviewed_frames
+        for choice in item['fighters'].values()
+    )
+
     joint_audit_path = DEST / 'joint_exclusions.json'
     joint_exclusions = {}
     if joint_audit_path.is_file():
@@ -108,6 +157,7 @@ def build(round_number=2):
     velocity = np.zeros(shape, bool)
     frames = np.full(shape[:2], -1, np.int32)
     references = np.full(shape[:3], -1, np.int32)
+    identity_mask = np.zeros(shape[:3], bool)
     summaries = []
     for index, action in enumerate(events):
         first, last = action['review_window']
@@ -123,6 +173,7 @@ def build(round_number=2):
                     previous_segments[slot] = None
                     continue
                 line = choice['line_1based']
+                identity_mask[index, offset, slot] = True
                 xy, score, body_height, rejected = filter_pose(rows[line], width, height)
                 reasons.update(rejected)
                 excluded_joints = sorted(joint_exclusions.get((frame, fighter), ()))
@@ -143,9 +194,30 @@ def build(round_number=2):
                 coordinates[index, offset, slot] = xy
                 confidence[index, offset, slot] = score
         active = confidence[index, action['start_frame'] - first:action['end_frame'] - first + 1] > 0
+        event_frames = range(action['start_frame'], action['end_frame'] + 1)
+        actor_verified = sum(
+            decisions.get(frame, {}).get(action['fighter'], {}).get('status') == 'verified'
+            for frame in event_frames
+        )
+        opponent = next(iter(athletes - {action['fighter']}))
+        opponent_verified = sum(
+            decisions.get(frame, {}).get(opponent, {}).get('status') == 'verified'
+            for frame in event_frames
+        )
+        review_frames = range(first, last + 1)
+        fully_linked_window = all(
+            decisions.get(frame, {}).get(fighter, {}).get('status') == 'verified'
+            for frame in review_frames for fighter in (action['fighter'], opponent)
+        )
         summaries.append({
             'action_id': action['action_id'], 'label': action['label'], 'fighter': action['fighter'],
-            'identity_audit_complete': all(f in decisions for f in range(first, last + 1)),
+            'identity_audit_complete': all(f in reviewed_frames for f in range(first, last + 1)),
+            'decision_records_present': all(f in decisions for f in range(first, last + 1)),
+            'identity_review_window_fully_linked': fully_linked_window,
+            'actor_verified_event_frames': actor_verified,
+            'actor_event_frames': action['end_frame'] - action['start_frame'] + 1,
+            'opponent_verified_event_frames': opponent_verified,
+            'opponent_event_frames': action['end_frame'] - action['start_frame'] + 1,
             'actor_joint_coverage': float(active[:, 0].mean()),
             'opponent_joint_coverage': float(active[:, 1].mean()), 'exclusions': dict(reasons),
         })
@@ -153,10 +225,13 @@ def build(round_number=2):
     assert not coordinates[~mask].any() and np.isfinite(coordinates).all()
     assert not mask[frames < 0].any()
     assert np.all(velocity[:, 1:] <= (mask[:, 1:] & mask[:, :-1]))
+    valid_context_identity_slots = int(np.count_nonzero(frames >= 0) * 2)
+    verified_context_identity_slots = int(identity_mask.sum())
     with (DEST / 'geometry_masks.tmp').open('wb') as stream:
         np.savez_compressed(stream, coordinates_px=coordinates, confidence=confidence, frame_indices=frames,
                             point_mask=mask, frame_mask=mask.any(axis=-1), velocity_mask=velocity,
-                            pose_line_1based=references, action_ids=[a['action_id'] for a in events],
+                            pose_line_1based=references, identity_verified_mask=identity_mask,
+                            action_ids=[a['action_id'] for a in events],
                             target_mask=[a['label'] != 'ambiguous' for a in events],
                             training_mask=np.zeros(len(events), bool))
     (DEST / 'geometry_masks.tmp').replace(DEST / 'geometry_masks.npz')
@@ -164,8 +239,20 @@ def build(round_number=2):
         'source_revision': inventory['source_revision'], 'pose_path': POSE.relative_to(ROOT).as_posix() + '/pose.jsonl',
         'pose_sha256': inventory['pose_sha256'], 'identity_decisions_sha256': sha(audit_file),
         'joint_exclusions_sha256': sha(joint_audit_path) if joint_audit_path.is_file() else None,
-        'actions': len(events), 'audited_context_frames': len(decisions), 'required_context_frames': len(required_frames),
-        'identity_audit_complete': len(decisions) == len(required_frames), 'training_ready': False,
+        'actions': len(events), 'audited_context_frames': len(reviewed_frames),
+        'decision_record_frames': len(decisions), 'required_context_frames': len(required_frames),
+        'unreviewed_context_frames': len(required_frames - reviewed_frames),
+        'unreviewed_identity_decisions': 2 * len(required_frames - reviewed_frames),
+        'identity_audit_complete': len(reviewed_frames) == len(required_frames), 'training_ready': False,
+        'identity_decisions_complete': len(reviewed_frames) == len(required_frames),
+        'identity_visual_review_complete': bool(audit.get('visual_review_complete', False)),
+        'verified_anchor_frames_by_fighter': verified_frame_counts,
+        'identity_status_counts_by_fighter': identity_status_counts,
+        'valid_action_context_identity_slots': valid_context_identity_slots,
+        'identity_verified_action_context_pairs': verified_context_identity_slots,
+        'identity_unverified_action_context_pairs': valid_context_identity_slots - verified_context_identity_slots,
+        'unresolved_identity_decisions': unresolved_decisions,
+        'fully_linked_action_windows': sum(item['identity_review_window_fully_linked'] for item in summaries),
         'joint_names': KEYPOINT_NAMES, 'axes': ['action', 'context_frame', 'actor_then_opponent', 'joint'],
         'coordinate_units': 'original_video_pixels', 'results': summaries,
     })
@@ -174,4 +261,6 @@ def build(round_number=2):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--round', type=int, choices=range(1, 6), default=2)
-    build(parser.parse_args().round)
+    parser.add_argument('--fight', choices=('i', 'ii'), default='i')
+    args = parser.parse_args()
+    build(args.round, args.fight)

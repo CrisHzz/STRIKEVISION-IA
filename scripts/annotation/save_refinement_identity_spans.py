@@ -3,11 +3,11 @@ import argparse
 import json
 
 from build_round2_refinement_masks import build
-from prepare_round2_refinement import read, round_paths, save, sha
+from prepare_round2_refinement import ROOT, read, round_paths, save, sha
 
 
-def commit(round_number, ranges):
-    pose, rgb, destination, source = round_paths(round_number)
+def commit(round_number, ranges, fight='i', replace_unresolved=False, replace_reviewed=False):
+    pose, rgb, destination, source = round_paths(round_number, fight)
     inventory = read(destination / 'overlay_inventory.json')
     expected_hashes = {
         'annotations_sha256': sha(source),
@@ -48,21 +48,75 @@ def commit(round_number, ranges):
                     assert slot in ('absent', 'wrong_person', 'duplicate', 'unresolved')
                     fighters[name] = {'status': slot}
             assert holloway != volkanovski or holloway not in ('1', '2')
-            decision = {'frame_index': frame, 'fighters': fighters, 'overlay_sheet': sheet}
+            decision = {
+                'frame_index': frame,
+                'fighters': fighters,
+                'overlay_sheet': sheet,
+                'review_status': 'visually_reviewed',
+                'evidence_sources': [
+                    (destination / 'overlays' / sheet).relative_to(ROOT).as_posix(),
+                ],
+            }
             if frame in decisions and decisions[frame] != decision:
-                raise ValueError(f'Existing decision at frame {frame} differs. Review the conflict before replacing it.')
+                previous = decisions[frame]
+                previous_unresolved = all(
+                    previous.get('fighters', {}).get(name, {}).get('status') == 'unresolved'
+                    for name in ('Max Holloway', 'Alexander Volkanovski')
+                ) and previous.get('review_status') == 'not_individually_reviewed'
+                previous_reviewed = previous.get('review_status') in {
+                    'anchor_inspected', 'visually_reviewed'
+                }
+                may_replace = (
+                    (replace_unresolved and previous_unresolved)
+                    or (replace_reviewed and previous_reviewed)
+                )
+                if not may_replace:
+                    raise ValueError(
+                        f'Existing decision at frame {frame} differs. '
+                        'Review the conflict; use an explicit replacement flag only for a confirmed correction.'
+                    )
             decisions[frame] = decision
     saved['frames'] = [decisions[frame] for frame in sorted(decisions)]
+    reviewed_frames = [
+        item for item in saved['frames']
+        if item.get('review_status') in {'anchor_inspected', 'visually_reviewed'}
+    ]
+    saved['frames_individually_reviewed'] = len(reviewed_frames)
+    saved['decision_record_frames'] = len(decisions)
+    saved['unreviewed_required_frames'] = len(required - {item['frame_index'] for item in reviewed_frames})
+    saved['verified_anchor_frames'] = [
+        item['frame_index'] for item in reviewed_frames
+        if all(item['fighters'][name]['status'] == 'verified'
+               for name in ('Max Holloway', 'Alexander Volkanovski'))
+    ]
+    saved['status_counts_by_fighter'] = {
+        name: {
+            status: sum(item['fighters'][name]['status'] == status for item in reviewed_frames)
+            for status in ('verified', 'unresolved', 'absent', 'wrong_person', 'duplicate')
+        }
+        for name in ('Max Holloway', 'Alexander Volkanovski')
+    }
+    saved['visual_review_complete'] = (
+        len(decisions) == len(required)
+        and len(reviewed_frames) == len(required)
+    )
+    saved['visual_approval'] = False
+    saved['training_ready'] = False
     save(path, saved)
-    build(round_number)
+    build(round_number, fight)
     report = read(destination / 'geometry_report.json')
     completed = sum(action['identity_audit_complete'] for action in report['results'])
-    print(f'Audited frames: {len(decisions)}/{len(required)}. Completed windows: {completed}/{report["actions"]}.')
+    print(
+        f'Visually reviewed frames: {len(reviewed_frames)}/{len(required)} '
+        f'({len(required - {item["frame_index"] for item in reviewed_frames})} pending). '
+        f'Completed identity windows: {completed}/{report["actions"]}.'
+    )
     if completed < report['actions']:
         for action, result in zip(inventory['actions'], report['results'], strict=True):
             if not result['identity_audit_complete']:
                 first, last = action['review_window']
-                frame = next(f for f in range(first, last + 1) if f not in decisions)
+                reviewed_indices = {item['frame_index'] for item in reviewed_frames}
+                frame = next(f for f in range(first, last + 1) if f not in reviewed_indices)
                 sheet = manifest['sheets'][frame // 16]['file']
                 print(f'Next pending frame: {frame} ({sheet}, window {first}-{last}).')
                 break
@@ -71,10 +125,19 @@ def commit(round_number, ranges):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--round', type=int, choices=range(1, 6), required=True)
+    parser.add_argument('--fight', choices=('i', 'ii'), default='i')
+    parser.add_argument(
+        '--replace-unresolved', action='store_true',
+        help='replace only generated not-individually-reviewed placeholders with inspected decisions',
+    )
+    parser.add_argument(
+        '--replace-reviewed', action='store_true',
+        help='replace a prior reviewed identity assignment after re-auditing its visual evidence',
+    )
     parser.add_argument('span', nargs='+', help='first:last:Holloway slot or status:Volkanovski slot or status')
     args = parser.parse_args()
     spans = []
     for item in args.span:
         start, end, holloway, volkanovski = item.split(':')
         spans.append((int(start), int(end), holloway, volkanovski))
-    commit(args.round, spans)
+    commit(args.round, spans, args.fight, args.replace_unresolved, args.replace_reviewed)

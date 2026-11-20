@@ -1,0 +1,95 @@
+{
+  "status": "completed",
+  "cleaned_at_utc": "2026-11-18T04:54:51.645468+00:00",
+  "round": "round4",
+  "scope": "Generated visual evidence (RGB contact sheets, pose/tracking overlays, masked overlays, and overlay_inventory.json); canonical data, PDF/MD reports, and final audits retained.",
+  "deleted_categories": [
+    {
+      "category": "round4_rgb_sheets",
+      "files": 506,
+      "bytes": 302988882
+    },
+    {
+      "category": "refinement_overlays",
+      "files": 254,
+      "bytes": 225595513
+    },
+    {
+      "category": "refinement_masked_overlays",
+      "files": 1132,
+      "bytes": 586718016
+    },
+    {
+      "category": "refinement_overlay_inventory",
+      "files": 1,
+      "bytes": 87420
+    }
+  ],
+  "deleted_directories": [
+    "round4_refinement/masked_overlays",
+    "round4_refinement/overlays"
+  ],
+  "deleted_files": [
+    "round4_refinement/overlay_inventory.json"
+  ],
+  "retained_round4_rgb_manifest": "output/annotation_audits/volkanovski_holloway_ii/round4_all_frames/manifest.json",
+  "retained_sources": {
+    "video": {
+      "path": "data/splits/fights_remaining_mixed/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round4.mp4",
+      "sha256": "5783d1eff5883d498e07f0521ddc3368b17fe225b2a4ff27cf6df78708d040df",
+      "bytes": 473807926
+    },
+    "annotation": {
+      "path": "data/annotations/action_strikes_direct_v1/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round4.json",
+      "sha256": "12084ccdb7255f953d324b752c3f7ce57db42c6ba099e67ec661c43822f78ae0",
+      "bytes": 288245
+    },
+    "frame_manifest": {
+      "path": "output/annotation_audits/volkanovski_holloway_ii/round4_all_frames/manifest.json",
+      "sha256": "06eb224456837becb0ccca799432f324b06a677ea3b97f8e99a9d90d3aac7a4b",
+      "bytes": 56328
+    },
+    "pose": {
+      "path": "data/processed/poses_direct_actions/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round4/pose.jsonl",
+      "sha256": "e782df749f915d51c8b46c0910ec176c3ed89f302cdf3c7e1ede366d79fa394c",
+      "bytes": 14987064
+    },
+    "tracking": {
+      "path": "data/processed/poses_direct_actions/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round4/tracking.jsonl",
+      "sha256": "bb42bef3ee2a41e786d17d2d5b2549a62fed7c6f0ad34620e4b0bb1f417cc18b",
+      "bytes": 3526375
+    },
+    "run_metadata": {
+      "path": "data/processed/poses_direct_actions/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round4/run_metadata.json",
+      "sha256": "1ecd577349f5db5e33a6e6004139e2ed99120dfdbb3a8fca58b249021367908a",
+      "bytes": 3184
+    },
+    "pose_metrics": {
+      "path": "data/processed/poses_direct_actions/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round4/pose_metrics.json",
+      "sha256": "8081f50d17258607fd28a4bef9babe37d4d79418e813844d61a71724f95f08e7",
+      "bytes": 3516
+    }
+  },
+  "retained_final_artifacts": [
+    "data/annotations/action_strikes_direct_v1/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round4.json",
+    "data/processed/poses_direct_actions/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round4/pose.jsonl",
+    "data/processed/poses_direct_actions/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round4/tracking.jsonl",
+    "output/annotation_audits/volkanovski_holloway_ii/round4_all_frames/manifest.json",
+    "output/annotation_audits/volkanovski_holloway_ii/round4_progress.json",
+    "output/reports/direct_actions/volkanovski_holloway_ii/round4.md",
+    "output/pdf/direct_actions/volkanovski_holloway_ii/round4_clasificado.pdf",
+    "output/annotation_audits/volkanovski_holloway_ii/round4_refinement/identity_decisions.json",
+    "output/annotation_audits/volkanovski_holloway_ii/round4_refinement/joint_exclusions.json",
+    "output/annotation_audits/volkanovski_holloway_ii/round4_refinement/geometry_masks.npz",
+    "output/annotation_audits/volkanovski_holloway_ii/round4_refinement/geometry_report.json",
+    "output/annotation_audits/volkanovski_holloway_ii/round4_refinement/v4_validation.json",
+    "output/annotation_audits/volkanovski_holloway_ii/round4_refinement/v4_validation_masked_context.json",
+    "output/annotation_audits/volkanovski_holloway_ii/round4_refinement/round4_refinement_final.json",
+    "output/annotation_audits/volkanovski_holloway_ii/round4_refinement/round4_refinement_final.md"
+  ],
+  "pdfs_deleted": 0,
+  "total_freed_files": 1893,
+  "total_freed_bytes": 1115389831,
+  "total_freed_mebibytes": 1063.7,
+  "note": "Evidence references in the canonical action JSON and identity_decisions.json remain historical. Regenerate visual sheets from the retained video and manifest if the round is reopened."
+}

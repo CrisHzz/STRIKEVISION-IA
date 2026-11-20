@@ -1,0 +1,1404 @@
+{
+  "schema_version": "round_refinement_final_status_v1",
+  "generated_at_utc": "2026-11-20T05:14:04.781463+00:00",
+  "fight": "Alexander Volkanovski vs Max Holloway II, UFC 251",
+  "round": 5,
+  "status": "geometry_visual_review_complete_v4_technical_validated",
+  "round_annotation": {
+    "annotation_path": "data/annotations/action_strikes_direct_v1/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round5.json",
+    "annotation_sha256": "3d1d1864bff79850a17c678e19f7f9a2a79dd97bb3aa34de5015ac1cc11f9aaa",
+    "revision": 230,
+    "actions": 182,
+    "counts_by_class": {
+      "ambiguous": 1,
+      "kick_body": 8,
+      "kick_head": 2,
+      "kick_leg": 12,
+      "other_strike": 9,
+      "punch_body": 20,
+      "punch_head": 130
+    },
+    "simultaneous_intervals_preserved": 54,
+    "frames": 8722,
+    "rgb_sheets": 546,
+    "rgb_review_complete": true,
+    "frame_manifest_path": "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/manifest.json",
+    "frame_manifest_sha256": "533243e6c4f06a968d8669dd2ecaf2bd6ceaceae6088729fd738c53a2d875554"
+  },
+  "sources": {
+    "video_path": "data/splits/fights_remaining_mixed/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round5.mp4",
+    "video_sha256": "a11efb4bedff6f4d67c3461950c74c8f3b1d0c15974597324938f84ba7d1e5e6",
+    "annotation_sha256": "3d1d1864bff79850a17c678e19f7f9a2a79dd97bb3aa34de5015ac1cc11f9aaa",
+    "manifest_sha256": "533243e6c4f06a968d8669dd2ecaf2bd6ceaceae6088729fd738c53a2d875554",
+    "pose_sha256": "ff4cc10c4e60df04095cd60336b3dc92222c75b9adc4da3f10a341ea58669e25",
+    "tracking_sha256": "e6154cb16e588748098cef32e45abf5cc06e9884aab84347c7de7d76716ffb82"
+  },
+  "tracking_pose_extraction": {
+    "status": "completed; athlete identity assessed separately",
+    "backend": "mediapipe_pose",
+    "visible_records": 15810,
+    "pose_valid_records": 15299,
+    "pose_coverage_per_visible_record": 0.967679,
+    "tracking_seconds": 556.02,
+    "pose_seconds": 182.61,
+    "total_seconds": 739.05,
+    "device": "cpu"
+  },
+  "identity_audit": {
+    "required_unique_context_frames": 3325,
+    "frames_individually_reviewed": 3325,
+    "decision_record_frames": 3325,
+    "unreviewed_required_frames": 0,
+    "completed_identity_windows": 182,
+    "identity_visual_review_complete": true,
+    "status_counts_by_fighter": {
+      "Max Holloway": {
+        "verified": 2966,
+        "unresolved": 186,
+        "absent": 144,
+        "wrong_person": 29,
+        "duplicate": 0
+      },
+      "Alexander Volkanovski": {
+        "verified": 3007,
+        "unresolved": 118,
+        "absent": 153,
+        "wrong_person": 47,
+        "duplicate": 0
+      }
+    },
+    "unresolved_identity_decisions": 304,
+    "unresolved_frames": [
+      {
+        "frame_index": 503,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 504,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 505,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 506,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 507,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 508,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 509,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 510,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 511,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 512,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 513,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 514,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1304,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1305,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1306,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1307,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1309,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1310,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1312,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1313,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1314,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1315,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1316,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1317,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1318,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1319,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1320,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1321,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1322,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1323,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1324,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1325,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1326,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1834,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1834,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 1835,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1835,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 1837,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1837,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 1838,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1838,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 1839,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1839,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 1840,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1840,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 1841,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1841,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 1842,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1842,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 1843,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1843,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 1844,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1844,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 1845,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1845,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 1846,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1846,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 1847,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1847,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 1850,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1850,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 1851,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1851,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 1852,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1852,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 1853,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1853,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 1855,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1855,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 1856,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1856,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 1857,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1857,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 1862,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1862,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 1863,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1863,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 1865,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1865,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 1866,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1866,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 1867,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 1867,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 2069,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 2069,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 2070,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 2071,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3973,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3974,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3975,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3976,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3977,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3978,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3979,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3980,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3981,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3982,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 5530,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 5530,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 5531,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 5531,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 5532,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 5532,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 5533,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 5533,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 5534,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 5534,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 5535,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 5535,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 5536,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 5536,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6150,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6150,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6151,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6151,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6152,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6152,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6153,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6153,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6154,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6154,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6155,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6155,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6156,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6156,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6157,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6157,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6158,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6158,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6159,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6159,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6160,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6160,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6161,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6161,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6162,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6162,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6163,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6163,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6164,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6164,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6165,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6165,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6166,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6166,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6167,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6167,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6168,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6168,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6169,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6169,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6170,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6170,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6171,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6171,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6172,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6172,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6173,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6173,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6174,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6174,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6175,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6175,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6176,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6176,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6177,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6177,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6178,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6178,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6179,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6179,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6180,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6180,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6181,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6181,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6182,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6182,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6183,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6183,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6184,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6184,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6185,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6185,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6186,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6186,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6187,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6187,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6872,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6879,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6880,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6881,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6882,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6883,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6884,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6885,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6922,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6923,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6924,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6925,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6926,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6927,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6928,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6929,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6930,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6931,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6932,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6933,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6934,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6935,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6936,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6941,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6941,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6942,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6942,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6943,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6943,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6944,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6944,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6945,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6945,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6946,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6946,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6947,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6947,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6948,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6948,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6949,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6949,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6950,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6950,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6951,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6951,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6952,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6952,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6953,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6953,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6954,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6954,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6955,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6955,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6956,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6956,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6957,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6957,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6958,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6958,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6959,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6959,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6960,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6960,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 7569,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 7569,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 7570,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 7570,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 7571,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 7571,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 7572,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 7572,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 7573,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 7573,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 7574,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 7574,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 7575,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 7575,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 7747,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 7747,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 7749,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 7749,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 7750,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 7750,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 7751,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 7751,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 7752,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 7752,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 8281,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 8281,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 8282,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 8282,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 8283,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 8283,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 8364,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 8364,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 8365,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 8365,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 8366,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 8366,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 8368,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 8368,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 8369,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 8369,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 8370,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 8370,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 8371,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 8371,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 8372,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 8372,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 8373,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 8373,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 8374,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 8374,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 8375,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 8375,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 8376,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 8376,
+        "fighter": "Alexander Volkanovski"
+      }
+    ],
+    "fully_linked_action_windows": 81
+  },
+  "geometry_visual_review": {
+    "geometry_visual_review_complete": true,
+    "reviewed_frames": 3325,
+    "required_frames": 3325,
+    "reviewed_sheets": 258,
+    "required_sheets": 258,
+    "flagged_intervals_total": 196,
+    "pending_flagged_intervals": 0,
+    "joint_exclusion_entries": 2924,
+    "base_masks_sha256": "b422162c79f179bd74f0bcc3ef92cd51bbe19720691dfc632216ef60241796a6",
+    "current_masks_sha256": "a67d3823653fde71648fb038a8486afcc87ef3139c21c3d8e7342d8b39cdc733",
+    "removed_vs_base": 11933,
+    "added_vs_base": 39
+  },
+  "geometry_masks": {
+    "actions": 182,
+    "coordinate_units": "original_video_pixels",
+    "coordinate_shape": [
+      182,
+      49,
+      2,
+      17,
+      2
+    ],
+    "joint_count": 17,
+    "active_mask_entries": {
+      "point_mask": 157967,
+      "frame_mask": 11282,
+      "velocity_mask": 143909,
+      "target_mask": 181,
+      "training_mask": 0
+    },
+    "sha256": "a67d3823653fde71648fb038a8486afcc87ef3139c21c3d8e7342d8b39cdc733",
+    "training_mask_active_actions": 0
+  },
+  "v4_validation": {
+    "strict_results": {
+      "model_smoke_pass": 81,
+      "ambiguous": 1,
+      "identity_unresolved": 100
+    },
+    "strict_results_by_class": {
+      "ambiguous": {
+        "ambiguous": 1
+      },
+      "kick_body": {
+        "model_smoke_pass": 2,
+        "identity_unresolved": 6
+      },
+      "kick_head": {
+        "identity_unresolved": 2
+      },
+      "kick_leg": {
+        "identity_unresolved": 6,
+        "model_smoke_pass": 6
+      },
+      "other_strike": {
+        "identity_unresolved": 9
+      },
+      "punch_body": {
+        "identity_unresolved": 13,
+        "model_smoke_pass": 7
+      },
+      "punch_head": {
+        "identity_unresolved": 64,
+        "model_smoke_pass": 66
+      }
+    },
+    "masked_results": {
+      "model_smoke_pass": 81,
+      "ambiguous": 1,
+      "masked_context_model_smoke_pass": 97,
+      "masked_no_verified_attacker_during_action": 3
+    },
+    "masked_results_by_class": {
+      "ambiguous": {
+        "ambiguous": 1
+      },
+      "kick_body": {
+        "model_smoke_pass": 2,
+        "masked_context_model_smoke_pass": 6
+      },
+      "kick_head": {
+        "masked_context_model_smoke_pass": 2
+      },
+      "kick_leg": {
+        "masked_context_model_smoke_pass": 6,
+        "model_smoke_pass": 6
+      },
+      "other_strike": {
+        "masked_context_model_smoke_pass": 6,
+        "masked_no_verified_attacker_during_action": 3
+      },
+      "punch_body": {
+        "masked_context_model_smoke_pass": 13,
+        "model_smoke_pass": 7
+      },
+      "punch_head": {
+        "masked_context_model_smoke_pass": 64,
+        "model_smoke_pass": 66
+      }
+    },
+    "training_ready": false
+  },
+  "cleanup": {
+    "status": "completed",
+    "manifest": "output/annotation_audits/volkanovski_holloway_ii/round5_refinement/round5_cleanup_20261119.json",
+    "purged_files": 1440,
+    "purged_bytes": 878905333,
+    "purged_mebibytes": 838.2
+  },
+  "training_ready": false,
+  "training_performed": false
+}

@@ -1,0 +1,197 @@
+{
+  "schema_version": "strikevision_action_model_registry_v1",
+  "model_family": "ActionRecognitionTCN",
+  "updated_at": "2026-11-20",
+  "benchmark_validation_fold0": {
+    "validation_fights": ["aldo_font", "fiziev_bahamondes"],
+    "validation_samples": 1149,
+    "class_support": {
+      "punch_head": 270,
+      "punch_body": 68,
+      "kick_leg": 53,
+      "kick_body": 24,
+      "kick_head": 20,
+      "other_strike": 5
+    }
+  },
+  "versions": [
+    {
+      "version": "v2",
+      "run_id": "tcn-labels-v2-fold0-cachefix",
+      "stage": "archived",
+      "annotation_methodology": "manual_legacy_v1_plus_v2_label_cleanup",
+      "dataset_config": "configs/models/action_recognition_v2.yaml",
+      "train_samples_fold0": 2829,
+      "validation_samples_fold0": 1149,
+      "metrics_fold0": {
+        "primary_macro_f1": 0.3146,
+        "all_class_macro_f1": 0.2622,
+        "primary_macro_average_precision": 0.2332
+      },
+      "checkpoint_sha256_prefix": "4aeb2dd77dd1",
+      "report_sha256_prefix": "21d0194e680d",
+      "notes": "Baseline post cache-fix sobre splits corregidos."
+    },
+    {
+      "version": "v3",
+      "run_id": "tcn-women-v3-fold0-cachefix",
+      "stage": "archived",
+      "annotation_methodology": "manual_plus_zhang_joanna_trial",
+      "dataset_config": "configs/models/action_recognition_v3.yaml",
+      "train_samples_fold0": 4458,
+      "validation_samples_fold0": 1149,
+      "metrics_fold0": {
+        "primary_macro_f1": 0.3452,
+        "all_class_macro_f1": 0.2876,
+        "primary_macro_average_precision": 0.2481
+      },
+      "checkpoint_sha256_prefix": "8fa6bb50e6f9",
+      "report_sha256_prefix": "55143d420f8c",
+      "notes": "Incorpora zhang_joanna_1 como train_only."
+    },
+    {
+      "version": "v4-base",
+      "run_id": "tcn-women-v4-fold0-cachefix",
+      "stage": "archived",
+      "annotation_methodology": "manual_plus_joanna_andrade_trial",
+      "dataset_config": "configs/models/action_recognition_v4.yaml",
+      "train_samples_fold0": 5685,
+      "validation_samples_fold0": 1149,
+      "metrics_fold0": {
+        "primary_macro_f1": 0.3528,
+        "all_class_macro_f1": 0.2940,
+        "primary_macro_average_precision": 0.2784,
+        "per_class_f1": {
+          "punch_head": 0.5714,
+          "punch_body": 0.2236,
+          "kick_leg": 0.4086,
+          "kick_body": 0.1967,
+          "kick_head": 0.3636,
+          "other_strike": 0.0
+        }
+      },
+      "checkpoint_sha256_prefix": "dfda32be0300",
+      "report_sha256_prefix": "97460e5122df",
+      "notes": "Referencia base v4 con joanna_andrade antes de agregar peleas directas masculinas."
+    },
+    {
+      "version": "v4-hybrid",
+      "run_id": "tcn-v4-hybrid-punch-head-fold0",
+      "stage": "archived",
+      "annotation_methodology": "direct_v1_volkanovski_holloway_i_punch_head_donor",
+      "dataset_config": "configs/models/action_recognition_v4.yaml",
+      "train_samples_fold0": 6295,
+      "validation_samples_fold0": 1149,
+      "metrics_fold0": {
+        "primary_macro_f1": 0.3659,
+        "all_class_macro_f1": 0.3049,
+        "primary_macro_average_precision": 0.2822,
+        "per_class_f1": {
+          "punch_head": 0.6371,
+          "punch_body": 0.2236,
+          "kick_leg": 0.4086,
+          "kick_body": 0.1967,
+          "kick_head": 0.3636,
+          "other_strike": 0.0
+        }
+      },
+      "checkpoint_sha256_prefix": "f1e941946bdd",
+      "report_sha256_prefix": "81aa6ef136e2",
+      "notes": "Compone tcn-women-v4-fold0-cachefix con cabeza punch_head de VH-I (+610 punch_head)."
+    },
+    {
+      "version": "v5-vh2-only",
+      "run_id": "tcn-v4-vh2-all-classes-fold0",
+      "stage": "staging",
+      "annotation_methodology": "ai_agent_assisted_direct_v1_multipass_identity_and_joint_audit",
+      "dataset_config": "configs/models/action_recognition_v5.yaml",
+      "train_samples_fold0": 6547,
+      "validation_samples_fold0": 1149,
+      "metrics_fold0": {
+        "primary_macro_f1": 0.3651,
+        "all_class_macro_f1": 0.3043,
+        "primary_macro_average_precision": 0.2550,
+        "per_class_f1": {
+          "punch_head": 0.5929,
+          "punch_body": 0.2549,
+          "kick_leg": 0.3918,
+          "kick_body": 0.2432,
+          "kick_head": 0.3429,
+          "other_strike": 0.0
+        }
+      },
+      "checkpoint_sha256_prefix": "471c6f926ae3",
+      "report_sha256_prefix": "59445af0e5df",
+      "notes": "Primer modelo entrenado con los 5 rounds de Volkanovski vs Holloway II (862 acciones positivas) generados mediante flujo automatizado con agentes de IA."
+    },
+    {
+      "version": "v5",
+      "run_id": "tcn-v4-vh1-and-vh2-all-classes-fold0..2",
+      "stage": "production_candidate",
+      "annotation_methodology": "ai_agent_assisted_direct_v1_multipass_identity_and_joint_audit",
+      "dataset_config": "configs/models/action_recognition_v5.yaml",
+      "train_samples_by_fold": {
+        "fold0": 7317,
+        "fold1": 6756,
+        "fold2": 7347
+      },
+      "validation_samples_by_fold": {
+        "fold0": 1149,
+        "fold1": 1710,
+        "fold2": 1119
+      },
+      "metrics_fold0": {
+        "primary_macro_f1": 0.3816,
+        "all_class_macro_f1": 0.3241,
+        "primary_macro_average_precision": 0.3033,
+        "per_class_f1": {
+          "punch_head": 0.5915,
+          "punch_body": 0.3867,
+          "kick_leg": 0.4035,
+          "kick_body": 0.2080,
+          "kick_head": 0.3182,
+          "other_strike": 0.0367
+        },
+        "per_class_ap": {
+          "punch_head": 0.6299,
+          "punch_body": 0.2694,
+          "kick_leg": 0.3142,
+          "kick_body": 0.1165,
+          "kick_head": 0.1865,
+          "other_strike": 0.0130
+        }
+      },
+      "metrics_mean_3_folds": {
+        "primary_macro_f1": 0.3634,
+        "all_class_macro_f1": 0.3064,
+        "primary_macro_average_precision": 0.2816,
+        "per_class_f1": {
+          "punch_head": 0.5890,
+          "punch_body": 0.2570,
+          "kick_leg": 0.4147,
+          "kick_body": 0.2925,
+          "kick_head": 0.2638,
+          "other_strike": 0.0215
+        }
+      },
+      "folds": {
+        "fold0": {
+          "checkpoint_sha256_prefix": "e8baa01a6b14",
+          "report_sha256_prefix": "5982f2f0aa1e",
+          "primary_macro_f1": 0.3816
+        },
+        "fold1": {
+          "checkpoint_sha256_prefix": "08efb22c28c2",
+          "report_sha256_prefix": "7bcef5f645fb",
+          "primary_macro_f1": 0.3637
+        },
+        "fold2": {
+          "checkpoint_sha256_prefix": "b6d7233865b4",
+          "report_sha256_prefix": "5fd10a38723e",
+          "primary_macro_f1": 0.3450
+        }
+      },
+      "notes": "Combina corpus base + VH-I (770) + VH-II (862) en todas las 6 clases. Mejor primary_macro_f1 (0.3816) y primary_macro_AP (0.3033) en Fold 0, validado por primera vez en los 3 folds."
+    }
+  ]
+}

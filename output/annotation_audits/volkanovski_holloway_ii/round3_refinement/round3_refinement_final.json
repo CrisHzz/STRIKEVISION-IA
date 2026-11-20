@@ -1,0 +1,556 @@
+{
+  "schema_version": "round_refinement_final_status_v1",
+  "generated_at_utc": "2026-11-18T02:01:32.672422+00:00",
+  "fight": "Alexander Volkanovski vs Max Holloway II, UFC 251",
+  "round": 3,
+  "status": "masked_context_validation_complete_with_five_empty_attacker_masks",
+  "round_annotation": {
+    "annotation_path": "data/annotations/action_strikes_direct_v1/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round3.json",
+    "annotation_sha256": "1b826726a824c14f0b35f542c159694e3f11334b5697988646e2051db49ab56b",
+    "revision": 380,
+    "actions": 145,
+    "counts_by_class": {
+      "kick_body": 5,
+      "kick_head": 2,
+      "kick_leg": 26,
+      "other_strike": 5,
+      "punch_body": 3,
+      "punch_head": 104
+    },
+    "simultaneous_intervals_preserved": 21,
+    "frames": 7703,
+    "rgb_sheets": 482,
+    "rgb_review_complete": true,
+    "frame_manifest_path": "output/annotation_audits/volkanovski_holloway_ii/round3_all_frames/manifest.json",
+    "frame_manifest_sha256": "6000ef757b398e64f5adf2fd8041692cd9b5a2d51073186d8368b9468d902c85"
+  },
+  "sources": {
+    "video_path": "data/splits/fights_remaining_mixed/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round3.mp4",
+    "video_sha256": "437f9e679d665209260a80963745fd3aa7feeeccdf89383667feabacf84d02dc",
+    "annotation_sha256": "1b826726a824c14f0b35f542c159694e3f11334b5697988646e2051db49ab56b",
+    "manifest_sha256": "6000ef757b398e64f5adf2fd8041692cd9b5a2d51073186d8368b9468d902c85",
+    "pose_sha256": "b0b05078c1a11ae68d59177ca463513b993d650fa04e31bf1d7c1435f02bf425",
+    "tracking_sha256": "5f71de0029e2e74ce4ae848be525eca1c620258a1652a954d1bb795587b94aac"
+  },
+  "tracking_pose_extraction": {
+    "status": "completed; athlete identity assessed separately",
+    "backend": "mediapipe_pose",
+    "visible_records": 14119,
+    "pose_valid_records": 13902,
+    "pose_coverage_per_visible_record": 0.9846306395637086,
+    "tracking_seconds": 507.95,
+    "pose_seconds": 185.93,
+    "total_seconds": 694.29,
+    "device": "cpu",
+    "warning": "Pose coverage describes tracker slots, not athlete identity accuracy."
+  },
+  "identity_audit": {
+    "required_unique_context_frames": 2947,
+    "frames_individually_reviewed": 2947,
+    "decision_record_frames": 2947,
+    "unreviewed_required_frames": 0,
+    "completed_identity_windows": 145,
+    "identity_visual_review_complete": true,
+    "visual_approval": false,
+    "status_counts_by_fighter": {
+      "Max Holloway": {
+        "verified": 2673,
+        "unresolved": 46,
+        "absent": 176,
+        "wrong_person": 52,
+        "duplicate": 0
+      },
+      "Alexander Volkanovski": {
+        "verified": 2728,
+        "unresolved": 43,
+        "absent": 115,
+        "wrong_person": 61,
+        "duplicate": 0
+      }
+    },
+    "unresolved_identity_decisions": 89,
+    "unresolved_frames": [
+      {
+        "frame_index": 3762,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3762,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3763,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3763,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3764,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3764,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3765,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3765,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3766,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3766,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3767,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3767,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3768,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3768,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3769,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3769,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3770,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3770,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3771,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3771,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3772,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3772,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3773,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3773,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3774,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3774,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3775,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3775,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3776,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3776,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3777,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3777,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3778,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3778,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3779,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3779,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3780,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3780,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3781,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3781,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3782,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3782,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3783,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3783,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3784,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3784,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3785,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3785,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3786,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3786,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3787,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3787,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3788,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3788,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3790,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3790,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3795,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3795,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3796,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3796,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3797,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3797,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3798,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3798,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3799,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3799,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3801,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3801,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3819,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3819,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3820,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3820,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3821,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3821,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3822,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3822,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 3846,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3847,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 3849,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6921,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6921,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6922,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6922,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6923,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6923,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6924,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6924,
+        "fighter": "Alexander Volkanovski"
+      },
+      {
+        "frame_index": 6925,
+        "fighter": "Max Holloway"
+      },
+      {
+        "frame_index": 6925,
+        "fighter": "Alexander Volkanovski"
+      }
+    ],
+    "fully_linked_action_windows": 76,
+    "global_slot_or_track_mapping_used": false,
+    "color_heuristic_status": "rejected; contradictory across camera angles"
+  },
+  "geometry_masks": {
+    "status": "Regenerated from frame-level decisions with an explicit identity_verified_mask and visual joint_exclusions; unverified people remain zero-masked; training remains disabled.",
+    "actions": 145,
+    "coordinate_units": "original_video_pixels",
+    "coordinate_shape": [
+      145,
+      42,
+      2,
+      17,
+      2
+    ],
+    "joint_count": 17,
+    "active_mask_entries": {
+      "point_mask": 128186,
+      "frame_mask": 8668,
+      "velocity_mask": 117191,
+      "target_mask": 145,
+      "training_mask": 0
+    },
+    "sha256": "f0cc0b2a330325b7ab216b84acafdd598bbf4ebcc929e77e76b39e2a68e8e115",
+    "training_mask_active_actions": 0,
+    "identity_verified_action_context_pairs": 8762,
+    "identity_unverified_action_context_pairs": 722,
+    "valid_action_context_identity_slots": 9484
+  },
+  "v4_validation": {
+    "status": "technical_model_forward_complete",
+    "results": {
+      "model_smoke_pass": 76,
+      "identity_unresolved": 69
+    },
+    "results_by_class": {
+      "kick_body": {
+        "model_smoke_pass": 3,
+        "identity_unresolved": 2
+      },
+      "kick_head": {
+        "identity_unresolved": 2
+      },
+      "kick_leg": {
+        "model_smoke_pass": 17,
+        "identity_unresolved": 9
+      },
+      "other_strike": {
+        "identity_unresolved": 5
+      },
+      "punch_body": {
+        "identity_unresolved": 2,
+        "model_smoke_pass": 1
+      },
+      "punch_head": {
+        "model_smoke_pass": 55,
+        "identity_unresolved": 49
+      }
+    },
+    "model_forward_ran": true,
+    "steps": 32,
+    "context_seconds": 0.8,
+    "fully_linked_action_windows": 76,
+    "training_ready": false,
+    "limitation": "The strict check identifies 69 windows without verified identities for both fighters throughout all context frames. Partial-context v4 forward validation processed all 145 windows without guessing identities; 4 have no verified attacker during the action and 1 has no usable attacker pose during the action due to low keypoint confidence. training_mask remains disabled.",
+    "strict_full_context_results": {
+      "model_smoke_pass": 76,
+      "identity_unresolved": 69
+    },
+    "masked_context": {
+      "path": "output/annotation_audits/volkanovski_holloway_ii/round3_refinement/v4_validation_masked_context.json",
+      "status": "technical_model_forward_complete",
+      "windows_processed": 145,
+      "results": {
+        "model_smoke_pass": 76,
+        "masked_context_model_smoke_pass": 64,
+        "masked_no_usable_attacker_pose_during_action": 1,
+        "masked_no_verified_attacker_during_action": 4
+      },
+      "results_by_class": {
+        "kick_body": {
+          "model_smoke_pass": 3,
+          "masked_context_model_smoke_pass": 2
+        },
+        "kick_head": {
+          "masked_context_model_smoke_pass": 2
+        },
+        "kick_leg": {
+          "model_smoke_pass": 17,
+          "masked_context_model_smoke_pass": 9
+        },
+        "other_strike": {
+          "masked_no_verified_attacker_during_action": 2,
+          "masked_context_model_smoke_pass": 3
+        },
+        "punch_body": {
+          "masked_no_verified_attacker_during_action": 1,
+          "masked_context_model_smoke_pass": 1,
+          "model_smoke_pass": 1
+        },
+        "punch_head": {
+          "model_smoke_pass": 55,
+          "masked_context_model_smoke_pass": 47,
+          "masked_no_usable_attacker_pose_during_action": 1,
+          "masked_no_verified_attacker_during_action": 1
+        }
+      },
+      "model_forward_ran": true,
+      "partial_identity_policy": "Verified person poses are retained; absent, wrong-person, duplicate, and unresolved slots remain zero-masked. No identity is propagated or guessed. Samples with no verified attacker pose during the action are reported separately.",
+      "training_ready": false,
+      "note": "All 69 formerly strict-unresolved windows were processed with per-frame masks: 64 had verified usable attacker pose during the action; 4 had no verified attacker identity during the event frames (clinch single-box occlusion); 1 had verified identity on 6/12 event frames but all keypoints below confidence threshold during the active strike frames."
+    }
+  },
+  "cleanup": {
+    "status": "completed",
+    "manifest": "output/annotation_audits/volkanovski_holloway_ii/round3_refinement/round3_cleanup_20261117.json",
+    "purged_files": 2465,
+    "purged_bytes": 1435026144,
+    "purged_mebibytes": 1368.5,
+    "pdfs": 0,
+    "retained_frame_manifest_sha256": "6000ef757b398e64f5adf2fd8041692cd9b5a2d51073186d8368b9468d902c85"
+  },
+  "training_ready": false,
+  "training_performed": false,
+  "pdf_status": "removed_cleanup_20261119",
+  "pdf_cleanup_record": "output/annotation_audits/volkanovski_holloway_ii/cleanup_20261119_user_parcial.json"
+}

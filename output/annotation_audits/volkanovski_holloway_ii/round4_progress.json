@@ -1,0 +1,135 @@
+{
+  "fight": "Alexander Volkanovski vs Max Holloway II, UFC 251",
+  "round": 4,
+  "status": "geometry_visual_review_complete_v4_technical_validated",
+  "video": "data/splits/fights_remaining_mixed/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round4.mp4",
+  "video_sha256": "5783d1eff5883d498e07f0521ddc3368b17fe225b2a4ff27cf6df78708d040df",
+  "manifest_path": "output/annotation_audits/volkanovski_holloway_ii/round4_all_frames/manifest.json",
+  "manifest_sha256": "06eb224456837becb0ccca799432f324b06a677ea3b97f8e99a9d90d3aac7a4b",
+  "annotation_path": "data/annotations/action_strikes_direct_v1/alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc__round4.json",
+  "annotation_sha256": "c603b7d64b2d64c0d422fb57c64746b5f40f9d12c1abfdbe0594e98997eee516",
+  "pdf_path": "output/pdf/direct_actions/volkanovski_holloway_ii/round4_clasificado.pdf",
+  "revision": 414,
+  "fps": 29.97002997002997,
+  "frame_count": 8091,
+  "sheets_total": 506,
+  "sheets_reviewed": 506,
+  "unreviewed_frames": 0,
+  "actions_total": 195,
+  "counts_by_class": {
+    "punch_head": 159,
+    "kick_head": 3,
+    "kick_body": 11,
+    "other_strike": 3,
+    "punch_body": 4,
+    "kick_leg": 15
+  },
+  "counts_by_fighter": {
+    "Alexander Volkanovski": {
+      "punch_head": 83,
+      "punch_body": 2,
+      "kick_leg": 10,
+      "kick_body": 3,
+      "kick_head": 0,
+      "other_strike": 0,
+      "total": 98
+    },
+    "Max Holloway": {
+      "punch_head": 76,
+      "punch_body": 2,
+      "kick_leg": 5,
+      "kick_body": 8,
+      "kick_head": 3,
+      "other_strike": 3,
+      "total": 97
+    }
+  },
+  "simultaneous_definition": "Pares de acciones positivas de peleadores distintos cuyos intervalos de cuadros se solapan (start_a <= end_b y start_b <= end_a).",
+  "simultaneous_overlapping_pairs": 29,
+  "simultaneous_actions_involved": 50,
+  "reviewed_ranges_total": 74,
+  "reviewed_intervals": 39,
+  "ambiguous_intervals": 35,
+  "tracking_notes_total": 142,
+  "batches_completed": [
+    {
+      "batch": "001_150",
+      "sheets": [
+        1,
+        150
+      ],
+      "frames": [
+        0,
+        2399
+      ],
+      "status": "completed"
+    },
+    {
+      "batch": "151_300",
+      "sheets": [
+        151,
+        300
+      ],
+      "frames": [
+        2400,
+        4799
+      ],
+      "status": "completed"
+    },
+    {
+      "batch": "301_450",
+      "sheets": [
+        301,
+        450
+      ],
+      "frames": [
+        4800,
+        7199
+      ],
+      "status": "completed"
+    },
+    {
+      "batch": "451_506",
+      "sheets": [
+        451,
+        506
+      ],
+      "frames": [
+        7200,
+        8090
+      ],
+      "status": "completed"
+    }
+  ],
+  "identity_context_frames_reviewed": 3102,
+  "identity_windows_reviewed": 195,
+  "geometry_visual_review_complete": true,
+  "training_ready": false,
+  "v4_technical_strict_pass": 110,
+  "v4_technical_masked_pass": 190,
+  "next_step": "Round 4 finalizado en RGB, identidad, geometría punto por punto, validaciones técnicas v4 y limpieza; pendiente únicamente preparación/validación con cargador real de corpus si se aprueba para v5/entrenamiento.",
+  "geometry_reviewed_frames": 3102,
+  "geometry_required_frames": 3102,
+  "geometry_reviewed_sheets": 251,
+  "geometry_required_sheets": 251,
+  "geometry_next_sheet_index": null,
+  "current_masks_sha256": "3a6d77d273251faa70a3cb7917c95ac12ec627c70af6a81b527fbb610640d9dc",
+  "joint_mask_appearances_removed_since_rebase": 12086,
+  "joint_mask_appearances_added_since_rebase": 30,
+  "geometry_pending_flagged_intervals": 0,
+  "strict_technical_results": {
+    "model_smoke_pass": 110,
+    "identity_unresolved": 85
+  },
+  "masked_technical_results": {
+    "model_smoke_pass": 110,
+    "masked_context_model_smoke_pass": 80,
+    "masked_no_usable_attacker_pose_during_action": 5
+  },
+  "v4_technical_no_usable_attacker_pose": 5,
+  "pdf_status": "removed_cleanup_20261119",
+  "real_loader_validated": false,
+  "geometry_resolved_flagged_intervals": 167,
+  "joint_exclusion_entries": 3176,
+  "pdf_cleanup_record": "output/annotation_audits/volkanovski_holloway_ii/cleanup_20261119_user_parcial.json"
+}

@@ -1,4 +1,4 @@
-"""Verify the R2 sources and prepare evidence for manual pose identity decisions."""
+"""Verify fight-round sources and prepare evidence for manual pose identity decisions."""
 import argparse
 import hashlib
 import json
@@ -13,6 +13,8 @@ from PIL import Image, ImageDraw
 ROOT = Path(__file__).resolve().parents[2]
 BASE = ROOT / 'output/annotation_audits/volkanovski_holloway_i'
 STEM = 'alexander_volkanovski_vs_max_holloway_i_ufc_245__t_5G7bGTPxs'
+BASE_II = ROOT / 'output/annotation_audits/volkanovski_holloway_ii'
+STEM_II = 'alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc'
 EDGES = (
     ('left_shoulder', 'right_shoulder'), ('left_hip', 'right_hip'),
     *((side + '_' + a, side + '_' + b) for side in ('left', 'right')
@@ -36,8 +38,18 @@ def save(path, value):
     temp.replace(path)
 
 
-def round_paths(round_number):
+def round_paths(round_number, fight='i'):
     round_name = f'round{round_number}'
+    if fight == 'ii':
+        stem = f'{STEM_II}__{round_name}'
+        return (
+            ROOT / 'data/processed/poses_direct_actions' / stem,
+            BASE_II / f'{round_name}_all_frames',
+            BASE_II / f'{round_name}_refinement',
+            ROOT / 'data/annotations/action_strikes_direct_v1' / f'{stem}.json',
+        )
+    if fight != 'i':
+        raise ValueError(f'Unknown fight variant: {fight}')
     stem = f'{STEM}__{round_name}'
     return (
         ROOT / 'data/processed/poses_direct_actions' / stem,
@@ -47,8 +59,8 @@ def round_paths(round_number):
     )
 
 
-def main(inventory_only=False, round_number=2):
-    POSE, RGB, DEST, SOURCE = round_paths(round_number)
+def main(inventory_only=False, round_number=2, fight='i'):
+    POSE, RGB, DEST, SOURCE = round_paths(round_number, fight)
     manifest = read(RGB / 'manifest.json')
     data = read(SOURCE)
     video = Path(manifest['video'])
@@ -58,12 +70,41 @@ def main(inventory_only=False, round_number=2):
     assert data['source_sha256'] == sha(RGB / 'manifest.json')
     assert (data['frame_count'], data['fps']) == (frames, fps)
     assert [(s['start_frame'], s['end_frame']) for s in sheets] == expected
-    reviewed_sheets = [s for s in data['reviewed_ranges'] if s.get('status') == 'reviewed']
-    assert sorted((s['start_frame'], s['end_frame']) for s in reviewed_sheets) == expected
     assert all((RGB / s['file']).is_file() for s in sheets)
     actions = data['actions']
     assert len({a['action_id'] for a in actions}) == len(actions)
     assert len({(a['start_frame'], a['end_frame'], a['fighter'], a['label']) for a in actions}) == len(actions)
+    range_coverage = bytearray(frames)
+    range_statuses = [set() for _ in range(frames)]
+    status_counts = Counter()
+    for reviewed in data['reviewed_ranges']:
+        start, end, status = reviewed['start_frame'], reviewed['end_frame'], reviewed['status']
+        assert 0 <= start <= end < frames and status in {'reviewed', 'no_strike', 'ambiguous'}
+        assert reviewed.get('evidence') and all((ROOT / path).is_file() for path in reviewed['evidence'])
+        status_counts[status] += 1
+        for frame in range(start, end + 1):
+            range_coverage[frame] = 1
+            range_statuses[frame].add(status)
+    # `reviewed` records coverage, so a more specific ambiguous/no-strike
+    # decision may coexist with it.  The two specific decisions conflict.
+    conflicting_frames = [
+        frame for frame, statuses in enumerate(range_statuses)
+        if {'no_strike', 'ambiguous'} <= statuses
+    ]
+    assert not conflicting_frames, (
+        f'Conflicting no_strike and ambiguous ranges, e.g. {conflicting_frames[:10]}'
+    )
+    action_coverage = bytearray(frames)
+    for action in actions:
+        start, end = action['start_frame'], action['end_frame']
+        assert 0 <= start <= end < frames
+        assert action['evidence'] and all((ROOT / path).is_file() for path in action['evidence'])
+        for frame in range(start, end + 1):
+            assert 'no_strike' not in range_statuses[frame]
+            action_coverage[frame] = 1
+    coverage_gaps = [frame for frame in range(frames) if not (range_coverage[frame] or action_coverage[frame])]
+    assert not coverage_gaps, f'Annotation coverage has gaps, e.g. {coverage_gaps[:10]}'
+    action_range_overlap_frames = sum(bool(r and a) for r, a in zip(range_coverage, action_coverage, strict=True))
     margin = round(fps * .8 / 2)
     needed = set()
     events = []
@@ -85,6 +126,11 @@ def main(inventory_only=False, round_number=2):
         'source_revision': data['revision'], 'annotations_sha256': sha(SOURCE),
         'manifest_sha256': data['source_sha256'], 'video_sha256': sha(video),
         'fps': fps, 'frame_count': frames, 'reviewed_sheets': len(sheets),
+        'review_range_status_counts': dict(status_counts),
+        'frames_covered_by_review_ranges': sum(range_coverage),
+        'frames_covered_by_actions': sum(action_coverage),
+        'frames_covered_by_both': action_range_overlap_frames,
+        'coverage_gaps': len(coverage_gaps),
         'class_counts': dict(Counter(a['label'] for a in actions)),
         'fighter_counts': {fighter: dict(Counter(a['label'] for a in actions if a['fighter'] == fighter))
                            for fighter in sorted({a['fighter'] for a in actions})},
@@ -172,6 +218,7 @@ def main(inventory_only=False, round_number=2):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--round', type=int, choices=range(1, 6), default=2)
+    parser.add_argument('--fight', choices=('i', 'ii'), default='i')
     parser.add_argument('--inventory-only', action='store_true')
     args = parser.parse_args()
-    main(args.inventory_only, args.round)
+    main(args.inventory_only, args.round, args.fight)

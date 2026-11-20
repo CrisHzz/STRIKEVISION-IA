@@ -1,0 +1,43 @@
+{
+  "reviewed_sheets": [
+    441,
+    456
+  ],
+  "reviewed_frames": [
+    7040,
+    7295
+  ],
+  "actions_added": [
+    {
+      "start_frame": 7075,
+      "end_frame": 7085,
+      "evidence": [
+        "output/annotation_audits/volkanovski_holloway_ii/round5_all_frames/frames_007072_007087.jpg"
+      ],
+      "note": "Golpe curvo alto al salir del clinch; ampliación de cuadros 7072–7089 para distinguir la trayectoria.",
+      "annotated_at": "2026-11-18T16:27:23.980884+00:00",
+      "action_id": "aeba545d2e44451e9f2c9439f86c27e6",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "track_slot": null
+    }
+  ],
+  "total_actions": 161,
+  "class_counts": {
+    "kick_body": 8,
+    "ambiguous": 1,
+    "punch_head": 114,
+    "kick_leg": 9,
+    "punch_body": 19,
+    "other_strike": 8,
+    "kick_head": 2
+  },
+  "fighter_counts": {
+    "Alexander Volkanovski": 72,
+    "Max Holloway": 89
+  },
+  "simultaneous_overlap_count": 47,
+  "annotation_revision": 203,
+  "next_sheet": 457,
+  "note": "Hojas 441–456 revisadas en RGB cuadro por cuadro. El golpe de Volkanovski al salir del clinch se inspeccionó ampliado; el resto muestra agarres, desplazamiento o tanteo sin golpe inequívoco."
+}

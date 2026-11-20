@@ -10,8 +10,8 @@ from PIL import Image, ImageDraw
 from prepare_round2_refinement import EDGES, read, round_paths, save, sha
 
 
-def render(round_number):
-    _, rgb, destination, _ = round_paths(round_number)
+def render(round_number, fight='i'):
+    _, rgb, destination, _ = round_paths(round_number, fight)
     inventory = read(destination / 'overlay_inventory.json')
     report = read(destination / 'geometry_report.json')
     mask_path = destination / 'geometry_masks.npz'
@@ -97,5 +97,7 @@ def render(round_number):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('rounds', type=int, choices=range(1, 6), nargs='+')
-    for number in parser.parse_args().rounds:
-        render(number)
+    parser.add_argument('--fight', choices=('i', 'ii'), default='i')
+    args = parser.parse_args()
+    for number in args.rounds:
+        render(number, args.fight)

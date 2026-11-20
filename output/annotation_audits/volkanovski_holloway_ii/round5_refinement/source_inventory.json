@@ -1,0 +1,3153 @@
+{
+  "source_revision": 230,
+  "annotations_sha256": "3d1d1864bff79850a17c678e19f7f9a2a79dd97bb3aa34de5015ac1cc11f9aaa",
+  "manifest_sha256": "533243e6c4f06a968d8669dd2ecaf2bd6ceaceae6088729fd738c53a2d875554",
+  "video_sha256": "a11efb4bedff6f4d67c3461950c74c8f3b1d0c15974597324938f84ba7d1e5e6",
+  "fps": 29.97002997002997,
+  "frame_count": 8722,
+  "reviewed_sheets": 546,
+  "review_range_status_counts": {
+    "reviewed": 42,
+    "ambiguous": 3
+  },
+  "frames_covered_by_review_ranges": 8722,
+  "frames_covered_by_actions": 1504,
+  "frames_covered_by_both": 1504,
+  "coverage_gaps": 0,
+  "class_counts": {
+    "kick_body": 8,
+    "ambiguous": 1,
+    "punch_head": 130,
+    "kick_leg": 12,
+    "punch_body": 20,
+    "other_strike": 9,
+    "kick_head": 2
+  },
+  "fighter_counts": {
+    "Alexander Volkanovski": {
+      "kick_body": 1,
+      "kick_leg": 7,
+      "punch_head": 59,
+      "punch_body": 12,
+      "other_strike": 2,
+      "kick_head": 1
+    },
+    "Max Holloway": {
+      "ambiguous": 1,
+      "kick_body": 7,
+      "punch_head": 71,
+      "punch_body": 8,
+      "other_strike": 7,
+      "kick_head": 1,
+      "kick_leg": 5
+    }
+  },
+  "simultaneous_positive_pairs": 54,
+  "candidate_overlay_sheets": 258,
+  "context_margin_frames": 12,
+  "visual_annotation_complete": true,
+  "identity_audit_complete": false,
+  "training_ready": false,
+  "actions": [
+    {
+      "action_id": "a8785c72a2cc4207b156c5f3ff6352db",
+      "label": "kick_body",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 21,
+      "end_frame": 38,
+      "review_window": [
+        9,
+        50
+      ],
+      "overlay_sheets": [
+        "frames_000000_000015.jpg",
+        "frames_000016_000031.jpg",
+        "frames_000032_000047.jpg",
+        "frames_000048_000063.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "594793b1618f460d8b6bcb05d3df1b09",
+      "label": "ambiguous",
+      "fighter": "Max Holloway",
+      "start_frame": 48,
+      "end_frame": 59,
+      "review_window": [
+        36,
+        71
+      ],
+      "overlay_sheets": [
+        "frames_000032_000047.jpg",
+        "frames_000048_000063.jpg",
+        "frames_000064_000079.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "2e62a59e684f4964b822415fe1c98c1c",
+      "label": "kick_body",
+      "fighter": "Max Holloway",
+      "start_frame": 88,
+      "end_frame": 104,
+      "review_window": [
+        76,
+        116
+      ],
+      "overlay_sheets": [
+        "frames_000064_000079.jpg",
+        "frames_000080_000095.jpg",
+        "frames_000096_000111.jpg",
+        "frames_000112_000127.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "bd6dd459c8624993878bf2c7593e469a",
+      "label": "kick_body",
+      "fighter": "Max Holloway",
+      "start_frame": 169,
+      "end_frame": 184,
+      "review_window": [
+        157,
+        196
+      ],
+      "overlay_sheets": [
+        "frames_000144_000159.jpg",
+        "frames_000160_000175.jpg",
+        "frames_000176_000191.jpg",
+        "frames_000192_000207.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "faf9c64c47f54e20b53926e2e8febbcd",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 218,
+      "end_frame": 226,
+      "review_window": [
+        206,
+        238
+      ],
+      "overlay_sheets": [
+        "frames_000192_000207.jpg",
+        "frames_000208_000223.jpg",
+        "frames_000224_000239.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b3b686ff716c413f8f91886987503b25",
+      "label": "kick_body",
+      "fighter": "Max Holloway",
+      "start_frame": 221,
+      "end_frame": 237,
+      "review_window": [
+        209,
+        249
+      ],
+      "overlay_sheets": [
+        "frames_000208_000223.jpg",
+        "frames_000224_000239.jpg",
+        "frames_000240_000255.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "06cb45ba7f0d4affb1ff934895dac166",
+      "label": "kick_leg",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 221,
+      "end_frame": 239,
+      "review_window": [
+        209,
+        251
+      ],
+      "overlay_sheets": [
+        "frames_000208_000223.jpg",
+        "frames_000224_000239.jpg",
+        "frames_000240_000255.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "65fe4eded373421da0e721b12336f5e3",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 286,
+      "end_frame": 305,
+      "review_window": [
+        274,
+        317
+      ],
+      "overlay_sheets": [
+        "frames_000272_000287.jpg",
+        "frames_000288_000303.jpg",
+        "frames_000304_000319.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6616e41636b2431196dff496d3a631b2",
+      "label": "kick_body",
+      "fighter": "Max Holloway",
+      "start_frame": 289,
+      "end_frame": 304,
+      "review_window": [
+        277,
+        316
+      ],
+      "overlay_sheets": [
+        "frames_000272_000287.jpg",
+        "frames_000288_000303.jpg",
+        "frames_000304_000319.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b133c98087ed40be9915d7830c8b9a03",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 361,
+      "end_frame": 370,
+      "review_window": [
+        349,
+        382
+      ],
+      "overlay_sheets": [
+        "frames_000336_000351.jpg",
+        "frames_000352_000367.jpg",
+        "frames_000368_000383.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "17cac86aad634508a078e438c8da6415",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 363,
+      "end_frame": 371,
+      "review_window": [
+        351,
+        383
+      ],
+      "overlay_sheets": [
+        "frames_000336_000351.jpg",
+        "frames_000352_000367.jpg",
+        "frames_000368_000383.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "63a60c705e1746a7a33168ce22dede3f",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 444,
+      "end_frame": 451,
+      "review_window": [
+        432,
+        463
+      ],
+      "overlay_sheets": [
+        "frames_000432_000447.jpg",
+        "frames_000448_000463.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4c020af0dd9f45b784936bfefe6c7b0c",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 444,
+      "end_frame": 454,
+      "review_window": [
+        432,
+        466
+      ],
+      "overlay_sheets": [
+        "frames_000432_000447.jpg",
+        "frames_000448_000463.jpg",
+        "frames_000464_000479.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "5d711f3fb339415598c55b4348d24f23",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 455,
+      "end_frame": 463,
+      "review_window": [
+        443,
+        475
+      ],
+      "overlay_sheets": [
+        "frames_000432_000447.jpg",
+        "frames_000448_000463.jpg",
+        "frames_000464_000479.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "2c2ee0995f744978aa1bac239e5f0bc9",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 490,
+      "end_frame": 493,
+      "review_window": [
+        478,
+        505
+      ],
+      "overlay_sheets": [
+        "frames_000464_000479.jpg",
+        "frames_000480_000495.jpg",
+        "frames_000496_000511.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7909373c5b01488e83935ee1dfcea63f",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 496,
+      "end_frame": 500,
+      "review_window": [
+        484,
+        512
+      ],
+      "overlay_sheets": [
+        "frames_000480_000495.jpg",
+        "frames_000496_000511.jpg",
+        "frames_000512_000527.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "70529afe278a4e84b6e9490ee9dc5646",
+      "label": "punch_body",
+      "fighter": "Max Holloway",
+      "start_frame": 501,
+      "end_frame": 505,
+      "review_window": [
+        489,
+        517
+      ],
+      "overlay_sheets": [
+        "frames_000480_000495.jpg",
+        "frames_000496_000511.jpg",
+        "frames_000512_000527.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "930cbb0213694ab2a75aaf5d7ed8ff5b",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 516,
+      "end_frame": 520,
+      "review_window": [
+        504,
+        532
+      ],
+      "overlay_sheets": [
+        "frames_000496_000511.jpg",
+        "frames_000512_000527.jpg",
+        "frames_000528_000543.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4964d9a0f9924e88a8d2e9dcc5e82e1e",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 594,
+      "end_frame": 606,
+      "review_window": [
+        582,
+        618
+      ],
+      "overlay_sheets": [
+        "frames_000576_000591.jpg",
+        "frames_000592_000607.jpg",
+        "frames_000608_000623.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ed97df0c22884220a850f5878daa4534",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 622,
+      "end_frame": 627,
+      "review_window": [
+        610,
+        639
+      ],
+      "overlay_sheets": [
+        "frames_000608_000623.jpg",
+        "frames_000624_000639.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f26a64d1330a4d7cb15919d96c388b8a",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 640,
+      "end_frame": 643,
+      "review_window": [
+        628,
+        655
+      ],
+      "overlay_sheets": [
+        "frames_000624_000639.jpg",
+        "frames_000640_000655.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "692252250046421ab52cf0b40244f1c8",
+      "label": "kick_leg",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 644,
+      "end_frame": 650,
+      "review_window": [
+        632,
+        662
+      ],
+      "overlay_sheets": [
+        "frames_000624_000639.jpg",
+        "frames_000640_000655.jpg",
+        "frames_000656_000671.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6e176f0558194247bed13c8422626578",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 710,
+      "end_frame": 715,
+      "review_window": [
+        698,
+        727
+      ],
+      "overlay_sheets": [
+        "frames_000688_000703.jpg",
+        "frames_000704_000719.jpg",
+        "frames_000720_000735.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "340109148c024a908b098ef4ff882ebb",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 730,
+      "end_frame": 746,
+      "review_window": [
+        718,
+        758
+      ],
+      "overlay_sheets": [
+        "frames_000704_000719.jpg",
+        "frames_000720_000735.jpg",
+        "frames_000736_000751.jpg",
+        "frames_000752_000767.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "693863a912fd436083af20fd51afc3cd",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 760,
+      "end_frame": 774,
+      "review_window": [
+        748,
+        786
+      ],
+      "overlay_sheets": [
+        "frames_000736_000751.jpg",
+        "frames_000752_000767.jpg",
+        "frames_000768_000783.jpg",
+        "frames_000784_000799.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "9b233e54dcb54ef39582eb17f8480487",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 834,
+      "end_frame": 847,
+      "review_window": [
+        822,
+        859
+      ],
+      "overlay_sheets": [
+        "frames_000816_000831.jpg",
+        "frames_000832_000847.jpg",
+        "frames_000848_000863.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c4b614b1270d4f16ad2778d569da78f8",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 924,
+      "end_frame": 934,
+      "review_window": [
+        912,
+        946
+      ],
+      "overlay_sheets": [
+        "frames_000912_000927.jpg",
+        "frames_000928_000943.jpg",
+        "frames_000944_000959.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "3c8e2ebf170d4841a5690dec8a1aa1b1",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 942,
+      "end_frame": 956,
+      "review_window": [
+        930,
+        968
+      ],
+      "overlay_sheets": [
+        "frames_000928_000943.jpg",
+        "frames_000944_000959.jpg",
+        "frames_000960_000975.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "673b8411cc934259aa9a66d7bc9fea2e",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 944,
+      "end_frame": 963,
+      "review_window": [
+        932,
+        975
+      ],
+      "overlay_sheets": [
+        "frames_000928_000943.jpg",
+        "frames_000944_000959.jpg",
+        "frames_000960_000975.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f1c439181cfe4534bc96b20c371919a5",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 967,
+      "end_frame": 974,
+      "review_window": [
+        955,
+        986
+      ],
+      "overlay_sheets": [
+        "frames_000944_000959.jpg",
+        "frames_000960_000975.jpg",
+        "frames_000976_000991.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4b2f07e5be144a2588e7d54ec04e1bec",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 967,
+      "end_frame": 974,
+      "review_window": [
+        955,
+        986
+      ],
+      "overlay_sheets": [
+        "frames_000944_000959.jpg",
+        "frames_000960_000975.jpg",
+        "frames_000976_000991.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "e0075e54a36647019aa95260fd29da5e",
+      "label": "punch_body",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 976,
+      "end_frame": 983,
+      "review_window": [
+        964,
+        995
+      ],
+      "overlay_sheets": [
+        "frames_000960_000975.jpg",
+        "frames_000976_000991.jpg",
+        "frames_000992_001007.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "66b533e710bb46c9a9050752568df2ab",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 976,
+      "end_frame": 990,
+      "review_window": [
+        964,
+        1002
+      ],
+      "overlay_sheets": [
+        "frames_000960_000975.jpg",
+        "frames_000976_000991.jpg",
+        "frames_000992_001007.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d8004ce9ff5a407e9ac7f9b246f540dc",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 991,
+      "end_frame": 1002,
+      "review_window": [
+        979,
+        1014
+      ],
+      "overlay_sheets": [
+        "frames_000976_000991.jpg",
+        "frames_000992_001007.jpg",
+        "frames_001008_001023.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d62f2233d1de47b3abf9bfee8dacb372",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 1041,
+      "end_frame": 1059,
+      "review_window": [
+        1029,
+        1071
+      ],
+      "overlay_sheets": [
+        "frames_001024_001039.jpg",
+        "frames_001040_001055.jpg",
+        "frames_001056_001071.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "1c2e5d1b39594581860f80530a2d2eaf",
+      "label": "punch_body",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 1050,
+      "end_frame": 1058,
+      "review_window": [
+        1038,
+        1070
+      ],
+      "overlay_sheets": [
+        "frames_001024_001039.jpg",
+        "frames_001040_001055.jpg",
+        "frames_001056_001071.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "fe5140b7de55428ab807191ce7340827",
+      "label": "other_strike",
+      "fighter": "Max Holloway",
+      "start_frame": 1062,
+      "end_frame": 1068,
+      "review_window": [
+        1050,
+        1080
+      ],
+      "overlay_sheets": [
+        "frames_001040_001055.jpg",
+        "frames_001056_001071.jpg",
+        "frames_001072_001087.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b15b380c929045da9ce57c6034721430",
+      "label": "kick_head",
+      "fighter": "Max Holloway",
+      "start_frame": 1178,
+      "end_frame": 1201,
+      "review_window": [
+        1166,
+        1213
+      ],
+      "overlay_sheets": [
+        "frames_001152_001167.jpg",
+        "frames_001168_001183.jpg",
+        "frames_001184_001199.jpg",
+        "frames_001200_001215.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "2e92274320004c92ac996223a2753eec",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 1178,
+      "end_frame": 1189,
+      "review_window": [
+        1166,
+        1201
+      ],
+      "overlay_sheets": [
+        "frames_001152_001167.jpg",
+        "frames_001168_001183.jpg",
+        "frames_001184_001199.jpg",
+        "frames_001200_001215.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a05b0c1b973c42a186d3158d80d0fd7c",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 1288,
+      "end_frame": 1295,
+      "review_window": [
+        1276,
+        1307
+      ],
+      "overlay_sheets": [
+        "frames_001264_001279.jpg",
+        "frames_001280_001295.jpg",
+        "frames_001296_001311.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c21c1f69d38e439ca9c7ee6f151b1ed1",
+      "label": "other_strike",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 1294,
+      "end_frame": 1302,
+      "review_window": [
+        1282,
+        1314
+      ],
+      "overlay_sheets": [
+        "frames_001280_001295.jpg",
+        "frames_001296_001311.jpg",
+        "frames_001312_001327.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "5dfa57cee0c9469abf9759f50ce9948d",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 1327,
+      "end_frame": 1334,
+      "review_window": [
+        1315,
+        1346
+      ],
+      "overlay_sheets": [
+        "frames_001312_001327.jpg",
+        "frames_001328_001343.jpg",
+        "frames_001344_001359.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "e26bff06237d4e6f8dcbed0eed02d124",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 1472,
+      "end_frame": 1487,
+      "review_window": [
+        1460,
+        1499
+      ],
+      "overlay_sheets": [
+        "frames_001456_001471.jpg",
+        "frames_001472_001487.jpg",
+        "frames_001488_001503.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "1d6c287dd777473c92cfb71e6eb3bb42",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 1492,
+      "end_frame": 1500,
+      "review_window": [
+        1480,
+        1512
+      ],
+      "overlay_sheets": [
+        "frames_001472_001487.jpg",
+        "frames_001488_001503.jpg",
+        "frames_001504_001519.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "babc8dc35e1d4889833200c3bc6cc4d0",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 1492,
+      "end_frame": 1499,
+      "review_window": [
+        1480,
+        1511
+      ],
+      "overlay_sheets": [
+        "frames_001472_001487.jpg",
+        "frames_001488_001503.jpg",
+        "frames_001504_001519.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "849b197c08d84e5a832aba29bf2d2808",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 1504,
+      "end_frame": 1516,
+      "review_window": [
+        1492,
+        1528
+      ],
+      "overlay_sheets": [
+        "frames_001488_001503.jpg",
+        "frames_001504_001519.jpg",
+        "frames_001520_001535.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f8591f0a2db24415b7c8189c328da46c",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 1512,
+      "end_frame": 1534,
+      "review_window": [
+        1500,
+        1546
+      ],
+      "overlay_sheets": [
+        "frames_001488_001503.jpg",
+        "frames_001504_001519.jpg",
+        "frames_001520_001535.jpg",
+        "frames_001536_001551.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "36e9bfea2acf445eb3106aa83851fca9",
+      "label": "kick_body",
+      "fighter": "Max Holloway",
+      "start_frame": 1624,
+      "end_frame": 1632,
+      "review_window": [
+        1612,
+        1644
+      ],
+      "overlay_sheets": [
+        "frames_001600_001615.jpg",
+        "frames_001616_001631.jpg",
+        "frames_001632_001647.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f77341bf52b3428992841e9dab39c058",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 1648,
+      "end_frame": 1666,
+      "review_window": [
+        1636,
+        1678
+      ],
+      "overlay_sheets": [
+        "frames_001632_001647.jpg",
+        "frames_001648_001663.jpg",
+        "frames_001664_001679.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "899f0736990340b4a8d6d3d2de2acef2",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 1704,
+      "end_frame": 1711,
+      "review_window": [
+        1692,
+        1723
+      ],
+      "overlay_sheets": [
+        "frames_001680_001695.jpg",
+        "frames_001696_001711.jpg",
+        "frames_001712_001727.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "3bc7454740924087918b9f5e28bc1519",
+      "label": "other_strike",
+      "fighter": "Max Holloway",
+      "start_frame": 1840,
+      "end_frame": 1855,
+      "review_window": [
+        1828,
+        1867
+      ],
+      "overlay_sheets": [
+        "frames_001824_001839.jpg",
+        "frames_001840_001855.jpg",
+        "frames_001856_001871.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a239f797d8304c8b8ddd553ed535ba89",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 2076,
+      "end_frame": 2088,
+      "review_window": [
+        2064,
+        2100
+      ],
+      "overlay_sheets": [
+        "frames_002064_002079.jpg",
+        "frames_002080_002095.jpg",
+        "frames_002096_002111.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "eda0ecec9541404f83fbc3ea1cfafa41",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 2084,
+      "end_frame": 2092,
+      "review_window": [
+        2072,
+        2104
+      ],
+      "overlay_sheets": [
+        "frames_002064_002079.jpg",
+        "frames_002080_002095.jpg",
+        "frames_002096_002111.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d71225dc3b7e4e3c97e5aa15500ea5d8",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 2172,
+      "end_frame": 2196,
+      "review_window": [
+        2160,
+        2208
+      ],
+      "overlay_sheets": [
+        "frames_002160_002175.jpg",
+        "frames_002176_002191.jpg",
+        "frames_002192_002207.jpg",
+        "frames_002208_002223.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "02a59a40661d4f329819fdaab7332e2e",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 2192,
+      "end_frame": 2200,
+      "review_window": [
+        2180,
+        2212
+      ],
+      "overlay_sheets": [
+        "frames_002176_002191.jpg",
+        "frames_002192_002207.jpg",
+        "frames_002208_002223.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a1dd5d5eb655457bb0d56dafa43bffa7",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 2208,
+      "end_frame": 2218,
+      "review_window": [
+        2196,
+        2230
+      ],
+      "overlay_sheets": [
+        "frames_002192_002207.jpg",
+        "frames_002208_002223.jpg",
+        "frames_002224_002239.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6f6e1395d9b94c75b269a9408f27d5dd",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 2208,
+      "end_frame": 2218,
+      "review_window": [
+        2196,
+        2230
+      ],
+      "overlay_sheets": [
+        "frames_002192_002207.jpg",
+        "frames_002208_002223.jpg",
+        "frames_002224_002239.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "0aaa091ef41d491aaf3b441951ae1264",
+      "label": "kick_leg",
+      "fighter": "Max Holloway",
+      "start_frame": 2218,
+      "end_frame": 2227,
+      "review_window": [
+        2206,
+        2239
+      ],
+      "overlay_sheets": [
+        "frames_002192_002207.jpg",
+        "frames_002208_002223.jpg",
+        "frames_002224_002239.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "0287174c048c4564ac207372999503c9",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 2428,
+      "end_frame": 2444,
+      "review_window": [
+        2416,
+        2456
+      ],
+      "overlay_sheets": [
+        "frames_002416_002431.jpg",
+        "frames_002432_002447.jpg",
+        "frames_002448_002463.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d703b41efbaf4a54a712a51ac761aa5b",
+      "label": "punch_body",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 2438,
+      "end_frame": 2443,
+      "review_window": [
+        2426,
+        2455
+      ],
+      "overlay_sheets": [
+        "frames_002416_002431.jpg",
+        "frames_002432_002447.jpg",
+        "frames_002448_002463.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ee06446c7a03438c9ac606c4dc39ebcc",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 2444,
+      "end_frame": 2447,
+      "review_window": [
+        2432,
+        2459
+      ],
+      "overlay_sheets": [
+        "frames_002432_002447.jpg",
+        "frames_002448_002463.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "fa70a431de3e44b4b711de3c2630581e",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 2548,
+      "end_frame": 2559,
+      "review_window": [
+        2536,
+        2571
+      ],
+      "overlay_sheets": [
+        "frames_002528_002543.jpg",
+        "frames_002544_002559.jpg",
+        "frames_002560_002575.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "74e9feaf25234fa784d9deecdcff8a38",
+      "label": "punch_body",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 2550,
+      "end_frame": 2559,
+      "review_window": [
+        2538,
+        2571
+      ],
+      "overlay_sheets": [
+        "frames_002528_002543.jpg",
+        "frames_002544_002559.jpg",
+        "frames_002560_002575.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "725a5be45d6d45e0b428e701c5e50eec",
+      "label": "other_strike",
+      "fighter": "Max Holloway",
+      "start_frame": 2560,
+      "end_frame": 2575,
+      "review_window": [
+        2548,
+        2587
+      ],
+      "overlay_sheets": [
+        "frames_002544_002559.jpg",
+        "frames_002560_002575.jpg",
+        "frames_002576_002591.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "998859bbd691488498c44edf2958f087",
+      "label": "kick_leg",
+      "fighter": "Max Holloway",
+      "start_frame": 2576,
+      "end_frame": 2581,
+      "review_window": [
+        2564,
+        2593
+      ],
+      "overlay_sheets": [
+        "frames_002560_002575.jpg",
+        "frames_002576_002591.jpg",
+        "frames_002592_002607.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "2cdae6a577a6402e880e23b0bfef205d",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 2584,
+      "end_frame": 2591,
+      "review_window": [
+        2572,
+        2603
+      ],
+      "overlay_sheets": [
+        "frames_002560_002575.jpg",
+        "frames_002576_002591.jpg",
+        "frames_002592_002607.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "dc54b90891c34c35ba418ef8dcdc78c3",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 2722,
+      "end_frame": 2735,
+      "review_window": [
+        2710,
+        2747
+      ],
+      "overlay_sheets": [
+        "frames_002704_002719.jpg",
+        "frames_002720_002735.jpg",
+        "frames_002736_002751.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ec2815dafa0549ebb7e5b889b938212b",
+      "label": "punch_body",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 2740,
+      "end_frame": 2743,
+      "review_window": [
+        2728,
+        2755
+      ],
+      "overlay_sheets": [
+        "frames_002720_002735.jpg",
+        "frames_002736_002751.jpg",
+        "frames_002752_002767.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "5f2cdf4feeba4666a66c5378b3783c0a",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 2864,
+      "end_frame": 2868,
+      "review_window": [
+        2852,
+        2880
+      ],
+      "overlay_sheets": [
+        "frames_002848_002863.jpg",
+        "frames_002864_002879.jpg",
+        "frames_002880_002895.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7670762a00c44b24894f8958730e26d4",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 2872,
+      "end_frame": 2876,
+      "review_window": [
+        2860,
+        2888
+      ],
+      "overlay_sheets": [
+        "frames_002848_002863.jpg",
+        "frames_002864_002879.jpg",
+        "frames_002880_002895.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f23e5ef9b0ad4dd0adc0cb13bb05caa7",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 2916,
+      "end_frame": 2922,
+      "review_window": [
+        2904,
+        2934
+      ],
+      "overlay_sheets": [
+        "frames_002896_002911.jpg",
+        "frames_002912_002927.jpg",
+        "frames_002928_002943.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "38ccad4775fd48908e71f8713ac25b3f",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 2917,
+      "end_frame": 2923,
+      "review_window": [
+        2905,
+        2935
+      ],
+      "overlay_sheets": [
+        "frames_002896_002911.jpg",
+        "frames_002912_002927.jpg",
+        "frames_002928_002943.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ac558924805b4391a403d8ce92d09057",
+      "label": "kick_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 2924,
+      "end_frame": 2938,
+      "review_window": [
+        2912,
+        2950
+      ],
+      "overlay_sheets": [
+        "frames_002912_002927.jpg",
+        "frames_002928_002943.jpg",
+        "frames_002944_002959.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "cbf24a9178434cf48d375647de23feb3",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 2964,
+      "end_frame": 2971,
+      "review_window": [
+        2952,
+        2983
+      ],
+      "overlay_sheets": [
+        "frames_002944_002959.jpg",
+        "frames_002960_002975.jpg",
+        "frames_002976_002991.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "dd166d16739048089de977c4c8826fc3",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 2970,
+      "end_frame": 2979,
+      "review_window": [
+        2958,
+        2991
+      ],
+      "overlay_sheets": [
+        "frames_002944_002959.jpg",
+        "frames_002960_002975.jpg",
+        "frames_002976_002991.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "e466bbd6a47f4317a36a5abd3c3cb8d1",
+      "label": "kick_body",
+      "fighter": "Max Holloway",
+      "start_frame": 2972,
+      "end_frame": 2983,
+      "review_window": [
+        2960,
+        2995
+      ],
+      "overlay_sheets": [
+        "frames_002960_002975.jpg",
+        "frames_002976_002991.jpg",
+        "frames_002992_003007.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ddf241179af14101b9ed393ec6bca81a",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 3148,
+      "end_frame": 3154,
+      "review_window": [
+        3136,
+        3166
+      ],
+      "overlay_sheets": [
+        "frames_003136_003151.jpg",
+        "frames_003152_003167.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d1c3658e4431479f910641d95862cfd8",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 3164,
+      "end_frame": 3168,
+      "review_window": [
+        3152,
+        3180
+      ],
+      "overlay_sheets": [
+        "frames_003152_003167.jpg",
+        "frames_003168_003183.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "96740d66a5014f0fa1633f85f2016e0a",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 3172,
+      "end_frame": 3183,
+      "review_window": [
+        3160,
+        3195
+      ],
+      "overlay_sheets": [
+        "frames_003152_003167.jpg",
+        "frames_003168_003183.jpg",
+        "frames_003184_003199.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "03b810caf9b84c73aa0ee53581fbb675",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 3184,
+      "end_frame": 3191,
+      "review_window": [
+        3172,
+        3203
+      ],
+      "overlay_sheets": [
+        "frames_003168_003183.jpg",
+        "frames_003184_003199.jpg",
+        "frames_003200_003215.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "053909a492914bc59b60b7c20ea31814",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 3192,
+      "end_frame": 3203,
+      "review_window": [
+        3180,
+        3215
+      ],
+      "overlay_sheets": [
+        "frames_003168_003183.jpg",
+        "frames_003184_003199.jpg",
+        "frames_003200_003215.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d74967a68d2d4ce4a5d081308e58c5d9",
+      "label": "kick_leg",
+      "fighter": "Max Holloway",
+      "start_frame": 3220,
+      "end_frame": 3235,
+      "review_window": [
+        3208,
+        3247
+      ],
+      "overlay_sheets": [
+        "frames_003200_003215.jpg",
+        "frames_003216_003231.jpg",
+        "frames_003232_003247.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7b1e1d4e3ea948d8b732d6b10229af9b",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 3274,
+      "end_frame": 3279,
+      "review_window": [
+        3262,
+        3291
+      ],
+      "overlay_sheets": [
+        "frames_003248_003263.jpg",
+        "frames_003264_003279.jpg",
+        "frames_003280_003295.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "36f88fadda4b4cacaaa5396f18645626",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 3278,
+      "end_frame": 3282,
+      "review_window": [
+        3266,
+        3294
+      ],
+      "overlay_sheets": [
+        "frames_003264_003279.jpg",
+        "frames_003280_003295.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "bd89b0001ba349feb62beba94cc075e7",
+      "label": "punch_body",
+      "fighter": "Max Holloway",
+      "start_frame": 3280,
+      "end_frame": 3283,
+      "review_window": [
+        3268,
+        3295
+      ],
+      "overlay_sheets": [
+        "frames_003264_003279.jpg",
+        "frames_003280_003295.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "dd0974becc15425ea94c325e3a64e60a",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 3284,
+      "end_frame": 3292,
+      "review_window": [
+        3272,
+        3304
+      ],
+      "overlay_sheets": [
+        "frames_003264_003279.jpg",
+        "frames_003280_003295.jpg",
+        "frames_003296_003311.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b22ed5adc58d47b9a815b59631da8e3c",
+      "label": "other_strike",
+      "fighter": "Max Holloway",
+      "start_frame": 3296,
+      "end_frame": 3301,
+      "review_window": [
+        3284,
+        3313
+      ],
+      "overlay_sheets": [
+        "frames_003280_003295.jpg",
+        "frames_003296_003311.jpg",
+        "frames_003312_003327.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b5a2c0c82fc848c7b20896ed997d1d94",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 3296,
+      "end_frame": 3305,
+      "review_window": [
+        3284,
+        3317
+      ],
+      "overlay_sheets": [
+        "frames_003280_003295.jpg",
+        "frames_003296_003311.jpg",
+        "frames_003312_003327.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b1c01ab2568a4e8ab78abd941f4094dd",
+      "label": "punch_body",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 3568,
+      "end_frame": 3574,
+      "review_window": [
+        3556,
+        3586
+      ],
+      "overlay_sheets": [
+        "frames_003552_003567.jpg",
+        "frames_003568_003583.jpg",
+        "frames_003584_003599.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "79c33a90fcac4949b66b21cf41cb3945",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 3570,
+      "end_frame": 3576,
+      "review_window": [
+        3558,
+        3588
+      ],
+      "overlay_sheets": [
+        "frames_003552_003567.jpg",
+        "frames_003568_003583.jpg",
+        "frames_003584_003599.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7c5db5add67541909c3b4ede96576df9",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 3572,
+      "end_frame": 3577,
+      "review_window": [
+        3560,
+        3589
+      ],
+      "overlay_sheets": [
+        "frames_003552_003567.jpg",
+        "frames_003568_003583.jpg",
+        "frames_003584_003599.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "88c67fc041554a50bc0df8a66d7236ba",
+      "label": "punch_body",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 3664,
+      "end_frame": 3671,
+      "review_window": [
+        3652,
+        3683
+      ],
+      "overlay_sheets": [
+        "frames_003648_003663.jpg",
+        "frames_003664_003679.jpg",
+        "frames_003680_003695.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "cd2f2e7995f2490fb8240f96faf075a6",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 3672,
+      "end_frame": 3678,
+      "review_window": [
+        3660,
+        3690
+      ],
+      "overlay_sheets": [
+        "frames_003648_003663.jpg",
+        "frames_003664_003679.jpg",
+        "frames_003680_003695.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "0358e240101f4fdb976ecf992a5b79e0",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 3796,
+      "end_frame": 3807,
+      "review_window": [
+        3784,
+        3819
+      ],
+      "overlay_sheets": [
+        "frames_003776_003791.jpg",
+        "frames_003792_003807.jpg",
+        "frames_003808_003823.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "afddc43ec72240a28b937e9a12c28821",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 3810,
+      "end_frame": 3815,
+      "review_window": [
+        3798,
+        3827
+      ],
+      "overlay_sheets": [
+        "frames_003792_003807.jpg",
+        "frames_003808_003823.jpg",
+        "frames_003824_003839.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4210cac11dc94fa5b0d99b5e37114e74",
+      "label": "kick_leg",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 3816,
+      "end_frame": 3826,
+      "review_window": [
+        3804,
+        3838
+      ],
+      "overlay_sheets": [
+        "frames_003792_003807.jpg",
+        "frames_003808_003823.jpg",
+        "frames_003824_003839.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6c575e7d8fb44352b116dc20b7a70575",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 3844,
+      "end_frame": 3850,
+      "review_window": [
+        3832,
+        3862
+      ],
+      "overlay_sheets": [
+        "frames_003824_003839.jpg",
+        "frames_003840_003855.jpg",
+        "frames_003856_003871.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d947afc5cdfc4a7eb899f90a524bce21",
+      "label": "kick_leg",
+      "fighter": "Max Holloway",
+      "start_frame": 3848,
+      "end_frame": 3855,
+      "review_window": [
+        3836,
+        3867
+      ],
+      "overlay_sheets": [
+        "frames_003824_003839.jpg",
+        "frames_003840_003855.jpg",
+        "frames_003856_003871.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "1b2d2e1f98294feaadcf8943f7d1ca57",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 3856,
+      "end_frame": 3868,
+      "review_window": [
+        3844,
+        3880
+      ],
+      "overlay_sheets": [
+        "frames_003840_003855.jpg",
+        "frames_003856_003871.jpg",
+        "frames_003872_003887.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f67654e4732d4ee7b4f949e7c4aaccd9",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 3964,
+      "end_frame": 3971,
+      "review_window": [
+        3952,
+        3983
+      ],
+      "overlay_sheets": [
+        "frames_003952_003967.jpg",
+        "frames_003968_003983.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4e681cab87164c7885ce5e1accdd5ad6",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 3990,
+      "end_frame": 3995,
+      "review_window": [
+        3978,
+        4007
+      ],
+      "overlay_sheets": [
+        "frames_003968_003983.jpg",
+        "frames_003984_003999.jpg",
+        "frames_004000_004015.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "e863476136c546059c5bc32e1b076374",
+      "label": "punch_body",
+      "fighter": "Max Holloway",
+      "start_frame": 3992,
+      "end_frame": 4000,
+      "review_window": [
+        3980,
+        4012
+      ],
+      "overlay_sheets": [
+        "frames_003968_003983.jpg",
+        "frames_003984_003999.jpg",
+        "frames_004000_004015.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "42c9e89c157f4ffaa47aadaa29d8d7a1",
+      "label": "punch_body",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 4426,
+      "end_frame": 4431,
+      "review_window": [
+        4414,
+        4443
+      ],
+      "overlay_sheets": [
+        "frames_004400_004415.jpg",
+        "frames_004416_004431.jpg",
+        "frames_004432_004447.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "8e8dc694489149488ebaf6c5fe49e310",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 4431,
+      "end_frame": 4438,
+      "review_window": [
+        4419,
+        4450
+      ],
+      "overlay_sheets": [
+        "frames_004416_004431.jpg",
+        "frames_004432_004447.jpg",
+        "frames_004448_004463.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b75e6af67e234f5082fd02cbbe28248b",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 4472,
+      "end_frame": 4482,
+      "review_window": [
+        4460,
+        4494
+      ],
+      "overlay_sheets": [
+        "frames_004448_004463.jpg",
+        "frames_004464_004479.jpg",
+        "frames_004480_004495.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "0c201033b7a641fd99063827ce3f72a6",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 4486,
+      "end_frame": 4494,
+      "review_window": [
+        4474,
+        4506
+      ],
+      "overlay_sheets": [
+        "frames_004464_004479.jpg",
+        "frames_004480_004495.jpg",
+        "frames_004496_004511.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ec6182173dca4ce1a0e0fb69a9c019ed",
+      "label": "other_strike",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 4486,
+      "end_frame": 4500,
+      "review_window": [
+        4474,
+        4512
+      ],
+      "overlay_sheets": [
+        "frames_004464_004479.jpg",
+        "frames_004480_004495.jpg",
+        "frames_004496_004511.jpg",
+        "frames_004512_004527.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7d49fbc51603422ab684f3cde61e6009",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 4538,
+      "end_frame": 4545,
+      "review_window": [
+        4526,
+        4557
+      ],
+      "overlay_sheets": [
+        "frames_004512_004527.jpg",
+        "frames_004528_004543.jpg",
+        "frames_004544_004559.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "23658d8027fa47ca9858579a13a885e0",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 4550,
+      "end_frame": 4558,
+      "review_window": [
+        4538,
+        4570
+      ],
+      "overlay_sheets": [
+        "frames_004528_004543.jpg",
+        "frames_004544_004559.jpg",
+        "frames_004560_004575.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "2da701d5762b4dbc9c3de74a8f67f5c1",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 4651,
+      "end_frame": 4657,
+      "review_window": [
+        4639,
+        4669
+      ],
+      "overlay_sheets": [
+        "frames_004624_004639.jpg",
+        "frames_004640_004655.jpg",
+        "frames_004656_004671.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "1fa5908905c9468bac9e78779d7b690f",
+      "label": "punch_body",
+      "fighter": "Max Holloway",
+      "start_frame": 4655,
+      "end_frame": 4660,
+      "review_window": [
+        4643,
+        4672
+      ],
+      "overlay_sheets": [
+        "frames_004640_004655.jpg",
+        "frames_004656_004671.jpg",
+        "frames_004672_004687.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "126d5467aa03464980b2a03164197640",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 4658,
+      "end_frame": 4664,
+      "review_window": [
+        4646,
+        4676
+      ],
+      "overlay_sheets": [
+        "frames_004640_004655.jpg",
+        "frames_004656_004671.jpg",
+        "frames_004672_004687.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4ec9f772e0254526820e5c47aa2fe383",
+      "label": "punch_body",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 4658,
+      "end_frame": 4666,
+      "review_window": [
+        4646,
+        4678
+      ],
+      "overlay_sheets": [
+        "frames_004640_004655.jpg",
+        "frames_004656_004671.jpg",
+        "frames_004672_004687.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c1e7f3a637494398aaebeb71c406fdb1",
+      "label": "punch_body",
+      "fighter": "Max Holloway",
+      "start_frame": 4664,
+      "end_frame": 4671,
+      "review_window": [
+        4652,
+        4683
+      ],
+      "overlay_sheets": [
+        "frames_004640_004655.jpg",
+        "frames_004656_004671.jpg",
+        "frames_004672_004687.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f7d492772f4440789534ca4c49f59451",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 4801,
+      "end_frame": 4805,
+      "review_window": [
+        4789,
+        4817
+      ],
+      "overlay_sheets": [
+        "frames_004784_004799.jpg",
+        "frames_004800_004815.jpg",
+        "frames_004816_004831.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "790a8ad9cd964191b8b9e1e18ba02fa7",
+      "label": "punch_body",
+      "fighter": "Max Holloway",
+      "start_frame": 4801,
+      "end_frame": 4805,
+      "review_window": [
+        4789,
+        4817
+      ],
+      "overlay_sheets": [
+        "frames_004784_004799.jpg",
+        "frames_004800_004815.jpg",
+        "frames_004816_004831.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a141d7fb7c334049a6dbed2857f30eb1",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 4806,
+      "end_frame": 4812,
+      "review_window": [
+        4794,
+        4824
+      ],
+      "overlay_sheets": [
+        "frames_004784_004799.jpg",
+        "frames_004800_004815.jpg",
+        "frames_004816_004831.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b9ff47b7da6e4283a4fa3cd743fd66ba",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 4809,
+      "end_frame": 4814,
+      "review_window": [
+        4797,
+        4826
+      ],
+      "overlay_sheets": [
+        "frames_004784_004799.jpg",
+        "frames_004800_004815.jpg",
+        "frames_004816_004831.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "1ee7c542c74b42e890de881b2a1f204f",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 4818,
+      "end_frame": 4824,
+      "review_window": [
+        4806,
+        4836
+      ],
+      "overlay_sheets": [
+        "frames_004800_004815.jpg",
+        "frames_004816_004831.jpg",
+        "frames_004832_004847.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "17b7901a29ff4b6f8abc239b99cc8c62",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 4825,
+      "end_frame": 4831,
+      "review_window": [
+        4813,
+        4843
+      ],
+      "overlay_sheets": [
+        "frames_004800_004815.jpg",
+        "frames_004816_004831.jpg",
+        "frames_004832_004847.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "783eb704f56f4714a5633679ec276218",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 4832,
+      "end_frame": 4839,
+      "review_window": [
+        4820,
+        4851
+      ],
+      "overlay_sheets": [
+        "frames_004816_004831.jpg",
+        "frames_004832_004847.jpg",
+        "frames_004848_004863.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4eaa310e8bcc4f9f83a43df8fafa6d68",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 4924,
+      "end_frame": 4934,
+      "review_window": [
+        4912,
+        4946
+      ],
+      "overlay_sheets": [
+        "frames_004912_004927.jpg",
+        "frames_004928_004943.jpg",
+        "frames_004944_004959.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "9f329bacbb264c7dadf5b28a0bf75e09",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 4928,
+      "end_frame": 4935,
+      "review_window": [
+        4916,
+        4947
+      ],
+      "overlay_sheets": [
+        "frames_004912_004927.jpg",
+        "frames_004928_004943.jpg",
+        "frames_004944_004959.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b05b4047be034657b18ccfecbd3d48f6",
+      "label": "punch_body",
+      "fighter": "Max Holloway",
+      "start_frame": 4935,
+      "end_frame": 4940,
+      "review_window": [
+        4923,
+        4952
+      ],
+      "overlay_sheets": [
+        "frames_004912_004927.jpg",
+        "frames_004928_004943.jpg",
+        "frames_004944_004959.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "9073f65f8b1f4115aa67c4637a2b42d8",
+      "label": "punch_body",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 4935,
+      "end_frame": 4940,
+      "review_window": [
+        4923,
+        4952
+      ],
+      "overlay_sheets": [
+        "frames_004912_004927.jpg",
+        "frames_004928_004943.jpg",
+        "frames_004944_004959.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "801e3ec8d5774033aaed5adb7924adc1",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 4943,
+      "end_frame": 4948,
+      "review_window": [
+        4931,
+        4960
+      ],
+      "overlay_sheets": [
+        "frames_004928_004943.jpg",
+        "frames_004944_004959.jpg",
+        "frames_004960_004975.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f454d7f98d4c47b886ed4105f8658464",
+      "label": "punch_body",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 4943,
+      "end_frame": 4948,
+      "review_window": [
+        4931,
+        4960
+      ],
+      "overlay_sheets": [
+        "frames_004928_004943.jpg",
+        "frames_004944_004959.jpg",
+        "frames_004960_004975.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4a5995d5a7dd4b13a7ec122b67baa6de",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 5041,
+      "end_frame": 5050,
+      "review_window": [
+        5029,
+        5062
+      ],
+      "overlay_sheets": [
+        "frames_005024_005039.jpg",
+        "frames_005040_005055.jpg",
+        "frames_005056_005071.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "2eb36ee923f14a868c82aa26e2bd276e",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 5048,
+      "end_frame": 5057,
+      "review_window": [
+        5036,
+        5069
+      ],
+      "overlay_sheets": [
+        "frames_005024_005039.jpg",
+        "frames_005040_005055.jpg",
+        "frames_005056_005071.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ebc009000c5f4596af5ed1d37ed43bd3",
+      "label": "kick_body",
+      "fighter": "Max Holloway",
+      "start_frame": 5115,
+      "end_frame": 5123,
+      "review_window": [
+        5103,
+        5135
+      ],
+      "overlay_sheets": [
+        "frames_005088_005103.jpg",
+        "frames_005104_005119.jpg",
+        "frames_005120_005135.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a0295e990b13416b9435e53f7df046d8",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 5125,
+      "end_frame": 5132,
+      "review_window": [
+        5113,
+        5144
+      ],
+      "overlay_sheets": [
+        "frames_005104_005119.jpg",
+        "frames_005120_005135.jpg",
+        "frames_005136_005151.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "acb8578870fe4c9c8b5afc22b5ac408a",
+      "label": "punch_body",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 5126,
+      "end_frame": 5131,
+      "review_window": [
+        5114,
+        5143
+      ],
+      "overlay_sheets": [
+        "frames_005104_005119.jpg",
+        "frames_005120_005135.jpg",
+        "frames_005136_005151.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "005625aa9824472695d847ab53a998a6",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 5130,
+      "end_frame": 5138,
+      "review_window": [
+        5118,
+        5150
+      ],
+      "overlay_sheets": [
+        "frames_005104_005119.jpg",
+        "frames_005120_005135.jpg",
+        "frames_005136_005151.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "59f099deef664f8492a3f64fd9112d5a",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 5136,
+      "end_frame": 5144,
+      "review_window": [
+        5124,
+        5156
+      ],
+      "overlay_sheets": [
+        "frames_005120_005135.jpg",
+        "frames_005136_005151.jpg",
+        "frames_005152_005167.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "82cedf65fe4e45ca8b81d2235322d00b",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 5196,
+      "end_frame": 5200,
+      "review_window": [
+        5184,
+        5212
+      ],
+      "overlay_sheets": [
+        "frames_005184_005199.jpg",
+        "frames_005200_005215.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "dfbf37b53d40430e877b9755b61ee89a",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 5202,
+      "end_frame": 5206,
+      "review_window": [
+        5190,
+        5218
+      ],
+      "overlay_sheets": [
+        "frames_005184_005199.jpg",
+        "frames_005200_005215.jpg",
+        "frames_005216_005231.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "69fefb048586470eb0f13990183da48d",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 5205,
+      "end_frame": 5213,
+      "review_window": [
+        5193,
+        5225
+      ],
+      "overlay_sheets": [
+        "frames_005184_005199.jpg",
+        "frames_005200_005215.jpg",
+        "frames_005216_005231.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a5e8f056705b4b47b9b17f894e8a6fe8",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 5328,
+      "end_frame": 5334,
+      "review_window": [
+        5316,
+        5346
+      ],
+      "overlay_sheets": [
+        "frames_005312_005327.jpg",
+        "frames_005328_005343.jpg",
+        "frames_005344_005359.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "89fa7ec5828e458686292c0ee83900e8",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 5338,
+      "end_frame": 5344,
+      "review_window": [
+        5326,
+        5356
+      ],
+      "overlay_sheets": [
+        "frames_005312_005327.jpg",
+        "frames_005328_005343.jpg",
+        "frames_005344_005359.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ab6d9509538b46099571a0e3c31de95c",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 5368,
+      "end_frame": 5372,
+      "review_window": [
+        5356,
+        5384
+      ],
+      "overlay_sheets": [
+        "frames_005344_005359.jpg",
+        "frames_005360_005375.jpg",
+        "frames_005376_005391.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b2336aad5ad84d6b9083beba529c3659",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 5370,
+      "end_frame": 5381,
+      "review_window": [
+        5358,
+        5393
+      ],
+      "overlay_sheets": [
+        "frames_005344_005359.jpg",
+        "frames_005360_005375.jpg",
+        "frames_005376_005391.jpg",
+        "frames_005392_005407.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "5f2a09383f7745adacd4fdacc5b87156",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 5384,
+      "end_frame": 5391,
+      "review_window": [
+        5372,
+        5403
+      ],
+      "overlay_sheets": [
+        "frames_005360_005375.jpg",
+        "frames_005376_005391.jpg",
+        "frames_005392_005407.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c291406164fb445ba60793f6939fe08e",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 5393,
+      "end_frame": 5407,
+      "review_window": [
+        5381,
+        5419
+      ],
+      "overlay_sheets": [
+        "frames_005376_005391.jpg",
+        "frames_005392_005407.jpg",
+        "frames_005408_005423.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "66aa200a191e45d0a433d52db5be8f9a",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 5520,
+      "end_frame": 5524,
+      "review_window": [
+        5508,
+        5536
+      ],
+      "overlay_sheets": [
+        "frames_005504_005519.jpg",
+        "frames_005520_005535.jpg",
+        "frames_005536_005551.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d62226f8124748268b287615066927ed",
+      "label": "other_strike",
+      "fighter": "Max Holloway",
+      "start_frame": 6162,
+      "end_frame": 6175,
+      "review_window": [
+        6150,
+        6187
+      ],
+      "overlay_sheets": [
+        "frames_006144_006159.jpg",
+        "frames_006160_006175.jpg",
+        "frames_006176_006191.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "23ebe6ac45ba41dcae1bfb5cd718a02a",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 6371,
+      "end_frame": 6380,
+      "review_window": [
+        6359,
+        6392
+      ],
+      "overlay_sheets": [
+        "frames_006352_006367.jpg",
+        "frames_006368_006383.jpg",
+        "frames_006384_006399.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4ed50bcb4fbd4e64a863f7ea5c0c6dbf",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 6390,
+      "end_frame": 6399,
+      "review_window": [
+        6378,
+        6411
+      ],
+      "overlay_sheets": [
+        "frames_006368_006383.jpg",
+        "frames_006384_006399.jpg",
+        "frames_006400_006415.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "1f7dec5b71d742b687b9e41d57e9cc4a",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 6502,
+      "end_frame": 6509,
+      "review_window": [
+        6490,
+        6521
+      ],
+      "overlay_sheets": [
+        "frames_006480_006495.jpg",
+        "frames_006496_006511.jpg",
+        "frames_006512_006527.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "3a9f35a5f234473e9e3a4f59751c0475",
+      "label": "kick_leg",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 6510,
+      "end_frame": 6519,
+      "review_window": [
+        6498,
+        6531
+      ],
+      "overlay_sheets": [
+        "frames_006496_006511.jpg",
+        "frames_006512_006527.jpg",
+        "frames_006528_006543.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d6e1e3e3f6c445a280f926321644b392",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 6518,
+      "end_frame": 6532,
+      "review_window": [
+        6506,
+        6544
+      ],
+      "overlay_sheets": [
+        "frames_006496_006511.jpg",
+        "frames_006512_006527.jpg",
+        "frames_006528_006543.jpg",
+        "frames_006544_006559.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "37a9cf301b894e5eba0dfb5bf542850b",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 6522,
+      "end_frame": 6529,
+      "review_window": [
+        6510,
+        6541
+      ],
+      "overlay_sheets": [
+        "frames_006496_006511.jpg",
+        "frames_006512_006527.jpg",
+        "frames_006528_006543.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ebf44caa35004a7eb890fa752e234d35",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 6533,
+      "end_frame": 6543,
+      "review_window": [
+        6521,
+        6555
+      ],
+      "overlay_sheets": [
+        "frames_006512_006527.jpg",
+        "frames_006528_006543.jpg",
+        "frames_006544_006559.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6d2000649a2b4c4da1a23edd6c4b892a",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 6617,
+      "end_frame": 6625,
+      "review_window": [
+        6605,
+        6637
+      ],
+      "overlay_sheets": [
+        "frames_006592_006607.jpg",
+        "frames_006608_006623.jpg",
+        "frames_006624_006639.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ac2a414eb00543fab0ba70a47909fa46",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 6688,
+      "end_frame": 6696,
+      "review_window": [
+        6676,
+        6708
+      ],
+      "overlay_sheets": [
+        "frames_006672_006687.jpg",
+        "frames_006688_006703.jpg",
+        "frames_006704_006719.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a4b2e1f634bc4153a02e0908f805332b",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 6699,
+      "end_frame": 6709,
+      "review_window": [
+        6687,
+        6721
+      ],
+      "overlay_sheets": [
+        "frames_006672_006687.jpg",
+        "frames_006688_006703.jpg",
+        "frames_006704_006719.jpg",
+        "frames_006720_006735.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "601c082c1c564318a25e34d7380f5626",
+      "label": "kick_leg",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 6772,
+      "end_frame": 6779,
+      "review_window": [
+        6760,
+        6791
+      ],
+      "overlay_sheets": [
+        "frames_006752_006767.jpg",
+        "frames_006768_006783.jpg",
+        "frames_006784_006799.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7b2f929189444c8d88c9bdf27b444452",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 6780,
+      "end_frame": 6789,
+      "review_window": [
+        6768,
+        6801
+      ],
+      "overlay_sheets": [
+        "frames_006768_006783.jpg",
+        "frames_006784_006799.jpg",
+        "frames_006800_006815.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "93e05257d93f40499da2109ebb97d50b",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 6781,
+      "end_frame": 6788,
+      "review_window": [
+        6769,
+        6800
+      ],
+      "overlay_sheets": [
+        "frames_006768_006783.jpg",
+        "frames_006784_006799.jpg",
+        "frames_006800_006815.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "e0ef4b0d030349cca36d6d3440318744",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 6865,
+      "end_frame": 6873,
+      "review_window": [
+        6853,
+        6885
+      ],
+      "overlay_sheets": [
+        "frames_006848_006863.jpg",
+        "frames_006864_006879.jpg",
+        "frames_006880_006895.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "fb1f4d30065042a992fd86162046ffd5",
+      "label": "other_strike",
+      "fighter": "Max Holloway",
+      "start_frame": 6934,
+      "end_frame": 6949,
+      "review_window": [
+        6922,
+        6961
+      ],
+      "overlay_sheets": [
+        "frames_006912_006927.jpg",
+        "frames_006928_006943.jpg",
+        "frames_006944_006959.jpg",
+        "frames_006960_006975.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "aeba545d2e44451e9f2c9439f86c27e6",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 7075,
+      "end_frame": 7085,
+      "review_window": [
+        7063,
+        7097
+      ],
+      "overlay_sheets": [
+        "frames_007056_007071.jpg",
+        "frames_007072_007087.jpg",
+        "frames_007088_007103.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "41b17bc95c0f4ca5b697989f02cbbf7b",
+      "label": "kick_leg",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 7304,
+      "end_frame": 7316,
+      "review_window": [
+        7292,
+        7328
+      ],
+      "overlay_sheets": [
+        "frames_007280_007295.jpg",
+        "frames_007296_007311.jpg",
+        "frames_007312_007327.jpg",
+        "frames_007328_007343.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ecae3f4b36304e8ba3c0c7672e920f14",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 7313,
+      "end_frame": 7323,
+      "review_window": [
+        7301,
+        7335
+      ],
+      "overlay_sheets": [
+        "frames_007296_007311.jpg",
+        "frames_007312_007327.jpg",
+        "frames_007328_007343.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "029d1e14b3304007b3820b32ed4a66d8",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 7326,
+      "end_frame": 7338,
+      "review_window": [
+        7314,
+        7350
+      ],
+      "overlay_sheets": [
+        "frames_007312_007327.jpg",
+        "frames_007328_007343.jpg",
+        "frames_007344_007359.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "9442c1b3f34e41839226d380459f7ad9",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 7330,
+      "end_frame": 7340,
+      "review_window": [
+        7318,
+        7352
+      ],
+      "overlay_sheets": [
+        "frames_007312_007327.jpg",
+        "frames_007328_007343.jpg",
+        "frames_007344_007359.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7be89f5ac1234c3ca77d1ab2383633f0",
+      "label": "kick_leg",
+      "fighter": "Max Holloway",
+      "start_frame": 7397,
+      "end_frame": 7408,
+      "review_window": [
+        7385,
+        7420
+      ],
+      "overlay_sheets": [
+        "frames_007376_007391.jpg",
+        "frames_007392_007407.jpg",
+        "frames_007408_007423.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "fc3286f007c048fca82d775566312b86",
+      "label": "punch_body",
+      "fighter": "Max Holloway",
+      "start_frame": 7558,
+      "end_frame": 7565,
+      "review_window": [
+        7546,
+        7577
+      ],
+      "overlay_sheets": [
+        "frames_007536_007551.jpg",
+        "frames_007552_007567.jpg",
+        "frames_007568_007583.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "84d4bace6e984a6991c9139233cae217",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 7578,
+      "end_frame": 7586,
+      "review_window": [
+        7566,
+        7598
+      ],
+      "overlay_sheets": [
+        "frames_007552_007567.jpg",
+        "frames_007568_007583.jpg",
+        "frames_007584_007599.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "3fa4e5d0604c4260a0e896fe945997cf",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 7610,
+      "end_frame": 7619,
+      "review_window": [
+        7598,
+        7631
+      ],
+      "overlay_sheets": [
+        "frames_007584_007599.jpg",
+        "frames_007600_007615.jpg",
+        "frames_007616_007631.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "06a581f5328d4625bc5aca74abe4a4ed",
+      "label": "kick_leg",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 7618,
+      "end_frame": 7630,
+      "review_window": [
+        7606,
+        7642
+      ],
+      "overlay_sheets": [
+        "frames_007600_007615.jpg",
+        "frames_007616_007631.jpg",
+        "frames_007632_007647.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "59c4d60174954d12a6cad257ff3f9c8a",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 7618,
+      "end_frame": 7628,
+      "review_window": [
+        7606,
+        7640
+      ],
+      "overlay_sheets": [
+        "frames_007600_007615.jpg",
+        "frames_007616_007631.jpg",
+        "frames_007632_007647.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "9a80743053dc4adcb637bd8ff91d6686",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 7731,
+      "end_frame": 7740,
+      "review_window": [
+        7719,
+        7752
+      ],
+      "overlay_sheets": [
+        "frames_007712_007727.jpg",
+        "frames_007728_007743.jpg",
+        "frames_007744_007759.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a7c4291b34f74593b7115f452a5e408c",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 7841,
+      "end_frame": 7853,
+      "review_window": [
+        7829,
+        7865
+      ],
+      "overlay_sheets": [
+        "frames_007824_007839.jpg",
+        "frames_007840_007855.jpg",
+        "frames_007856_007871.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6e6275980f8646d29d9a6760f1446e9e",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 7925,
+      "end_frame": 7939,
+      "review_window": [
+        7913,
+        7951
+      ],
+      "overlay_sheets": [
+        "frames_007904_007919.jpg",
+        "frames_007920_007935.jpg",
+        "frames_007936_007951.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6b06021a38a14282a17bc06b1c62f946",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 8132,
+      "end_frame": 8147,
+      "review_window": [
+        8120,
+        8159
+      ],
+      "overlay_sheets": [
+        "frames_008112_008127.jpg",
+        "frames_008128_008143.jpg",
+        "frames_008144_008159.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "481cc1ec63244da295c23be379838efa",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 8146,
+      "end_frame": 8158,
+      "review_window": [
+        8134,
+        8170
+      ],
+      "overlay_sheets": [
+        "frames_008128_008143.jpg",
+        "frames_008144_008159.jpg",
+        "frames_008160_008175.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "fadb8ccebe8b49fa95652c5b148f5289",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 8157,
+      "end_frame": 8169,
+      "review_window": [
+        8145,
+        8181
+      ],
+      "overlay_sheets": [
+        "frames_008144_008159.jpg",
+        "frames_008160_008175.jpg",
+        "frames_008176_008191.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "51c1641f6314431592e5465966c92c78",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 8162,
+      "end_frame": 8172,
+      "review_window": [
+        8150,
+        8184
+      ],
+      "overlay_sheets": [
+        "frames_008144_008159.jpg",
+        "frames_008160_008175.jpg",
+        "frames_008176_008191.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d0090202fc874f11a1453d25ea9e7295",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 8221,
+      "end_frame": 8231,
+      "review_window": [
+        8209,
+        8243
+      ],
+      "overlay_sheets": [
+        "frames_008208_008223.jpg",
+        "frames_008224_008239.jpg",
+        "frames_008240_008255.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "e87dd993f9824f189e0fe8d4ab1ffcca",
+      "label": "punch_head",
+      "fighter": "Max Holloway",
+      "start_frame": 8229,
+      "end_frame": 8241,
+      "review_window": [
+        8217,
+        8253
+      ],
+      "overlay_sheets": [
+        "frames_008208_008223.jpg",
+        "frames_008224_008239.jpg",
+        "frames_008240_008255.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d446d2d2a7e74cad8771622c1d47eda4",
+      "label": "other_strike",
+      "fighter": "Max Holloway",
+      "start_frame": 8277,
+      "end_frame": 8296,
+      "review_window": [
+        8265,
+        8308
+      ],
+      "overlay_sheets": [
+        "frames_008256_008271.jpg",
+        "frames_008272_008287.jpg",
+        "frames_008288_008303.jpg",
+        "frames_008304_008319.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4be514e15f864b4f863a1fb80ced9caa",
+      "label": "punch_head",
+      "fighter": "Alexander Volkanovski",
+      "start_frame": 8352,
+      "end_frame": 8364,
+      "review_window": [
+        8340,
+        8376
+      ],
+      "overlay_sheets": [
+        "frames_008336_008351.jpg",
+        "frames_008352_008367.jpg",
+        "frames_008368_008383.jpg"
+      ],
+      "identity_review": "pending"
+    }
+  ]
+}
