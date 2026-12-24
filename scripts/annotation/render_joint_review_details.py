@@ -107,7 +107,7 @@ def main(round_number, fight, intervals):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('round', type=int, choices=range(1, 6))
-    parser.add_argument('--fight', choices=('i', 'ii'), required=True)
+    parser.add_argument('--fight', choices=('i', 'ii', 'bh', 'bf', 'bf2', 'by', 'cd', 'ci', 'hr', 'fd', 'th', 'db2', 'sj', 'jk'), required=True)
     parser.add_argument('--frames', nargs='+', required=True, metavar='START:END')
     args = parser.parse_args()
     main(args.round, args.fight, args.frames)

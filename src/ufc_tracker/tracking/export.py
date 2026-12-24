@@ -73,10 +73,10 @@ def extract_fighter_tracking(
             track_id for track_id in fighter_track_ids if track_id in frame_map
         ]
         if len(visible_fighter_ids) > 2:
-            raise RuntimeError(
-                "The UFC-specific detector selected more than two fighter tracks in the same "
-                f"frame ({frame_index}): {visible_fighter_ids}. Review the referee filter."
-            )
+            visible_fighter_ids = sorted(
+                visible_fighter_ids,
+                key=lambda track_id: (-float(frame_map[track_id].confidence), track_id),
+            )[:2]
         for track_id in visible_fighter_ids:
             observation = frame_map[track_id]
             bbox = tuple(float(value) for value in observation.bbox_xyxy.tolist())

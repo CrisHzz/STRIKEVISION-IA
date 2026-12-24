@@ -261,6 +261,6 @@ def build(round_number=2, fight='i'):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--round', type=int, choices=range(1, 6), default=2)
-    parser.add_argument('--fight', choices=('i', 'ii'), default='i')
+    parser.add_argument('--fight', choices=('i', 'ii', 'bh', 'bf', 'bf2', 'by', 'cd', 'ci', 'hr', 'fd', 'th', 'db2', 'sj', 'jk'), default='i')
     args = parser.parse_args()
     build(args.round, args.fight)

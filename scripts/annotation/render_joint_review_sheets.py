@@ -159,6 +159,6 @@ def render(round_number, fight):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('round', type=int, choices=range(1, 6))
-    parser.add_argument('--fight', choices=('i', 'ii'), required=True)
+    parser.add_argument('--fight', choices=('i', 'ii', 'bh', 'bf', 'bf2', 'by', 'cd', 'ci', 'hr', 'fd', 'th', 'db2', 'sj', 'jk'), required=True)
     args = parser.parse_args()
     render(args.round, args.fight)

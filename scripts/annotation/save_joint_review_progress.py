@@ -62,7 +62,7 @@ def main(round_number, fight, sheet_numbers, flags):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('round', type=int, choices=range(1, 6))
-    parser.add_argument('--fight', choices=('i', 'ii'), required=True)
+    parser.add_argument('--fight', choices=('i', 'ii', 'bh', 'bf', 'bf2', 'by', 'cd', 'ci', 'hr', 'fd', 'th', 'db2', 'sj', 'jk'), required=True)
     parser.add_argument('--sheets', type=int, nargs='+', required=True)
     parser.add_argument('--flag', action='append', default=[],
                         help='start:end:fighter:reason; frames must have been inspected')

@@ -3,7 +3,7 @@ import argparse
 import json
 
 from build_round2_refinement_masks import build
-from prepare_round2_refinement import ROOT, read, round_paths, save, sha
+from prepare_round2_refinement import FIGHT_FIGHTERS, ROOT, read, round_paths, save, sha
 
 
 def commit(round_number, ranges, fight='i', replace_unresolved=False, replace_reviewed=False):
@@ -27,7 +27,8 @@ def commit(round_number, ranges, fight='i', replace_unresolved=False, replace_re
             if line.strip():
                 row = json.loads(line)
                 rows[(row['frame_index'], str(row['fighter_id']))] = (line_number, row)
-    for first, last, holloway, volkanovski in ranges:
+    fighter_a, fighter_b = FIGHT_FIGHTERS[fight]
+    for first, last, slot_a, slot_b in ranges:
         assert 0 <= first <= last < inventory['frame_count']
         for frame in range(first, last + 1):
             if frame not in required:
@@ -35,7 +36,7 @@ def commit(round_number, ranges, fight='i', replace_unresolved=False, replace_re
             sheet = manifest['sheets'][frame // 16]['file']
             assert (destination / 'overlays' / sheet).is_file()
             fighters = {}
-            for name, slot in (('Max Holloway', holloway), ('Alexander Volkanovski', volkanovski)):
+            for name, slot in ((fighter_a, slot_a), (fighter_b, slot_b)):
                 if slot in ('1', '2'):
                     line_number, row = rows[(frame, slot)]
                     if not row['visible'] or row['track_id'] < 0:
@@ -47,7 +48,7 @@ def commit(round_number, ranges, fight='i', replace_unresolved=False, replace_re
                 else:
                     assert slot in ('absent', 'wrong_person', 'duplicate', 'unresolved')
                     fighters[name] = {'status': slot}
-            assert holloway != volkanovski or holloway not in ('1', '2')
+            assert slot_a != slot_b or slot_a not in ('1', '2')
             decision = {
                 'frame_index': frame,
                 'fighters': fighters,
@@ -61,7 +62,7 @@ def commit(round_number, ranges, fight='i', replace_unresolved=False, replace_re
                 previous = decisions[frame]
                 previous_unresolved = all(
                     previous.get('fighters', {}).get(name, {}).get('status') == 'unresolved'
-                    for name in ('Max Holloway', 'Alexander Volkanovski')
+                    for name in (fighter_a, fighter_b)
                 ) and previous.get('review_status') == 'not_individually_reviewed'
                 previous_reviewed = previous.get('review_status') in {
                     'anchor_inspected', 'visually_reviewed'
@@ -87,14 +88,14 @@ def commit(round_number, ranges, fight='i', replace_unresolved=False, replace_re
     saved['verified_anchor_frames'] = [
         item['frame_index'] for item in reviewed_frames
         if all(item['fighters'][name]['status'] == 'verified'
-               for name in ('Max Holloway', 'Alexander Volkanovski'))
+               for name in (fighter_a, fighter_b))
     ]
     saved['status_counts_by_fighter'] = {
         name: {
             status: sum(item['fighters'][name]['status'] == status for item in reviewed_frames)
             for status in ('verified', 'unresolved', 'absent', 'wrong_person', 'duplicate')
         }
-        for name in ('Max Holloway', 'Alexander Volkanovski')
+        for name in (fighter_a, fighter_b)
     }
     saved['visual_review_complete'] = (
         len(decisions) == len(required)
@@ -125,7 +126,7 @@ def commit(round_number, ranges, fight='i', replace_unresolved=False, replace_re
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--round', type=int, choices=range(1, 6), required=True)
-    parser.add_argument('--fight', choices=('i', 'ii'), default='i')
+    parser.add_argument('--fight', choices=('i', 'ii', 'bh', 'bf', 'bf2', 'by', 'cd', 'ci', 'hr', 'fd', 'th', 'db2', 'sj', 'jk'), default='i')
     parser.add_argument(
         '--replace-unresolved', action='store_true',
         help='replace only generated not-individually-reviewed placeholders with inspected decisions',

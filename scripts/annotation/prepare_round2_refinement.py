@@ -15,6 +15,46 @@ BASE = ROOT / 'output/annotation_audits/volkanovski_holloway_i'
 STEM = 'alexander_volkanovski_vs_max_holloway_i_ufc_245__t_5G7bGTPxs'
 BASE_II = ROOT / 'output/annotation_audits/volkanovski_holloway_ii'
 STEM_II = 'alexander_volkanovski_vs_max_holloway_ii_ufc_251__rXVF_mTnTbc'
+BASE_BH = ROOT / 'output/annotation_audits/barboza_hooker'
+STEM_BH = 'edson_barboza_vs_dan_hooker_ufc_milwaukee__ohgMDvJtY_M'
+BASE_BF = ROOT / 'output/annotation_audits/barboza_felder_i'
+STEM_BF = 'edson_barboza_vs_paul_felder_i_ufc_on_fox_16___NIvoVLKMRo'
+BASE_BF2 = ROOT / 'output/annotation_audits/barboza_felder_ii'
+STEM_BF2 = 'edson_barboza_vs_paul_felder_ii_ufc_242__-4MUKTQ7SqM'
+BASE_BY = ROOT / 'output/annotation_audits/barboza_yusuff'
+STEM_BY = 'edson_barboza_vs_sodiq_yusuff_ufc_vegas_81__XCBnO1MZWVs'
+BASE_CD = ROOT / 'output/annotation_audits/condit_diaz'
+STEM_CD = 'carlos_condit_vs_nick_diaz_ufc_143__QKC_fzMXUD8'
+BASE_CI = ROOT / 'output/annotation_audits/cerrone_iaquinta'
+STEM_CI = 'donald_cerrone_vs_al_iaquinta_ufc_ottawa__HCS-vt1ipT8'
+BASE_HR = ROOT / 'output/annotation_audits/holloway_rodriguez'
+STEM_HR = 'max_holloway_vs_yair_rodriguez_ufc_vegas_42__PHzT9Wl8HYQ'
+BASE_FD = ROOT / 'output/annotation_audits/fiziev_diakiese'
+STEM_FD = 'rafael_fiziev_vs_marc_diakiese_ufc_fight_island_2__dIXqbcvQghQ'
+BASE_TH = ROOT / 'output/annotation_audits/thompson_holland'
+BASE_DB2 = ROOT / 'output/annotation_audits/dillashaw_barao_ii'
+BASE_SJ = ROOT / 'output/annotation_audits/shevchenko_joanna'
+BASE_JK = ROOT / 'output/annotation_audits/joanna_kowalkiewicz'
+STEM_TH = 'stephen_thompson_vs_kevin_holland_ufc_orlando__9yv28rKSYpY'
+STEM_DB2 = 'tj_dillashaw_vs_renan_barao_ii_ufc_on_fox_16__Z1EQ3DkkswE'
+STEM_SJ = 'valentina_shevchenko_vs_joanna_jedrzejczyk_ufc_231__prqYZSDpZIA'
+STEM_JK = 'joanna_jedrzejczyk_vs_karolina_kowalkiewicz_ufc_205__cvpzcWDjSrc'
+FIGHT_FIGHTERS = {
+    'i': ('Max Holloway', 'Alexander Volkanovski'),
+    'ii': ('Max Holloway', 'Alexander Volkanovski'),
+    'bh': ('edson_barboza', 'dan_hooker'),
+    'bf': ('edson_barboza', 'paul_felder'),
+    'bf2': ('edson_barboza', 'paul_felder'),
+    'by': ('edson_barboza', 'sodiq_yusuff'),
+    'cd': ('carlos_condit', 'nick_diaz'),
+    'ci': ('donald_cerrone', 'al_iaquinta'),
+    'hr': ('max_holloway', 'yair_rodriguez'),
+    'fd': ('rafael_fiziev', 'marc_diakiese'),
+    'th': ('stephen_thompson', 'kevin_holland'),
+    'db2': ('tj_dillashaw', 'renan_barao'),
+    'sj': ('valentina_shevchenko', 'joanna_jedrzejczyk'),
+    'jk': ('joanna_jedrzejczyk', 'karolina_kowalkiewicz'),
+}
 EDGES = (
     ('left_shoulder', 'right_shoulder'), ('left_hip', 'right_hip'),
     *((side + '_' + a, side + '_' + b) for side in ('left', 'right')
@@ -46,6 +86,102 @@ def round_paths(round_number, fight='i'):
             ROOT / 'data/processed/poses_direct_actions' / stem,
             BASE_II / f'{round_name}_all_frames',
             BASE_II / f'{round_name}_refinement',
+            ROOT / 'data/annotations/action_strikes_direct_v1' / f'{stem}.json',
+        )
+    if fight == 'bh':
+        stem = f'{STEM_BH}__{round_name}'
+        return (
+            ROOT / 'data/processed/poses_direct_actions' / stem,
+            BASE_BH / f'{round_name}_all_frames',
+            BASE_BH / f'{round_name}_refinement',
+            ROOT / 'data/annotations/action_strikes_direct_v1' / f'{stem}.json',
+        )
+    if fight == 'bf':
+        stem = f'{STEM_BF}__{round_name}'
+        return (
+            ROOT / 'data/processed/poses_direct_actions' / stem,
+            BASE_BF / f'{round_name}_all_frames',
+            BASE_BF / f'{round_name}_refinement',
+            ROOT / 'data/annotations/action_strikes_direct_v1' / f'{stem}.json',
+        )
+    if fight == 'bf2':
+        stem = f'{STEM_BF2}__{round_name}'
+        return (
+            ROOT / 'data/processed/poses_direct_actions' / stem,
+            BASE_BF2 / f'{round_name}_all_frames',
+            BASE_BF2 / f'{round_name}_refinement',
+            ROOT / 'data/annotations/action_strikes_direct_v1' / f'{stem}.json',
+        )
+    if fight == 'by':
+        stem = f'{STEM_BY}__{round_name}'
+        return (
+            ROOT / 'data/processed/poses_direct_actions' / stem,
+            BASE_BY / f'{round_name}_all_frames',
+            BASE_BY / f'{round_name}_refinement',
+            ROOT / 'data/annotations/action_strikes_direct_v1' / f'{stem}.json',
+        )
+    if fight == 'cd':
+        stem = f'{STEM_CD}__{round_name}'
+        return (
+            ROOT / 'data/processed/poses_direct_actions' / stem,
+            BASE_CD / f'{round_name}_all_frames',
+            BASE_CD / f'{round_name}_refinement',
+            ROOT / 'data/annotations/action_strikes_direct_v1' / f'{stem}.json',
+        )
+    if fight == 'ci':
+        stem = f'{STEM_CI}__{round_name}'
+        return (
+            ROOT / 'data/processed/poses_direct_actions' / stem,
+            BASE_CI / f'{round_name}_all_frames',
+            BASE_CI / f'{round_name}_refinement',
+            ROOT / 'data/annotations/action_strikes_direct_v1' / f'{stem}.json',
+        )
+    if fight == 'hr':
+        stem = f'{STEM_HR}__{round_name}'
+        return (
+            ROOT / 'data/processed/poses_direct_actions' / stem,
+            BASE_HR / f'{round_name}_all_frames',
+            BASE_HR / f'{round_name}_refinement',
+            ROOT / 'data/annotations/action_strikes_direct_v1' / f'{stem}.json',
+        )
+    if fight == 'fd':
+        stem = f'{STEM_FD}__{round_name}'
+        return (
+            ROOT / 'data/processed/poses_direct_actions' / stem,
+            BASE_FD / f'{round_name}_all_frames',
+            BASE_FD / f'{round_name}_refinement',
+            ROOT / 'data/annotations/action_strikes_direct_v1' / f'{stem}.json',
+        )
+    if fight == 'th':
+        stem = f'{STEM_TH}__{round_name}'
+        return (
+            ROOT / 'data/processed/poses_direct_actions' / stem,
+            BASE_TH / f'{round_name}_all_frames',
+            BASE_TH / f'{round_name}_refinement',
+            ROOT / 'data/annotations/action_strikes_direct_v1' / f'{stem}.json',
+        )
+    if fight == 'db2':
+        stem = f'{STEM_DB2}__{round_name}'
+        return (
+            ROOT / 'data/processed/poses_direct_actions' / stem,
+            BASE_DB2 / f'{round_name}_all_frames',
+            BASE_DB2 / f'{round_name}_refinement',
+            ROOT / 'data/annotations/action_strikes_direct_v1' / f'{stem}.json',
+        )
+    if fight == 'sj':
+        stem = f'{STEM_SJ}__{round_name}'
+        return (
+            ROOT / 'data/processed/poses_direct_actions' / stem,
+            BASE_SJ / f'{round_name}_all_frames',
+            BASE_SJ / f'{round_name}_refinement',
+            ROOT / 'data/annotations/action_strikes_direct_v1' / f'{stem}.json',
+        )
+    if fight == 'jk':
+        stem = f'{STEM_JK}__{round_name}'
+        return (
+            ROOT / 'data/processed/poses_direct_actions' / stem,
+            BASE_JK / f'{round_name}_all_frames',
+            BASE_JK / f'{round_name}_refinement',
             ROOT / 'data/annotations/action_strikes_direct_v1' / f'{stem}.json',
         )
     if fight != 'i':
@@ -218,7 +354,7 @@ def main(inventory_only=False, round_number=2, fight='i'):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--round', type=int, choices=range(1, 6), default=2)
-    parser.add_argument('--fight', choices=('i', 'ii'), default='i')
+    parser.add_argument('--fight', choices=('i', 'ii', 'bh', 'bf', 'bf2', 'by', 'cd', 'ci', 'hr', 'fd', 'th', 'db2', 'sj', 'jk'), default='i')
     parser.add_argument('--inventory-only', action='store_true')
     args = parser.parse_args()
     main(args.inventory_only, args.round, args.fight)

@@ -234,7 +234,7 @@ def validate(round_number, fight='i', allow_partial_identity=False, output_name=
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('rounds', type=int, choices=range(1, 6), nargs='+')
-    parser.add_argument('--fight', choices=('i', 'ii'), default='i')
+    parser.add_argument('--fight', choices=('i', 'ii', 'bh', 'bf', 'bf2', 'by', 'cd', 'ci', 'hr', 'fd', 'th', 'db2', 'sj', 'jk'), default='i')
     parser.add_argument('--allow-partial-identity', action='store_true',
                         help='Run v4 with explicit per-frame missing-pose masks; never infer identity.')
     parser.add_argument('--output-name', help='Optional report filename under the refinement directory.')
