@@ -1,0 +1,1928 @@
+{
+  "schema_version": "direct_strike_actions_v1",
+  "source_type": "frame_review_manifest",
+  "source_sha256": "3a0695f2773ab1c885084d67048e0ab182b2172ba665052b71b50459e3efbc91",
+  "video": "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\data\\splits\\fights_remaining_mixed\\stephen_thompson_vs_kevin_holland_ufc_orlando__9yv28rKSYpY__round1.mp4",
+  "fps": 29.97002997002997,
+  "frame_count": 9231,
+  "revision": 100,
+  "actions": [
+    {
+      "start_frame": 89,
+      "end_frame": 92,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000080_000095.jpg"
+      ],
+      "note": "Holland steps in and throws a lead left punch toward Thompson's head before kicking.",
+      "annotated_at": "2026-12-15T13:58:01.122317+00:00",
+      "action_id": "60a54d3f36874306a86fc96a6d9d48d4",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 94,
+      "end_frame": 105,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000080_000095.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000096_000111.jpg"
+      ],
+      "note": "Holland throws a left body kick that Thompson blocks/catches.",
+      "annotated_at": "2026-12-15T13:58:01.132352+00:00",
+      "action_id": "3f94996ee73d430c9bb4f2ca793f8b6c",
+      "label": "kick_body",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 166,
+      "end_frame": 171,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000160_000175.jpg"
+      ],
+      "note": "Holland swings a left hook/punch toward Thompson's head as Thompson circles out.",
+      "annotated_at": "2026-12-15T13:58:01.144377+00:00",
+      "action_id": "e832894a4c204e3cb03621fd8b521f85",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 288,
+      "end_frame": 296,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000288_000303.jpg"
+      ],
+      "note": "Thompson pivots and throws a right leg kick toward Holland's lead leg",
+      "annotated_at": "2026-12-15T13:58:01.154798+00:00",
+      "action_id": "531e4acef4e34aacaf7114014d0f8f72",
+      "label": "kick_leg",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 439,
+      "end_frame": 456,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000432_000447.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000448_000463.jpg"
+      ],
+      "note": "Holland chambers and throws a lead-leg kick to Thompson's body",
+      "annotated_at": "2026-12-15T13:58:01.169065+00:00",
+      "action_id": "a88ad34b4d0c410780994b488cf9aba5",
+      "label": "kick_body",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 465,
+      "end_frame": 472,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000464_000479.jpg"
+      ],
+      "note": "Holland throws a right hook/cross toward Thompson's head",
+      "annotated_at": "2026-12-15T13:58:01.177901+00:00",
+      "action_id": "a4e276d088bb4904b2b61fdb19daa64e",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 734,
+      "end_frame": 744,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000720_000735.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000736_000751.jpg"
+      ],
+      "note": "Holland chambers his lead (left) leg and extends a kick toward Thompson's lead leg/hip as he steps forward.",
+      "annotated_at": "2026-12-15T13:58:01.186913+00:00",
+      "action_id": "12f35880c3384460847ef5466195a94f",
+      "label": "kick_leg",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 747,
+      "end_frame": 752,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000736_000751.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000752_000767.jpg"
+      ],
+      "note": "Holland throws a right-hand punch to the head as Thompson ducks underneath to initiate the clinch.",
+      "annotated_at": "2026-12-15T13:58:01.198502+00:00",
+      "action_id": "10ef71620f3b4feea2cd82e12c3029b9",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1321,
+      "end_frame": 1333,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001312_001327.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001328_001343.jpg"
+      ],
+      "note": "Kevin Holland throws a lead left leg kick toward Stephen Thompson's lead leg/hip; Thompson steps back/evades.",
+      "annotated_at": "2026-12-15T13:58:01.211159+00:00",
+      "action_id": "89dcd11f6f524cbeb31154a9033585aa",
+      "label": "kick_leg",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1497,
+      "end_frame": 1510,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001488_001503.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001504_001519.jpg"
+      ],
+      "note": "Holland extends a long left jab/straight toward Thompson's head, landing/extending through f1500-f1509 and retracting at f1510.",
+      "annotated_at": "2026-12-15T13:58:01.221257+00:00",
+      "action_id": "aa54d92c3ba147e387ebb477872114b9",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1556,
+      "end_frame": 1570,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001552_001567.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001568_001583.jpg"
+      ],
+      "note": "Holland lifts his lead left leg and throws a side/push kick to Thompson's body, landing around f1561-f1566 and retracting by f1570.",
+      "annotated_at": "2026-12-15T13:58:01.233164+00:00",
+      "action_id": "e4816bde75274f7e95a16d7cf83e4695",
+      "label": "kick_body",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1568,
+      "end_frame": 1572,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001568_001583.jpg"
+      ],
+      "note": "Thompson rushes forward off Holland's body kick and throws a left punch toward Holland's head before entering the clinch.",
+      "annotated_at": "2026-12-15T13:58:01.246177+00:00",
+      "action_id": "58fb1868f2a1421990b6a0b239b70738",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1786,
+      "end_frame": 1794,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001776_001791.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001792_001807.jpg"
+      ],
+      "note": "Lead left jab to the head",
+      "annotated_at": "2026-12-15T13:58:01.258474+00:00",
+      "action_id": "58b27efb8835425ea63a33fafed8d3dc",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1870,
+      "end_frame": 1885,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001856_001871.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001872_001887.jpg"
+      ],
+      "note": "Lead left high kick to the head, Holland ducks/leans away",
+      "annotated_at": "2026-12-15T13:58:01.267200+00:00",
+      "action_id": "88c54983d2d9463cbe43bd1034daa3d5",
+      "label": "kick_head",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1884,
+      "end_frame": 1891,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001872_001887.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001888_001903.jpg"
+      ],
+      "note": "Counter left punch to the head as Thompson ducks under",
+      "annotated_at": "2026-12-15T13:58:01.282658+00:00",
+      "action_id": "89a728f125da4504844a69be007abc35",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1944,
+      "end_frame": 1947,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001936_001951.jpg"
+      ],
+      "note": "Holland throws a lead left leg kick to Thompson's lead leg/thigh area.",
+      "annotated_at": "2026-12-15T13:58:01.294314+00:00",
+      "action_id": "9921dcc6d4244e83bf5f96908c733091",
+      "label": "kick_leg",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2278,
+      "end_frame": 2285,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002272_002287.jpg"
+      ],
+      "note": "Holland steps in and throws a lead left punch to Thompson's head.",
+      "annotated_at": "2026-12-15T13:58:01.313096+00:00",
+      "action_id": "0bf6f27c8497481cbe28f99838177035",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2284,
+      "end_frame": 2290,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002272_002287.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002288_002303.jpg"
+      ],
+      "note": "Thompson counters Holland's entry with a left leg kick.",
+      "annotated_at": "2026-12-15T13:58:01.325521+00:00",
+      "action_id": "134a9b33e64e4b148eab10ab52bd11f3",
+      "label": "kick_leg",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2288,
+      "end_frame": 2295,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002288_002303.jpg"
+      ],
+      "note": "Thompson follows up with a right punch to Holland's head.",
+      "annotated_at": "2026-12-15T13:58:01.341251+00:00",
+      "action_id": "c037bee23a6e4241b902221bfd09b2b0",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2428,
+      "end_frame": 2437,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002416_002431.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002432_002447.jpg"
+      ],
+      "note": "Thompson throws a left body kick that lands on Holland's guard/body around f2432-f2434 and retracts by f2437.",
+      "annotated_at": "2026-12-15T13:58:01.616985+00:00",
+      "action_id": "d86e2324f2d34493a804afd79f2cd650",
+      "label": "kick_body",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2681,
+      "end_frame": 2697,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002672_002687.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002688_002703.jpg"
+      ],
+      "note": "Lead leg high kick toward Thompson's head, blocked by Thompson's guard around f2688-f2689",
+      "annotated_at": "2026-12-15T13:58:01.630565+00:00",
+      "action_id": "683ec111271a4d7bb608c2115b0f968e",
+      "label": "kick_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2815,
+      "end_frame": 2830,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002800_002815.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002816_002831.jpg"
+      ],
+      "note": "Holland throws a lead (left) side/front kick to Thompson's body, retracting by f2830.",
+      "annotated_at": "2026-12-15T13:58:01.640771+00:00",
+      "action_id": "e13ed19a98b34b9283fa5b44a8390b1a",
+      "label": "kick_body",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2900,
+      "end_frame": 2916,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002896_002911.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002912_002927.jpg"
+      ],
+      "note": "Holland throws a lead (left) side/oblique kick to Thompson's lead leg/thigh.",
+      "annotated_at": "2026-12-15T13:58:01.654095+00:00",
+      "action_id": "7911e1a52b554bb9a3d09d8e0ee13fcc",
+      "label": "kick_leg",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3068,
+      "end_frame": 3076,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003056_003071.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003072_003087.jpg"
+      ],
+      "note": "Left jab toward Thompson's head",
+      "annotated_at": "2026-12-15T13:58:01.664485+00:00",
+      "action_id": "b23dad096dbe458abc214eb12b7c9064",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3111,
+      "end_frame": 3114,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003104_003119.jpg"
+      ],
+      "note": "Left jab toward Thompson's head",
+      "annotated_at": "2026-12-15T13:58:01.676243+00:00",
+      "action_id": "8dd759997bf946948de6fc72983d50ba",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3114,
+      "end_frame": 3122,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003104_003119.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003120_003135.jpg"
+      ],
+      "note": "Left low leg kick toward Thompson's lead leg",
+      "annotated_at": "2026-12-15T13:58:01.687456+00:00",
+      "action_id": "93ba2b2e03d8413db1a57eddee9fccdb",
+      "label": "kick_leg",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3246,
+      "end_frame": 3260,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003232_003247.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003248_003263.jpg"
+      ],
+      "note": "Left body kick, caught by Holland",
+      "annotated_at": "2026-12-15T13:58:01.702166+00:00",
+      "action_id": "d6230f4bf7004d479f8abbc23e0c5980",
+      "label": "kick_body",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3387,
+      "end_frame": 3391,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003376_003391.jpg"
+      ],
+      "note": "Holland lunges forward and throws a left punch to Thompson's head.",
+      "annotated_at": "2026-12-15T13:58:01.714524+00:00",
+      "action_id": "e01b260b02734f88bb4f235741b0ddb9",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3456,
+      "end_frame": 3459,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003456_003471.jpg"
+      ],
+      "note": "Thompson steps in and throws a left hook to Holland's head before clinching.",
+      "annotated_at": "2026-12-15T13:58:01.726847+00:00",
+      "action_id": "522d78ecbea747e8aa8aaadb57cc8d68",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3701,
+      "end_frame": 3704,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003696_003711.jpg"
+      ],
+      "note": "Thompson throws a lead left punch to Holland's head as Holland steps in.",
+      "annotated_at": "2026-12-15T13:58:01.739639+00:00",
+      "action_id": "80c7105685dc4317bd2b410b41ec31b5",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3703,
+      "end_frame": 3706,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003696_003711.jpg"
+      ],
+      "note": "Holland counters with a right hand to Thompson's head.",
+      "annotated_at": "2026-12-15T13:58:01.751022+00:00",
+      "action_id": "a634786aebe94e91b60e488536318552",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3720,
+      "end_frame": 3728,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003712_003727.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003728_003743.jpg"
+      ],
+      "note": "Holland throws a left punch to Thompson's head on the clinch break, blocked/parried by Thompson.",
+      "annotated_at": "2026-12-15T13:58:01.764048+00:00",
+      "action_id": "ef3e6a205aad45f1a0f057aa5b4e0ba7",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3768,
+      "end_frame": 3777,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003760_003775.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003776_003791.jpg"
+      ],
+      "note": "Holland throws a long lead left punch toward Thompson's head, which Thompson leans back to evade.",
+      "annotated_at": "2026-12-15T13:58:01.774663+00:00",
+      "action_id": "f0e03bfb2e2742f1b8a5242eafc9c9db",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4030,
+      "end_frame": 4038,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004016_004031.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004032_004047.jpg"
+      ],
+      "note": "Lead left jab toward Thompson's head",
+      "annotated_at": "2026-12-15T13:58:01.787048+00:00",
+      "action_id": "14ee6f5a7aab45e9b2227ae7dcb34c3a",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4048,
+      "end_frame": 4056,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004048_004063.jpg"
+      ],
+      "note": "Lead left jab toward Thompson's head",
+      "annotated_at": "2026-12-15T13:58:01.804464+00:00",
+      "action_id": "598e88b4a6614fbd9d342f0e41b37047",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4071,
+      "end_frame": 4078,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004064_004079.jpg"
+      ],
+      "note": "Lead left jab toward Thompson's head",
+      "annotated_at": "2026-12-15T13:58:01.824212+00:00",
+      "action_id": "d9afeebba9c54617a3a082333e1cc27d",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4073,
+      "end_frame": 4087,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004064_004079.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004080_004095.jpg"
+      ],
+      "note": "Lead left body kick to Holland's midsection",
+      "annotated_at": "2026-12-15T13:58:01.836070+00:00",
+      "action_id": "13063d4121a64768b9bb11aa2d8fdae4",
+      "label": "kick_body",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4161,
+      "end_frame": 4172,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004160_004175.jpg"
+      ],
+      "note": "Right body kick attempt (misses)",
+      "annotated_at": "2026-12-15T13:58:01.854116+00:00",
+      "action_id": "b20bc6f396fa4fa6acb1df6a021c1ceb",
+      "label": "kick_body",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4328,
+      "end_frame": 4341,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004320_004335.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004336_004351.jpg"
+      ],
+      "note": "Holland throws a lead left high kick toward Thompson's head; Thompson leans back and evades/blocks before Holland steps into the clinch.",
+      "annotated_at": "2026-12-15T13:58:01.866951+00:00",
+      "action_id": "ccad0218175f457e8d079c781f2ddab4",
+      "label": "kick_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4467,
+      "end_frame": 4471,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004464_004479.jpg"
+      ],
+      "note": "Holland throws a lead left jab toward Thompson's head.",
+      "annotated_at": "2026-12-15T13:58:01.880749+00:00",
+      "action_id": "fdabe19d203c4c2c968afbad1ca194d0",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4470,
+      "end_frame": 4474,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004464_004479.jpg"
+      ],
+      "note": "Thompson steps in with a left hand to Holland's head as they enter the clinch.",
+      "annotated_at": "2026-12-15T13:58:01.895875+00:00",
+      "action_id": "bc8cb715b10146e9a46f0686b0e7f794",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4502,
+      "end_frame": 4507,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004496_004511.jpg"
+      ],
+      "note": "Kevin Holland throws an overhand right at Stephen Thompson's head, missing as Thompson leans back.",
+      "annotated_at": "2026-12-15T13:58:01.907168+00:00",
+      "action_id": "456b8f568d6a435f81e932ac65eca98c",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4659,
+      "end_frame": 4664,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004656_004671.jpg"
+      ],
+      "note": "Thompson steps in with a lead left straight to Holland's head.",
+      "annotated_at": "2026-12-15T13:58:02.192371+00:00",
+      "action_id": "942dd97b6a884356a8c3fd4378d8e496",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4663,
+      "end_frame": 4667,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004656_004671.jpg"
+      ],
+      "note": "Holland counters with a right hand to Thompson's head.",
+      "annotated_at": "2026-12-15T13:58:02.203767+00:00",
+      "action_id": "dacf68256c234d2c85f4a06e242f856b",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4666,
+      "end_frame": 4670,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004656_004671.jpg"
+      ],
+      "note": "Thompson follows up with a right hook to Holland's head.",
+      "annotated_at": "2026-12-15T13:58:02.216799+00:00",
+      "action_id": "7c030b97dcd34192aa020b5e80ba5380",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4678,
+      "end_frame": 4682,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004672_004687.jpg"
+      ],
+      "note": "Holland swings a wide right hook/overhand that misses as Thompson backs away.",
+      "annotated_at": "2026-12-15T13:58:02.229596+00:00",
+      "action_id": "12e3d808a1a94e4db8b6a5fe3109b842",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4711,
+      "end_frame": 4718,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004704_004719.jpg"
+      ],
+      "note": "Holland steps in with a left straight/jab to Thompson's head/guard.",
+      "annotated_at": "2026-12-15T13:58:02.243005+00:00",
+      "action_id": "7b93e21f292e41a0a57a9052e6a705d2",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4773,
+      "end_frame": 4779,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004768_004783.jpg"
+      ],
+      "note": "Holland throws a right hook to Thompson's head in the clinch.",
+      "annotated_at": "2026-12-15T13:58:02.253074+00:00",
+      "action_id": "eb8660aff81d49f3a6085d333d2cf189",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4789,
+      "end_frame": 4794,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004784_004799.jpg"
+      ],
+      "note": "Holland throws another right hook to Thompson's head in the clinch.",
+      "annotated_at": "2026-12-15T13:58:02.264847+00:00",
+      "action_id": "ea0bc2dc6d9c460bafd1ec7522c0bb35",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4804,
+      "end_frame": 4809,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004800_004815.jpg"
+      ],
+      "note": "Holland throws a short right hook to Thompson's head in the clinch.",
+      "annotated_at": "2026-12-15T13:58:02.276618+00:00",
+      "action_id": "8c0c61a16fd240be871e8ba437088b1b",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4887,
+      "end_frame": 4896,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004880_004895.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004896_004911.jpg"
+      ],
+      "note": "Left hook to head as fighters break from clinch (misses/grazes as Thompson ducks)",
+      "annotated_at": "2026-12-15T13:58:02.286258+00:00",
+      "action_id": "bf674c896ee84bf49ca7d7fea902183e",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5218,
+      "end_frame": 5226,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005216_005231.jpg"
+      ],
+      "note": "Holland throws a right hook/overhand to Thompson's head.",
+      "annotated_at": "2026-12-15T13:58:02.299902+00:00",
+      "action_id": "236655729d124eef86e1b3582c97b26d",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5235,
+      "end_frame": 5240,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005232_005247.jpg"
+      ],
+      "note": "Holland throws a right punch toward Thompson's head.",
+      "annotated_at": "2026-12-15T13:58:02.312040+00:00",
+      "action_id": "e24b02e6c6014910a8a8ae6659c8dbce",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5246,
+      "end_frame": 5250,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005232_005247.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005248_005263.jpg"
+      ],
+      "note": "Thompson steps in with a left punch to Holland's head.",
+      "annotated_at": "2026-12-15T13:58:02.323803+00:00",
+      "action_id": "446dbaeddc3e48c996ed39a1db74f231",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5320,
+      "end_frame": 5330,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005312_005327.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005328_005343.jpg"
+      ],
+      "note": "Holland throws a left jab to Thompson's head.",
+      "annotated_at": "2026-12-15T13:58:02.335014+00:00",
+      "action_id": "54817ea23fbb4067927cf243ee40bc1b",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5336,
+      "end_frame": 5348,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005328_005343.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005344_005359.jpg"
+      ],
+      "note": "Thompson throws a left high kick to Holland's head.",
+      "annotated_at": "2026-12-15T13:58:02.346176+00:00",
+      "action_id": "7225a24eebdc4e3a9532316c628c250c",
+      "label": "kick_head",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5353,
+      "end_frame": 5358,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005344_005359.jpg"
+      ],
+      "note": "Thompson follows up with a left punch to Holland's head.",
+      "annotated_at": "2026-12-15T13:58:02.356251+00:00",
+      "action_id": "ebc4e7f8bd004363ba6fb20d39040fe5",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5421,
+      "end_frame": 5430,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005408_005423.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005424_005439.jpg"
+      ],
+      "note": "Right knee to the body/thigh in the clinch against the fence",
+      "annotated_at": "2026-12-15T13:58:02.366801+00:00",
+      "action_id": "cef6cf65d654425788c04a476016008e",
+      "label": "other_strike",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5691,
+      "end_frame": 5703,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005680_005695.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005696_005711.jpg"
+      ],
+      "note": "knee to body in clinch",
+      "annotated_at": "2026-12-15T13:58:02.380804+00:00",
+      "action_id": "643807c5136f4a9ba547580f43192509",
+      "label": "other_strike",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5724,
+      "end_frame": 5732,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005712_005727.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005728_005743.jpg"
+      ],
+      "note": "knee to body in clinch",
+      "annotated_at": "2026-12-15T13:58:02.393075+00:00",
+      "action_id": "68271a29791645e29448ef205cbaca8f",
+      "label": "other_strike",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5808,
+      "end_frame": 5819,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005808_005823.jpg"
+      ],
+      "note": "knee to body in clinch",
+      "annotated_at": "2026-12-15T13:58:02.404017+00:00",
+      "action_id": "75d60e8efb7b4b3bb0ce78b68a6e4ee2",
+      "label": "other_strike",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6092,
+      "end_frame": 6117,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006080_006095.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006096_006111.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006112_006127.jpg"
+      ],
+      "note": "Thompson throws a lead left head kick; Holland blocks with his guard.",
+      "annotated_at": "2026-12-15T13:58:02.417195+00:00",
+      "action_id": "d4d25f56b9c6463785f3c4433b6f64b6",
+      "label": "kick_head",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6274,
+      "end_frame": 6283,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006272_006287.jpg"
+      ],
+      "note": "Holland steps in and throws a lead left punch to Thompson's head.",
+      "annotated_at": "2026-12-15T13:58:02.427142+00:00",
+      "action_id": "11e59b32a62148b69729aa40c336a41a",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6281,
+      "end_frame": 6289,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006272_006287.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006288_006303.jpg"
+      ],
+      "note": "Thompson counters with a leg kick to Holland's lead leg.",
+      "annotated_at": "2026-12-15T13:58:02.440455+00:00",
+      "action_id": "272cc5510aeb423eb295eed4d75f6470",
+      "label": "kick_leg",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6396,
+      "end_frame": 6401,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006384_006399.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006400_006415.jpg"
+      ],
+      "note": "Kevin Holland lunges forward and throws a left punch toward Thompson's head, which is blocked/slipped.",
+      "annotated_at": "2026-12-15T13:58:02.451629+00:00",
+      "action_id": "370a7398df954467b53483867fab2314",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6401,
+      "end_frame": 6408,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006400_006415.jpg"
+      ],
+      "note": "Stephen Thompson counters with a left punch to Holland's head, knocking him off balance.",
+      "annotated_at": "2026-12-15T13:58:02.463172+00:00",
+      "action_id": "347913e2dcdb422194ef154513b62a7f",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6700,
+      "end_frame": 6712,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006688_006703.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006704_006719.jpg"
+      ],
+      "note": "Thompson throws a left high kick toward Holland's head; he slips/falls forward as he retracts.",
+      "annotated_at": "2026-12-15T13:58:02.473334+00:00",
+      "action_id": "f16606a416794e92ad47b1349348a72b",
+      "label": "kick_head",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6918,
+      "end_frame": 6923,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006912_006927.jpg"
+      ],
+      "note": "Thompson steps in and throws a straight punch to Holland's head/guard before entering the clinch.",
+      "annotated_at": "2026-12-15T13:58:02.483877+00:00",
+      "action_id": "0a1b6b4ccfcd41769cb962771ec26357",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7157,
+      "end_frame": 7163,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007152_007167.jpg"
+      ],
+      "note": "Stephen Thompson steps in with a lead right jab/straight toward Kevin Holland's head, parried/blocked.",
+      "annotated_at": "2026-12-15T13:58:02.735898+00:00",
+      "action_id": "0b131c50b1374aec9ce96df8700f9a0d",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7164,
+      "end_frame": 7169,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007152_007167.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007168_007183.jpg"
+      ],
+      "note": "Stephen Thompson follows up with a left cross/hook to Kevin Holland's head before entering the clinch.",
+      "annotated_at": "2026-12-15T13:58:02.746782+00:00",
+      "action_id": "136a210d8a8a4c89b7ce63bd7e18863f",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7334,
+      "end_frame": 7340,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007328_007343.jpg"
+      ],
+      "note": "Thompson steps in with a lead right punch to Holland's head at the start of a blitz.",
+      "annotated_at": "2026-12-15T13:58:02.761071+00:00",
+      "action_id": "313f40c4cc7d469dbc4a23d6b8374ace",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7341,
+      "end_frame": 7347,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007328_007343.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007344_007359.jpg"
+      ],
+      "note": "Thompson follows with a left straight punch to Holland's head.",
+      "annotated_at": "2026-12-15T13:58:02.774055+00:00",
+      "action_id": "2fe8515367f245c39bc8922d396267c6",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7351,
+      "end_frame": 7357,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007344_007359.jpg"
+      ],
+      "note": "Thompson throws a right hook/punch to Holland's head during the blitz.",
+      "annotated_at": "2026-12-15T13:58:02.786694+00:00",
+      "action_id": "54eda89a13834a1688613d1702382c46",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7358,
+      "end_frame": 7368,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007344_007359.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007360_007375.jpg"
+      ],
+      "note": "Thompson throws a left punch to Holland's head as Holland backs up toward the cage.",
+      "annotated_at": "2026-12-15T13:58:02.799420+00:00",
+      "action_id": "2b81aa3cf76348bb92266855be7249ee",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7477,
+      "end_frame": 7489,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007472_007487.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007488_007503.jpg"
+      ],
+      "note": "Kevin Holland throws a left leg kick to Stephen Thompson's lead leg.",
+      "annotated_at": "2026-12-15T13:58:02.813125+00:00",
+      "action_id": "561d6614dfcb4b37bb087e29e1a09451",
+      "label": "kick_leg",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7524,
+      "end_frame": 7537,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007520_007535.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007536_007551.jpg"
+      ],
+      "note": "Kevin Holland throws a left leg kick to Stephen Thompson's lead leg.",
+      "annotated_at": "2026-12-15T13:58:02.826716+00:00",
+      "action_id": "6088d663bc52414c8d128bfb9133bbc1",
+      "label": "kick_leg",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7572,
+      "end_frame": 7581,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007568_007583.jpg"
+      ],
+      "note": "Kevin Holland throws a lead left jab/punch toward Stephen Thompson's head.",
+      "annotated_at": "2026-12-15T13:58:02.839259+00:00",
+      "action_id": "8bd30f2586da4987a371c6e93cea29d6",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7586,
+      "end_frame": 7603,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007584_007599.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007600_007615.jpg"
+      ],
+      "note": "Kevin Holland throws a left high kick to Stephen Thompson's head/high guard.",
+      "annotated_at": "2026-12-15T13:58:02.853188+00:00",
+      "action_id": "c777a059aeec4c59a4e2539571c4a01c",
+      "label": "kick_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7828,
+      "end_frame": 7843,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007824_007839.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007840_007855.jpg"
+      ],
+      "note": "Holland throws a lead-leg side/oblique kick toward Thompson's lead leg, extending fully at f7837-f7839 and retracting by f7843.",
+      "annotated_at": "2026-12-15T13:58:02.867750+00:00",
+      "action_id": "c219c5a9617549c9ad3fcdf1a1328e55",
+      "label": "kick_leg",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7962,
+      "end_frame": 7968,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007952_007967.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007968_007983.jpg"
+      ],
+      "note": "Left jab/punch to Thompson's head as they close distance",
+      "annotated_at": "2026-12-15T13:58:02.881557+00:00",
+      "action_id": "92dff8d0a8f7467e98f8acdef46df83b",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7963,
+      "end_frame": 7968,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007952_007967.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007968_007983.jpg"
+      ],
+      "note": "Right punch/hook toward Holland's head as they close distance",
+      "annotated_at": "2026-12-15T13:58:02.895414+00:00",
+      "action_id": "06f9b8be4da7496994fb763c29a8db1d",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7969,
+      "end_frame": 7977,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007968_007983.jpg"
+      ],
+      "note": "Left knee to Thompson's body in the clinch",
+      "annotated_at": "2026-12-15T13:58:02.910207+00:00",
+      "action_id": "0e91497fc5f34193a848ed843619e8a4",
+      "label": "other_strike",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8136,
+      "end_frame": 8145,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008128_008143.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008144_008159.jpg"
+      ],
+      "note": "Left straight/cross to Holland's body",
+      "annotated_at": "2026-12-15T13:58:02.919418+00:00",
+      "action_id": "6eb38c8e1da24ca7b529fb2842ed029c",
+      "label": "punch_body",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8137,
+      "end_frame": 8151,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008128_008143.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008144_008159.jpg"
+      ],
+      "note": "Left jab/straight to Thompson's head during exchange",
+      "annotated_at": "2026-12-15T13:58:02.932985+00:00",
+      "action_id": "932355275dfe4099ac55ad23f7847719",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8172,
+      "end_frame": 8179,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008160_008175.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008176_008191.jpg"
+      ],
+      "note": "Holland throws a right hook/punch to Thompson's head as Thompson exits the clinch",
+      "annotated_at": "2026-12-15T13:58:02.944632+00:00",
+      "action_id": "2446c14ce5994c4da1131a3f5a8d3d6b",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8279,
+      "end_frame": 8291,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008272_008287.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008288_008303.jpg"
+      ],
+      "note": "Holland steps in and throws a right leg kick to Thompson's lead leg",
+      "annotated_at": "2026-12-15T13:58:02.958376+00:00",
+      "action_id": "04f0a61b09d54880b7f87a002d153d5b",
+      "label": "kick_leg",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8339,
+      "end_frame": 8346,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008336_008351.jpg"
+      ],
+      "note": "Holland throws a left inside leg kick",
+      "annotated_at": "2026-12-15T13:58:02.968466+00:00",
+      "action_id": "e9d52ed47bac40a8b7d5fe7e209bfeb0",
+      "label": "kick_leg",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8349,
+      "end_frame": 8363,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008336_008351.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008352_008367.jpg"
+      ],
+      "note": "Holland throws a left body kick that lands on Thompson's guard/body",
+      "annotated_at": "2026-12-15T13:58:02.981144+00:00",
+      "action_id": "c29fd45eee1048b28deb8fa0699d8a53",
+      "label": "kick_body",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8605,
+      "end_frame": 8613,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008592_008607.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008608_008623.jpg"
+      ],
+      "note": "Left jab toward Thompson's head",
+      "annotated_at": "2026-12-15T13:58:02.994759+00:00",
+      "action_id": "9f326799aa72469ebe0632c60671b5fa",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8625,
+      "end_frame": 8635,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008624_008639.jpg"
+      ],
+      "note": "Thompson throws a right punch to Holland's head/guard.",
+      "annotated_at": "2026-12-15T13:58:03.006698+00:00",
+      "action_id": "e48fdf22ecf24faf97928b4eb9f4bcb3",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8643,
+      "end_frame": 8652,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008640_008655.jpg"
+      ],
+      "note": "Thompson throws a right hook/cross toward Holland's head that misses as he pivots out.",
+      "annotated_at": "2026-12-15T13:58:03.019602+00:00",
+      "action_id": "44dea89229cb482da98d7d7aee7aff07",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8796,
+      "end_frame": 8815,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008784_008799.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008800_008815.jpg"
+      ],
+      "note": "Holland throws a left high kick toward Thompson's head, blocked by Thompson's guard.",
+      "annotated_at": "2026-12-15T13:58:03.033197+00:00",
+      "action_id": "9bfdd588c0134379a3bfb303af9d4f4a",
+      "label": "kick_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8829,
+      "end_frame": 8841,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008816_008831.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008832_008847.jpg"
+      ],
+      "note": "Thompson throws a body kick at Holland.",
+      "annotated_at": "2026-12-15T13:58:03.045185+00:00",
+      "action_id": "9b1283b96fdc4dffa95fe111cd71d1b5",
+      "label": "kick_body",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8883,
+      "end_frame": 8895,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008880_008895.jpg"
+      ],
+      "note": "Left body kick after camera cut, lands/slides off Holland's body/arm",
+      "annotated_at": "2026-12-15T13:58:03.058332+00:00",
+      "action_id": "bbc8587a76a74dc2918c8e4c5b1f0301",
+      "label": "kick_body",
+      "fighter": "stephen_thompson",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8899,
+      "end_frame": 8905,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008896_008911.jpg"
+      ],
+      "note": "Right straight/cross to Thompson's head",
+      "annotated_at": "2026-12-15T13:58:03.070058+00:00",
+      "action_id": "972af162412a4bf3bd40a91809ea2238",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8920,
+      "end_frame": 8928,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008912_008927.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008928_008943.jpg"
+      ],
+      "note": "Right cross to Thompson's high guard/head",
+      "annotated_at": "2026-12-15T13:58:03.083039+00:00",
+      "action_id": "5059fc57f03c4570b38e8bc5a7a8e10b",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "track_slot": null
+    }
+  ],
+  "reviewed_ranges": [
+    {
+      "start_frame": 0,
+      "end_frame": 2319,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000000_000015.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000016_000031.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000032_000047.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000048_000063.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000064_000079.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000080_000095.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000096_000111.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000112_000127.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000128_000143.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000144_000159.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000160_000175.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000176_000191.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000192_000207.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000208_000223.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000224_000239.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000240_000255.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000256_000271.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000272_000287.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000288_000303.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000304_000319.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000320_000335.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000336_000351.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000352_000367.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000368_000383.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000384_000399.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000400_000415.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000416_000431.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000432_000447.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000448_000463.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000464_000479.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000480_000495.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000496_000511.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000512_000527.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000528_000543.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000544_000559.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000560_000575.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000576_000591.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000592_000607.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000608_000623.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000624_000639.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000640_000655.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000656_000671.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000672_000687.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000688_000703.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000704_000719.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000720_000735.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000736_000751.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000752_000767.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000768_000783.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000784_000799.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000800_000815.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000816_000831.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000832_000847.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000848_000863.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000864_000879.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000880_000895.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000896_000911.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000912_000927.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000928_000943.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000944_000959.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000960_000975.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000976_000991.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_000992_001007.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001008_001023.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001024_001039.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001040_001055.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001056_001071.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001072_001087.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001088_001103.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001104_001119.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001120_001135.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001136_001151.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001152_001167.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001168_001183.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001184_001199.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001200_001215.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001216_001231.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001232_001247.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001248_001263.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001264_001279.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001280_001295.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001296_001311.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001312_001327.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001328_001343.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001344_001359.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001360_001375.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001376_001391.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001392_001407.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001408_001423.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001424_001439.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001440_001455.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001456_001471.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001472_001487.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001488_001503.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001504_001519.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001520_001535.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001536_001551.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001552_001567.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001568_001583.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001584_001599.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001600_001615.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001616_001631.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001632_001647.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001648_001663.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001664_001679.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001680_001695.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001696_001711.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001712_001727.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001728_001743.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001744_001759.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001760_001775.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001776_001791.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001792_001807.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001808_001823.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001824_001839.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001840_001855.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001856_001871.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001872_001887.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001888_001903.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001904_001919.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001920_001935.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001936_001951.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001952_001967.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001968_001983.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_001984_001999.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002000_002015.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002016_002031.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002032_002047.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002048_002063.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002064_002079.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002080_002095.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002096_002111.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002112_002127.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002128_002143.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002144_002159.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002160_002175.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002176_002191.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002192_002207.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002208_002223.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002224_002239.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002240_002255.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002256_002271.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002272_002287.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002288_002303.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002304_002319.jpg"
+      ],
+      "note": "RGB batch reviewed frames 0..2319",
+      "annotated_at": "2026-12-15T13:58:01.354798+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 2320,
+      "end_frame": 4639,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002320_002335.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002336_002351.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002352_002367.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002368_002383.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002384_002399.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002400_002415.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002416_002431.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002432_002447.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002448_002463.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002464_002479.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002480_002495.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002496_002511.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002512_002527.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002528_002543.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002544_002559.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002560_002575.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002576_002591.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002592_002607.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002608_002623.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002624_002639.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002640_002655.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002656_002671.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002672_002687.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002688_002703.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002704_002719.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002720_002735.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002736_002751.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002752_002767.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002768_002783.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002784_002799.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002800_002815.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002816_002831.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002832_002847.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002848_002863.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002864_002879.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002880_002895.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002896_002911.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002912_002927.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002928_002943.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002944_002959.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002960_002975.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002976_002991.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_002992_003007.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003008_003023.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003024_003039.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003040_003055.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003056_003071.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003072_003087.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003088_003103.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003104_003119.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003120_003135.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003136_003151.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003152_003167.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003168_003183.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003184_003199.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003200_003215.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003216_003231.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003232_003247.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003248_003263.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003264_003279.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003280_003295.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003296_003311.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003312_003327.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003328_003343.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003344_003359.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003360_003375.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003376_003391.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003392_003407.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003408_003423.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003424_003439.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003440_003455.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003456_003471.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003472_003487.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003488_003503.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003504_003519.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003520_003535.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003536_003551.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003552_003567.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003568_003583.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003584_003599.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003600_003615.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003616_003631.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003632_003647.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003648_003663.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003664_003679.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003680_003695.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003696_003711.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003712_003727.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003728_003743.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003744_003759.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003760_003775.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003776_003791.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003792_003807.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003808_003823.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003824_003839.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003840_003855.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003856_003871.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003872_003887.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003888_003903.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003904_003919.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003920_003935.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003936_003951.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003952_003967.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003968_003983.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_003984_003999.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004000_004015.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004016_004031.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004032_004047.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004048_004063.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004064_004079.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004080_004095.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004096_004111.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004112_004127.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004128_004143.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004144_004159.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004160_004175.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004176_004191.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004192_004207.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004208_004223.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004224_004239.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004240_004255.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004256_004271.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004272_004287.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004288_004303.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004304_004319.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004320_004335.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004336_004351.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004352_004367.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004368_004383.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004384_004399.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004400_004415.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004416_004431.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004432_004447.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004448_004463.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004464_004479.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004480_004495.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004496_004511.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004512_004527.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004528_004543.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004544_004559.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004560_004575.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004576_004591.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004592_004607.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004608_004623.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004624_004639.jpg"
+      ],
+      "note": "RGB batch reviewed frames 2320..4639",
+      "annotated_at": "2026-12-15T13:58:01.920791+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 4640,
+      "end_frame": 6943,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004640_004655.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004656_004671.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004672_004687.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004688_004703.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004704_004719.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004720_004735.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004736_004751.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004752_004767.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004768_004783.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004784_004799.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004800_004815.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004816_004831.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004832_004847.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004848_004863.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004864_004879.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004880_004895.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004896_004911.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004912_004927.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004928_004943.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004944_004959.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004960_004975.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004976_004991.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_004992_005007.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005008_005023.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005024_005039.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005040_005055.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005056_005071.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005072_005087.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005088_005103.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005104_005119.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005120_005135.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005136_005151.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005152_005167.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005168_005183.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005184_005199.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005200_005215.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005216_005231.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005232_005247.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005248_005263.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005264_005279.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005280_005295.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005296_005311.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005312_005327.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005328_005343.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005344_005359.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005360_005375.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005376_005391.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005392_005407.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005408_005423.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005424_005439.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005440_005455.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005456_005471.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005472_005487.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005488_005503.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005504_005519.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005520_005535.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005536_005551.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005552_005567.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005568_005583.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005584_005599.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005600_005615.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005616_005631.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005632_005647.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005648_005663.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005664_005679.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005680_005695.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005696_005711.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005712_005727.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005728_005743.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005744_005759.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005760_005775.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005776_005791.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005792_005807.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005808_005823.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005824_005839.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005840_005855.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005856_005871.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005872_005887.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005888_005903.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005904_005919.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005920_005935.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005936_005951.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005952_005967.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005968_005983.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_005984_005999.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006000_006015.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006016_006031.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006032_006047.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006048_006063.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006064_006079.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006080_006095.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006096_006111.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006112_006127.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006128_006143.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006144_006159.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006160_006175.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006176_006191.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006192_006207.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006208_006223.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006224_006239.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006240_006255.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006256_006271.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006272_006287.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006288_006303.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006304_006319.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006320_006335.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006336_006351.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006352_006367.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006368_006383.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006384_006399.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006400_006415.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006416_006431.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006432_006447.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006448_006463.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006464_006479.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006480_006495.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006496_006511.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006512_006527.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006528_006543.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006544_006559.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006560_006575.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006576_006591.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006592_006607.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006608_006623.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006624_006639.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006640_006655.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006656_006671.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006672_006687.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006688_006703.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006704_006719.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006720_006735.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006736_006751.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006752_006767.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006768_006783.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006784_006799.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006800_006815.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006816_006831.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006832_006847.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006848_006863.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006864_006879.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006880_006895.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006896_006911.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006912_006927.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006928_006943.jpg"
+      ],
+      "note": "RGB batch reviewed frames 4640..6943",
+      "annotated_at": "2026-12-15T13:58:02.496750+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 6944,
+      "end_frame": 9230,
+      "evidence": [
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006944_006959.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006960_006975.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006976_006991.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_006992_007007.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007008_007023.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007024_007039.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007040_007055.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007056_007071.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007072_007087.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007088_007103.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007104_007119.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007120_007135.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007136_007151.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007152_007167.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007168_007183.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007184_007199.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007200_007215.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007216_007231.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007232_007247.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007248_007263.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007264_007279.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007280_007295.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007296_007311.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007312_007327.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007328_007343.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007344_007359.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007360_007375.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007376_007391.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007392_007407.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007408_007423.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007424_007439.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007440_007455.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007456_007471.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007472_007487.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007488_007503.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007504_007519.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007520_007535.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007536_007551.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007552_007567.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007568_007583.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007584_007599.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007600_007615.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007616_007631.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007632_007647.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007648_007663.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007664_007679.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007680_007695.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007696_007711.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007712_007727.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007728_007743.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007744_007759.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007760_007775.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007776_007791.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007792_007807.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007808_007823.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007824_007839.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007840_007855.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007856_007871.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007872_007887.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007888_007903.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007904_007919.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007920_007935.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007936_007951.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007952_007967.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007968_007983.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_007984_007999.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008000_008015.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008016_008031.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008032_008047.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008048_008063.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008064_008079.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008080_008095.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008096_008111.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008112_008127.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008128_008143.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008144_008159.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008160_008175.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008176_008191.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008192_008207.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008208_008223.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008224_008239.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008240_008255.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008256_008271.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008272_008287.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008288_008303.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008304_008319.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008320_008335.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008336_008351.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008352_008367.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008368_008383.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008384_008399.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008400_008415.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008416_008431.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008432_008447.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008448_008463.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008464_008479.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008480_008495.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008496_008511.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008512_008527.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008528_008543.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008544_008559.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008560_008575.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008576_008591.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008592_008607.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008608_008623.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008624_008639.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008640_008655.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008656_008671.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008672_008687.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008688_008703.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008704_008719.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008720_008735.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008736_008751.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008752_008767.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008768_008783.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008784_008799.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008800_008815.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008816_008831.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008832_008847.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008848_008863.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008864_008879.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008880_008895.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008896_008911.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008912_008927.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008928_008943.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008944_008959.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008960_008975.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008976_008991.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_008992_009007.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_009008_009023.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_009024_009039.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_009040_009055.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_009056_009071.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_009072_009087.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_009088_009103.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_009104_009119.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_009120_009135.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_009136_009151.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_009152_009167.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_009168_009183.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_009184_009199.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_009200_009215.jpg",
+        "output/annotation_audits/thompson_holland/round1_all_frames/frames_009216_009230.jpg"
+      ],
+      "note": "RGB batch reviewed frames 6944..9230",
+      "annotated_at": "2026-12-15T13:58:03.094544+00:00",
+      "status": "reviewed"
+    }
+  ],
+  "tracking_notes": []
+}

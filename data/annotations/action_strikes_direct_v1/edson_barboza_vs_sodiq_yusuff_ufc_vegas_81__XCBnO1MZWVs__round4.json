@@ -1,0 +1,671 @@
+{
+  "schema_version": "direct_strike_actions_v1",
+  "source_type": "frame_review_manifest",
+  "source_sha256": "a95aba6a34f9b55fed5be88bd0d3aea160776cca8dd1e53cd381f85136bcfe7c",
+  "video": "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\data\\splits\\fights_remaining_mixed\\edson_barboza_vs_sodiq_yusuff_ufc_vegas_81__XCBnO1MZWVs__round4.mp4",
+  "fps": 25.0,
+  "frame_count": 2100,
+  "revision": 40,
+  "actions": [
+    {
+      "start_frame": 9,
+      "end_frame": 22,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000000_000015.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000016_000031.jpg"
+      ],
+      "note": "Switch left body kick; initiates switch at f9, kicks up f12-f15, lands on Yusuff's right forearm/upper torso at f16-f17, retracts through f22.",
+      "annotated_at": "2026-12-02T13:18:24.494310+00:00",
+      "action_id": "e01d168a9aa143dd9c90db0b36ad388f",
+      "label": "kick_body",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 67,
+      "end_frame": 71,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000064_000079.jpg"
+      ],
+      "note": "Left jab aimed at head (f67-f71); Yusuff slips/ducks under it into a clinch.",
+      "annotated_at": "2026-12-02T13:18:24.501310+00:00",
+      "action_id": "a32c04a724fe483dbc77cdda73e43ad9",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 87,
+      "end_frame": 91,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000080_000095.jpg"
+      ],
+      "note": "Left jab at head level during clinch exit (f87-f91), reaching Barboza's jaw/right guard at f89.",
+      "annotated_at": "2026-12-02T13:18:24.508335+00:00",
+      "action_id": "f3993de77cb54ad8a5a3444b76083e78",
+      "label": "punch_head",
+      "fighter": "sodiq_yusuff",
+      "track_slot": null
+    },
+    {
+      "start_frame": 157,
+      "end_frame": 161,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000144_000159.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000160_000175.jpg"
+      ],
+      "note": "Left jab to Yusuff's head/high guard (f157-f161), first strike of a 1-2 combination.",
+      "annotated_at": "2026-12-02T13:18:24.517366+00:00",
+      "action_id": "6657d6b38c2e45ed813009306be31ca2",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 160,
+      "end_frame": 165,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000160_000175.jpg"
+      ],
+      "note": "Right cross to Yusuff's high guard/head (f160-f165), landing on guard at f163.",
+      "annotated_at": "2026-12-02T13:18:24.524394+00:00",
+      "action_id": "1d1b889894d046f9b1fda4cdb5279cc3",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 164,
+      "end_frame": 167,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000160_000175.jpg"
+      ],
+      "note": "Counter left jab/hook toward Barboza's head (f164-f167) as Barboza retracts and pivots away.",
+      "annotated_at": "2026-12-02T13:18:24.536498+00:00",
+      "action_id": "712c4b0a24144cb581beb75931048116",
+      "label": "punch_head",
+      "fighter": "sodiq_yusuff",
+      "track_slot": null
+    },
+    {
+      "start_frame": 216,
+      "end_frame": 219,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000208_000223.jpg"
+      ],
+      "note": "Left jab/hook to the head (f216-f219); Barboza ducks under it into a clinch.",
+      "annotated_at": "2026-12-02T13:18:24.546555+00:00",
+      "action_id": "ff2e54c8c580478a99109fc2ab0b631d",
+      "label": "punch_head",
+      "fighter": "sodiq_yusuff",
+      "track_slot": null
+    },
+    {
+      "start_frame": 263,
+      "end_frame": 266,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000256_000271.jpg"
+      ],
+      "note": "Barboza steps in and throws a lead left jab toward Yusuff's head/high guard.",
+      "annotated_at": "2026-12-02T13:18:24.556616+00:00",
+      "action_id": "aa69d594ae0547f8837091176f4bfb91",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 266,
+      "end_frame": 271,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000256_000271.jpg"
+      ],
+      "note": "Barboza follows the jab with a rear right cross to Yusuff's head/guard.",
+      "annotated_at": "2026-12-02T13:18:24.564629+00:00",
+      "action_id": "328f91da1a5d4e888ce2dfcfac1617ae",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 270,
+      "end_frame": 274,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000256_000271.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000272_000287.jpg"
+      ],
+      "note": "Yusuff counters with a lead left jab toward Barboza's head, blocked/parried.",
+      "annotated_at": "2026-12-02T13:18:24.574260+00:00",
+      "action_id": "0c94f87f94584e4a9772f1447ee3b13c",
+      "label": "punch_head",
+      "fighter": "sodiq_yusuff",
+      "track_slot": null
+    },
+    {
+      "start_frame": 275,
+      "end_frame": 282,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000272_000287.jpg"
+      ],
+      "note": "Barboza leans back and throws a lead left inside leg kick toward Yusuff's lead leg, briefly losing balance as Yusuff steps back.",
+      "annotated_at": "2026-12-02T13:18:24.581267+00:00",
+      "action_id": "f7e245f0b38d42059b436a65ee86e0dd",
+      "label": "kick_leg",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 339,
+      "end_frame": 343,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000336_000351.jpg"
+      ],
+      "note": "Yusuff throws a lead left jab toward Barboza's head as they close distance.",
+      "annotated_at": "2026-12-02T13:18:24.589817+00:00",
+      "action_id": "cbb7784eb0af4e12a3a56e4edae0687c",
+      "label": "punch_head",
+      "fighter": "sodiq_yusuff",
+      "track_slot": null
+    },
+    {
+      "start_frame": 341,
+      "end_frame": 346,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000336_000351.jpg"
+      ],
+      "note": "Barboza counters Yusuff's jab with a rear right cross to Yusuff's head/guard.",
+      "annotated_at": "2026-12-02T13:18:24.598338+00:00",
+      "action_id": "b690f67aba7e4b9f99555ce35a758f45",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 345,
+      "end_frame": 348,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000336_000351.jpg"
+      ],
+      "note": "Barboza follows his right cross with a left hook to Yusuff's head/guard.",
+      "annotated_at": "2026-12-02T13:18:24.606410+00:00",
+      "action_id": "52f56eefe5f74d31a3db26b46298ae5d",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 348,
+      "end_frame": 351,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000336_000351.jpg"
+      ],
+      "note": "Barboza drops levels and lands a left hook to Yusuff's torso/ribs.",
+      "annotated_at": "2026-12-02T13:18:24.613971+00:00",
+      "action_id": "2df1046dd2634c7f8e1342e25d5b847f",
+      "label": "punch_body",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 407,
+      "end_frame": 410,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000400_000415.jpg"
+      ],
+      "note": "Barboza steps in with a lead left jab toward Yusuff's head/guard.",
+      "annotated_at": "2026-12-02T13:18:24.622733+00:00",
+      "action_id": "c5216e7769754422b21bd96d497b9778",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 410,
+      "end_frame": 413,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000400_000415.jpg"
+      ],
+      "note": "Barboza follows the jab with a rear right cross to Yusuff's high guard/head.",
+      "annotated_at": "2026-12-02T13:18:24.630177+00:00",
+      "action_id": "2a174c5a68e941e98a084e4a17b5a005",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 413,
+      "end_frame": 416,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000400_000415.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000416_000431.jpg"
+      ],
+      "note": "Barboza throws a follow-up left hook/jab toward Yusuff's head/guard.",
+      "annotated_at": "2026-12-02T13:18:24.637894+00:00",
+      "action_id": "81eebc0eb04a4f158834ab6393435b17",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 414,
+      "end_frame": 418,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000400_000415.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000416_000431.jpg"
+      ],
+      "note": "Yusuff fires a counter lead left jab toward Barboza's head, blocked by Barboza's guard.",
+      "annotated_at": "2026-12-02T13:18:24.646963+00:00",
+      "action_id": "17f79479293c4e3580afed6de50eae50",
+      "label": "punch_head",
+      "fighter": "sodiq_yusuff",
+      "track_slot": null
+    },
+    {
+      "start_frame": 419,
+      "end_frame": 421,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000416_000431.jpg"
+      ],
+      "note": "Barboza pops a quick lead left jab toward Yusuff's guard while pivoting/stepping out.",
+      "annotated_at": "2026-12-02T13:18:24.656304+00:00",
+      "action_id": "07fd6fed09d54fb3a23bd7c07ab04fa5",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 421,
+      "end_frame": 424,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000416_000431.jpg"
+      ],
+      "note": "Yusuff throws a lead left jab toward Barboza's head that falls short as Barboza backs away.",
+      "annotated_at": "2026-12-02T13:18:24.664343+00:00",
+      "action_id": "4b424370e5984f5a8ae5dc4640176742",
+      "label": "punch_head",
+      "fighter": "sodiq_yusuff",
+      "track_slot": null
+    },
+    {
+      "start_frame": 517,
+      "end_frame": 522,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000512_000527.jpg"
+      ],
+      "note": "Barboza (yellow shorts) throws a lead left jab toward Yusuff's head/high guard, opening a 1-2 combination.",
+      "annotated_at": "2026-12-02T13:18:24.672662+00:00",
+      "action_id": "535b308e0835411389ef1fa0e1133a65",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 521,
+      "end_frame": 525,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000512_000527.jpg"
+      ],
+      "note": "Barboza (yellow shorts) follows immediately with a right cross toward Yusuff's head/guard, completing the 1-2 combination.",
+      "annotated_at": "2026-12-02T13:18:24.680753+00:00",
+      "action_id": "3f75dbfdda7f4ced95d404266a6f9d63",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 579,
+      "end_frame": 584,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000576_000591.jpg"
+      ],
+      "note": "Yusuff (green shorts) steps forward with a left jab toward Barboza's head/guard to set up a kick.",
+      "annotated_at": "2026-12-02T13:18:24.690322+00:00",
+      "action_id": "aed862c7c86a461c9f407c725c39dca1",
+      "label": "punch_head",
+      "fighter": "sodiq_yusuff",
+      "track_slot": null
+    },
+    {
+      "start_frame": 584,
+      "end_frame": 595,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000576_000591.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000592_000607.jpg"
+      ],
+      "note": "Yusuff (green shorts) throws a right front/push kick to Barboza's midsection/beltline area, rebounding upward on follow-through before returning his foot to the mat.",
+      "annotated_at": "2026-12-02T13:18:24.697352+00:00",
+      "action_id": "bea64e882ea14a8e9a71163548849f03",
+      "label": "kick_body",
+      "fighter": "sodiq_yusuff",
+      "track_slot": null
+    },
+    {
+      "start_frame": 633,
+      "end_frame": 644,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000624_000639.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000640_000655.jpg"
+      ],
+      "note": "After the broadcast replay wipe (clock 3:50), Barboza (yellow shorts) throws a spinning back kick to Yusuff's body/guard, landing his right foot back down at f644.",
+      "annotated_at": "2026-12-02T13:18:24.707266+00:00",
+      "action_id": "3316044fd0d747bfb3358bdcbd2264f2",
+      "label": "kick_body",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 699,
+      "end_frame": 704,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000688_000703.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000704_000719.jpg"
+      ],
+      "note": "After the camera cut (clock 2:49), Barboza (yellow shorts) steps in with a lead left jab toward Yusuff's head/high guard.",
+      "annotated_at": "2026-12-02T13:18:24.714284+00:00",
+      "action_id": "840ad750131046e8a7eeb7c2c8abe8fd",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 703,
+      "end_frame": 709,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000688_000703.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000704_000719.jpg"
+      ],
+      "note": "Barboza (yellow shorts) follows the left jab with a right cross toward Yusuff's head/guard, completing a 1-2 combination.",
+      "annotated_at": "2026-12-02T13:18:24.722799+00:00",
+      "action_id": "7cf8014cbd5c4cfdad59644b31a9703e",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 738,
+      "end_frame": 747,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000736_000751.jpg"
+      ],
+      "note": "Right roundhouse kick to Yusuff's left torso/ribs (partially blocked on left arm/ribs at f743-f744); arm swing/weight shift starts f738, leg lifts f739-f740, retracts f745-f747 before stepping into clinch.",
+      "annotated_at": "2026-12-02T13:18:24.730179+00:00",
+      "action_id": "5e6e7e7181c443a5839c68cb3c883329",
+      "label": "kick_body",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 780,
+      "end_frame": 793,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000768_000783.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000784_000799.jpg"
+      ],
+      "note": "High right roundhouse kick to Yusuff's upper chest/left arm/shoulder (blocked on Yusuff's left forearm/bicep at f787-f788); arm swing/pivot begins f780, leg whips up f782, foot plants f793.",
+      "annotated_at": "2026-12-02T13:18:24.737753+00:00",
+      "action_id": "26599cb4b6734470b4d8d59f219ef0c8",
+      "label": "kick_body",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 824,
+      "end_frame": 827,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000816_000831.jpg"
+      ],
+      "note": "Lead right jab/straight from southpaw stance toward Barboza's head; Barboza slips down and left under the punch at f826, with Yusuff's arm carrying over Barboza's head at f827.",
+      "annotated_at": "2026-12-02T13:18:24.746483+00:00",
+      "action_id": "7ae83d4eb114429eb8ef1b23fa3f0e08",
+      "label": "punch_head",
+      "fighter": "sodiq_yusuff",
+      "track_slot": null
+    },
+    {
+      "start_frame": 830,
+      "end_frame": 834,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000816_000831.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000832_000847.jpg"
+      ],
+      "note": "Counter right hook/overhand to Yusuff's head after slipping under Yusuff's jab; loads right arm f830, swings up f831, lands/crosses at Yusuff's head/guard f832, retracts f833-f834.",
+      "annotated_at": "2026-12-02T13:18:24.754624+00:00",
+      "action_id": "1c47a6eb569646839d6851f9c33a82ce",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 866,
+      "end_frame": 870,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000864_000879.jpg"
+      ],
+      "note": "Step-in left jab to Yusuff's head/high guard; extends f866-f867, blocked by Yusuff's tight guard f868, retracts f869-f870.",
+      "annotated_at": "2026-12-02T13:18:24.764167+00:00",
+      "action_id": "5caaab0b04c04306a46917649f8058c2",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 871,
+      "end_frame": 878,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000864_000879.jpg"
+      ],
+      "note": "Lead right leg kick to Barboza's lead left thigh/knee; shifts weight and lifts right leg f871-f872, impacts Barboza's left thigh/knee f874, retracts and plants foot f875-f878.",
+      "annotated_at": "2026-12-02T13:18:24.772892+00:00",
+      "action_id": "459bbe91229b4774bc76e4a258570f17",
+      "label": "kick_leg",
+      "fighter": "sodiq_yusuff",
+      "track_slot": null
+    },
+    {
+      "start_frame": 882,
+      "end_frame": 887,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000880_000895.jpg"
+      ],
+      "note": "Lunging right hook/overhand to Yusuff's head/high guard; steps/loads f882, whips across f883-f884, lands on guard f885, retracts f886-f887.",
+      "annotated_at": "2026-12-02T13:18:24.781417+00:00",
+      "action_id": "b49dc054641040d5b36e85c30ed9034f",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 998,
+      "end_frame": 1001,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000992_001007.jpg"
+      ],
+      "note": "Left jab toward Barboza's head; Barboza ducks underneath into a clinch entry",
+      "annotated_at": "2026-12-02T13:18:24.788641+00:00",
+      "action_id": "3afba52e20ec46eaa34d255858abf513",
+      "label": "punch_head",
+      "fighter": "sodiq_yusuff",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1033,
+      "end_frame": 1036,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001024_001039.jpg"
+      ],
+      "note": "Clinch right knee to Yusuff's upper thigh/body",
+      "annotated_at": "2026-12-02T13:18:24.797668+00:00",
+      "action_id": "f7353ac6a7254ef29760740284c67e4a",
+      "label": "other_strike",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1036,
+      "end_frame": 1041,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001024_001039.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001040_001055.jpg"
+      ],
+      "note": "Second consecutive clinch right knee to Yusuff's body/thigh before foot lands back on mat",
+      "annotated_at": "2026-12-02T13:18:24.806958+00:00",
+      "action_id": "cbe04ca15bb04f68b20b8711867b6cf3",
+      "label": "other_strike",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    }
+  ],
+  "reviewed_ranges": [
+    {
+      "start_frame": 1019,
+      "end_frame": 1022,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001008_001023.jpg"
+      ],
+      "note": "Yusuff pulls his right arm back in the clinch (f1019-f1020) and swings it toward the side/back of Barboza's head (f1021-f1022) before gripping a collar tie (f1023); unclear if a short clinch punch_head or re-establishing a collar tie",
+      "annotated_at": "2026-12-02T13:18:24.815484+00:00",
+      "status": "ambiguous"
+    },
+    {
+      "start_frame": 0,
+      "end_frame": 2099,
+      "evidence": [
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000000_000015.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000016_000031.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000032_000047.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000048_000063.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000064_000079.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000080_000095.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000096_000111.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000112_000127.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000128_000143.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000144_000159.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000160_000175.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000176_000191.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000192_000207.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000208_000223.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000224_000239.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000240_000255.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000256_000271.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000272_000287.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000288_000303.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000304_000319.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000320_000335.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000336_000351.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000352_000367.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000368_000383.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000384_000399.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000400_000415.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000416_000431.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000432_000447.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000448_000463.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000464_000479.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000480_000495.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000496_000511.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000512_000527.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000528_000543.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000544_000559.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000560_000575.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000576_000591.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000592_000607.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000608_000623.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000624_000639.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000640_000655.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000656_000671.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000672_000687.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000688_000703.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000704_000719.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000720_000735.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000736_000751.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000752_000767.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000768_000783.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000784_000799.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000800_000815.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000816_000831.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000832_000847.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000848_000863.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000864_000879.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000880_000895.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000896_000911.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000912_000927.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000928_000943.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000944_000959.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000960_000975.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000976_000991.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_000992_001007.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001008_001023.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001024_001039.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001040_001055.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001056_001071.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001072_001087.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001088_001103.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001104_001119.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001120_001135.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001136_001151.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001152_001167.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001168_001183.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001184_001199.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001200_001215.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001216_001231.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001232_001247.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001248_001263.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001264_001279.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001280_001295.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001296_001311.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001312_001327.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001328_001343.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001344_001359.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001360_001375.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001376_001391.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001392_001407.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001408_001423.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001424_001439.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001440_001455.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001456_001471.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001472_001487.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001488_001503.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001504_001519.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001520_001535.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001536_001551.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001552_001567.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001568_001583.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001584_001599.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001600_001615.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001616_001631.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001632_001647.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001648_001663.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001664_001679.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001680_001695.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001696_001711.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001712_001727.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001728_001743.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001744_001759.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001760_001775.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001776_001791.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001792_001807.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001808_001823.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001824_001839.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001840_001855.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001856_001871.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001872_001887.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001888_001903.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001904_001919.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001920_001935.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001936_001951.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001952_001967.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001968_001983.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_001984_001999.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_002000_002015.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_002016_002031.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_002032_002047.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_002048_002063.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_002064_002079.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_002080_002095.jpg",
+        "output/annotation_audits/barboza_yusuff/round4_all_frames/frames_002096_002099.jpg"
+      ],
+      "note": "RGB batch reviewed frames 0..2099",
+      "annotated_at": "2026-12-02T13:18:24.824503+00:00",
+      "status": "reviewed"
+    }
+  ],
+  "tracking_notes": []
+}

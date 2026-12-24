@@ -1,0 +1,816 @@
+{
+  "source_revision": 49,
+  "annotations_sha256": "caed89982ed9d6ace9a77f7987c25ccd8ae1c1b8bff1b9435e9475421b866a76",
+  "manifest_sha256": "0e8d8ce916441b3d962abdf5055b79bc20d15bea5a1ce73c3e80e674c8d296f6",
+  "video_sha256": "d68b76dd0883593c02d417700ba77368ea94e675c13d3e9df8a7bd8650d9996c",
+  "fps": 30.0,
+  "frame_count": 8850,
+  "reviewed_sheets": 554,
+  "review_range_status_counts": {
+    "reviewed": 4
+  },
+  "frames_covered_by_review_ranges": 8850,
+  "frames_covered_by_actions": 392,
+  "frames_covered_by_both": 392,
+  "coverage_gaps": 0,
+  "class_counts": {
+    "punch_head": 30,
+    "kick_body": 9,
+    "kick_head": 3,
+    "kick_leg": 2,
+    "punch_body": 1
+  },
+  "fighter_counts": {
+    "marc_diakiese": {
+      "punch_head": 12,
+      "kick_body": 2,
+      "kick_head": 2,
+      "kick_leg": 1
+    },
+    "rafael_fiziev": {
+      "punch_head": 18,
+      "kick_body": 7,
+      "kick_leg": 1,
+      "kick_head": 1,
+      "punch_body": 1
+    }
+  },
+  "simultaneous_positive_pairs": 5,
+  "candidate_overlay_sheets": 92,
+  "context_margin_frames": 12,
+  "visual_annotation_complete": true,
+  "identity_audit_complete": false,
+  "training_ready": false,
+  "actions": [
+    {
+      "action_id": "b75a259a2a7941e7b2833e0f99f3404e",
+      "label": "punch_head",
+      "fighter": "marc_diakiese",
+      "start_frame": 206,
+      "end_frame": 214,
+      "review_window": [
+        194,
+        226
+      ],
+      "overlay_sheets": [
+        "frames_000192_000207.jpg",
+        "frames_000208_000223.jpg",
+        "frames_000224_000239.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c74c0b606a17438e851122822b6b0ba5",
+      "label": "kick_body",
+      "fighter": "marc_diakiese",
+      "start_frame": 493,
+      "end_frame": 507,
+      "review_window": [
+        481,
+        519
+      ],
+      "overlay_sheets": [
+        "frames_000480_000495.jpg",
+        "frames_000496_000511.jpg",
+        "frames_000512_000527.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "74c4b98ebe024507b6dc72fac8c42279",
+      "label": "kick_body",
+      "fighter": "marc_diakiese",
+      "start_frame": 843,
+      "end_frame": 855,
+      "review_window": [
+        831,
+        867
+      ],
+      "overlay_sheets": [
+        "frames_000816_000831.jpg",
+        "frames_000832_000847.jpg",
+        "frames_000848_000863.jpg",
+        "frames_000864_000879.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "2d455dec26d2484e99429d0a9a564a94",
+      "label": "punch_head",
+      "fighter": "marc_diakiese",
+      "start_frame": 1257,
+      "end_frame": 1261,
+      "review_window": [
+        1245,
+        1273
+      ],
+      "overlay_sheets": [
+        "frames_001232_001247.jpg",
+        "frames_001248_001263.jpg",
+        "frames_001264_001279.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c3d3271860b042239eee8f0b4ac21710",
+      "label": "kick_head",
+      "fighter": "marc_diakiese",
+      "start_frame": 1262,
+      "end_frame": 1282,
+      "review_window": [
+        1250,
+        1294
+      ],
+      "overlay_sheets": [
+        "frames_001248_001263.jpg",
+        "frames_001264_001279.jpg",
+        "frames_001280_001295.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "1c97cf8633e640349a68cbc384961564",
+      "label": "punch_head",
+      "fighter": "marc_diakiese",
+      "start_frame": 1372,
+      "end_frame": 1382,
+      "review_window": [
+        1360,
+        1394
+      ],
+      "overlay_sheets": [
+        "frames_001360_001375.jpg",
+        "frames_001376_001391.jpg",
+        "frames_001392_001407.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "1341dc5627f441fe91e3325bfcabbfea",
+      "label": "punch_head",
+      "fighter": "rafael_fiziev",
+      "start_frame": 1378,
+      "end_frame": 1384,
+      "review_window": [
+        1366,
+        1396
+      ],
+      "overlay_sheets": [
+        "frames_001360_001375.jpg",
+        "frames_001376_001391.jpg",
+        "frames_001392_001407.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a92f02c9e53247918be1890c2868067a",
+      "label": "kick_leg",
+      "fighter": "marc_diakiese",
+      "start_frame": 1531,
+      "end_frame": 1540,
+      "review_window": [
+        1519,
+        1552
+      ],
+      "overlay_sheets": [
+        "frames_001504_001519.jpg",
+        "frames_001520_001535.jpg",
+        "frames_001536_001551.jpg",
+        "frames_001552_001567.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a62f196130534409b9536f7fda0ed7ed",
+      "label": "kick_body",
+      "fighter": "rafael_fiziev",
+      "start_frame": 1666,
+      "end_frame": 1679,
+      "review_window": [
+        1654,
+        1691
+      ],
+      "overlay_sheets": [
+        "frames_001648_001663.jpg",
+        "frames_001664_001679.jpg",
+        "frames_001680_001695.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "99f3eaf2b8364f8bb650a27c3b1d10c8",
+      "label": "punch_head",
+      "fighter": "marc_diakiese",
+      "start_frame": 1688,
+      "end_frame": 1693,
+      "review_window": [
+        1676,
+        1705
+      ],
+      "overlay_sheets": [
+        "frames_001664_001679.jpg",
+        "frames_001680_001695.jpg",
+        "frames_001696_001711.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "cf6542349f7b4079a82ed6be8ff47573",
+      "label": "punch_head",
+      "fighter": "rafael_fiziev",
+      "start_frame": 4420,
+      "end_frame": 4424,
+      "review_window": [
+        4408,
+        4436
+      ],
+      "overlay_sheets": [
+        "frames_004400_004415.jpg",
+        "frames_004416_004431.jpg",
+        "frames_004432_004447.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "57e8e5dcabe74af5a7622cd8435f9a74",
+      "label": "kick_body",
+      "fighter": "rafael_fiziev",
+      "start_frame": 4425,
+      "end_frame": 4430,
+      "review_window": [
+        4413,
+        4442
+      ],
+      "overlay_sheets": [
+        "frames_004400_004415.jpg",
+        "frames_004416_004431.jpg",
+        "frames_004432_004447.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b9219cce55d247708c4ee1eb456bf888",
+      "label": "kick_leg",
+      "fighter": "rafael_fiziev",
+      "start_frame": 4436,
+      "end_frame": 4442,
+      "review_window": [
+        4424,
+        4454
+      ],
+      "overlay_sheets": [
+        "frames_004416_004431.jpg",
+        "frames_004432_004447.jpg",
+        "frames_004448_004463.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a35a82909105435ea3441677654ecb6a",
+      "label": "punch_head",
+      "fighter": "rafael_fiziev",
+      "start_frame": 4519,
+      "end_frame": 4525,
+      "review_window": [
+        4507,
+        4537
+      ],
+      "overlay_sheets": [
+        "frames_004496_004511.jpg",
+        "frames_004512_004527.jpg",
+        "frames_004528_004543.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b98dda56e8db45128011e68ca2014ada",
+      "label": "punch_head",
+      "fighter": "marc_diakiese",
+      "start_frame": 4530,
+      "end_frame": 4536,
+      "review_window": [
+        4518,
+        4548
+      ],
+      "overlay_sheets": [
+        "frames_004512_004527.jpg",
+        "frames_004528_004543.jpg",
+        "frames_004544_004559.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "fc6345048cd54af2a2ebde1db8db75de",
+      "label": "punch_head",
+      "fighter": "rafael_fiziev",
+      "start_frame": 4545,
+      "end_frame": 4550,
+      "review_window": [
+        4533,
+        4562
+      ],
+      "overlay_sheets": [
+        "frames_004528_004543.jpg",
+        "frames_004544_004559.jpg",
+        "frames_004560_004575.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "8c8cc4ff7c7f446589452f4c56c067c6",
+      "label": "punch_head",
+      "fighter": "rafael_fiziev",
+      "start_frame": 4907,
+      "end_frame": 4911,
+      "review_window": [
+        4895,
+        4923
+      ],
+      "overlay_sheets": [
+        "frames_004880_004895.jpg",
+        "frames_004896_004911.jpg",
+        "frames_004912_004927.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "051699e19cc543889392864cc0b02e8b",
+      "label": "punch_head",
+      "fighter": "rafael_fiziev",
+      "start_frame": 4912,
+      "end_frame": 4918,
+      "review_window": [
+        4900,
+        4930
+      ],
+      "overlay_sheets": [
+        "frames_004896_004911.jpg",
+        "frames_004912_004927.jpg",
+        "frames_004928_004943.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "df43b4fa222c434b91ecc11a042dc41b",
+      "label": "kick_body",
+      "fighter": "rafael_fiziev",
+      "start_frame": 4935,
+      "end_frame": 4947,
+      "review_window": [
+        4923,
+        4959
+      ],
+      "overlay_sheets": [
+        "frames_004912_004927.jpg",
+        "frames_004928_004943.jpg",
+        "frames_004944_004959.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f71596694a2e4da2bdb15cc850389778",
+      "label": "kick_body",
+      "fighter": "rafael_fiziev",
+      "start_frame": 5007,
+      "end_frame": 5022,
+      "review_window": [
+        4995,
+        5034
+      ],
+      "overlay_sheets": [
+        "frames_004992_005007.jpg",
+        "frames_005008_005023.jpg",
+        "frames_005024_005039.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "57a8fb6048d04c7c93efec89356c80bf",
+      "label": "punch_head",
+      "fighter": "rafael_fiziev",
+      "start_frame": 5188,
+      "end_frame": 5194,
+      "review_window": [
+        5176,
+        5206
+      ],
+      "overlay_sheets": [
+        "frames_005168_005183.jpg",
+        "frames_005184_005199.jpg",
+        "frames_005200_005215.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "5d2693ef49c045da9f4db6d42757bdef",
+      "label": "kick_body",
+      "fighter": "rafael_fiziev",
+      "start_frame": 5191,
+      "end_frame": 5203,
+      "review_window": [
+        5179,
+        5215
+      ],
+      "overlay_sheets": [
+        "frames_005168_005183.jpg",
+        "frames_005184_005199.jpg",
+        "frames_005200_005215.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "933422fbb1444712861c20ad672953a5",
+      "label": "punch_head",
+      "fighter": "marc_diakiese",
+      "start_frame": 5243,
+      "end_frame": 5249,
+      "review_window": [
+        5231,
+        5261
+      ],
+      "overlay_sheets": [
+        "frames_005216_005231.jpg",
+        "frames_005232_005247.jpg",
+        "frames_005248_005263.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "072b0bf0577f4c43bdb5b1ea3f56610d",
+      "label": "kick_head",
+      "fighter": "marc_diakiese",
+      "start_frame": 5250,
+      "end_frame": 5267,
+      "review_window": [
+        5238,
+        5279
+      ],
+      "overlay_sheets": [
+        "frames_005232_005247.jpg",
+        "frames_005248_005263.jpg",
+        "frames_005264_005279.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "64a1bf78f9b140d5b34038033c66c2e0",
+      "label": "punch_head",
+      "fighter": "marc_diakiese",
+      "start_frame": 5360,
+      "end_frame": 5371,
+      "review_window": [
+        5348,
+        5383
+      ],
+      "overlay_sheets": [
+        "frames_005344_005359.jpg",
+        "frames_005360_005375.jpg",
+        "frames_005376_005391.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "442dbd04f56a49379a4317d56da452b7",
+      "label": "kick_head",
+      "fighter": "rafael_fiziev",
+      "start_frame": 5487,
+      "end_frame": 5498,
+      "review_window": [
+        5475,
+        5510
+      ],
+      "overlay_sheets": [
+        "frames_005472_005487.jpg",
+        "frames_005488_005503.jpg",
+        "frames_005504_005519.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f8e4978a81614c82bd191e8026ad2351",
+      "label": "punch_head",
+      "fighter": "marc_diakiese",
+      "start_frame": 5514,
+      "end_frame": 5517,
+      "review_window": [
+        5502,
+        5529
+      ],
+      "overlay_sheets": [
+        "frames_005488_005503.jpg",
+        "frames_005504_005519.jpg",
+        "frames_005520_005535.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "171abe733ee54b489722410db588969f",
+      "label": "punch_head",
+      "fighter": "rafael_fiziev",
+      "start_frame": 5517,
+      "end_frame": 5521,
+      "review_window": [
+        5505,
+        5533
+      ],
+      "overlay_sheets": [
+        "frames_005504_005519.jpg",
+        "frames_005520_005535.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "892d7a311bb54fef8b63f17dd91a3bf7",
+      "label": "punch_head",
+      "fighter": "rafael_fiziev",
+      "start_frame": 5547,
+      "end_frame": 5555,
+      "review_window": [
+        5535,
+        5567
+      ],
+      "overlay_sheets": [
+        "frames_005520_005535.jpg",
+        "frames_005536_005551.jpg",
+        "frames_005552_005567.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7623b748d4474527adc7c320807d4ff1",
+      "label": "punch_head",
+      "fighter": "marc_diakiese",
+      "start_frame": 5552,
+      "end_frame": 5557,
+      "review_window": [
+        5540,
+        5569
+      ],
+      "overlay_sheets": [
+        "frames_005536_005551.jpg",
+        "frames_005552_005567.jpg",
+        "frames_005568_005583.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "210ae116a63f482daef7e95914b09e77",
+      "label": "punch_head",
+      "fighter": "marc_diakiese",
+      "start_frame": 5715,
+      "end_frame": 5724,
+      "review_window": [
+        5703,
+        5736
+      ],
+      "overlay_sheets": [
+        "frames_005696_005711.jpg",
+        "frames_005712_005727.jpg",
+        "frames_005728_005743.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7a0e1ca546594f49ae1a20d559ba5de7",
+      "label": "punch_head",
+      "fighter": "rafael_fiziev",
+      "start_frame": 5716,
+      "end_frame": 5722,
+      "review_window": [
+        5704,
+        5734
+      ],
+      "overlay_sheets": [
+        "frames_005696_005711.jpg",
+        "frames_005712_005727.jpg",
+        "frames_005728_005743.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "731fa3e585db4688814cbe06fa3f3f02",
+      "label": "punch_body",
+      "fighter": "rafael_fiziev",
+      "start_frame": 5725,
+      "end_frame": 5735,
+      "review_window": [
+        5713,
+        5747
+      ],
+      "overlay_sheets": [
+        "frames_005712_005727.jpg",
+        "frames_005728_005743.jpg",
+        "frames_005744_005759.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "409f1a9adb7a44acbcb7cec97a9e7670",
+      "label": "punch_head",
+      "fighter": "marc_diakiese",
+      "start_frame": 5768,
+      "end_frame": 5775,
+      "review_window": [
+        5756,
+        5787
+      ],
+      "overlay_sheets": [
+        "frames_005744_005759.jpg",
+        "frames_005760_005775.jpg",
+        "frames_005776_005791.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "98bbb8130371484c8b18a5740922fd99",
+      "label": "punch_head",
+      "fighter": "rafael_fiziev",
+      "start_frame": 5770,
+      "end_frame": 5780,
+      "review_window": [
+        5758,
+        5792
+      ],
+      "overlay_sheets": [
+        "frames_005744_005759.jpg",
+        "frames_005760_005775.jpg",
+        "frames_005776_005791.jpg",
+        "frames_005792_005807.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "431bc10a59004ba58b987dcaee64f7ae",
+      "label": "punch_head",
+      "fighter": "rafael_fiziev",
+      "start_frame": 5815,
+      "end_frame": 5822,
+      "review_window": [
+        5803,
+        5834
+      ],
+      "overlay_sheets": [
+        "frames_005792_005807.jpg",
+        "frames_005808_005823.jpg",
+        "frames_005824_005839.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "5a2c704f58d740a8aa83875e68133787",
+      "label": "punch_head",
+      "fighter": "rafael_fiziev",
+      "start_frame": 7205,
+      "end_frame": 7209,
+      "review_window": [
+        7193,
+        7221
+      ],
+      "overlay_sheets": [
+        "frames_007184_007199.jpg",
+        "frames_007200_007215.jpg",
+        "frames_007216_007231.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "266b0d6619df4c4189294dcc032f2196",
+      "label": "punch_head",
+      "fighter": "rafael_fiziev",
+      "start_frame": 7214,
+      "end_frame": 7222,
+      "review_window": [
+        7202,
+        7234
+      ],
+      "overlay_sheets": [
+        "frames_007200_007215.jpg",
+        "frames_007216_007231.jpg",
+        "frames_007232_007247.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c3e93c0ac7df431ca33b2f31765886b2",
+      "label": "punch_head",
+      "fighter": "rafael_fiziev",
+      "start_frame": 7360,
+      "end_frame": 7369,
+      "review_window": [
+        7348,
+        7381
+      ],
+      "overlay_sheets": [
+        "frames_007344_007359.jpg",
+        "frames_007360_007375.jpg",
+        "frames_007376_007391.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "8b1593879c0441c0b4aab14fe5be0b2b",
+      "label": "kick_body",
+      "fighter": "rafael_fiziev",
+      "start_frame": 8068,
+      "end_frame": 8082,
+      "review_window": [
+        8056,
+        8094
+      ],
+      "overlay_sheets": [
+        "frames_008048_008063.jpg",
+        "frames_008064_008079.jpg",
+        "frames_008080_008095.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "bd45dbe2026441d5b3ff1976beb2004a",
+      "label": "punch_head",
+      "fighter": "marc_diakiese",
+      "start_frame": 8093,
+      "end_frame": 8101,
+      "review_window": [
+        8081,
+        8113
+      ],
+      "overlay_sheets": [
+        "frames_008080_008095.jpg",
+        "frames_008096_008111.jpg",
+        "frames_008112_008127.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "09f97620b3c441deacd35be4b4a5a59a",
+      "label": "punch_head",
+      "fighter": "rafael_fiziev",
+      "start_frame": 8171,
+      "end_frame": 8176,
+      "review_window": [
+        8159,
+        8188
+      ],
+      "overlay_sheets": [
+        "frames_008144_008159.jpg",
+        "frames_008160_008175.jpg",
+        "frames_008176_008191.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "3f8b71d34e024f95b16173ef846957b6",
+      "label": "punch_head",
+      "fighter": "rafael_fiziev",
+      "start_frame": 8466,
+      "end_frame": 8471,
+      "review_window": [
+        8454,
+        8483
+      ],
+      "overlay_sheets": [
+        "frames_008448_008463.jpg",
+        "frames_008464_008479.jpg",
+        "frames_008480_008495.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a487bbd1ab72433f8f2ce7e574bf0c19",
+      "label": "punch_head",
+      "fighter": "rafael_fiziev",
+      "start_frame": 8589,
+      "end_frame": 8595,
+      "review_window": [
+        8577,
+        8607
+      ],
+      "overlay_sheets": [
+        "frames_008576_008591.jpg",
+        "frames_008592_008607.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f85e5c8e2c6e4d0aa07f5ae8965de3bd",
+      "label": "kick_body",
+      "fighter": "rafael_fiziev",
+      "start_frame": 8695,
+      "end_frame": 8708,
+      "review_window": [
+        8683,
+        8720
+      ],
+      "overlay_sheets": [
+        "frames_008672_008687.jpg",
+        "frames_008688_008703.jpg",
+        "frames_008704_008719.jpg",
+        "frames_008720_008735.jpg"
+      ],
+      "identity_review": "pending"
+    }
+  ],
+  "pose_sha256": "4fb8ab7ac06c76b3a48c9ab3a1e3bcf61c8c3a30605929d5c285558e5c9feab7",
+  "tracking_sha256": "82f6b2027305c8fc3bbcd9c368a59dff414cfb796a05c7f7a9688e575121b837",
+  "overlay_sheets_generated": 92
+}

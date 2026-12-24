@@ -1,0 +1,2844 @@
+{
+  "source_revision": 167,
+  "annotations_sha256": "176d26d13c3d307166ee6c834c27bccae3e571fb3e0b82aa9b9768e834de51bd",
+  "manifest_sha256": "3603d63e3ee034da5c2bbe6a178ef8c126a7d3f3f4b9c91435e907ffd9a34070",
+  "video_sha256": "2c7c51c8da8ab0f873aa2b47d4e0841d9a8335b5999c48bcb76e489851cab380",
+  "fps": 30.0,
+  "frame_count": 9000,
+  "reviewed_sheets": 563,
+  "review_range_status_counts": {
+    "reviewed": 2
+  },
+  "frames_covered_by_review_ranges": 9000,
+  "frames_covered_by_actions": 1252,
+  "frames_covered_by_both": 1252,
+  "coverage_gaps": 0,
+  "class_counts": {
+    "punch_head": 119,
+    "kick_leg": 18,
+    "kick_body": 10,
+    "kick_head": 8,
+    "punch_body": 6,
+    "other_strike": 4
+  },
+  "fighter_counts": {
+    "carlos_condit": {
+      "punch_head": 68,
+      "kick_leg": 17,
+      "kick_body": 8,
+      "kick_head": 5,
+      "punch_body": 3,
+      "other_strike": 4
+    },
+    "nick_diaz": {
+      "punch_head": 51,
+      "kick_body": 2,
+      "kick_head": 3,
+      "kick_leg": 1,
+      "punch_body": 3
+    }
+  },
+  "simultaneous_positive_pairs": 20,
+  "candidate_overlay_sheets": 263,
+  "context_margin_frames": 12,
+  "visual_annotation_complete": true,
+  "identity_audit_complete": false,
+  "training_ready": false,
+  "actions": [
+    {
+      "action_id": "1987cabe78f74dd1b34679548b604e5a",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 329,
+      "end_frame": 334,
+      "review_window": [
+        317,
+        346
+      ],
+      "overlay_sheets": [
+        "frames_000304_000319.jpg",
+        "frames_000320_000335.jpg",
+        "frames_000336_000351.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "75d682b8e1214874b66f5447c333682e",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 348,
+      "end_frame": 353,
+      "review_window": [
+        336,
+        365
+      ],
+      "overlay_sheets": [
+        "frames_000336_000351.jpg",
+        "frames_000352_000367.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "cbd7d562ab0f471eabf2f327202050ba",
+      "label": "kick_leg",
+      "fighter": "carlos_condit",
+      "start_frame": 353,
+      "end_frame": 364,
+      "review_window": [
+        341,
+        376
+      ],
+      "overlay_sheets": [
+        "frames_000336_000351.jpg",
+        "frames_000352_000367.jpg",
+        "frames_000368_000383.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "20cfd5077133481f8ccfd9e1370be703",
+      "label": "kick_leg",
+      "fighter": "carlos_condit",
+      "start_frame": 489,
+      "end_frame": 498,
+      "review_window": [
+        477,
+        510
+      ],
+      "overlay_sheets": [
+        "frames_000464_000479.jpg",
+        "frames_000480_000495.jpg",
+        "frames_000496_000511.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a79cacc633d445c8953d497d45041d31",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 589,
+      "end_frame": 596,
+      "review_window": [
+        577,
+        608
+      ],
+      "overlay_sheets": [
+        "frames_000576_000591.jpg",
+        "frames_000592_000607.jpg",
+        "frames_000608_000623.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "0e0638f31f5d4d78b360cf92be926c06",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 665,
+      "end_frame": 670,
+      "review_window": [
+        653,
+        682
+      ],
+      "overlay_sheets": [
+        "frames_000640_000655.jpg",
+        "frames_000656_000671.jpg",
+        "frames_000672_000687.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "0b92662997bf45ff92850c10dee7a7c2",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 716,
+      "end_frame": 721,
+      "review_window": [
+        704,
+        733
+      ],
+      "overlay_sheets": [
+        "frames_000704_000719.jpg",
+        "frames_000720_000735.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "93af34a7d14f4fdf985c5f6b56444738",
+      "label": "kick_body",
+      "fighter": "carlos_condit",
+      "start_frame": 722,
+      "end_frame": 732,
+      "review_window": [
+        710,
+        744
+      ],
+      "overlay_sheets": [
+        "frames_000704_000719.jpg",
+        "frames_000720_000735.jpg",
+        "frames_000736_000751.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "84ea5ba8ce26465c9745d1f6fbdaaf6e",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 777,
+      "end_frame": 783,
+      "review_window": [
+        765,
+        795
+      ],
+      "overlay_sheets": [
+        "frames_000752_000767.jpg",
+        "frames_000768_000783.jpg",
+        "frames_000784_000799.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "cb358028ea5b4603b61167157c0f182b",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 781,
+      "end_frame": 785,
+      "review_window": [
+        769,
+        797
+      ],
+      "overlay_sheets": [
+        "frames_000768_000783.jpg",
+        "frames_000784_000799.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6212460a35214e20aee72793d21fce15",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 807,
+      "end_frame": 816,
+      "review_window": [
+        795,
+        828
+      ],
+      "overlay_sheets": [
+        "frames_000784_000799.jpg",
+        "frames_000800_000815.jpg",
+        "frames_000816_000831.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "9e5a428bad8348d7b6088c38f231632d",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 867,
+      "end_frame": 877,
+      "review_window": [
+        855,
+        889
+      ],
+      "overlay_sheets": [
+        "frames_000848_000863.jpg",
+        "frames_000864_000879.jpg",
+        "frames_000880_000895.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "9bd2b212940449de9a7917ffe5200a5a",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 885,
+      "end_frame": 892,
+      "review_window": [
+        873,
+        904
+      ],
+      "overlay_sheets": [
+        "frames_000864_000879.jpg",
+        "frames_000880_000895.jpg",
+        "frames_000896_000911.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "854127d88eaf4ad3ab15f859f57b6711",
+      "label": "kick_head",
+      "fighter": "carlos_condit",
+      "start_frame": 893,
+      "end_frame": 915,
+      "review_window": [
+        881,
+        927
+      ],
+      "overlay_sheets": [
+        "frames_000880_000895.jpg",
+        "frames_000896_000911.jpg",
+        "frames_000912_000927.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ee2af4b222c4435db507aa5bd6a9652c",
+      "label": "kick_leg",
+      "fighter": "carlos_condit",
+      "start_frame": 1017,
+      "end_frame": 1025,
+      "review_window": [
+        1005,
+        1037
+      ],
+      "overlay_sheets": [
+        "frames_000992_001007.jpg",
+        "frames_001008_001023.jpg",
+        "frames_001024_001039.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "8e773d1b07f2423c82066367b041d455",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 1053,
+      "end_frame": 1058,
+      "review_window": [
+        1041,
+        1070
+      ],
+      "overlay_sheets": [
+        "frames_001040_001055.jpg",
+        "frames_001056_001071.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "0ab34c45544c4593b733eb3f84f621c5",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 1061,
+      "end_frame": 1064,
+      "review_window": [
+        1049,
+        1076
+      ],
+      "overlay_sheets": [
+        "frames_001040_001055.jpg",
+        "frames_001056_001071.jpg",
+        "frames_001072_001087.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7a112432690d4171bc5c10e433316c38",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 1064,
+      "end_frame": 1070,
+      "review_window": [
+        1052,
+        1082
+      ],
+      "overlay_sheets": [
+        "frames_001040_001055.jpg",
+        "frames_001056_001071.jpg",
+        "frames_001072_001087.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7a2876d7d05542d696578a58eb197dcd",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 1075,
+      "end_frame": 1079,
+      "review_window": [
+        1063,
+        1091
+      ],
+      "overlay_sheets": [
+        "frames_001056_001071.jpg",
+        "frames_001072_001087.jpg",
+        "frames_001088_001103.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "5c2baef6d59a44e18250907b06632a70",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 1080,
+      "end_frame": 1083,
+      "review_window": [
+        1068,
+        1095
+      ],
+      "overlay_sheets": [
+        "frames_001056_001071.jpg",
+        "frames_001072_001087.jpg",
+        "frames_001088_001103.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "30e060f2211e442990c07535d1a8ec5a",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 1084,
+      "end_frame": 1088,
+      "review_window": [
+        1072,
+        1100
+      ],
+      "overlay_sheets": [
+        "frames_001072_001087.jpg",
+        "frames_001088_001103.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c9a8f3357a814f6c8ce9b9c95dd5ee53",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 1250,
+      "end_frame": 1254,
+      "review_window": [
+        1238,
+        1266
+      ],
+      "overlay_sheets": [
+        "frames_001232_001247.jpg",
+        "frames_001248_001263.jpg",
+        "frames_001264_001279.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "fefe9a4c8e9c4230924d6d9f4cbe05d5",
+      "label": "kick_leg",
+      "fighter": "carlos_condit",
+      "start_frame": 1254,
+      "end_frame": 1266,
+      "review_window": [
+        1242,
+        1278
+      ],
+      "overlay_sheets": [
+        "frames_001232_001247.jpg",
+        "frames_001248_001263.jpg",
+        "frames_001264_001279.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "20f8ff89f8df4d368e98e08c6482a268",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 1301,
+      "end_frame": 1306,
+      "review_window": [
+        1289,
+        1318
+      ],
+      "overlay_sheets": [
+        "frames_001280_001295.jpg",
+        "frames_001296_001311.jpg",
+        "frames_001312_001327.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "cf7ac42388034ac0a1f3913919ee666d",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 1305,
+      "end_frame": 1309,
+      "review_window": [
+        1293,
+        1321
+      ],
+      "overlay_sheets": [
+        "frames_001280_001295.jpg",
+        "frames_001296_001311.jpg",
+        "frames_001312_001327.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "93902a7ed6f5442587615cb8ac4365a3",
+      "label": "kick_body",
+      "fighter": "nick_diaz",
+      "start_frame": 1309,
+      "end_frame": 1322,
+      "review_window": [
+        1297,
+        1334
+      ],
+      "overlay_sheets": [
+        "frames_001296_001311.jpg",
+        "frames_001312_001327.jpg",
+        "frames_001328_001343.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "092fab74666a48278579cd0944198b2e",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 1426,
+      "end_frame": 1436,
+      "review_window": [
+        1414,
+        1448
+      ],
+      "overlay_sheets": [
+        "frames_001408_001423.jpg",
+        "frames_001424_001439.jpg",
+        "frames_001440_001455.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a84bd9b70e5247ba935069b120e26d15",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 1479,
+      "end_frame": 1482,
+      "review_window": [
+        1467,
+        1494
+      ],
+      "overlay_sheets": [
+        "frames_001456_001471.jpg",
+        "frames_001472_001487.jpg",
+        "frames_001488_001503.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "8ae6c6a8be044e729a9d1e998647a628",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 1482,
+      "end_frame": 1484,
+      "review_window": [
+        1470,
+        1496
+      ],
+      "overlay_sheets": [
+        "frames_001456_001471.jpg",
+        "frames_001472_001487.jpg",
+        "frames_001488_001503.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "2c68e6fbe71c4b209319b82c2009d73c",
+      "label": "kick_head",
+      "fighter": "nick_diaz",
+      "start_frame": 1483,
+      "end_frame": 1498,
+      "review_window": [
+        1471,
+        1510
+      ],
+      "overlay_sheets": [
+        "frames_001456_001471.jpg",
+        "frames_001472_001487.jpg",
+        "frames_001488_001503.jpg",
+        "frames_001504_001519.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b23dbf8a722844fe9112af6bf02aa759",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 1619,
+      "end_frame": 1622,
+      "review_window": [
+        1607,
+        1634
+      ],
+      "overlay_sheets": [
+        "frames_001600_001615.jpg",
+        "frames_001616_001631.jpg",
+        "frames_001632_001647.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "499be382bee44ef09ff4e781ad533088",
+      "label": "kick_leg",
+      "fighter": "nick_diaz",
+      "start_frame": 1623,
+      "end_frame": 1637,
+      "review_window": [
+        1611,
+        1649
+      ],
+      "overlay_sheets": [
+        "frames_001600_001615.jpg",
+        "frames_001616_001631.jpg",
+        "frames_001632_001647.jpg",
+        "frames_001648_001663.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "366b80a649974ea68f30940b8f6e513f",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 1917,
+      "end_frame": 1922,
+      "review_window": [
+        1905,
+        1934
+      ],
+      "overlay_sheets": [
+        "frames_001904_001919.jpg",
+        "frames_001920_001935.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "77d700fedd074d7a9a5011e5992e3d8a",
+      "label": "punch_body",
+      "fighter": "nick_diaz",
+      "start_frame": 1918,
+      "end_frame": 1922,
+      "review_window": [
+        1906,
+        1934
+      ],
+      "overlay_sheets": [
+        "frames_001904_001919.jpg",
+        "frames_001920_001935.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "2d9649752a4b403f9489959b76f75d37",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 2103,
+      "end_frame": 2110,
+      "review_window": [
+        2091,
+        2122
+      ],
+      "overlay_sheets": [
+        "frames_002080_002095.jpg",
+        "frames_002096_002111.jpg",
+        "frames_002112_002127.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "46c8f19089664067a869f5b249e3bb4d",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 2181,
+      "end_frame": 2186,
+      "review_window": [
+        2169,
+        2198
+      ],
+      "overlay_sheets": [
+        "frames_002160_002175.jpg",
+        "frames_002176_002191.jpg",
+        "frames_002192_002207.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "334b7e07b2e044eda1ce45693d96cec1",
+      "label": "kick_leg",
+      "fighter": "carlos_condit",
+      "start_frame": 2187,
+      "end_frame": 2198,
+      "review_window": [
+        2175,
+        2210
+      ],
+      "overlay_sheets": [
+        "frames_002160_002175.jpg",
+        "frames_002176_002191.jpg",
+        "frames_002192_002207.jpg",
+        "frames_002208_002223.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "0efd12abb8db427e822adadbd027b93c",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 2240,
+      "end_frame": 2248,
+      "review_window": [
+        2228,
+        2260
+      ],
+      "overlay_sheets": [
+        "frames_002224_002239.jpg",
+        "frames_002240_002255.jpg",
+        "frames_002256_002271.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "8f51333ea98a4950ab9e3e76adbc3315",
+      "label": "kick_head",
+      "fighter": "carlos_condit",
+      "start_frame": 2250,
+      "end_frame": 2272,
+      "review_window": [
+        2238,
+        2284
+      ],
+      "overlay_sheets": [
+        "frames_002224_002239.jpg",
+        "frames_002240_002255.jpg",
+        "frames_002256_002271.jpg",
+        "frames_002272_002287.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "cc79323845c643d5ad8c25bca829d3cb",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 2327,
+      "end_frame": 2334,
+      "review_window": [
+        2315,
+        2346
+      ],
+      "overlay_sheets": [
+        "frames_002304_002319.jpg",
+        "frames_002320_002335.jpg",
+        "frames_002336_002351.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f3c1f82e57ae42b88cbd418ab9b47ea3",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 2340,
+      "end_frame": 2343,
+      "review_window": [
+        2328,
+        2355
+      ],
+      "overlay_sheets": [
+        "frames_002320_002335.jpg",
+        "frames_002336_002351.jpg",
+        "frames_002352_002367.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "192ff15e6592457d8298773df7c96464",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 2468,
+      "end_frame": 2474,
+      "review_window": [
+        2456,
+        2486
+      ],
+      "overlay_sheets": [
+        "frames_002448_002463.jpg",
+        "frames_002464_002479.jpg",
+        "frames_002480_002495.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "04458cf248b947f3aa980d0803d6dced",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 2545,
+      "end_frame": 2551,
+      "review_window": [
+        2533,
+        2563
+      ],
+      "overlay_sheets": [
+        "frames_002528_002543.jpg",
+        "frames_002544_002559.jpg",
+        "frames_002560_002575.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "bedd45c97aeb441689da29abe569061d",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 2555,
+      "end_frame": 2560,
+      "review_window": [
+        2543,
+        2572
+      ],
+      "overlay_sheets": [
+        "frames_002528_002543.jpg",
+        "frames_002544_002559.jpg",
+        "frames_002560_002575.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4cde062fb8c743e188983bef5b3662ce",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 2558,
+      "end_frame": 2562,
+      "review_window": [
+        2546,
+        2574
+      ],
+      "overlay_sheets": [
+        "frames_002544_002559.jpg",
+        "frames_002560_002575.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f4ab80c397ac4f1fbc2dd7ac41524232",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 2562,
+      "end_frame": 2565,
+      "review_window": [
+        2550,
+        2577
+      ],
+      "overlay_sheets": [
+        "frames_002544_002559.jpg",
+        "frames_002560_002575.jpg",
+        "frames_002576_002591.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "63f1aafeffcd4d8ca922fdd6b8bb295b",
+      "label": "punch_body",
+      "fighter": "carlos_condit",
+      "start_frame": 2564,
+      "end_frame": 2567,
+      "review_window": [
+        2552,
+        2579
+      ],
+      "overlay_sheets": [
+        "frames_002544_002559.jpg",
+        "frames_002560_002575.jpg",
+        "frames_002576_002591.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "43367484da3f4e638bbe3ab302fcd4db",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 2565,
+      "end_frame": 2569,
+      "review_window": [
+        2553,
+        2581
+      ],
+      "overlay_sheets": [
+        "frames_002544_002559.jpg",
+        "frames_002560_002575.jpg",
+        "frames_002576_002591.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "2da069eda62a44f1b7d73a10b22cd22f",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 2695,
+      "end_frame": 2698,
+      "review_window": [
+        2683,
+        2710
+      ],
+      "overlay_sheets": [
+        "frames_002672_002687.jpg",
+        "frames_002688_002703.jpg",
+        "frames_002704_002719.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "9cea110f92a94db8b3c08f2064485fc2",
+      "label": "kick_body",
+      "fighter": "carlos_condit",
+      "start_frame": 2703,
+      "end_frame": 2718,
+      "review_window": [
+        2691,
+        2730
+      ],
+      "overlay_sheets": [
+        "frames_002688_002703.jpg",
+        "frames_002704_002719.jpg",
+        "frames_002720_002735.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "5c6ad56a106841598b28bfb48412033d",
+      "label": "kick_body",
+      "fighter": "carlos_condit",
+      "start_frame": 2785,
+      "end_frame": 2801,
+      "review_window": [
+        2773,
+        2813
+      ],
+      "overlay_sheets": [
+        "frames_002768_002783.jpg",
+        "frames_002784_002799.jpg",
+        "frames_002800_002815.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "5bd53d069d5b465aa0938e9f886198b9",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 2804,
+      "end_frame": 2808,
+      "review_window": [
+        2792,
+        2820
+      ],
+      "overlay_sheets": [
+        "frames_002784_002799.jpg",
+        "frames_002800_002815.jpg",
+        "frames_002816_002831.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "9c1b23b612404e95b339493a32dd30d9",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 2807,
+      "end_frame": 2812,
+      "review_window": [
+        2795,
+        2824
+      ],
+      "overlay_sheets": [
+        "frames_002784_002799.jpg",
+        "frames_002800_002815.jpg",
+        "frames_002816_002831.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "9b3ac25a570f4f29b988dc1766edf094",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 2894,
+      "end_frame": 2902,
+      "review_window": [
+        2882,
+        2914
+      ],
+      "overlay_sheets": [
+        "frames_002880_002895.jpg",
+        "frames_002896_002911.jpg",
+        "frames_002912_002927.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7263bbb51ff14b7b92441cf35743e920",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 2910,
+      "end_frame": 2914,
+      "review_window": [
+        2898,
+        2926
+      ],
+      "overlay_sheets": [
+        "frames_002896_002911.jpg",
+        "frames_002912_002927.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "cf6b7a6dff25408e926e982a96c4ffab",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 2913,
+      "end_frame": 2918,
+      "review_window": [
+        2901,
+        2930
+      ],
+      "overlay_sheets": [
+        "frames_002896_002911.jpg",
+        "frames_002912_002927.jpg",
+        "frames_002928_002943.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "747f2eeeb03949d1a0c06166a6e78422",
+      "label": "punch_body",
+      "fighter": "nick_diaz",
+      "start_frame": 2918,
+      "end_frame": 2924,
+      "review_window": [
+        2906,
+        2936
+      ],
+      "overlay_sheets": [
+        "frames_002896_002911.jpg",
+        "frames_002912_002927.jpg",
+        "frames_002928_002943.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ddd1326bf3524c30bfb365a787f1a94f",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 2925,
+      "end_frame": 2931,
+      "review_window": [
+        2913,
+        2943
+      ],
+      "overlay_sheets": [
+        "frames_002912_002927.jpg",
+        "frames_002928_002943.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "0e77e59132f940e99d445b323a2a144a",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 2930,
+      "end_frame": 2935,
+      "review_window": [
+        2918,
+        2947
+      ],
+      "overlay_sheets": [
+        "frames_002912_002927.jpg",
+        "frames_002928_002943.jpg",
+        "frames_002944_002959.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "96e0f630471b45ba874544245d8818e3",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 3087,
+      "end_frame": 3093,
+      "review_window": [
+        3075,
+        3105
+      ],
+      "overlay_sheets": [
+        "frames_003072_003087.jpg",
+        "frames_003088_003103.jpg",
+        "frames_003104_003119.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "385a6bcf766844358b580be136657e7c",
+      "label": "other_strike",
+      "fighter": "carlos_condit",
+      "start_frame": 3114,
+      "end_frame": 3125,
+      "review_window": [
+        3102,
+        3137
+      ],
+      "overlay_sheets": [
+        "frames_003088_003103.jpg",
+        "frames_003104_003119.jpg",
+        "frames_003120_003135.jpg",
+        "frames_003136_003151.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a6716f46da7c4da8ae407e08fb9690f3",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 3183,
+      "end_frame": 3186,
+      "review_window": [
+        3171,
+        3198
+      ],
+      "overlay_sheets": [
+        "frames_003168_003183.jpg",
+        "frames_003184_003199.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "e42c590d1c7343c99e90d0ee0c745b96",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 3238,
+      "end_frame": 3241,
+      "review_window": [
+        3226,
+        3253
+      ],
+      "overlay_sheets": [
+        "frames_003216_003231.jpg",
+        "frames_003232_003247.jpg",
+        "frames_003248_003263.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "22ab122ea8fb414fa3940f603ced9c2e",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 3241,
+      "end_frame": 3245,
+      "review_window": [
+        3229,
+        3257
+      ],
+      "overlay_sheets": [
+        "frames_003216_003231.jpg",
+        "frames_003232_003247.jpg",
+        "frames_003248_003263.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "495fc0fc85524f74a82c328fa566f728",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 3345,
+      "end_frame": 3351,
+      "review_window": [
+        3333,
+        3363
+      ],
+      "overlay_sheets": [
+        "frames_003328_003343.jpg",
+        "frames_003344_003359.jpg",
+        "frames_003360_003375.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "2ed5e53f6bec47769b5d12ebaeb73c71",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 3391,
+      "end_frame": 3395,
+      "review_window": [
+        3379,
+        3407
+      ],
+      "overlay_sheets": [
+        "frames_003376_003391.jpg",
+        "frames_003392_003407.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a53684e659424e2a9e773fd4d80e9874",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 3398,
+      "end_frame": 3403,
+      "review_window": [
+        3386,
+        3415
+      ],
+      "overlay_sheets": [
+        "frames_003376_003391.jpg",
+        "frames_003392_003407.jpg",
+        "frames_003408_003423.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "15fcf44fb59a4e7f92700e932b4ab8fa",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 3403,
+      "end_frame": 3407,
+      "review_window": [
+        3391,
+        3419
+      ],
+      "overlay_sheets": [
+        "frames_003376_003391.jpg",
+        "frames_003392_003407.jpg",
+        "frames_003408_003423.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "70d857fccaca4b0a81bb9abb26ab7662",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 3406,
+      "end_frame": 3412,
+      "review_window": [
+        3394,
+        3424
+      ],
+      "overlay_sheets": [
+        "frames_003392_003407.jpg",
+        "frames_003408_003423.jpg",
+        "frames_003424_003439.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "2ba61184667b4654a949431d5936b857",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 3468,
+      "end_frame": 3475,
+      "review_window": [
+        3456,
+        3487
+      ],
+      "overlay_sheets": [
+        "frames_003456_003471.jpg",
+        "frames_003472_003487.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "89525c855c654f019a15b744a0692430",
+      "label": "kick_leg",
+      "fighter": "carlos_condit",
+      "start_frame": 3475,
+      "end_frame": 3484,
+      "review_window": [
+        3463,
+        3496
+      ],
+      "overlay_sheets": [
+        "frames_003456_003471.jpg",
+        "frames_003472_003487.jpg",
+        "frames_003488_003503.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b93fe0ddb9d8467ab52993f0ba4ca1c7",
+      "label": "kick_head",
+      "fighter": "carlos_condit",
+      "start_frame": 3506,
+      "end_frame": 3516,
+      "review_window": [
+        3494,
+        3528
+      ],
+      "overlay_sheets": [
+        "frames_003488_003503.jpg",
+        "frames_003504_003519.jpg",
+        "frames_003520_003535.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "515d2828a2384df594a76dccc3ed7477",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 3507,
+      "end_frame": 3511,
+      "review_window": [
+        3495,
+        3523
+      ],
+      "overlay_sheets": [
+        "frames_003488_003503.jpg",
+        "frames_003504_003519.jpg",
+        "frames_003520_003535.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "90dc489f94144818993f39448d5a6f2d",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 4186,
+      "end_frame": 4193,
+      "review_window": [
+        4174,
+        4205
+      ],
+      "overlay_sheets": [
+        "frames_004160_004175.jpg",
+        "frames_004176_004191.jpg",
+        "frames_004192_004207.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "8b253f60d05c4932a24ca206580cfdde",
+      "label": "kick_leg",
+      "fighter": "carlos_condit",
+      "start_frame": 4193,
+      "end_frame": 4205,
+      "review_window": [
+        4181,
+        4217
+      ],
+      "overlay_sheets": [
+        "frames_004176_004191.jpg",
+        "frames_004192_004207.jpg",
+        "frames_004208_004223.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "364cf2b8fb2c4c9b8bc5a2aaa6b7ec01",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 4327,
+      "end_frame": 4334,
+      "review_window": [
+        4315,
+        4346
+      ],
+      "overlay_sheets": [
+        "frames_004304_004319.jpg",
+        "frames_004320_004335.jpg",
+        "frames_004336_004351.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "bcf7a2a932f54c9da77381452f3dc528",
+      "label": "kick_body",
+      "fighter": "carlos_condit",
+      "start_frame": 4337,
+      "end_frame": 4350,
+      "review_window": [
+        4325,
+        4362
+      ],
+      "overlay_sheets": [
+        "frames_004320_004335.jpg",
+        "frames_004336_004351.jpg",
+        "frames_004352_004367.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "14777f0a49424ac6af8b8d165e998abc",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 4406,
+      "end_frame": 4412,
+      "review_window": [
+        4394,
+        4424
+      ],
+      "overlay_sheets": [
+        "frames_004384_004399.jpg",
+        "frames_004400_004415.jpg",
+        "frames_004416_004431.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "87404f06a10740569ea24331a0ab355a",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 4457,
+      "end_frame": 4461,
+      "review_window": [
+        4445,
+        4473
+      ],
+      "overlay_sheets": [
+        "frames_004432_004447.jpg",
+        "frames_004448_004463.jpg",
+        "frames_004464_004479.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "bdc576643c2d4aad916b0803a4228f93",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 4461,
+      "end_frame": 4465,
+      "review_window": [
+        4449,
+        4477
+      ],
+      "overlay_sheets": [
+        "frames_004448_004463.jpg",
+        "frames_004464_004479.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f166a05c3d33434e91929af844ffd86e",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 4464,
+      "end_frame": 4469,
+      "review_window": [
+        4452,
+        4481
+      ],
+      "overlay_sheets": [
+        "frames_004448_004463.jpg",
+        "frames_004464_004479.jpg",
+        "frames_004480_004495.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ed77d856bc034d0493f9feed01f82a4f",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 4537,
+      "end_frame": 4543,
+      "review_window": [
+        4525,
+        4555
+      ],
+      "overlay_sheets": [
+        "frames_004512_004527.jpg",
+        "frames_004528_004543.jpg",
+        "frames_004544_004559.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "74c3f1cb9a3e46c981bbc4659fa0a93c",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 4617,
+      "end_frame": 4621,
+      "review_window": [
+        4605,
+        4633
+      ],
+      "overlay_sheets": [
+        "frames_004592_004607.jpg",
+        "frames_004608_004623.jpg",
+        "frames_004624_004639.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "89271053757342c98ad7fe8765b5a8a3",
+      "label": "punch_body",
+      "fighter": "carlos_condit",
+      "start_frame": 4621,
+      "end_frame": 4625,
+      "review_window": [
+        4609,
+        4637
+      ],
+      "overlay_sheets": [
+        "frames_004608_004623.jpg",
+        "frames_004624_004639.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d8a659dbc9a648f29ce381902cedd421",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 4626,
+      "end_frame": 4633,
+      "review_window": [
+        4614,
+        4645
+      ],
+      "overlay_sheets": [
+        "frames_004608_004623.jpg",
+        "frames_004624_004639.jpg",
+        "frames_004640_004655.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b3466c7b59be412dab09d694e725e5cc",
+      "label": "kick_leg",
+      "fighter": "carlos_condit",
+      "start_frame": 4764,
+      "end_frame": 4777,
+      "review_window": [
+        4752,
+        4789
+      ],
+      "overlay_sheets": [
+        "frames_004752_004767.jpg",
+        "frames_004768_004783.jpg",
+        "frames_004784_004799.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "065197df3f504b0c80ded9f35415be5b",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 4952,
+      "end_frame": 4959,
+      "review_window": [
+        4940,
+        4971
+      ],
+      "overlay_sheets": [
+        "frames_004928_004943.jpg",
+        "frames_004944_004959.jpg",
+        "frames_004960_004975.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "10ae1e597fe840cdabc28b51b17d76e5",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 4972,
+      "end_frame": 4980,
+      "review_window": [
+        4960,
+        4992
+      ],
+      "overlay_sheets": [
+        "frames_004960_004975.jpg",
+        "frames_004976_004991.jpg",
+        "frames_004992_005007.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ed5e36fd16c64843b7ac34765793c210",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 5005,
+      "end_frame": 5008,
+      "review_window": [
+        4993,
+        5020
+      ],
+      "overlay_sheets": [
+        "frames_004992_005007.jpg",
+        "frames_005008_005023.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "05e2802f523944b2b38a6a1d58c7ba09",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 5007,
+      "end_frame": 5011,
+      "review_window": [
+        4995,
+        5023
+      ],
+      "overlay_sheets": [
+        "frames_004992_005007.jpg",
+        "frames_005008_005023.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "3477ca2734fa48f68c7775d8b6f39641",
+      "label": "kick_leg",
+      "fighter": "carlos_condit",
+      "start_frame": 5011,
+      "end_frame": 5021,
+      "review_window": [
+        4999,
+        5033
+      ],
+      "overlay_sheets": [
+        "frames_004992_005007.jpg",
+        "frames_005008_005023.jpg",
+        "frames_005024_005039.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "8907d7ed8135439fa992924f9e6e32a6",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 5108,
+      "end_frame": 5115,
+      "review_window": [
+        5096,
+        5127
+      ],
+      "overlay_sheets": [
+        "frames_005088_005103.jpg",
+        "frames_005104_005119.jpg",
+        "frames_005120_005135.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "dae71cf91ca0460082b66afce5871180",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 5190,
+      "end_frame": 5195,
+      "review_window": [
+        5178,
+        5207
+      ],
+      "overlay_sheets": [
+        "frames_005168_005183.jpg",
+        "frames_005184_005199.jpg",
+        "frames_005200_005215.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c889d114c9ed45059b2ca63a6542a240",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 5196,
+      "end_frame": 5200,
+      "review_window": [
+        5184,
+        5212
+      ],
+      "overlay_sheets": [
+        "frames_005184_005199.jpg",
+        "frames_005200_005215.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6b2aad1d671049a9afccb1a1a94c81ea",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 5201,
+      "end_frame": 5205,
+      "review_window": [
+        5189,
+        5217
+      ],
+      "overlay_sheets": [
+        "frames_005184_005199.jpg",
+        "frames_005200_005215.jpg",
+        "frames_005216_005231.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "91184655054d4b7e87330e70cca79902",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 5318,
+      "end_frame": 5325,
+      "review_window": [
+        5306,
+        5337
+      ],
+      "overlay_sheets": [
+        "frames_005296_005311.jpg",
+        "frames_005312_005327.jpg",
+        "frames_005328_005343.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "e0c95c3633fc4988a252c1d400770134",
+      "label": "kick_body",
+      "fighter": "carlos_condit",
+      "start_frame": 5330,
+      "end_frame": 5338,
+      "review_window": [
+        5318,
+        5350
+      ],
+      "overlay_sheets": [
+        "frames_005312_005327.jpg",
+        "frames_005328_005343.jpg",
+        "frames_005344_005359.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "9dac93b82c404ed7a7672d6459ccc871",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 5367,
+      "end_frame": 5374,
+      "review_window": [
+        5355,
+        5386
+      ],
+      "overlay_sheets": [
+        "frames_005344_005359.jpg",
+        "frames_005360_005375.jpg",
+        "frames_005376_005391.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7e40950952c84f24814fe70068582364",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 5430,
+      "end_frame": 5435,
+      "review_window": [
+        5418,
+        5447
+      ],
+      "overlay_sheets": [
+        "frames_005408_005423.jpg",
+        "frames_005424_005439.jpg",
+        "frames_005440_005455.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c5e5b2014f8544ea80a107b636b38660",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 5434,
+      "end_frame": 5444,
+      "review_window": [
+        5422,
+        5456
+      ],
+      "overlay_sheets": [
+        "frames_005408_005423.jpg",
+        "frames_005424_005439.jpg",
+        "frames_005440_005455.jpg",
+        "frames_005456_005471.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "37b3aaac02654a1f8c618f6044a3ca64",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 5468,
+      "end_frame": 5472,
+      "review_window": [
+        5456,
+        5484
+      ],
+      "overlay_sheets": [
+        "frames_005456_005471.jpg",
+        "frames_005472_005487.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7123143f7b674cf8b934bba5515df96c",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 5476,
+      "end_frame": 5481,
+      "review_window": [
+        5464,
+        5493
+      ],
+      "overlay_sheets": [
+        "frames_005456_005471.jpg",
+        "frames_005472_005487.jpg",
+        "frames_005488_005503.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "cd2f650b9a6f48b5bd49a17feb594308",
+      "label": "kick_leg",
+      "fighter": "carlos_condit",
+      "start_frame": 5481,
+      "end_frame": 5492,
+      "review_window": [
+        5469,
+        5504
+      ],
+      "overlay_sheets": [
+        "frames_005456_005471.jpg",
+        "frames_005472_005487.jpg",
+        "frames_005488_005503.jpg",
+        "frames_005504_005519.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "382be77da0bc446ea8c884eacf9be9a6",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 5493,
+      "end_frame": 5502,
+      "review_window": [
+        5481,
+        5514
+      ],
+      "overlay_sheets": [
+        "frames_005472_005487.jpg",
+        "frames_005488_005503.jpg",
+        "frames_005504_005519.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b0067f88136a400488447f4ab9a80977",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 5636,
+      "end_frame": 5638,
+      "review_window": [
+        5624,
+        5650
+      ],
+      "overlay_sheets": [
+        "frames_005616_005631.jpg",
+        "frames_005632_005647.jpg",
+        "frames_005648_005663.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "961b524fecce49e3aed600f68293a5ef",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 5815,
+      "end_frame": 5819,
+      "review_window": [
+        5803,
+        5831
+      ],
+      "overlay_sheets": [
+        "frames_005792_005807.jpg",
+        "frames_005808_005823.jpg",
+        "frames_005824_005839.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c64a69ef4e9d46ef8d80062294430d60",
+      "label": "kick_leg",
+      "fighter": "carlos_condit",
+      "start_frame": 5819,
+      "end_frame": 5827,
+      "review_window": [
+        5807,
+        5839
+      ],
+      "overlay_sheets": [
+        "frames_005792_005807.jpg",
+        "frames_005808_005823.jpg",
+        "frames_005824_005839.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a104cf1548724eeea0809b71cb939139",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 5954,
+      "end_frame": 5958,
+      "review_window": [
+        5942,
+        5970
+      ],
+      "overlay_sheets": [
+        "frames_005936_005951.jpg",
+        "frames_005952_005967.jpg",
+        "frames_005968_005983.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d27052d8fc754522a9d697fb7a6c589f",
+      "label": "punch_body",
+      "fighter": "carlos_condit",
+      "start_frame": 5964,
+      "end_frame": 5971,
+      "review_window": [
+        5952,
+        5983
+      ],
+      "overlay_sheets": [
+        "frames_005952_005967.jpg",
+        "frames_005968_005983.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c2fc4a6f3a6e44c9a93ab5d01bc2d15c",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 5972,
+      "end_frame": 5977,
+      "review_window": [
+        5960,
+        5989
+      ],
+      "overlay_sheets": [
+        "frames_005952_005967.jpg",
+        "frames_005968_005983.jpg",
+        "frames_005984_005999.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c155038f9072462481e8d0689905c936",
+      "label": "kick_leg",
+      "fighter": "carlos_condit",
+      "start_frame": 5979,
+      "end_frame": 5987,
+      "review_window": [
+        5967,
+        5999
+      ],
+      "overlay_sheets": [
+        "frames_005952_005967.jpg",
+        "frames_005968_005983.jpg",
+        "frames_005984_005999.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "be8bb89d59824a61b6e3d9c6d3671280",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 6049,
+      "end_frame": 6053,
+      "review_window": [
+        6037,
+        6065
+      ],
+      "overlay_sheets": [
+        "frames_006032_006047.jpg",
+        "frames_006048_006063.jpg",
+        "frames_006064_006079.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d15215a9460b418ea842361f47832814",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 6057,
+      "end_frame": 6060,
+      "review_window": [
+        6045,
+        6072
+      ],
+      "overlay_sheets": [
+        "frames_006032_006047.jpg",
+        "frames_006048_006063.jpg",
+        "frames_006064_006079.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c7759c425eec436a925e175236940b35",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 6060,
+      "end_frame": 6063,
+      "review_window": [
+        6048,
+        6075
+      ],
+      "overlay_sheets": [
+        "frames_006048_006063.jpg",
+        "frames_006064_006079.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "43745c98e0f34c05a440410275e9a51f",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 6085,
+      "end_frame": 6090,
+      "review_window": [
+        6073,
+        6102
+      ],
+      "overlay_sheets": [
+        "frames_006064_006079.jpg",
+        "frames_006080_006095.jpg",
+        "frames_006096_006111.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "700f347d29da4c0f9882d823dae409e9",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 6099,
+      "end_frame": 6102,
+      "review_window": [
+        6087,
+        6114
+      ],
+      "overlay_sheets": [
+        "frames_006080_006095.jpg",
+        "frames_006096_006111.jpg",
+        "frames_006112_006127.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "755ff4893a2543d6b0f9c249514773ba",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 6337,
+      "end_frame": 6342,
+      "review_window": [
+        6325,
+        6354
+      ],
+      "overlay_sheets": [
+        "frames_006320_006335.jpg",
+        "frames_006336_006351.jpg",
+        "frames_006352_006367.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c262daf915aa47bbb37db24c064ae0b0",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 6342,
+      "end_frame": 6347,
+      "review_window": [
+        6330,
+        6359
+      ],
+      "overlay_sheets": [
+        "frames_006320_006335.jpg",
+        "frames_006336_006351.jpg",
+        "frames_006352_006367.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6536b301521246ee98f48a4c590cba6a",
+      "label": "kick_leg",
+      "fighter": "carlos_condit",
+      "start_frame": 6348,
+      "end_frame": 6358,
+      "review_window": [
+        6336,
+        6370
+      ],
+      "overlay_sheets": [
+        "frames_006336_006351.jpg",
+        "frames_006352_006367.jpg",
+        "frames_006368_006383.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a4128a1aa35242cbb3051d1defe93007",
+      "label": "kick_head",
+      "fighter": "carlos_condit",
+      "start_frame": 6361,
+      "end_frame": 6378,
+      "review_window": [
+        6349,
+        6390
+      ],
+      "overlay_sheets": [
+        "frames_006336_006351.jpg",
+        "frames_006352_006367.jpg",
+        "frames_006368_006383.jpg",
+        "frames_006384_006399.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c6d65ae968e848df8795fdf1d64f3a02",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 6460,
+      "end_frame": 6467,
+      "review_window": [
+        6448,
+        6479
+      ],
+      "overlay_sheets": [
+        "frames_006448_006463.jpg",
+        "frames_006464_006479.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "9853066489e54ad1b9108ccb20f98b4c",
+      "label": "kick_leg",
+      "fighter": "carlos_condit",
+      "start_frame": 6468,
+      "end_frame": 6475,
+      "review_window": [
+        6456,
+        6487
+      ],
+      "overlay_sheets": [
+        "frames_006448_006463.jpg",
+        "frames_006464_006479.jpg",
+        "frames_006480_006495.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "9be8ef1c7c7846aab5b3a35609177cfe",
+      "label": "other_strike",
+      "fighter": "carlos_condit",
+      "start_frame": 6477,
+      "end_frame": 6486,
+      "review_window": [
+        6465,
+        6498
+      ],
+      "overlay_sheets": [
+        "frames_006464_006479.jpg",
+        "frames_006480_006495.jpg",
+        "frames_006496_006511.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6512745707284ac181abc27ca5789c1d",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 6549,
+      "end_frame": 6558,
+      "review_window": [
+        6537,
+        6570
+      ],
+      "overlay_sheets": [
+        "frames_006528_006543.jpg",
+        "frames_006544_006559.jpg",
+        "frames_006560_006575.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "e52bcb20b4b84b4f9a7542a4cd75b76c",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 6567,
+      "end_frame": 6580,
+      "review_window": [
+        6555,
+        6592
+      ],
+      "overlay_sheets": [
+        "frames_006544_006559.jpg",
+        "frames_006560_006575.jpg",
+        "frames_006576_006591.jpg",
+        "frames_006592_006607.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4fbff499dea84d5f9070da065d890fba",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 6627,
+      "end_frame": 6635,
+      "review_window": [
+        6615,
+        6647
+      ],
+      "overlay_sheets": [
+        "frames_006608_006623.jpg",
+        "frames_006624_006639.jpg",
+        "frames_006640_006655.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "955096fbddf04a78b87f797edd6ef1ad",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 6641,
+      "end_frame": 6646,
+      "review_window": [
+        6629,
+        6658
+      ],
+      "overlay_sheets": [
+        "frames_006624_006639.jpg",
+        "frames_006640_006655.jpg",
+        "frames_006656_006671.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "167f7982392b4eca963a8dc5ef502c74",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 6642,
+      "end_frame": 6650,
+      "review_window": [
+        6630,
+        6662
+      ],
+      "overlay_sheets": [
+        "frames_006624_006639.jpg",
+        "frames_006640_006655.jpg",
+        "frames_006656_006671.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "28acab2fd1ce42308627e7e7460194d4",
+      "label": "kick_leg",
+      "fighter": "carlos_condit",
+      "start_frame": 6648,
+      "end_frame": 6660,
+      "review_window": [
+        6636,
+        6672
+      ],
+      "overlay_sheets": [
+        "frames_006624_006639.jpg",
+        "frames_006640_006655.jpg",
+        "frames_006656_006671.jpg",
+        "frames_006672_006687.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7c75955dd03b4fc38d51c4d6e49794a0",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 6712,
+      "end_frame": 6725,
+      "review_window": [
+        6700,
+        6737
+      ],
+      "overlay_sheets": [
+        "frames_006688_006703.jpg",
+        "frames_006704_006719.jpg",
+        "frames_006720_006735.jpg",
+        "frames_006736_006751.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7b591d0d069f4fefa41ba2c30fb3b12f",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 6770,
+      "end_frame": 6777,
+      "review_window": [
+        6758,
+        6789
+      ],
+      "overlay_sheets": [
+        "frames_006752_006767.jpg",
+        "frames_006768_006783.jpg",
+        "frames_006784_006799.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "3401dd968c084733afc2f011ee9c9ae7",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 6790,
+      "end_frame": 6797,
+      "review_window": [
+        6778,
+        6809
+      ],
+      "overlay_sheets": [
+        "frames_006768_006783.jpg",
+        "frames_006784_006799.jpg",
+        "frames_006800_006815.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ce96f23e78ed42e3bffaf1077ac739ee",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 6850,
+      "end_frame": 6856,
+      "review_window": [
+        6838,
+        6868
+      ],
+      "overlay_sheets": [
+        "frames_006832_006847.jpg",
+        "frames_006848_006863.jpg",
+        "frames_006864_006879.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "dec24f8b26a540bc9baaa9c146cfb27c",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 6916,
+      "end_frame": 6921,
+      "review_window": [
+        6904,
+        6933
+      ],
+      "overlay_sheets": [
+        "frames_006896_006911.jpg",
+        "frames_006912_006927.jpg",
+        "frames_006928_006943.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6fa14ab94c2d432ba34f9be0caa6457f",
+      "label": "other_strike",
+      "fighter": "carlos_condit",
+      "start_frame": 6924,
+      "end_frame": 6931,
+      "review_window": [
+        6912,
+        6943
+      ],
+      "overlay_sheets": [
+        "frames_006912_006927.jpg",
+        "frames_006928_006943.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "17f1addd32354761b5763bb278e5461d",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 7133,
+      "end_frame": 7138,
+      "review_window": [
+        7121,
+        7150
+      ],
+      "overlay_sheets": [
+        "frames_007120_007135.jpg",
+        "frames_007136_007151.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "e3f0ab891c8443f4a174b1d53c24c217",
+      "label": "other_strike",
+      "fighter": "carlos_condit",
+      "start_frame": 7172,
+      "end_frame": 7178,
+      "review_window": [
+        7160,
+        7190
+      ],
+      "overlay_sheets": [
+        "frames_007152_007167.jpg",
+        "frames_007168_007183.jpg",
+        "frames_007184_007199.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "929e19fa89984c2a840781d6526a06ec",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 7458,
+      "end_frame": 7464,
+      "review_window": [
+        7446,
+        7476
+      ],
+      "overlay_sheets": [
+        "frames_007440_007455.jpg",
+        "frames_007456_007471.jpg",
+        "frames_007472_007487.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a6c2239427544acfbbd6fba3939ff787",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 7479,
+      "end_frame": 7483,
+      "review_window": [
+        7467,
+        7495
+      ],
+      "overlay_sheets": [
+        "frames_007456_007471.jpg",
+        "frames_007472_007487.jpg",
+        "frames_007488_007503.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "63023eea3d9a4c6dab7ec4dd7ce67329",
+      "label": "kick_body",
+      "fighter": "nick_diaz",
+      "start_frame": 7484,
+      "end_frame": 7496,
+      "review_window": [
+        7472,
+        7508
+      ],
+      "overlay_sheets": [
+        "frames_007472_007487.jpg",
+        "frames_007488_007503.jpg",
+        "frames_007504_007519.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "72b08b6734304ea2b60bd75d6a867d5b",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 7718,
+      "end_frame": 7721,
+      "review_window": [
+        7706,
+        7733
+      ],
+      "overlay_sheets": [
+        "frames_007696_007711.jpg",
+        "frames_007712_007727.jpg",
+        "frames_007728_007743.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "fca6ef8839ba42e49fdb65618da6934f",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 7722,
+      "end_frame": 7725,
+      "review_window": [
+        7710,
+        7737
+      ],
+      "overlay_sheets": [
+        "frames_007696_007711.jpg",
+        "frames_007712_007727.jpg",
+        "frames_007728_007743.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "9fad58ca76c246e1b1607fd952a2f352",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 7729,
+      "end_frame": 7733,
+      "review_window": [
+        7717,
+        7745
+      ],
+      "overlay_sheets": [
+        "frames_007712_007727.jpg",
+        "frames_007728_007743.jpg",
+        "frames_007744_007759.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7bc2e94ba9ea4121af8490d821ed2e00",
+      "label": "kick_leg",
+      "fighter": "carlos_condit",
+      "start_frame": 7735,
+      "end_frame": 7745,
+      "review_window": [
+        7723,
+        7757
+      ],
+      "overlay_sheets": [
+        "frames_007712_007727.jpg",
+        "frames_007728_007743.jpg",
+        "frames_007744_007759.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "8602251523894b2e951967c9f2d19700",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 7907,
+      "end_frame": 7914,
+      "review_window": [
+        7895,
+        7926
+      ],
+      "overlay_sheets": [
+        "frames_007888_007903.jpg",
+        "frames_007904_007919.jpg",
+        "frames_007920_007935.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d9b98fd4856a436c8cb45007fa1d95b9",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 7925,
+      "end_frame": 7934,
+      "review_window": [
+        7913,
+        7946
+      ],
+      "overlay_sheets": [
+        "frames_007904_007919.jpg",
+        "frames_007920_007935.jpg",
+        "frames_007936_007951.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d2a4bc69b8464a6ab34ec8ad66b4d608",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 7936,
+      "end_frame": 7945,
+      "review_window": [
+        7924,
+        7957
+      ],
+      "overlay_sheets": [
+        "frames_007920_007935.jpg",
+        "frames_007936_007951.jpg",
+        "frames_007952_007967.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b55d2b6c8e5b45c4a78d6d0c5014d909",
+      "label": "kick_leg",
+      "fighter": "carlos_condit",
+      "start_frame": 7954,
+      "end_frame": 7966,
+      "review_window": [
+        7942,
+        7978
+      ],
+      "overlay_sheets": [
+        "frames_007936_007951.jpg",
+        "frames_007952_007967.jpg",
+        "frames_007968_007983.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "5844d97000ab48cca181b500db17747e",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 8033,
+      "end_frame": 8038,
+      "review_window": [
+        8021,
+        8050
+      ],
+      "overlay_sheets": [
+        "frames_008016_008031.jpg",
+        "frames_008032_008047.jpg",
+        "frames_008048_008063.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "5f99faf2614746e7b46d8eaff5368e51",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 8037,
+      "end_frame": 8044,
+      "review_window": [
+        8025,
+        8056
+      ],
+      "overlay_sheets": [
+        "frames_008016_008031.jpg",
+        "frames_008032_008047.jpg",
+        "frames_008048_008063.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4664848d994244c49a72fbf9bd6da3eb",
+      "label": "kick_body",
+      "fighter": "carlos_condit",
+      "start_frame": 8104,
+      "end_frame": 8120,
+      "review_window": [
+        8092,
+        8132
+      ],
+      "overlay_sheets": [
+        "frames_008080_008095.jpg",
+        "frames_008096_008111.jpg",
+        "frames_008112_008127.jpg",
+        "frames_008128_008143.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a5bc7fe0ffd4483994172666ff16c24d",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 8274,
+      "end_frame": 8284,
+      "review_window": [
+        8262,
+        8296
+      ],
+      "overlay_sheets": [
+        "frames_008256_008271.jpg",
+        "frames_008272_008287.jpg",
+        "frames_008288_008303.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b43e950a574a4a04aefc70d426a1fda9",
+      "label": "kick_head",
+      "fighter": "carlos_condit",
+      "start_frame": 8290,
+      "end_frame": 8302,
+      "review_window": [
+        8278,
+        8314
+      ],
+      "overlay_sheets": [
+        "frames_008272_008287.jpg",
+        "frames_008288_008303.jpg",
+        "frames_008304_008319.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "17b1c7f61fc54dbd90dcb4710fcfb207",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 8573,
+      "end_frame": 8580,
+      "review_window": [
+        8561,
+        8592
+      ],
+      "overlay_sheets": [
+        "frames_008560_008575.jpg",
+        "frames_008576_008591.jpg",
+        "frames_008592_008607.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "5e24e72cc3854a74ab1f661a486cf15b",
+      "label": "kick_body",
+      "fighter": "carlos_condit",
+      "start_frame": 8582,
+      "end_frame": 8590,
+      "review_window": [
+        8570,
+        8602
+      ],
+      "overlay_sheets": [
+        "frames_008560_008575.jpg",
+        "frames_008576_008591.jpg",
+        "frames_008592_008607.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7ed9dfc63812483c877463e391c5621d",
+      "label": "kick_head",
+      "fighter": "nick_diaz",
+      "start_frame": 8677,
+      "end_frame": 8691,
+      "review_window": [
+        8665,
+        8703
+      ],
+      "overlay_sheets": [
+        "frames_008656_008671.jpg",
+        "frames_008672_008687.jpg",
+        "frames_008688_008703.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ccfd61d1899743f1b9141feccebbc198",
+      "label": "kick_head",
+      "fighter": "nick_diaz",
+      "start_frame": 8718,
+      "end_frame": 8735,
+      "review_window": [
+        8706,
+        8747
+      ],
+      "overlay_sheets": [
+        "frames_008704_008719.jpg",
+        "frames_008720_008735.jpg",
+        "frames_008736_008751.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "0fa4f037a5a04abc893b355fd1cbd5d9",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 8759,
+      "end_frame": 8762,
+      "review_window": [
+        8747,
+        8774
+      ],
+      "overlay_sheets": [
+        "frames_008736_008751.jpg",
+        "frames_008752_008767.jpg",
+        "frames_008768_008783.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "cdbdc04228c14576b9f3ba501e835db1",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 8763,
+      "end_frame": 8765,
+      "review_window": [
+        8751,
+        8777
+      ],
+      "overlay_sheets": [
+        "frames_008736_008751.jpg",
+        "frames_008752_008767.jpg",
+        "frames_008768_008783.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "3d236e519c8545a5be5366e46a545d66",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 8848,
+      "end_frame": 8854,
+      "review_window": [
+        8836,
+        8866
+      ],
+      "overlay_sheets": [
+        "frames_008832_008847.jpg",
+        "frames_008848_008863.jpg",
+        "frames_008864_008879.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b950eb3a7ecf44e89929c027fc8cafc2",
+      "label": "punch_body",
+      "fighter": "nick_diaz",
+      "start_frame": 8859,
+      "end_frame": 8863,
+      "review_window": [
+        8847,
+        8875
+      ],
+      "overlay_sheets": [
+        "frames_008832_008847.jpg",
+        "frames_008848_008863.jpg",
+        "frames_008864_008879.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a459b25907c04de99df4c170916ff39f",
+      "label": "punch_head",
+      "fighter": "nick_diaz",
+      "start_frame": 8869,
+      "end_frame": 8876,
+      "review_window": [
+        8857,
+        8888
+      ],
+      "overlay_sheets": [
+        "frames_008848_008863.jpg",
+        "frames_008864_008879.jpg",
+        "frames_008880_008895.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "aee208b888e0446e9a00b3829f9c815c",
+      "label": "kick_body",
+      "fighter": "carlos_condit",
+      "start_frame": 8951,
+      "end_frame": 8963,
+      "review_window": [
+        8939,
+        8975
+      ],
+      "overlay_sheets": [
+        "frames_008928_008943.jpg",
+        "frames_008944_008959.jpg",
+        "frames_008960_008975.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ab53f77156b54f30b694c349a74329fd",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 8979,
+      "end_frame": 8985,
+      "review_window": [
+        8967,
+        8997
+      ],
+      "overlay_sheets": [
+        "frames_008960_008975.jpg",
+        "frames_008976_008991.jpg",
+        "frames_008992_008999.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "9131db2b6fbb4c5b98bb9b8a244e32f5",
+      "label": "punch_head",
+      "fighter": "carlos_condit",
+      "start_frame": 8992,
+      "end_frame": 8999,
+      "review_window": [
+        8980,
+        8999
+      ],
+      "overlay_sheets": [
+        "frames_008976_008991.jpg",
+        "frames_008992_008999.jpg"
+      ],
+      "identity_review": "pending"
+    }
+  ],
+  "pose_sha256": "32a2afd3d07e2ab174f3ca671ac045a88b5f6335f186de11ecf178d3126faabd",
+  "tracking_sha256": "efd8587a1c6edc0c54ea6a291313c83730fbd789b7af32083d16c1c26f58fff0",
+  "overlay_sheets_generated": 263
+}

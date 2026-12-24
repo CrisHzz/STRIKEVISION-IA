@@ -1,0 +1,5289 @@
+{
+  "schema_version": 1,
+  "identity_decisions_sha256": "12d22fd7825f407c0d6bbce6ce7383d69457770fb302142eec7d5fbc5230eaab",
+  "exclusions": [
+    {
+      "frames": [
+        138,
+        138
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_ankle",
+      "reason": "Keypoint 15 (left_ankle) is floating in empty air/mat below Barboza's yellow shorts where no leg is present."
+    },
+    {
+      "frames": [
+        139,
+        139
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_ankle",
+      "reason": "Keypoints 13 (left_knee) and 15 (left_ankle) are floating in empty space/mat in front of Yusuff's leg."
+    },
+    {
+      "frames": [
+        139,
+        139
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_knee",
+      "reason": "Keypoints 13 (left_knee) and 15 (left_ankle) are floating in empty space/mat in front of Yusuff's leg."
+    },
+    {
+      "frames": [
+        141,
+        141
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_ankle",
+      "reason": "Keypoint 15 (left_ankle) is collapsed up at knee height on Yusuff's knee right next to 13."
+    },
+    {
+      "frames": [
+        143,
+        143
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_ankle",
+      "reason": "Keypoint 15 (left_ankle) is placed up at knee height on Yusuff's left thigh/knee."
+    },
+    {
+      "frames": [
+        143,
+        143
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoint 7 (left_elbow) is floating in empty air between fighters and 9 (left_wrist) is on Barboza's chest."
+    },
+    {
+      "frames": [
+        143,
+        143
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "Keypoint 7 (left_elbow) is floating in empty air between fighters and 9 (left_wrist) is on Barboza's chest."
+    },
+    {
+      "frames": [
+        144,
+        144
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_ankle",
+      "reason": "Keypoints 13 (left_knee) and 15 (left_ankle) are stolen onto Yusuff's green shorts and left knee."
+    },
+    {
+      "frames": [
+        144,
+        144
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_knee",
+      "reason": "Keypoints 13 (left_knee) and 15 (left_ankle) are stolen onto Yusuff's green shorts and left knee."
+    },
+    {
+      "frames": [
+        144,
+        144
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoint 7 (left_elbow) is floating in empty air and 9 (left_wrist) is on Barboza's torso/ribs."
+    },
+    {
+      "frames": [
+        144,
+        144
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "Keypoint 7 (left_elbow) is floating in empty air and 9 (left_wrist) is on Barboza's torso/ribs."
+    },
+    {
+      "frames": [
+        145,
+        145
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_knee",
+      "reason": "Keypoint 13 (left_knee) is placed on Yusuff's green shorts."
+    },
+    {
+      "frames": [
+        145,
+        145
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoint 7 is floating near Barboza's hip and 9 is on Barboza's yellow shorts/groin."
+    },
+    {
+      "frames": [
+        145,
+        145
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "Keypoint 7 is floating near Barboza's hip and 9 is on Barboza's yellow shorts/groin."
+    },
+    {
+      "frames": [
+        146,
+        146
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_elbow",
+      "reason": "Keypoints 7 (left_elbow) and 9 (left_wrist) are mirrored onto Barboza's extended right arm alongside 8 and 10."
+    },
+    {
+      "frames": [
+        146,
+        146
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_wrist",
+      "reason": "Keypoints 7 (left_elbow) and 9 (left_wrist) are mirrored onto Barboza's extended right arm alongside 8 and 10."
+    },
+    {
+      "frames": [
+        146,
+        146
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoint 7 (left_elbow) is floating in empty air and 9 (left_wrist) is on Barboza's yellow shorts."
+    },
+    {
+      "frames": [
+        146,
+        146
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "Keypoint 7 (left_elbow) is floating in empty air and 9 (left_wrist) is on Barboza's yellow shorts."
+    },
+    {
+      "frames": [
+        147,
+        147
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_ankle",
+      "reason": "right_knee (14) is stolen from Yusuff's right thigh on his green shorts; right_ankle (16) is placed on Barboza's own left thigh right above left_knee (13)."
+    },
+    {
+      "frames": [
+        147,
+        147
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_knee",
+      "reason": "right_knee (14) is stolen from Yusuff's right thigh on his green shorts; right_ankle (16) is placed on Barboza's own left thigh right above left_knee (13)."
+    },
+    {
+      "frames": [
+        148,
+        148
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_ankle",
+      "reason": "left_knee (13) and left_ankle (15) are stolen onto Yusuff's green shorts and left leg (15 above 13)."
+    },
+    {
+      "frames": [
+        148,
+        148
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_knee",
+      "reason": "left_knee (13) and left_ankle (15) are stolen onto Yusuff's green shorts and left leg (15 above 13)."
+    },
+    {
+      "frames": [
+        148,
+        148
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "left_elbow (7) is placed on Barboza's yellow shorts waist and left_wrist (9) is floating in mid-air behind Barboza's back."
+    },
+    {
+      "frames": [
+        148,
+        148
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "left_elbow (7) is placed on Barboza's yellow shorts waist and left_wrist (9) is floating in mid-air behind Barboza's back."
+    },
+    {
+      "frames": [
+        161,
+        161
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_ankle",
+      "reason": "left_hip (11) and right_hip (12) are misplaced at rib height/floating to the right of his torso, left_knee (13) is high on his yellow shorts, and left_ankle (15) is stolen onto Yusuff's green shorts."
+    },
+    {
+      "frames": [
+        161,
+        161
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_hip",
+      "reason": "left_hip (11) and right_hip (12) are misplaced at rib height/floating to the right of his torso, left_knee (13) is high on his yellow shorts, and left_ankle (15) is stolen onto Yusuff's green shorts."
+    },
+    {
+      "frames": [
+        161,
+        161
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_knee",
+      "reason": "left_hip (11) and right_hip (12) are misplaced at rib height/floating to the right of his torso, left_knee (13) is high on his yellow shorts, and left_ankle (15) is stolen onto Yusuff's green shorts."
+    },
+    {
+      "frames": [
+        161,
+        161
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_hip",
+      "reason": "left_hip (11) and right_hip (12) are misplaced at rib height/floating to the right of his torso, left_knee (13) is high on his yellow shorts, and left_ankle (15) is stolen onto Yusuff's green shorts."
+    },
+    {
+      "frames": [
+        161,
+        161
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "left_elbow (7) is floating below Barboza's ribs/by yellow shorts and left_wrist (9) is on Barboza's waist/forearm."
+    },
+    {
+      "frames": [
+        161,
+        161
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "left_elbow (7) is floating below Barboza's ribs/by yellow shorts and left_wrist (9) is on Barboza's waist/forearm."
+    },
+    {
+      "frames": [
+        162,
+        162
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_hip",
+      "reason": "left_hip (11) and right_hip (12) are misplaced at chest height on Barboza's extended forearm/Yusuff's wrist, well above Barboza's yellow shorts."
+    },
+    {
+      "frames": [
+        162,
+        162
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_hip",
+      "reason": "left_hip (11) and right_hip (12) are misplaced at chest height on Barboza's extended forearm/Yusuff's wrist, well above Barboza's yellow shorts."
+    },
+    {
+      "frames": [
+        162,
+        162
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ankle",
+      "reason": "Shoulders (5,6) and hips (11,12) are left-right mirrored on his back/shorts; left_elbow (7) is on his lower-left flank; left_wrist (9) is on Barboza's forearm; left_knee (13) and left_ankle (15) are collapsed onto his right leg."
+    },
+    {
+      "frames": [
+        162,
+        162
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Shoulders (5,6) and hips (11,12) are left-right mirrored on his back/shorts; left_elbow (7) is on his lower-left flank; left_wrist (9) is on Barboza's forearm; left_knee (13) and left_ankle (15) are collapsed onto his right leg."
+    },
+    {
+      "frames": [
+        162,
+        162
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "Shoulders (5,6) and hips (11,12) are left-right mirrored on his back/shorts; left_elbow (7) is on his lower-left flank; left_wrist (9) is on Barboza's forearm; left_knee (13) and left_ankle (15) are collapsed onto his right leg."
+    },
+    {
+      "frames": [
+        162,
+        162
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "Shoulders (5,6) and hips (11,12) are left-right mirrored on his back/shorts; left_elbow (7) is on his lower-left flank; left_wrist (9) is on Barboza's forearm; left_knee (13) and left_ankle (15) are collapsed onto his right leg."
+    },
+    {
+      "frames": [
+        162,
+        162
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "Shoulders (5,6) and hips (11,12) are left-right mirrored on his back/shorts; left_elbow (7) is on his lower-left flank; left_wrist (9) is on Barboza's forearm; left_knee (13) and left_ankle (15) are collapsed onto his right leg."
+    },
+    {
+      "frames": [
+        162,
+        162
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "Shoulders (5,6) and hips (11,12) are left-right mirrored on his back/shorts; left_elbow (7) is on his lower-left flank; left_wrist (9) is on Barboza's forearm; left_knee (13) and left_ankle (15) are collapsed onto his right leg."
+    },
+    {
+      "frames": [
+        162,
+        162
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_hip",
+      "reason": "Shoulders (5,6) and hips (11,12) are left-right mirrored on his back/shorts; left_elbow (7) is on his lower-left flank; left_wrist (9) is on Barboza's forearm; left_knee (13) and left_ankle (15) are collapsed onto his right leg."
+    },
+    {
+      "frames": [
+        162,
+        162
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_shoulder",
+      "reason": "Shoulders (5,6) and hips (11,12) are left-right mirrored on his back/shorts; left_elbow (7) is on his lower-left flank; left_wrist (9) is on Barboza's forearm; left_knee (13) and left_ankle (15) are collapsed onto his right leg."
+    },
+    {
+      "frames": [
+        163,
+        163
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_ankle",
+      "reason": "left_hip (11), right_hip (12), left_knee (13), and left_ankle (15) are all placed on Yusuff's upper/mid/lower back."
+    },
+    {
+      "frames": [
+        163,
+        163
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_hip",
+      "reason": "left_hip (11), right_hip (12), left_knee (13), and left_ankle (15) are all placed on Yusuff's upper/mid/lower back."
+    },
+    {
+      "frames": [
+        163,
+        163
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_knee",
+      "reason": "left_hip (11), right_hip (12), left_knee (13), and left_ankle (15) are all placed on Yusuff's upper/mid/lower back."
+    },
+    {
+      "frames": [
+        163,
+        163
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_hip",
+      "reason": "left_hip (11), right_hip (12), left_knee (13), and left_ankle (15) are all placed on Yusuff's upper/mid/lower back."
+    },
+    {
+      "frames": [
+        193,
+        193
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_ankle",
+      "reason": "All elbow, hip, knee, and ankle keypoints (7,8,11,12,13,14,15,16) are collapsed along his bare back/ribs, nowhere near his yellow shorts or legs."
+    },
+    {
+      "frames": [
+        193,
+        193
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_elbow",
+      "reason": "All elbow, hip, knee, and ankle keypoints (7,8,11,12,13,14,15,16) are collapsed along his bare back/ribs, nowhere near his yellow shorts or legs."
+    },
+    {
+      "frames": [
+        193,
+        193
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_hip",
+      "reason": "All elbow, hip, knee, and ankle keypoints (7,8,11,12,13,14,15,16) are collapsed along his bare back/ribs, nowhere near his yellow shorts or legs."
+    },
+    {
+      "frames": [
+        193,
+        193
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_knee",
+      "reason": "All elbow, hip, knee, and ankle keypoints (7,8,11,12,13,14,15,16) are collapsed along his bare back/ribs, nowhere near his yellow shorts or legs."
+    },
+    {
+      "frames": [
+        193,
+        193
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_ankle",
+      "reason": "All elbow, hip, knee, and ankle keypoints (7,8,11,12,13,14,15,16) are collapsed along his bare back/ribs, nowhere near his yellow shorts or legs."
+    },
+    {
+      "frames": [
+        193,
+        193
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_elbow",
+      "reason": "All elbow, hip, knee, and ankle keypoints (7,8,11,12,13,14,15,16) are collapsed along his bare back/ribs, nowhere near his yellow shorts or legs."
+    },
+    {
+      "frames": [
+        193,
+        193
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_hip",
+      "reason": "All elbow, hip, knee, and ankle keypoints (7,8,11,12,13,14,15,16) are collapsed along his bare back/ribs, nowhere near his yellow shorts or legs."
+    },
+    {
+      "frames": [
+        193,
+        193
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_knee",
+      "reason": "All elbow, hip, knee, and ankle keypoints (7,8,11,12,13,14,15,16) are collapsed along his bare back/ribs, nowhere near his yellow shorts or legs."
+    },
+    {
+      "frames": [
+        204,
+        204
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_elbow",
+      "reason": "left_knee (13) is placed on the middle of his upper back between shoulder blades; left_elbow (7) and left_wrist (9) are placed along his lower-left back/waist."
+    },
+    {
+      "frames": [
+        204,
+        204
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_knee",
+      "reason": "left_knee (13) is placed on the middle of his upper back between shoulder blades; left_elbow (7) and left_wrist (9) are placed along his lower-left back/waist."
+    },
+    {
+      "frames": [
+        204,
+        204
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_wrist",
+      "reason": "left_knee (13) is placed on the middle of his upper back between shoulder blades; left_elbow (7) and left_wrist (9) are placed along his lower-left back/waist."
+    },
+    {
+      "frames": [
+        204,
+        204
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "right_shoulder (6) is floating in empty black space behind his neck/shoulder, and left_elbow (7) is floating in empty space over the canvas to the left of his hip."
+    },
+    {
+      "frames": [
+        204,
+        204
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_shoulder",
+      "reason": "right_shoulder (6) is floating in empty black space behind his neck/shoulder, and left_elbow (7) is floating in empty space over the canvas to the left of his hip."
+    },
+    {
+      "frames": [
+        223,
+        223
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_elbow",
+      "reason": "left_wrist (9) is placed on his right biceps/elbow above right_elbow (8), and left_elbow (7) is inverted below it on his right forearm."
+    },
+    {
+      "frames": [
+        223,
+        223
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_wrist",
+      "reason": "left_wrist (9) is placed on his right biceps/elbow above right_elbow (8), and left_elbow (7) is inverted below it on his right forearm."
+    },
+    {
+      "frames": [
+        224,
+        224
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_elbow",
+      "reason": "left_wrist (9) is on his right biceps/forearm above right_elbow (8), and left_elbow (7) is on his right forearm below right_elbow (8)."
+    },
+    {
+      "frames": [
+        224,
+        224
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_wrist",
+      "reason": "left_wrist (9) is on his right biceps/forearm above right_elbow (8), and left_elbow (7) is on his right forearm below right_elbow (8)."
+    },
+    {
+      "frames": [
+        225,
+        225
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_wrist",
+      "reason": "left_wrist (9) is misplaced on his right biceps/chest above right_elbow (8)."
+    },
+    {
+      "frames": [
+        240,
+        240
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_knee",
+      "reason": "left_knee (13) and right_knee (14) are up at chest height near his blue glove; right_wrist (10) is placed on Yusuff's arm at top-right."
+    },
+    {
+      "frames": [
+        240,
+        240
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_knee",
+      "reason": "left_knee (13) and right_knee (14) are up at chest height near his blue glove; right_wrist (10) is placed on Yusuff's arm at top-right."
+    },
+    {
+      "frames": [
+        240,
+        240
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_wrist",
+      "reason": "left_knee (13) and right_knee (14) are up at chest height near his blue glove; right_wrist (10) is placed on Yusuff's arm at top-right."
+    },
+    {
+      "frames": [
+        244,
+        244
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_ear",
+      "reason": "Left-side head/arm/torso/leg keypoints (1,3,5,7,9,11,13) are stolen onto Yusuff's head/shoulder/torso/waist; nose (0) floats between heads; right_wrist (10) is on upper biceps; right_hip (12) is on Barboza's blue glove; right_knee (14) is at chest height."
+    },
+    {
+      "frames": [
+        244,
+        244
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_elbow",
+      "reason": "Left-side head/arm/torso/leg keypoints (1,3,5,7,9,11,13) are stolen onto Yusuff's head/shoulder/torso/waist; nose (0) floats between heads; right_wrist (10) is on upper biceps; right_hip (12) is on Barboza's blue glove; right_knee (14) is at chest height."
+    },
+    {
+      "frames": [
+        244,
+        244
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_eye",
+      "reason": "Left-side head/arm/torso/leg keypoints (1,3,5,7,9,11,13) are stolen onto Yusuff's head/shoulder/torso/waist; nose (0) floats between heads; right_wrist (10) is on upper biceps; right_hip (12) is on Barboza's blue glove; right_knee (14) is at chest height."
+    },
+    {
+      "frames": [
+        244,
+        244
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_hip",
+      "reason": "Left-side head/arm/torso/leg keypoints (1,3,5,7,9,11,13) are stolen onto Yusuff's head/shoulder/torso/waist; nose (0) floats between heads; right_wrist (10) is on upper biceps; right_hip (12) is on Barboza's blue glove; right_knee (14) is at chest height."
+    },
+    {
+      "frames": [
+        244,
+        244
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_knee",
+      "reason": "Left-side head/arm/torso/leg keypoints (1,3,5,7,9,11,13) are stolen onto Yusuff's head/shoulder/torso/waist; nose (0) floats between heads; right_wrist (10) is on upper biceps; right_hip (12) is on Barboza's blue glove; right_knee (14) is at chest height."
+    },
+    {
+      "frames": [
+        244,
+        244
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_shoulder",
+      "reason": "Left-side head/arm/torso/leg keypoints (1,3,5,7,9,11,13) are stolen onto Yusuff's head/shoulder/torso/waist; nose (0) floats between heads; right_wrist (10) is on upper biceps; right_hip (12) is on Barboza's blue glove; right_knee (14) is at chest height."
+    },
+    {
+      "frames": [
+        244,
+        244
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_wrist",
+      "reason": "Left-side head/arm/torso/leg keypoints (1,3,5,7,9,11,13) are stolen onto Yusuff's head/shoulder/torso/waist; nose (0) floats between heads; right_wrist (10) is on upper biceps; right_hip (12) is on Barboza's blue glove; right_knee (14) is at chest height."
+    },
+    {
+      "frames": [
+        244,
+        244
+      ],
+      "fighter": "edson_barboza",
+      "joint": "nose",
+      "reason": "Left-side head/arm/torso/leg keypoints (1,3,5,7,9,11,13) are stolen onto Yusuff's head/shoulder/torso/waist; nose (0) floats between heads; right_wrist (10) is on upper biceps; right_hip (12) is on Barboza's blue glove; right_knee (14) is at chest height."
+    },
+    {
+      "frames": [
+        244,
+        244
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_hip",
+      "reason": "Left-side head/arm/torso/leg keypoints (1,3,5,7,9,11,13) are stolen onto Yusuff's head/shoulder/torso/waist; nose (0) floats between heads; right_wrist (10) is on upper biceps; right_hip (12) is on Barboza's blue glove; right_knee (14) is at chest height."
+    },
+    {
+      "frames": [
+        244,
+        244
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_knee",
+      "reason": "Left-side head/arm/torso/leg keypoints (1,3,5,7,9,11,13) are stolen onto Yusuff's head/shoulder/torso/waist; nose (0) floats between heads; right_wrist (10) is on upper biceps; right_hip (12) is on Barboza's blue glove; right_knee (14) is at chest height."
+    },
+    {
+      "frames": [
+        244,
+        244
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_wrist",
+      "reason": "Left-side head/arm/torso/leg keypoints (1,3,5,7,9,11,13) are stolen onto Yusuff's head/shoulder/torso/waist; nose (0) floats between heads; right_wrist (10) is on upper biceps; right_hip (12) is on Barboza's blue glove; right_knee (14) is at chest height."
+    },
+    {
+      "frames": [
+        270,
+        270
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_elbow",
+      "reason": "left_elbow (7) and left_wrist (9) are placed onto his extended right arm/glove; right_knee (14) is at chest/belly height; left_knee (13) is stolen onto Yusuff's green shorts."
+    },
+    {
+      "frames": [
+        270,
+        270
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_knee",
+      "reason": "left_elbow (7) and left_wrist (9) are placed onto his extended right arm/glove; right_knee (14) is at chest/belly height; left_knee (13) is stolen onto Yusuff's green shorts."
+    },
+    {
+      "frames": [
+        270,
+        270
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_wrist",
+      "reason": "left_elbow (7) and left_wrist (9) are placed onto his extended right arm/glove; right_knee (14) is at chest/belly height; left_knee (13) is stolen onto Yusuff's green shorts."
+    },
+    {
+      "frames": [
+        270,
+        270
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_knee",
+      "reason": "left_elbow (7) and left_wrist (9) are placed onto his extended right arm/glove; right_knee (14) is at chest/belly height; left_knee (13) is stolen onto Yusuff's green shorts."
+    },
+    {
+      "frames": [
+        655,
+        655
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_elbow",
+      "reason": "left_elbow (7) is placed on his bare lower ribs/side instead of his raised left arm."
+    },
+    {
+      "frames": [
+        762,
+        762
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_elbow",
+      "reason": "left_shoulder (5) and right_shoulder (6) are left-right mirrored on his back, and left_elbow (7) is placed in the middle of his bare back."
+    },
+    {
+      "frames": [
+        762,
+        762
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_shoulder",
+      "reason": "left_shoulder (5) and right_shoulder (6) are left-right mirrored on his back, and left_elbow (7) is placed in the middle of his bare back."
+    },
+    {
+      "frames": [
+        762,
+        762
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_shoulder",
+      "reason": "left_shoulder (5) and right_shoulder (6) are left-right mirrored on his back, and left_elbow (7) is placed in the middle of his bare back."
+    },
+    {
+      "frames": [
+        775,
+        775
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_elbow",
+      "reason": "left_elbow (7) is misplaced down on his bare lower ribs just above his yellow shorts."
+    },
+    {
+      "frames": [
+        775,
+        775
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "left_knee (13) is placed up on Barboza's blue-taped left wrist/arm."
+    },
+    {
+      "frames": [
+        782,
+        782
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "left_hip (11) and right_hip (12) are stolen onto Barboza's right shoulder/arm instead of Yusuff's green shorts."
+    },
+    {
+      "frames": [
+        782,
+        782
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_hip",
+      "reason": "left_hip (11) and right_hip (12) are stolen onto Barboza's right shoulder/arm instead of Yusuff's green shorts."
+    },
+    {
+      "frames": [
+        785,
+        785
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_wrist",
+      "reason": "left_wrist (9) is placed on Yusuff's bare right shoulder/deltoid instead of Barboza's left wrist."
+    },
+    {
+      "frames": [
+        785,
+        785
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "left_knee (13) is up at shoulder height on Barboza's back; left_hip (11) and right_hip (12) are high on his torso well above his green shorts; left_elbow (7) and left_wrist (9) are collapsed onto his right forearm next to right_elbow (8)."
+    },
+    {
+      "frames": [
+        785,
+        785
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "left_knee (13) is up at shoulder height on Barboza's back; left_hip (11) and right_hip (12) are high on his torso well above his green shorts; left_elbow (7) and left_wrist (9) are collapsed onto his right forearm next to right_elbow (8)."
+    },
+    {
+      "frames": [
+        785,
+        785
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "left_knee (13) is up at shoulder height on Barboza's back; left_hip (11) and right_hip (12) are high on his torso well above his green shorts; left_elbow (7) and left_wrist (9) are collapsed onto his right forearm next to right_elbow (8)."
+    },
+    {
+      "frames": [
+        785,
+        785
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "left_knee (13) is up at shoulder height on Barboza's back; left_hip (11) and right_hip (12) are high on his torso well above his green shorts; left_elbow (7) and left_wrist (9) are collapsed onto his right forearm next to right_elbow (8)."
+    },
+    {
+      "frames": [
+        785,
+        785
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_hip",
+      "reason": "left_knee (13) is up at shoulder height on Barboza's back; left_hip (11) and right_hip (12) are high on his torso well above his green shorts; left_elbow (7) and left_wrist (9) are collapsed onto his right forearm next to right_elbow (8)."
+    },
+    {
+      "frames": [
+        786,
+        786
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "left_knee (13) and right_knee (14) are up at chest height on Barboza's shoulder/Yusuff's right arm; left_wrist (9) is collapsed onto his right forearm."
+    },
+    {
+      "frames": [
+        786,
+        786
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "left_knee (13) and right_knee (14) are up at chest height on Barboza's shoulder/Yusuff's right arm; left_wrist (9) is collapsed onto his right forearm."
+    },
+    {
+      "frames": [
+        786,
+        786
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_knee",
+      "reason": "left_knee (13) and right_knee (14) are up at chest height on Barboza's shoulder/Yusuff's right arm; left_wrist (9) is collapsed onto his right forearm."
+    },
+    {
+      "frames": [
+        890,
+        890
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "left_elbow (7) floats in empty space over the SC logo; left_wrist (9) is on Barboza's biceps instead of Yusuff's red glove behind Barboza's head; right_wrist (10) is on Barboza's forearm/empty space."
+    },
+    {
+      "frames": [
+        890,
+        890
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "left_elbow (7) floats in empty space over the SC logo; left_wrist (9) is on Barboza's biceps instead of Yusuff's red glove behind Barboza's head; right_wrist (10) is on Barboza's forearm/empty space."
+    },
+    {
+      "frames": [
+        890,
+        890
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_wrist",
+      "reason": "left_elbow (7) floats in empty space over the SC logo; left_wrist (9) is on Barboza's biceps instead of Yusuff's red glove behind Barboza's head; right_wrist (10) is on Barboza's forearm/empty space."
+    },
+    {
+      "frames": [
+        891,
+        891
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_knee",
+      "reason": "right_knee (14) floating at chest height on Yusuff's torso/Barboza's arm"
+    },
+    {
+      "frames": [
+        892,
+        892
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_hip",
+      "reason": "left_hip (11) floating on background canvas above shorts; right_knee (14) floating at chest height on Yusuff's torso"
+    },
+    {
+      "frames": [
+        892,
+        892
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_knee",
+      "reason": "left_hip (11) floating on background canvas above shorts; right_knee (14) floating at chest height on Yusuff's torso"
+    },
+    {
+      "frames": [
+        894,
+        894
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_knee",
+      "reason": "right_knee (14) floating at chest height on Yusuff's torso"
+    },
+    {
+      "frames": [
+        895,
+        895
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_hip",
+      "reason": "left_hip (11) floating high on background canvas above shorts"
+    },
+    {
+      "frames": [
+        896,
+        896
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_hip",
+      "reason": "left_hip (11) floating high on background canvas above shorts; right_knee (14) floating at chest height on Yusuff's torso"
+    },
+    {
+      "frames": [
+        896,
+        896
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_knee",
+      "reason": "left_hip (11) floating high on background canvas above shorts; right_knee (14) floating at chest height on Yusuff's torso"
+    },
+    {
+      "frames": [
+        897,
+        897
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_knee",
+      "reason": "right_knee (14) floating at chest height on Barboza's forearm/Yusuff's torso"
+    },
+    {
+      "frames": [
+        898,
+        898
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_knee",
+      "reason": "right_knee (14) floating in mid-air on background canvas above Modelo logo"
+    },
+    {
+      "frames": [
+        899,
+        899
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_knee",
+      "reason": "right_knee (14) floating in mid-air on background canvas above Modelo logo"
+    },
+    {
+      "frames": [
+        902,
+        902
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_ear",
+      "reason": "head keypoints shifted onto Yusuff's forehead/face and left_shoulder (5) up on jaw/face area"
+    },
+    {
+      "frames": [
+        902,
+        902
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_eye",
+      "reason": "head keypoints shifted onto Yusuff's forehead/face and left_shoulder (5) up on jaw/face area"
+    },
+    {
+      "frames": [
+        902,
+        902
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_shoulder",
+      "reason": "head keypoints shifted onto Yusuff's forehead/face and left_shoulder (5) up on jaw/face area"
+    },
+    {
+      "frames": [
+        902,
+        902
+      ],
+      "fighter": "edson_barboza",
+      "joint": "nose",
+      "reason": "head keypoints shifted onto Yusuff's forehead/face and left_shoulder (5) up on jaw/face area"
+    },
+    {
+      "frames": [
+        902,
+        902
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_ear",
+      "reason": "head keypoints shifted onto Yusuff's forehead/face and left_shoulder (5) up on jaw/face area"
+    },
+    {
+      "frames": [
+        902,
+        902
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_eye",
+      "reason": "head keypoints shifted onto Yusuff's forehead/face and left_shoulder (5) up on jaw/face area"
+    },
+    {
+      "frames": [
+        902,
+        902
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "right_shoulder (6) on Barboza's arm, left_wrist (9) down on Yusuff's shorts, left_elbow (7) on lower back, left_hip (11) on Barboza's knee, right_hip (12) on Barboza's glove"
+    },
+    {
+      "frames": [
+        902,
+        902
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "right_shoulder (6) on Barboza's arm, left_wrist (9) down on Yusuff's shorts, left_elbow (7) on lower back, left_hip (11) on Barboza's knee, right_hip (12) on Barboza's glove"
+    },
+    {
+      "frames": [
+        902,
+        902
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "right_shoulder (6) on Barboza's arm, left_wrist (9) down on Yusuff's shorts, left_elbow (7) on lower back, left_hip (11) on Barboza's knee, right_hip (12) on Barboza's glove"
+    },
+    {
+      "frames": [
+        902,
+        902
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_hip",
+      "reason": "right_shoulder (6) on Barboza's arm, left_wrist (9) down on Yusuff's shorts, left_elbow (7) on lower back, left_hip (11) on Barboza's knee, right_hip (12) on Barboza's glove"
+    },
+    {
+      "frames": [
+        902,
+        902
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_shoulder",
+      "reason": "right_shoulder (6) on Barboza's arm, left_wrist (9) down on Yusuff's shorts, left_elbow (7) on lower back, left_hip (11) on Barboza's knee, right_hip (12) on Barboza's glove"
+    },
+    {
+      "frames": [
+        903,
+        903
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_ear",
+      "reason": "nose (0) down on Barboza's shoulder/arm, left_eye (1) on Yusuff's forehead, left_ear (3) floating between fighters' heads"
+    },
+    {
+      "frames": [
+        903,
+        903
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_eye",
+      "reason": "nose (0) down on Barboza's shoulder/arm, left_eye (1) on Yusuff's forehead, left_ear (3) floating between fighters' heads"
+    },
+    {
+      "frames": [
+        903,
+        903
+      ],
+      "fighter": "edson_barboza",
+      "joint": "nose",
+      "reason": "nose (0) down on Barboza's shoulder/arm, left_eye (1) on Yusuff's forehead, left_ear (3) floating between fighters' heads"
+    },
+    {
+      "frames": [
+        903,
+        903
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "right_hip (12) and left_knee (13) stolen from Barboza's raised leg/shin"
+    },
+    {
+      "frames": [
+        903,
+        903
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_hip",
+      "reason": "right_hip (12) and left_knee (13) stolen from Barboza's raised leg/shin"
+    },
+    {
+      "frames": [
+        904,
+        904
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "right_hip (12) and left_knee (13) stolen from Barboza's raised knee/shin"
+    },
+    {
+      "frames": [
+        904,
+        904
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_hip",
+      "reason": "right_hip (12) and left_knee (13) stolen from Barboza's raised knee/shin"
+    },
+    {
+      "frames": [
+        906,
+        906
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ear",
+      "reason": "back-facing skeleton is left-right mirrored and left_knee (13) is floating/on Barboza's leg"
+    },
+    {
+      "frames": [
+        906,
+        906
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "back-facing skeleton is left-right mirrored and left_knee (13) is floating/on Barboza's leg"
+    },
+    {
+      "frames": [
+        906,
+        906
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "back-facing skeleton is left-right mirrored and left_knee (13) is floating/on Barboza's leg"
+    },
+    {
+      "frames": [
+        906,
+        906
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "back-facing skeleton is left-right mirrored and left_knee (13) is floating/on Barboza's leg"
+    },
+    {
+      "frames": [
+        906,
+        906
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "back-facing skeleton is left-right mirrored and left_knee (13) is floating/on Barboza's leg"
+    },
+    {
+      "frames": [
+        906,
+        906
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "nose",
+      "reason": "back-facing skeleton is left-right mirrored and left_knee (13) is floating/on Barboza's leg"
+    },
+    {
+      "frames": [
+        906,
+        906
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_eye",
+      "reason": "back-facing skeleton is left-right mirrored and left_knee (13) is floating/on Barboza's leg"
+    },
+    {
+      "frames": [
+        906,
+        906
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_hip",
+      "reason": "back-facing skeleton is left-right mirrored and left_knee (13) is floating/on Barboza's leg"
+    },
+    {
+      "frames": [
+        906,
+        906
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_shoulder",
+      "reason": "back-facing skeleton is left-right mirrored and left_knee (13) is floating/on Barboza's leg"
+    },
+    {
+      "frames": [
+        908,
+        908
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_elbow",
+      "reason": "left_elbow (7) placed on Barboza's right forearm near right_wrist (10)"
+    },
+    {
+      "frames": [
+        908,
+        908
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ear",
+      "reason": "back-facing skeleton is left-right mirrored across torso/head"
+    },
+    {
+      "frames": [
+        908,
+        908
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "back-facing skeleton is left-right mirrored across torso/head"
+    },
+    {
+      "frames": [
+        908,
+        908
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_eye",
+      "reason": "back-facing skeleton is left-right mirrored across torso/head"
+    },
+    {
+      "frames": [
+        908,
+        908
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "back-facing skeleton is left-right mirrored across torso/head"
+    },
+    {
+      "frames": [
+        908,
+        908
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "nose",
+      "reason": "back-facing skeleton is left-right mirrored across torso/head"
+    },
+    {
+      "frames": [
+        908,
+        908
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_eye",
+      "reason": "back-facing skeleton is left-right mirrored across torso/head"
+    },
+    {
+      "frames": [
+        908,
+        908
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_hip",
+      "reason": "back-facing skeleton is left-right mirrored across torso/head"
+    },
+    {
+      "frames": [
+        908,
+        908
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_shoulder",
+      "reason": "back-facing skeleton is left-right mirrored across torso/head"
+    },
+    {
+      "frames": [
+        909,
+        909
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_elbow",
+      "reason": "left_elbow (7) on Barboza's right forearm and left_wrist (9) on Yusuff's upper back instead of behind Yusuff's head"
+    },
+    {
+      "frames": [
+        909,
+        909
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_wrist",
+      "reason": "left_elbow (7) on Barboza's right forearm and left_wrist (9) on Yusuff's upper back instead of behind Yusuff's head"
+    },
+    {
+      "frames": [
+        909,
+        909
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ear",
+      "reason": "back-facing skeleton is left-right mirrored across head, shoulders, and hips"
+    },
+    {
+      "frames": [
+        909,
+        909
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "back-facing skeleton is left-right mirrored across head, shoulders, and hips"
+    },
+    {
+      "frames": [
+        909,
+        909
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_eye",
+      "reason": "back-facing skeleton is left-right mirrored across head, shoulders, and hips"
+    },
+    {
+      "frames": [
+        909,
+        909
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "back-facing skeleton is left-right mirrored across head, shoulders, and hips"
+    },
+    {
+      "frames": [
+        909,
+        909
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "back-facing skeleton is left-right mirrored across head, shoulders, and hips"
+    },
+    {
+      "frames": [
+        909,
+        909
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "nose",
+      "reason": "back-facing skeleton is left-right mirrored across head, shoulders, and hips"
+    },
+    {
+      "frames": [
+        909,
+        909
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ear",
+      "reason": "back-facing skeleton is left-right mirrored across head, shoulders, and hips"
+    },
+    {
+      "frames": [
+        909,
+        909
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_eye",
+      "reason": "back-facing skeleton is left-right mirrored across head, shoulders, and hips"
+    },
+    {
+      "frames": [
+        909,
+        909
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_hip",
+      "reason": "back-facing skeleton is left-right mirrored across head, shoulders, and hips"
+    },
+    {
+      "frames": [
+        909,
+        909
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_shoulder",
+      "reason": "back-facing skeleton is left-right mirrored across head, shoulders, and hips"
+    },
+    {
+      "frames": [
+        910,
+        910
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_elbow",
+      "reason": "left_elbow (7) on Barboza's right forearm and left_wrist (9) on Yusuff's upper back"
+    },
+    {
+      "frames": [
+        910,
+        910
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_wrist",
+      "reason": "left_elbow (7) on Barboza's right forearm and left_wrist (9) on Yusuff's upper back"
+    },
+    {
+      "frames": [
+        910,
+        910
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ear",
+      "reason": "back-facing skeleton is left-right mirrored and left_wrist (9) is on Barboza's chest/arm"
+    },
+    {
+      "frames": [
+        910,
+        910
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "back-facing skeleton is left-right mirrored and left_wrist (9) is on Barboza's chest/arm"
+    },
+    {
+      "frames": [
+        910,
+        910
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_eye",
+      "reason": "back-facing skeleton is left-right mirrored and left_wrist (9) is on Barboza's chest/arm"
+    },
+    {
+      "frames": [
+        910,
+        910
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "back-facing skeleton is left-right mirrored and left_wrist (9) is on Barboza's chest/arm"
+    },
+    {
+      "frames": [
+        910,
+        910
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "back-facing skeleton is left-right mirrored and left_wrist (9) is on Barboza's chest/arm"
+    },
+    {
+      "frames": [
+        910,
+        910
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "back-facing skeleton is left-right mirrored and left_wrist (9) is on Barboza's chest/arm"
+    },
+    {
+      "frames": [
+        910,
+        910
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "nose",
+      "reason": "back-facing skeleton is left-right mirrored and left_wrist (9) is on Barboza's chest/arm"
+    },
+    {
+      "frames": [
+        910,
+        910
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ear",
+      "reason": "back-facing skeleton is left-right mirrored and left_wrist (9) is on Barboza's chest/arm"
+    },
+    {
+      "frames": [
+        910,
+        910
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_eye",
+      "reason": "back-facing skeleton is left-right mirrored and left_wrist (9) is on Barboza's chest/arm"
+    },
+    {
+      "frames": [
+        910,
+        910
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_hip",
+      "reason": "back-facing skeleton is left-right mirrored and left_wrist (9) is on Barboza's chest/arm"
+    },
+    {
+      "frames": [
+        910,
+        910
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_shoulder",
+      "reason": "back-facing skeleton is left-right mirrored and left_wrist (9) is on Barboza's chest/arm"
+    },
+    {
+      "frames": [
+        911,
+        911
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_elbow",
+      "reason": "left_elbow (7) on Barboza's right wrist and left_wrist (9) on Yusuff's neck/shoulder"
+    },
+    {
+      "frames": [
+        911,
+        911
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_wrist",
+      "reason": "left_elbow (7) on Barboza's right wrist and left_wrist (9) on Yusuff's neck/shoulder"
+    },
+    {
+      "frames": [
+        911,
+        911
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ear",
+      "reason": "back-facing skeleton is left-right mirrored and left_wrist (9) is on Barboza's torso"
+    },
+    {
+      "frames": [
+        911,
+        911
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "back-facing skeleton is left-right mirrored and left_wrist (9) is on Barboza's torso"
+    },
+    {
+      "frames": [
+        911,
+        911
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_eye",
+      "reason": "back-facing skeleton is left-right mirrored and left_wrist (9) is on Barboza's torso"
+    },
+    {
+      "frames": [
+        911,
+        911
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "back-facing skeleton is left-right mirrored and left_wrist (9) is on Barboza's torso"
+    },
+    {
+      "frames": [
+        911,
+        911
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "back-facing skeleton is left-right mirrored and left_wrist (9) is on Barboza's torso"
+    },
+    {
+      "frames": [
+        911,
+        911
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "back-facing skeleton is left-right mirrored and left_wrist (9) is on Barboza's torso"
+    },
+    {
+      "frames": [
+        911,
+        911
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "nose",
+      "reason": "back-facing skeleton is left-right mirrored and left_wrist (9) is on Barboza's torso"
+    },
+    {
+      "frames": [
+        911,
+        911
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ear",
+      "reason": "back-facing skeleton is left-right mirrored and left_wrist (9) is on Barboza's torso"
+    },
+    {
+      "frames": [
+        911,
+        911
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_eye",
+      "reason": "back-facing skeleton is left-right mirrored and left_wrist (9) is on Barboza's torso"
+    },
+    {
+      "frames": [
+        911,
+        911
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_hip",
+      "reason": "back-facing skeleton is left-right mirrored and left_wrist (9) is on Barboza's torso"
+    },
+    {
+      "frames": [
+        911,
+        911
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_shoulder",
+      "reason": "back-facing skeleton is left-right mirrored and left_wrist (9) is on Barboza's torso"
+    },
+    {
+      "frames": [
+        912,
+        912
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_elbow",
+      "reason": "left_elbow (7) on Yusuff's back below Barboza's right glove and left_wrist (9) on Yusuff's upper back"
+    },
+    {
+      "frames": [
+        912,
+        912
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_wrist",
+      "reason": "left_elbow (7) on Yusuff's back below Barboza's right glove and left_wrist (9) on Yusuff's upper back"
+    },
+    {
+      "frames": [
+        912,
+        912
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ear",
+      "reason": "left_ear (3) on right ear, left_elbow (7) on right side of back, left_wrist (9) on Barboza's torso, left_hip (11) stacked on right hip"
+    },
+    {
+      "frames": [
+        912,
+        912
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "left_ear (3) on right ear, left_elbow (7) on right side of back, left_wrist (9) on Barboza's torso, left_hip (11) stacked on right hip"
+    },
+    {
+      "frames": [
+        912,
+        912
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "left_ear (3) on right ear, left_elbow (7) on right side of back, left_wrist (9) on Barboza's torso, left_hip (11) stacked on right hip"
+    },
+    {
+      "frames": [
+        912,
+        912
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "left_ear (3) on right ear, left_elbow (7) on right side of back, left_wrist (9) on Barboza's torso, left_hip (11) stacked on right hip"
+    },
+    {
+      "frames": [
+        914,
+        914
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ankle",
+      "reason": "wrong_person: head, shoulder, and hip keypoints are placed on Edson Barboza and floating in background"
+    },
+    {
+      "frames": [
+        914,
+        914
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ear",
+      "reason": "wrong_person: head, shoulder, and hip keypoints are placed on Edson Barboza and floating in background"
+    },
+    {
+      "frames": [
+        914,
+        914
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "wrong_person: head, shoulder, and hip keypoints are placed on Edson Barboza and floating in background"
+    },
+    {
+      "frames": [
+        914,
+        914
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_eye",
+      "reason": "wrong_person: head, shoulder, and hip keypoints are placed on Edson Barboza and floating in background"
+    },
+    {
+      "frames": [
+        914,
+        914
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "wrong_person: head, shoulder, and hip keypoints are placed on Edson Barboza and floating in background"
+    },
+    {
+      "frames": [
+        914,
+        914
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "wrong_person: head, shoulder, and hip keypoints are placed on Edson Barboza and floating in background"
+    },
+    {
+      "frames": [
+        914,
+        914
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "wrong_person: head, shoulder, and hip keypoints are placed on Edson Barboza and floating in background"
+    },
+    {
+      "frames": [
+        914,
+        914
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "wrong_person: head, shoulder, and hip keypoints are placed on Edson Barboza and floating in background"
+    },
+    {
+      "frames": [
+        914,
+        914
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "nose",
+      "reason": "wrong_person: head, shoulder, and hip keypoints are placed on Edson Barboza and floating in background"
+    },
+    {
+      "frames": [
+        914,
+        914
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ankle",
+      "reason": "wrong_person: head, shoulder, and hip keypoints are placed on Edson Barboza and floating in background"
+    },
+    {
+      "frames": [
+        914,
+        914
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ear",
+      "reason": "wrong_person: head, shoulder, and hip keypoints are placed on Edson Barboza and floating in background"
+    },
+    {
+      "frames": [
+        914,
+        914
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_elbow",
+      "reason": "wrong_person: head, shoulder, and hip keypoints are placed on Edson Barboza and floating in background"
+    },
+    {
+      "frames": [
+        914,
+        914
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_eye",
+      "reason": "wrong_person: head, shoulder, and hip keypoints are placed on Edson Barboza and floating in background"
+    },
+    {
+      "frames": [
+        914,
+        914
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_hip",
+      "reason": "wrong_person: head, shoulder, and hip keypoints are placed on Edson Barboza and floating in background"
+    },
+    {
+      "frames": [
+        914,
+        914
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_knee",
+      "reason": "wrong_person: head, shoulder, and hip keypoints are placed on Edson Barboza and floating in background"
+    },
+    {
+      "frames": [
+        914,
+        914
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_shoulder",
+      "reason": "wrong_person: head, shoulder, and hip keypoints are placed on Edson Barboza and floating in background"
+    },
+    {
+      "frames": [
+        914,
+        914
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_wrist",
+      "reason": "wrong_person: head, shoulder, and hip keypoints are placed on Edson Barboza and floating in background"
+    },
+    {
+      "frames": [
+        915,
+        915
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_ear",
+      "reason": "left_ear (3) floating, left_shoulder/elbow/wrist (5,7,9) on Yusuff's back/shoulder, right_wrist (10) on bicep, left_hip (11) floating between fighters"
+    },
+    {
+      "frames": [
+        915,
+        915
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_elbow",
+      "reason": "left_ear (3) floating, left_shoulder/elbow/wrist (5,7,9) on Yusuff's back/shoulder, right_wrist (10) on bicep, left_hip (11) floating between fighters"
+    },
+    {
+      "frames": [
+        915,
+        915
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_hip",
+      "reason": "left_ear (3) floating, left_shoulder/elbow/wrist (5,7,9) on Yusuff's back/shoulder, right_wrist (10) on bicep, left_hip (11) floating between fighters"
+    },
+    {
+      "frames": [
+        915,
+        915
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_shoulder",
+      "reason": "left_ear (3) floating, left_shoulder/elbow/wrist (5,7,9) on Yusuff's back/shoulder, right_wrist (10) on bicep, left_hip (11) floating between fighters"
+    },
+    {
+      "frames": [
+        915,
+        915
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_wrist",
+      "reason": "left_ear (3) floating, left_shoulder/elbow/wrist (5,7,9) on Yusuff's back/shoulder, right_wrist (10) on bicep, left_hip (11) floating between fighters"
+    },
+    {
+      "frames": [
+        915,
+        915
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_wrist",
+      "reason": "left_ear (3) floating, left_shoulder/elbow/wrist (5,7,9) on Yusuff's back/shoulder, right_wrist (10) on bicep, left_hip (11) floating between fighters"
+    },
+    {
+      "frames": [
+        919,
+        919
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_elbow",
+      "reason": "left_elbow (7) on Yusuff's upper back and left_wrist (9) on Yusuff's shoulder"
+    },
+    {
+      "frames": [
+        919,
+        919
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_wrist",
+      "reason": "left_elbow (7) on Yusuff's upper back and left_wrist (9) on Yusuff's shoulder"
+    },
+    {
+      "frames": [
+        919,
+        919
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ankle",
+      "reason": "wrong_person: head, right arm, right hip, and right knee are on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        919,
+        919
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ear",
+      "reason": "wrong_person: head, right arm, right hip, and right knee are on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        919,
+        919
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "wrong_person: head, right arm, right hip, and right knee are on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        919,
+        919
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_eye",
+      "reason": "wrong_person: head, right arm, right hip, and right knee are on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        919,
+        919
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "wrong_person: head, right arm, right hip, and right knee are on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        919,
+        919
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "wrong_person: head, right arm, right hip, and right knee are on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        919,
+        919
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "wrong_person: head, right arm, right hip, and right knee are on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        919,
+        919
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "wrong_person: head, right arm, right hip, and right knee are on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        919,
+        919
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "nose",
+      "reason": "wrong_person: head, right arm, right hip, and right knee are on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        919,
+        919
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ankle",
+      "reason": "wrong_person: head, right arm, right hip, and right knee are on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        919,
+        919
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ear",
+      "reason": "wrong_person: head, right arm, right hip, and right knee are on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        919,
+        919
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_elbow",
+      "reason": "wrong_person: head, right arm, right hip, and right knee are on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        919,
+        919
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_eye",
+      "reason": "wrong_person: head, right arm, right hip, and right knee are on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        919,
+        919
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_hip",
+      "reason": "wrong_person: head, right arm, right hip, and right knee are on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        919,
+        919
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_knee",
+      "reason": "wrong_person: head, right arm, right hip, and right knee are on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        919,
+        919
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_shoulder",
+      "reason": "wrong_person: head, right arm, right hip, and right knee are on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        919,
+        919
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_wrist",
+      "reason": "wrong_person: head, right arm, right hip, and right knee are on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        924,
+        924
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_elbow",
+      "reason": "left_shoulder (5) on Yusuff's neck, left_elbow (7) on Yusuff's back, left_wrist (9) on chest, knees (13,14) up on Barboza's upper yellow shorts/hips"
+    },
+    {
+      "frames": [
+        924,
+        924
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_knee",
+      "reason": "left_shoulder (5) on Yusuff's neck, left_elbow (7) on Yusuff's back, left_wrist (9) on chest, knees (13,14) up on Barboza's upper yellow shorts/hips"
+    },
+    {
+      "frames": [
+        924,
+        924
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_shoulder",
+      "reason": "left_shoulder (5) on Yusuff's neck, left_elbow (7) on Yusuff's back, left_wrist (9) on chest, knees (13,14) up on Barboza's upper yellow shorts/hips"
+    },
+    {
+      "frames": [
+        924,
+        924
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_wrist",
+      "reason": "left_shoulder (5) on Yusuff's neck, left_elbow (7) on Yusuff's back, left_wrist (9) on chest, knees (13,14) up on Barboza's upper yellow shorts/hips"
+    },
+    {
+      "frames": [
+        924,
+        924
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_knee",
+      "reason": "left_shoulder (5) on Yusuff's neck, left_elbow (7) on Yusuff's back, left_wrist (9) on chest, knees (13,14) up on Barboza's upper yellow shorts/hips"
+    },
+    {
+      "frames": [
+        924,
+        924
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ankle",
+      "reason": "wrong_person: head, right arm, right hip, and right knee placed on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        924,
+        924
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ear",
+      "reason": "wrong_person: head, right arm, right hip, and right knee placed on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        924,
+        924
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "wrong_person: head, right arm, right hip, and right knee placed on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        924,
+        924
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_eye",
+      "reason": "wrong_person: head, right arm, right hip, and right knee placed on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        924,
+        924
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "wrong_person: head, right arm, right hip, and right knee placed on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        924,
+        924
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "wrong_person: head, right arm, right hip, and right knee placed on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        924,
+        924
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "wrong_person: head, right arm, right hip, and right knee placed on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        924,
+        924
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "wrong_person: head, right arm, right hip, and right knee placed on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        924,
+        924
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "nose",
+      "reason": "wrong_person: head, right arm, right hip, and right knee placed on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        924,
+        924
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ankle",
+      "reason": "wrong_person: head, right arm, right hip, and right knee placed on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        924,
+        924
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ear",
+      "reason": "wrong_person: head, right arm, right hip, and right knee placed on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        924,
+        924
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_elbow",
+      "reason": "wrong_person: head, right arm, right hip, and right knee placed on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        924,
+        924
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_eye",
+      "reason": "wrong_person: head, right arm, right hip, and right knee placed on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        924,
+        924
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_hip",
+      "reason": "wrong_person: head, right arm, right hip, and right knee placed on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        924,
+        924
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_knee",
+      "reason": "wrong_person: head, right arm, right hip, and right knee placed on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        924,
+        924
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_shoulder",
+      "reason": "wrong_person: head, right arm, right hip, and right knee placed on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        924,
+        924
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_wrist",
+      "reason": "wrong_person: head, right arm, right hip, and right knee placed on Edson Barboza while left_knee (13) is on Yusuff's mid-back"
+    },
+    {
+      "frames": [
+        927,
+        927
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_elbow",
+      "reason": "left_elbow (7) on Yusuff's back, left_wrist (9) on Barboza's chest/arm, left_knee (13) floating on background canvas above UFC graphic"
+    },
+    {
+      "frames": [
+        927,
+        927
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_knee",
+      "reason": "left_elbow (7) on Yusuff's back, left_wrist (9) on Barboza's chest/arm, left_knee (13) floating on background canvas above UFC graphic"
+    },
+    {
+      "frames": [
+        927,
+        927
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_wrist",
+      "reason": "left_elbow (7) on Yusuff's back, left_wrist (9) on Barboza's chest/arm, left_knee (13) floating on background canvas above UFC graphic"
+    },
+    {
+      "frames": [
+        927,
+        927
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "right arm (6,8,10) and hips (11,12) stolen onto Barboza; left_knee (13) up on Yusuff's shorts/hip"
+    },
+    {
+      "frames": [
+        927,
+        927
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "right arm (6,8,10) and hips (11,12) stolen onto Barboza; left_knee (13) up on Yusuff's shorts/hip"
+    },
+    {
+      "frames": [
+        927,
+        927
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_elbow",
+      "reason": "right arm (6,8,10) and hips (11,12) stolen onto Barboza; left_knee (13) up on Yusuff's shorts/hip"
+    },
+    {
+      "frames": [
+        927,
+        927
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_hip",
+      "reason": "right arm (6,8,10) and hips (11,12) stolen onto Barboza; left_knee (13) up on Yusuff's shorts/hip"
+    },
+    {
+      "frames": [
+        927,
+        927
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_shoulder",
+      "reason": "right arm (6,8,10) and hips (11,12) stolen onto Barboza; left_knee (13) up on Yusuff's shorts/hip"
+    },
+    {
+      "frames": [
+        927,
+        927
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_wrist",
+      "reason": "right arm (6,8,10) and hips (11,12) stolen onto Barboza; left_knee (13) up on Yusuff's shorts/hip"
+    },
+    {
+      "frames": [
+        928,
+        928
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_elbow",
+      "reason": "left_elbow (7) on Yusuff's back, left_wrist (9) on Barboza's chest/arm, left_knee (13) floating on background canvas above UFC graphic"
+    },
+    {
+      "frames": [
+        928,
+        928
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_knee",
+      "reason": "left_elbow (7) on Yusuff's back, left_wrist (9) on Barboza's chest/arm, left_knee (13) floating on background canvas above UFC graphic"
+    },
+    {
+      "frames": [
+        928,
+        928
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_wrist",
+      "reason": "left_elbow (7) on Yusuff's back, left_wrist (9) on Barboza's chest/arm, left_knee (13) floating on background canvas above UFC graphic"
+    },
+    {
+      "frames": [
+        928,
+        928
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "right_shoulder/elbow (6,8) and left_wrist (9) on Barboza, right_wrist (10) on back, hips (11,12) floating above shorts, left_knee (13) on shorts/hip"
+    },
+    {
+      "frames": [
+        928,
+        928
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "right_shoulder/elbow (6,8) and left_wrist (9) on Barboza, right_wrist (10) on back, hips (11,12) floating above shorts, left_knee (13) on shorts/hip"
+    },
+    {
+      "frames": [
+        928,
+        928
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "right_shoulder/elbow (6,8) and left_wrist (9) on Barboza, right_wrist (10) on back, hips (11,12) floating above shorts, left_knee (13) on shorts/hip"
+    },
+    {
+      "frames": [
+        928,
+        928
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_elbow",
+      "reason": "right_shoulder/elbow (6,8) and left_wrist (9) on Barboza, right_wrist (10) on back, hips (11,12) floating above shorts, left_knee (13) on shorts/hip"
+    },
+    {
+      "frames": [
+        928,
+        928
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_hip",
+      "reason": "right_shoulder/elbow (6,8) and left_wrist (9) on Barboza, right_wrist (10) on back, hips (11,12) floating above shorts, left_knee (13) on shorts/hip"
+    },
+    {
+      "frames": [
+        928,
+        928
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_shoulder",
+      "reason": "right_shoulder/elbow (6,8) and left_wrist (9) on Barboza, right_wrist (10) on back, hips (11,12) floating above shorts, left_knee (13) on shorts/hip"
+    },
+    {
+      "frames": [
+        928,
+        928
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_wrist",
+      "reason": "right_shoulder/elbow (6,8) and left_wrist (9) on Barboza, right_wrist (10) on back, hips (11,12) floating above shorts, left_knee (13) on shorts/hip"
+    },
+    {
+      "frames": [
+        929,
+        929
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_ear",
+      "reason": "nose (0) and left_ear (3) on Yusuff's head, left_elbow (7) on Yusuff's back, wrists (9,10) wrong, left_knee (13) floating on canvas above UFC graphic"
+    },
+    {
+      "frames": [
+        929,
+        929
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_elbow",
+      "reason": "nose (0) and left_ear (3) on Yusuff's head, left_elbow (7) on Yusuff's back, wrists (9,10) wrong, left_knee (13) floating on canvas above UFC graphic"
+    },
+    {
+      "frames": [
+        929,
+        929
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_knee",
+      "reason": "nose (0) and left_ear (3) on Yusuff's head, left_elbow (7) on Yusuff's back, wrists (9,10) wrong, left_knee (13) floating on canvas above UFC graphic"
+    },
+    {
+      "frames": [
+        929,
+        929
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_wrist",
+      "reason": "nose (0) and left_ear (3) on Yusuff's head, left_elbow (7) on Yusuff's back, wrists (9,10) wrong, left_knee (13) floating on canvas above UFC graphic"
+    },
+    {
+      "frames": [
+        929,
+        929
+      ],
+      "fighter": "edson_barboza",
+      "joint": "nose",
+      "reason": "nose (0) and left_ear (3) on Yusuff's head, left_elbow (7) on Yusuff's back, wrists (9,10) wrong, left_knee (13) floating on canvas above UFC graphic"
+    },
+    {
+      "frames": [
+        929,
+        929
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_wrist",
+      "reason": "nose (0) and left_ear (3) on Yusuff's head, left_elbow (7) on Yusuff's back, wrists (9,10) wrong, left_knee (13) floating on canvas above UFC graphic"
+    },
+    {
+      "frames": [
+        929,
+        929
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "right_shoulder/elbow (6,8), left_wrist (9), and right_hip (12) on Barboza; left_hip (11) floating; left_knee (13) at hip height"
+    },
+    {
+      "frames": [
+        929,
+        929
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "right_shoulder/elbow (6,8), left_wrist (9), and right_hip (12) on Barboza; left_hip (11) floating; left_knee (13) at hip height"
+    },
+    {
+      "frames": [
+        929,
+        929
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "right_shoulder/elbow (6,8), left_wrist (9), and right_hip (12) on Barboza; left_hip (11) floating; left_knee (13) at hip height"
+    },
+    {
+      "frames": [
+        929,
+        929
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_elbow",
+      "reason": "right_shoulder/elbow (6,8), left_wrist (9), and right_hip (12) on Barboza; left_hip (11) floating; left_knee (13) at hip height"
+    },
+    {
+      "frames": [
+        929,
+        929
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_hip",
+      "reason": "right_shoulder/elbow (6,8), left_wrist (9), and right_hip (12) on Barboza; left_hip (11) floating; left_knee (13) at hip height"
+    },
+    {
+      "frames": [
+        929,
+        929
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_shoulder",
+      "reason": "right_shoulder/elbow (6,8), left_wrist (9), and right_hip (12) on Barboza; left_hip (11) floating; left_knee (13) at hip height"
+    },
+    {
+      "frames": [
+        929,
+        929
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_wrist",
+      "reason": "right_shoulder/elbow (6,8), left_wrist (9), and right_hip (12) on Barboza; left_hip (11) floating; left_knee (13) at hip height"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_ankle",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, knees (13,14) on Barboza's waist/forearm, hips on ribs"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_ear",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, knees (13,14) on Barboza's waist/forearm, hips on ribs"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_elbow",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, knees (13,14) on Barboza's waist/forearm, hips on ribs"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_eye",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, knees (13,14) on Barboza's waist/forearm, hips on ribs"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_hip",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, knees (13,14) on Barboza's waist/forearm, hips on ribs"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_knee",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, knees (13,14) on Barboza's waist/forearm, hips on ribs"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_shoulder",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, knees (13,14) on Barboza's waist/forearm, hips on ribs"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_wrist",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, knees (13,14) on Barboza's waist/forearm, hips on ribs"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "edson_barboza",
+      "joint": "nose",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, knees (13,14) on Barboza's waist/forearm, hips on ribs"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_ankle",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, knees (13,14) on Barboza's waist/forearm, hips on ribs"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_ear",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, knees (13,14) on Barboza's waist/forearm, hips on ribs"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_elbow",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, knees (13,14) on Barboza's waist/forearm, hips on ribs"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_eye",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, knees (13,14) on Barboza's waist/forearm, hips on ribs"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_hip",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, knees (13,14) on Barboza's waist/forearm, hips on ribs"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_knee",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, knees (13,14) on Barboza's waist/forearm, hips on ribs"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_shoulder",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, knees (13,14) on Barboza's waist/forearm, hips on ribs"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_wrist",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, knees (13,14) on Barboza's waist/forearm, hips on ribs"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ankle",
+      "reason": "collapsed/mirrored: head mirrored, arms on Barboza/back, hips on mid-back, knees (13,14) on lower back"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ear",
+      "reason": "collapsed/mirrored: head mirrored, arms on Barboza/back, hips on mid-back, knees (13,14) on lower back"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "collapsed/mirrored: head mirrored, arms on Barboza/back, hips on mid-back, knees (13,14) on lower back"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_eye",
+      "reason": "collapsed/mirrored: head mirrored, arms on Barboza/back, hips on mid-back, knees (13,14) on lower back"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "collapsed/mirrored: head mirrored, arms on Barboza/back, hips on mid-back, knees (13,14) on lower back"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "collapsed/mirrored: head mirrored, arms on Barboza/back, hips on mid-back, knees (13,14) on lower back"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "collapsed/mirrored: head mirrored, arms on Barboza/back, hips on mid-back, knees (13,14) on lower back"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "collapsed/mirrored: head mirrored, arms on Barboza/back, hips on mid-back, knees (13,14) on lower back"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "nose",
+      "reason": "collapsed/mirrored: head mirrored, arms on Barboza/back, hips on mid-back, knees (13,14) on lower back"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ankle",
+      "reason": "collapsed/mirrored: head mirrored, arms on Barboza/back, hips on mid-back, knees (13,14) on lower back"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ear",
+      "reason": "collapsed/mirrored: head mirrored, arms on Barboza/back, hips on mid-back, knees (13,14) on lower back"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_elbow",
+      "reason": "collapsed/mirrored: head mirrored, arms on Barboza/back, hips on mid-back, knees (13,14) on lower back"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_eye",
+      "reason": "collapsed/mirrored: head mirrored, arms on Barboza/back, hips on mid-back, knees (13,14) on lower back"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_hip",
+      "reason": "collapsed/mirrored: head mirrored, arms on Barboza/back, hips on mid-back, knees (13,14) on lower back"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_knee",
+      "reason": "collapsed/mirrored: head mirrored, arms on Barboza/back, hips on mid-back, knees (13,14) on lower back"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_shoulder",
+      "reason": "collapsed/mirrored: head mirrored, arms on Barboza/back, hips on mid-back, knees (13,14) on lower back"
+    },
+    {
+      "frames": [
+        932,
+        932
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_wrist",
+      "reason": "collapsed/mirrored: head mirrored, arms on Barboza/back, hips on mid-back, knees (13,14) on lower back"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_ankle",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, hips and knees collapsed onto Barboza's forearm and chest"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_ear",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, hips and knees collapsed onto Barboza's forearm and chest"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_elbow",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, hips and knees collapsed onto Barboza's forearm and chest"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_eye",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, hips and knees collapsed onto Barboza's forearm and chest"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_hip",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, hips and knees collapsed onto Barboza's forearm and chest"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_knee",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, hips and knees collapsed onto Barboza's forearm and chest"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_shoulder",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, hips and knees collapsed onto Barboza's forearm and chest"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_wrist",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, hips and knees collapsed onto Barboza's forearm and chest"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "edson_barboza",
+      "joint": "nose",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, hips and knees collapsed onto Barboza's forearm and chest"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_ankle",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, hips and knees collapsed onto Barboza's forearm and chest"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_ear",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, hips and knees collapsed onto Barboza's forearm and chest"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_elbow",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, hips and knees collapsed onto Barboza's forearm and chest"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_eye",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, hips and knees collapsed onto Barboza's forearm and chest"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_hip",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, hips and knees collapsed onto Barboza's forearm and chest"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_knee",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, hips and knees collapsed onto Barboza's forearm and chest"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_shoulder",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, hips and knees collapsed onto Barboza's forearm and chest"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_wrist",
+      "reason": "collapsed/wrong_person: head and left arm placed on Yusuff, hips and knees collapsed onto Barboza's forearm and chest"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ankle",
+      "reason": "collapsed/mirrored: back view skeleton mirrored, right_elbow on Barboza, hips and knees collapsed onto mid-back"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ear",
+      "reason": "collapsed/mirrored: back view skeleton mirrored, right_elbow on Barboza, hips and knees collapsed onto mid-back"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "collapsed/mirrored: back view skeleton mirrored, right_elbow on Barboza, hips and knees collapsed onto mid-back"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_eye",
+      "reason": "collapsed/mirrored: back view skeleton mirrored, right_elbow on Barboza, hips and knees collapsed onto mid-back"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "collapsed/mirrored: back view skeleton mirrored, right_elbow on Barboza, hips and knees collapsed onto mid-back"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "collapsed/mirrored: back view skeleton mirrored, right_elbow on Barboza, hips and knees collapsed onto mid-back"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "collapsed/mirrored: back view skeleton mirrored, right_elbow on Barboza, hips and knees collapsed onto mid-back"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "collapsed/mirrored: back view skeleton mirrored, right_elbow on Barboza, hips and knees collapsed onto mid-back"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "nose",
+      "reason": "collapsed/mirrored: back view skeleton mirrored, right_elbow on Barboza, hips and knees collapsed onto mid-back"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ankle",
+      "reason": "collapsed/mirrored: back view skeleton mirrored, right_elbow on Barboza, hips and knees collapsed onto mid-back"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ear",
+      "reason": "collapsed/mirrored: back view skeleton mirrored, right_elbow on Barboza, hips and knees collapsed onto mid-back"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_elbow",
+      "reason": "collapsed/mirrored: back view skeleton mirrored, right_elbow on Barboza, hips and knees collapsed onto mid-back"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_eye",
+      "reason": "collapsed/mirrored: back view skeleton mirrored, right_elbow on Barboza, hips and knees collapsed onto mid-back"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_hip",
+      "reason": "collapsed/mirrored: back view skeleton mirrored, right_elbow on Barboza, hips and knees collapsed onto mid-back"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_knee",
+      "reason": "collapsed/mirrored: back view skeleton mirrored, right_elbow on Barboza, hips and knees collapsed onto mid-back"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_shoulder",
+      "reason": "collapsed/mirrored: back view skeleton mirrored, right_elbow on Barboza, hips and knees collapsed onto mid-back"
+    },
+    {
+      "frames": [
+        933,
+        933
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_wrist",
+      "reason": "collapsed/mirrored: back view skeleton mirrored, right_elbow on Barboza, hips and knees collapsed onto mid-back"
+    },
+    {
+      "frames": [
+        934,
+        934
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ankle",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto upper/mid-back"
+    },
+    {
+      "frames": [
+        934,
+        934
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ear",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto upper/mid-back"
+    },
+    {
+      "frames": [
+        934,
+        934
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto upper/mid-back"
+    },
+    {
+      "frames": [
+        934,
+        934
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_eye",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto upper/mid-back"
+    },
+    {
+      "frames": [
+        934,
+        934
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto upper/mid-back"
+    },
+    {
+      "frames": [
+        934,
+        934
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto upper/mid-back"
+    },
+    {
+      "frames": [
+        934,
+        934
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto upper/mid-back"
+    },
+    {
+      "frames": [
+        934,
+        934
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto upper/mid-back"
+    },
+    {
+      "frames": [
+        934,
+        934
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "nose",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto upper/mid-back"
+    },
+    {
+      "frames": [
+        934,
+        934
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ankle",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto upper/mid-back"
+    },
+    {
+      "frames": [
+        934,
+        934
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ear",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto upper/mid-back"
+    },
+    {
+      "frames": [
+        934,
+        934
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_elbow",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto upper/mid-back"
+    },
+    {
+      "frames": [
+        934,
+        934
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_eye",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto upper/mid-back"
+    },
+    {
+      "frames": [
+        934,
+        934
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_hip",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto upper/mid-back"
+    },
+    {
+      "frames": [
+        934,
+        934
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_knee",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto upper/mid-back"
+    },
+    {
+      "frames": [
+        934,
+        934
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_shoulder",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto upper/mid-back"
+    },
+    {
+      "frames": [
+        934,
+        934
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_wrist",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto upper/mid-back"
+    },
+    {
+      "frames": [
+        935,
+        935
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ankle",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        935,
+        935
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ear",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        935,
+        935
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        935,
+        935
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_eye",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        935,
+        935
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        935,
+        935
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        935,
+        935
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        935,
+        935
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        935,
+        935
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "nose",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        935,
+        935
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ankle",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        935,
+        935
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ear",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        935,
+        935
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_elbow",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        935,
+        935
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_eye",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        935,
+        935
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_hip",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        935,
+        935
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_knee",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        935,
+        935
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_shoulder",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        935,
+        935
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_wrist",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        936,
+        936
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ankle",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        936,
+        936
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ear",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        936,
+        936
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        936,
+        936
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_eye",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        936,
+        936
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        936,
+        936
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        936,
+        936
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        936,
+        936
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        936,
+        936
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "nose",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        936,
+        936
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ankle",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        936,
+        936
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ear",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        936,
+        936
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_elbow",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        936,
+        936
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_eye",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        936,
+        936
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_hip",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        936,
+        936
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_knee",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        936,
+        936
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_shoulder",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        936,
+        936
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_wrist",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        937,
+        937
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ankle",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        937,
+        937
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ear",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        937,
+        937
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        937,
+        937
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_eye",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        937,
+        937
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        937,
+        937
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        937,
+        937
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        937,
+        937
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        937,
+        937
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "nose",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        937,
+        937
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ankle",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        937,
+        937
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ear",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        937,
+        937
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_elbow",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        937,
+        937
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_eye",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        937,
+        937
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_hip",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        937,
+        937
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_knee",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        937,
+        937
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_shoulder",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        937,
+        937
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_wrist",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        938,
+        938
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ankle",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        938,
+        938
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ear",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        938,
+        938
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        938,
+        938
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_eye",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        938,
+        938
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        938,
+        938
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        938,
+        938
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        938,
+        938
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        938,
+        938
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "nose",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        938,
+        938
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ankle",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        938,
+        938
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ear",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        938,
+        938
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_elbow",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        938,
+        938
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_eye",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        938,
+        938
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_hip",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        938,
+        938
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_knee",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        938,
+        938
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_shoulder",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        938,
+        938
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_wrist",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        939,
+        939
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ankle",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        939,
+        939
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ear",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        939,
+        939
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        939,
+        939
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_eye",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        939,
+        939
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        939,
+        939
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        939,
+        939
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        939,
+        939
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        939,
+        939
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "nose",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        939,
+        939
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ankle",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        939,
+        939
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ear",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        939,
+        939
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_elbow",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        939,
+        939
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_eye",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        939,
+        939
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_hip",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        939,
+        939
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_knee",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        939,
+        939
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_shoulder",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        939,
+        939
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_wrist",
+      "reason": "collapsed/mirrored: back view skeleton mirrored with wrists, hips, and knees collapsed onto back"
+    },
+    {
+      "frames": [
+        940,
+        940
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ankle",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        940,
+        940
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ear",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        940,
+        940
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        940,
+        940
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_eye",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        940,
+        940
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        940,
+        940
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        940,
+        940
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        940,
+        940
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        940,
+        940
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "nose",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        940,
+        940
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ankle",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        940,
+        940
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ear",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        940,
+        940
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_elbow",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        940,
+        940
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_eye",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        940,
+        940
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_hip",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        940,
+        940
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_knee",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        940,
+        940
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_shoulder",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        940,
+        940
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_wrist",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        941,
+        941
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ankle",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        941,
+        941
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ear",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        941,
+        941
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        941,
+        941
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_eye",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        941,
+        941
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        941,
+        941
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        941,
+        941
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        941,
+        941
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        941,
+        941
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "nose",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        941,
+        941
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ankle",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        941,
+        941
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ear",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        941,
+        941
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_elbow",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        941,
+        941
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_eye",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        941,
+        941
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_hip",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        941,
+        941
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_knee",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        941,
+        941
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_shoulder",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        941,
+        941
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_wrist",
+      "reason": "collapsed: head collapsed on hair, arms/knees collapsed on upper/mid-back, hips on kidneys"
+    },
+    {
+      "frames": [
+        1362,
+        1362
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_elbow",
+      "reason": "left_shoulder (5) placed on Barboza's right lat/back, left_elbow (7) at waist/ribs, left_knee (13) up on shorts waistband/hip"
+    },
+    {
+      "frames": [
+        1362,
+        1362
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_knee",
+      "reason": "left_shoulder (5) placed on Barboza's right lat/back, left_elbow (7) at waist/ribs, left_knee (13) up on shorts waistband/hip"
+    },
+    {
+      "frames": [
+        1362,
+        1362
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_shoulder",
+      "reason": "left_shoulder (5) placed on Barboza's right lat/back, left_elbow (7) at waist/ribs, left_knee (13) up on shorts waistband/hip"
+    },
+    {
+      "frames": [
+        1362,
+        1362
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "left_elbow (7) and left_wrist (9) placed on Barboza's shoulder/neck while Yusuff's red-taped left glove is behind Barboza's head"
+    },
+    {
+      "frames": [
+        1362,
+        1362
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "left_elbow (7) and left_wrist (9) placed on Barboza's shoulder/neck while Yusuff's red-taped left glove is behind Barboza's head"
+    },
+    {
+      "frames": [
+        1363,
+        1363
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_knee",
+      "reason": "Keypoint 13 (left_knee) is floating up on Yusuff's green shorts/hip area well above Barboza's actual knee."
+    },
+    {
+      "frames": [
+        1363,
+        1363
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ankle",
+      "reason": "Keypoint 5 (left_shoulder) is on Barboza's shoulder, 9 (left_wrist) is on Barboza's torso/ribs, and 15 (left_ankle) is on Yusuff's right shin (wrong leg)."
+    },
+    {
+      "frames": [
+        1363,
+        1363
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "Keypoint 5 (left_shoulder) is on Barboza's shoulder, 9 (left_wrist) is on Barboza's torso/ribs, and 15 (left_ankle) is on Yusuff's right shin (wrong leg)."
+    },
+    {
+      "frames": [
+        1363,
+        1363
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "Keypoint 5 (left_shoulder) is on Barboza's shoulder, 9 (left_wrist) is on Barboza's torso/ribs, and 15 (left_ankle) is on Yusuff's right shin (wrong leg)."
+    },
+    {
+      "frames": [
+        1364,
+        1364
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ankle",
+      "reason": "Keypoints 7 (left_elbow) and 9 (left_wrist) are placed on Barboza's upper back, and 15 (left_ankle) is on Yusuff's right shin (wrong leg)."
+    },
+    {
+      "frames": [
+        1364,
+        1364
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoints 7 (left_elbow) and 9 (left_wrist) are placed on Barboza's upper back, and 15 (left_ankle) is on Yusuff's right shin (wrong leg)."
+    },
+    {
+      "frames": [
+        1364,
+        1364
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "Keypoints 7 (left_elbow) and 9 (left_wrist) are placed on Barboza's upper back, and 15 (left_ankle) is on Yusuff's right shin (wrong leg)."
+    },
+    {
+      "frames": [
+        1365,
+        1365
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoints 5 (left_shoulder) and 7 (left_elbow) are stolen onto Barboza's left shoulder/back, and 13 (left_knee) is down by Yusuff's right ankle (wrong leg)."
+    },
+    {
+      "frames": [
+        1365,
+        1365
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "Keypoints 5 (left_shoulder) and 7 (left_elbow) are stolen onto Barboza's left shoulder/back, and 13 (left_knee) is down by Yusuff's right ankle (wrong leg)."
+    },
+    {
+      "frames": [
+        1365,
+        1365
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "Keypoints 5 (left_shoulder) and 7 (left_elbow) are stolen onto Barboza's left shoulder/back, and 13 (left_knee) is down by Yusuff's right ankle (wrong leg)."
+    },
+    {
+      "frames": [
+        1367,
+        1367
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ankle",
+      "reason": "Keypoint 6 (right_shoulder) is on his red-taped glove while 10 (right_wrist) is on his chest; 5, 7, 9 are stolen onto Barboza's back/waist; 13 and 15 are on Yusuff's right shin/ankle (wrong leg)."
+    },
+    {
+      "frames": [
+        1367,
+        1367
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoint 6 (right_shoulder) is on his red-taped glove while 10 (right_wrist) is on his chest; 5, 7, 9 are stolen onto Barboza's back/waist; 13 and 15 are on Yusuff's right shin/ankle (wrong leg)."
+    },
+    {
+      "frames": [
+        1367,
+        1367
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "Keypoint 6 (right_shoulder) is on his red-taped glove while 10 (right_wrist) is on his chest; 5, 7, 9 are stolen onto Barboza's back/waist; 13 and 15 are on Yusuff's right shin/ankle (wrong leg)."
+    },
+    {
+      "frames": [
+        1367,
+        1367
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "Keypoint 6 (right_shoulder) is on his red-taped glove while 10 (right_wrist) is on his chest; 5, 7, 9 are stolen onto Barboza's back/waist; 13 and 15 are on Yusuff's right shin/ankle (wrong leg)."
+    },
+    {
+      "frames": [
+        1367,
+        1367
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "Keypoint 6 (right_shoulder) is on his red-taped glove while 10 (right_wrist) is on his chest; 5, 7, 9 are stolen onto Barboza's back/waist; 13 and 15 are on Yusuff's right shin/ankle (wrong leg)."
+    },
+    {
+      "frames": [
+        1367,
+        1367
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_shoulder",
+      "reason": "Keypoint 6 (right_shoulder) is on his red-taped glove while 10 (right_wrist) is on his chest; 5, 7, 9 are stolen onto Barboza's back/waist; 13 and 15 are on Yusuff's right shin/ankle (wrong leg)."
+    },
+    {
+      "frames": [
+        1367,
+        1367
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_wrist",
+      "reason": "Keypoint 6 (right_shoulder) is on his red-taped glove while 10 (right_wrist) is on his chest; 5, 7, 9 are stolen onto Barboza's back/waist; 13 and 15 are on Yusuff's right shin/ankle (wrong leg)."
+    },
+    {
+      "frames": [
+        1382,
+        1382
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_wrist",
+      "reason": "Keypoint 10 (right_wrist) is placed on the back waistband of Barboza's yellow shorts while his right arm is out to the right side."
+    },
+    {
+      "frames": [
+        1382,
+        1382
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ankle",
+      "reason": "Keypoints 7, 11, and 13 are on Barboza's back above the yellow shorts, and 15 (left_ankle) is up at hip/thigh height on Yusuff's green shorts."
+    },
+    {
+      "frames": [
+        1382,
+        1382
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoints 7, 11, and 13 are on Barboza's back above the yellow shorts, and 15 (left_ankle) is up at hip/thigh height on Yusuff's green shorts."
+    },
+    {
+      "frames": [
+        1382,
+        1382
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "Keypoints 7, 11, and 13 are on Barboza's back above the yellow shorts, and 15 (left_ankle) is up at hip/thigh height on Yusuff's green shorts."
+    },
+    {
+      "frames": [
+        1382,
+        1382
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "Keypoints 7, 11, and 13 are on Barboza's back above the yellow shorts, and 15 (left_ankle) is up at hip/thigh height on Yusuff's green shorts."
+    },
+    {
+      "frames": [
+        1387,
+        1387
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoint 7 (left_elbow) is on Barboza's upper spine and 11 (left_hip) is on Barboza's mid-back."
+    },
+    {
+      "frames": [
+        1387,
+        1387
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "Keypoint 7 (left_elbow) is on Barboza's upper spine and 11 (left_hip) is on Barboza's mid-back."
+    },
+    {
+      "frames": [
+        1388,
+        1388
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_knee",
+      "reason": "Keypoint 13 (left_knee) is collapsed up at hip height on the top of Barboza's yellow shorts just below 11."
+    },
+    {
+      "frames": [
+        1388,
+        1388
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoint 7 (left_elbow) is on Barboza's upper back and 11 (left_hip) is on Barboza's mid-back."
+    },
+    {
+      "frames": [
+        1388,
+        1388
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "Keypoint 7 (left_elbow) is on Barboza's upper back and 11 (left_hip) is on Barboza's mid-back."
+    },
+    {
+      "frames": [
+        1389,
+        1389
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoint 5 is on Barboza's neck/skull base, 7 is on Barboza's upper back, and 11 is on Barboza's mid-back."
+    },
+    {
+      "frames": [
+        1389,
+        1389
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "Keypoint 5 is on Barboza's neck/skull base, 7 is on Barboza's upper back, and 11 is on Barboza's mid-back."
+    },
+    {
+      "frames": [
+        1389,
+        1389
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "Keypoint 5 is on Barboza's neck/skull base, 7 is on Barboza's upper back, and 11 is on Barboza's mid-back."
+    },
+    {
+      "frames": [
+        1390,
+        1390
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoint 1 (left_eye) drifted onto Barboza's scalp, while 5, 7, 11, and 13 are placed along Barboza's back down to his waistband."
+    },
+    {
+      "frames": [
+        1390,
+        1390
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_eye",
+      "reason": "Keypoint 1 (left_eye) drifted onto Barboza's scalp, while 5, 7, 11, and 13 are placed along Barboza's back down to his waistband."
+    },
+    {
+      "frames": [
+        1390,
+        1390
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "Keypoint 1 (left_eye) drifted onto Barboza's scalp, while 5, 7, 11, and 13 are placed along Barboza's back down to his waistband."
+    },
+    {
+      "frames": [
+        1390,
+        1390
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "Keypoint 1 (left_eye) drifted onto Barboza's scalp, while 5, 7, 11, and 13 are placed along Barboza's back down to his waistband."
+    },
+    {
+      "frames": [
+        1390,
+        1390
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "Keypoint 1 (left_eye) drifted onto Barboza's scalp, while 5, 7, 11, and 13 are placed along Barboza's back down to his waistband."
+    },
+    {
+      "frames": [
+        1392,
+        1392
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoints 5 (left_shoulder), 7 (left_elbow), and 11 (left_hip) are placed along Barboza's spine/back."
+    },
+    {
+      "frames": [
+        1392,
+        1392
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "Keypoints 5 (left_shoulder), 7 (left_elbow), and 11 (left_hip) are placed along Barboza's spine/back."
+    },
+    {
+      "frames": [
+        1392,
+        1392
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "Keypoints 5 (left_shoulder), 7 (left_elbow), and 11 (left_hip) are placed along Barboza's spine/back."
+    },
+    {
+      "frames": [
+        1393,
+        1393
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_ankle",
+      "reason": "Keypoint 16 (right_ankle) is placed on Yusuff's green shorts on the left side of the frame."
+    },
+    {
+      "frames": [
+        1393,
+        1393
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_ear",
+      "reason": "Head keypoints 0-4 are dropped onto Barboza's traps/upper back, 5, 7, 11 are along Barboza's back, and 13 (left_knee) is up at hip height next to 12."
+    },
+    {
+      "frames": [
+        1393,
+        1393
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Head keypoints 0-4 are dropped onto Barboza's traps/upper back, 5, 7, 11 are along Barboza's back, and 13 (left_knee) is up at hip height next to 12."
+    },
+    {
+      "frames": [
+        1393,
+        1393
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_eye",
+      "reason": "Head keypoints 0-4 are dropped onto Barboza's traps/upper back, 5, 7, 11 are along Barboza's back, and 13 (left_knee) is up at hip height next to 12."
+    },
+    {
+      "frames": [
+        1393,
+        1393
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "Head keypoints 0-4 are dropped onto Barboza's traps/upper back, 5, 7, 11 are along Barboza's back, and 13 (left_knee) is up at hip height next to 12."
+    },
+    {
+      "frames": [
+        1393,
+        1393
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "Head keypoints 0-4 are dropped onto Barboza's traps/upper back, 5, 7, 11 are along Barboza's back, and 13 (left_knee) is up at hip height next to 12."
+    },
+    {
+      "frames": [
+        1393,
+        1393
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "Head keypoints 0-4 are dropped onto Barboza's traps/upper back, 5, 7, 11 are along Barboza's back, and 13 (left_knee) is up at hip height next to 12."
+    },
+    {
+      "frames": [
+        1393,
+        1393
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "nose",
+      "reason": "Head keypoints 0-4 are dropped onto Barboza's traps/upper back, 5, 7, 11 are along Barboza's back, and 13 (left_knee) is up at hip height next to 12."
+    },
+    {
+      "frames": [
+        1393,
+        1393
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_ear",
+      "reason": "Head keypoints 0-4 are dropped onto Barboza's traps/upper back, 5, 7, 11 are along Barboza's back, and 13 (left_knee) is up at hip height next to 12."
+    },
+    {
+      "frames": [
+        1393,
+        1393
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_eye",
+      "reason": "Head keypoints 0-4 are dropped onto Barboza's traps/upper back, 5, 7, 11 are along Barboza's back, and 13 (left_knee) is up at hip height next to 12."
+    },
+    {
+      "frames": [
+        1403,
+        1403
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoint 5 is on Barboza's neck, 7, 11, 13 are on Barboza's back, 12 (right_hip) is at chest height on Barboza's lat, and 14 (right_knee) is at hip height on Yusuff's shorts."
+    },
+    {
+      "frames": [
+        1403,
+        1403
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_hip",
+      "reason": "Keypoint 5 is on Barboza's neck, 7, 11, 13 are on Barboza's back, 12 (right_hip) is at chest height on Barboza's lat, and 14 (right_knee) is at hip height on Yusuff's shorts."
+    },
+    {
+      "frames": [
+        1403,
+        1403
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "Keypoint 5 is on Barboza's neck, 7, 11, 13 are on Barboza's back, 12 (right_hip) is at chest height on Barboza's lat, and 14 (right_knee) is at hip height on Yusuff's shorts."
+    },
+    {
+      "frames": [
+        1403,
+        1403
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "Keypoint 5 is on Barboza's neck, 7, 11, 13 are on Barboza's back, 12 (right_hip) is at chest height on Barboza's lat, and 14 (right_knee) is at hip height on Yusuff's shorts."
+    },
+    {
+      "frames": [
+        1403,
+        1403
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_hip",
+      "reason": "Keypoint 5 is on Barboza's neck, 7, 11, 13 are on Barboza's back, 12 (right_hip) is at chest height on Barboza's lat, and 14 (right_knee) is at hip height on Yusuff's shorts."
+    },
+    {
+      "frames": [
+        1403,
+        1403
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "right_knee",
+      "reason": "Keypoint 5 is on Barboza's neck, 7, 11, 13 are on Barboza's back, 12 (right_hip) is at chest height on Barboza's lat, and 14 (right_knee) is at hip height on Yusuff's shorts."
+    },
+    {
+      "frames": [
+        1423,
+        1423
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoint 7 (left_elbow) is on Barboza's upper back, and 13 (left_knee) is up at waist height near Barboza's forearm."
+    },
+    {
+      "frames": [
+        1423,
+        1423
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "Keypoint 7 (left_elbow) is on Barboza's upper back, and 13 (left_knee) is up at waist height near Barboza's forearm."
+    },
+    {
+      "frames": [
+        1424,
+        1424
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoint 7 (left_elbow) is placed on Barboza's upper back."
+    },
+    {
+      "frames": [
+        1425,
+        1425
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoint 7 (left_elbow) is stolen onto Barboza's left elbow at waist height."
+    },
+    {
+      "frames": [
+        1426,
+        1426
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoint 7 (left_elbow) is placed on Barboza's left shoulder/upper back."
+    },
+    {
+      "frames": [
+        1427,
+        1427
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoint 7 (left_elbow) is placed on Barboza's left shoulder."
+    },
+    {
+      "frames": [
+        1428,
+        1428
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoint 7 (left_elbow) is placed on Barboza's left shoulder."
+    },
+    {
+      "frames": [
+        1429,
+        1429
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoint 7 (left_elbow) is placed on Barboza's left shoulder."
+    },
+    {
+      "frames": [
+        1430,
+        1430
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoints 7 (left_elbow) and 9 (left_wrist) are both placed on Barboza's upper back next to green 5."
+    },
+    {
+      "frames": [
+        1430,
+        1430
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "Keypoints 7 (left_elbow) and 9 (left_wrist) are both placed on Barboza's upper back next to green 5."
+    },
+    {
+      "frames": [
+        1431,
+        1431
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoint 7 (left_elbow) is placed on Barboza's upper back."
+    },
+    {
+      "frames": [
+        1436,
+        1436
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoints 7 (left_elbow) and 9 (left_wrist) are placed on Barboza's mid-back and upper back."
+    },
+    {
+      "frames": [
+        1436,
+        1436
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "Keypoints 7 (left_elbow) and 9 (left_wrist) are placed on Barboza's mid-back and upper back."
+    },
+    {
+      "frames": [
+        1437,
+        1437
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoints 5 (left_shoulder) and 7 (left_elbow) are placed on Barboza's upper/mid-back."
+    },
+    {
+      "frames": [
+        1437,
+        1437
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "Keypoints 5 (left_shoulder) and 7 (left_elbow) are placed on Barboza's upper/mid-back."
+    },
+    {
+      "frames": [
+        1438,
+        1438
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoints 5 (left_shoulder) and 7 (left_elbow) are placed on Barboza's upper/mid-back."
+    },
+    {
+      "frames": [
+        1438,
+        1438
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "Keypoints 5 (left_shoulder) and 7 (left_elbow) are placed on Barboza's upper/mid-back."
+    },
+    {
+      "frames": [
+        1439,
+        1439
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoints 7 (left_elbow) and 9 (left_wrist) are placed on Barboza's mid-back and upper back."
+    },
+    {
+      "frames": [
+        1439,
+        1439
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "Keypoints 7 (left_elbow) and 9 (left_wrist) are placed on Barboza's mid-back and upper back."
+    },
+    {
+      "frames": [
+        1440,
+        1440
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoints 5, 7, and 9 are all placed on Barboza's upper and mid-back."
+    },
+    {
+      "frames": [
+        1440,
+        1440
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "Keypoints 5, 7, and 9 are all placed on Barboza's upper and mid-back."
+    },
+    {
+      "frames": [
+        1440,
+        1440
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "Keypoints 5, 7, and 9 are all placed on Barboza's upper and mid-back."
+    },
+    {
+      "frames": [
+        1441,
+        1441
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoints 5 (left_shoulder) and 7 (left_elbow) are placed on Barboza's upper/mid-back."
+    },
+    {
+      "frames": [
+        1441,
+        1441
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "Keypoints 5 (left_shoulder) and 7 (left_elbow) are placed on Barboza's upper/mid-back."
+    },
+    {
+      "frames": [
+        1442,
+        1442
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoints 7 (left_elbow) and 9 (left_wrist) are placed on Barboza's mid-back and upper back."
+    },
+    {
+      "frames": [
+        1442,
+        1442
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "Keypoints 7 (left_elbow) and 9 (left_wrist) are placed on Barboza's mid-back and upper back."
+    },
+    {
+      "frames": [
+        1443,
+        1443
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoint 7 (left_elbow) is placed on Barboza's upper back."
+    },
+    {
+      "frames": [
+        1444,
+        1444
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoints 7 (left_elbow) and 9 (left_wrist) are placed on Barboza's upper/mid-back."
+    },
+    {
+      "frames": [
+        1444,
+        1444
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "Keypoints 7 (left_elbow) and 9 (left_wrist) are placed on Barboza's upper/mid-back."
+    },
+    {
+      "frames": [
+        1445,
+        1445
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoint 7 (left_elbow) is placed on Barboza's upper back."
+    },
+    {
+      "frames": [
+        1446,
+        1446
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_elbow",
+      "reason": "Keypoints 5, 7, and 9 are all placed on Barboza's upper back around green 5."
+    },
+    {
+      "frames": [
+        1446,
+        1446
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_shoulder",
+      "reason": "Keypoints 5, 7, and 9 are all placed on Barboza's upper back around green 5."
+    },
+    {
+      "frames": [
+        1446,
+        1446
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_wrist",
+      "reason": "Keypoints 5, 7, and 9 are all placed on Barboza's upper back around green 5."
+    },
+    {
+      "frames": [
+        1628,
+        1628
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "left_knee (13) is floating in empty space between the fighters at hip height."
+    },
+    {
+      "frames": [
+        1630,
+        1630
+      ],
+      "fighter": "edson_barboza",
+      "joint": "left_knee",
+      "reason": "left_knee (13), right_knee (14), and right_wrist (10) are clustered at chest/shoulder height on Barboza's left arm/Yusuff's chest."
+    },
+    {
+      "frames": [
+        1630,
+        1630
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_knee",
+      "reason": "left_knee (13), right_knee (14), and right_wrist (10) are clustered at chest/shoulder height on Barboza's left arm/Yusuff's chest."
+    },
+    {
+      "frames": [
+        1630,
+        1630
+      ],
+      "fighter": "edson_barboza",
+      "joint": "right_wrist",
+      "reason": "left_knee (13), right_knee (14), and right_wrist (10) are clustered at chest/shoulder height on Barboza's left arm/Yusuff's chest."
+    },
+    {
+      "frames": [
+        1631,
+        1631
+      ],
+      "fighter": "sodiq_yusuff",
+      "joint": "left_knee",
+      "reason": "left_knee (13) is floating on Barboza's left arm/ribs at chest height."
+    }
+  ]
+}

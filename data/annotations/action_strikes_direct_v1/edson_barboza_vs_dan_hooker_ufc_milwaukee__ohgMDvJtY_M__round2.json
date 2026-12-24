@@ -1,0 +1,3480 @@
+{
+  "schema_version": "direct_strike_actions_v1",
+  "source_type": "frame_review_manifest",
+  "source_sha256": "6e91c8f95c07075323a59f86eed9849d9e0e95f068597095efd50763895e422a",
+  "video": "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\data\\splits\\fights_remaining_mixed\\edson_barboza_vs_dan_hooker_ufc_milwaukee__ohgMDvJtY_M__round2.mp4",
+  "fps": 29.97002997002997,
+  "frame_count": 9201,
+  "revision": 218,
+  "actions": [
+    {
+      "start_frame": 0,
+      "end_frame": 12,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000000_000015.jpg"
+      ],
+      "note": "Barboza (yellow shorts) throws a right body kick starting from f0 (leg already rising at clip start) that impacts Hooker's torso/arms around f10-f12 and is caught by Hooker. Note: f16-f215 is a repeated/looped hold of the caught kick before Barboza retracts his leg in f216-f239.",
+      "annotated_at": "2026-11-26T00:09:03.863539+00:00",
+      "action_id": "27cffdb8c0db42a2aeb306df719a50c5",
+      "label": "kick_body",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 370,
+      "end_frame": 381,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000368_000383.jpg"
+      ],
+      "note": "Left high kick to head/high guard starting during camera dissolve (f370-f371), peaking f372-f375, retracting f376-f381",
+      "annotated_at": "2026-11-26T00:09:03.874493+00:00",
+      "action_id": "68404a81bb50499fbf76f901718bd25c",
+      "label": "kick_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 425,
+      "end_frame": 428,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000416_000431.jpg"
+      ],
+      "note": "Left jab attempt toward Hooker's head, comes up short as Hooker steps back/circles",
+      "annotated_at": "2026-11-26T00:09:03.887572+00:00",
+      "action_id": "469708046665474cbf986b16dcb08ba0",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 429,
+      "end_frame": 435,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000416_000431.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000432_000447.jpg"
+      ],
+      "note": "Stepping left jab/straight punch to Barboza's head before entering clinch",
+      "annotated_at": "2026-11-26T00:09:03.897517+00:00",
+      "action_id": "70118c35554a4cd8b9aa66c7776f532b",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 495,
+      "end_frame": 498,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000480_000495.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000496_000511.jpg"
+      ],
+      "note": "Left punch to Barboza's head on the clinch break.",
+      "annotated_at": "2026-11-26T00:09:03.909318+00:00",
+      "action_id": "56c3f159a3724843a5eec31924994900",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 499,
+      "end_frame": 505,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000496_000511.jpg"
+      ],
+      "note": "Right front push kick (teep) to Barboza's midsection.",
+      "annotated_at": "2026-11-26T00:09:03.919873+00:00",
+      "action_id": "04f0b204fac5465db691c11d0fba6359",
+      "label": "kick_body",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 576,
+      "end_frame": 579,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000576_000591.jpg"
+      ],
+      "note": "Left jab to Barboza's head/guard.",
+      "annotated_at": "2026-11-26T00:09:03.932917+00:00",
+      "action_id": "9efdb2d34a2e46a180c49fdc229c19e3",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 580,
+      "end_frame": 583,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000576_000591.jpg"
+      ],
+      "note": "Right cross/overhand to Barboza's head.",
+      "annotated_at": "2026-11-26T00:09:03.943699+00:00",
+      "action_id": "2011896f198b42b682d877444918e421",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 580,
+      "end_frame": 584,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000576_000591.jpg"
+      ],
+      "note": "Left punch to Hooker's head during simultaneous exchange.",
+      "annotated_at": "2026-11-26T00:09:03.956857+00:00",
+      "action_id": "5ac3c9d9d51940cd9ce3a7d9556e746c",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 621,
+      "end_frame": 630,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000608_000623.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000624_000639.jpg"
+      ],
+      "note": "Left switch kick to Hooker's body.",
+      "annotated_at": "2026-11-26T00:09:03.969174+00:00",
+      "action_id": "6bf80a496b014f95a25ccca1d993cb70",
+      "label": "kick_body",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 632,
+      "end_frame": 638,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000624_000639.jpg"
+      ],
+      "note": "Right overhand/hook to Barboza's head.",
+      "annotated_at": "2026-11-26T00:09:03.979594+00:00",
+      "action_id": "47f39cd749a34873baee04aa311da2fd",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 699,
+      "end_frame": 706,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000688_000703.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000704_000719.jpg"
+      ],
+      "note": "Right leg kick to Hooker's lead leg.",
+      "annotated_at": "2026-11-26T00:09:03.990700+00:00",
+      "action_id": "58638098a07f479fabce20aea644e936",
+      "label": "kick_leg",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 711,
+      "end_frame": 717,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000704_000719.jpg"
+      ],
+      "note": "Right cross/straight to Barboza's head.",
+      "annotated_at": "2026-11-26T00:09:04.004267+00:00",
+      "action_id": "f86e7883a9b84bc69059c6e96a594d88",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 812,
+      "end_frame": 825,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000800_000815.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000816_000831.jpg"
+      ],
+      "note": "Wide right hook/overhand to the head as he lunges forward; Barboza ducks/backs away.",
+      "annotated_at": "2026-11-26T00:09:04.017624+00:00",
+      "action_id": "457b9de0cacd45f8bad4ef193ebc42be",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 874,
+      "end_frame": 881,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000864_000879.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000880_000895.jpg"
+      ],
+      "note": "Lead left jab to the head.",
+      "annotated_at": "2026-11-26T00:09:04.029387+00:00",
+      "action_id": "70f857ca76be464786019a0de4b4976e",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 877,
+      "end_frame": 883,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000864_000879.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000880_000895.jpg"
+      ],
+      "note": "Counter lead left jab to the head, overlapping with Barboza's jab.",
+      "annotated_at": "2026-11-26T00:09:04.042856+00:00",
+      "action_id": "49671ae1bf4f448e877917d9eb80a9b4",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 886,
+      "end_frame": 891,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000880_000895.jpg"
+      ],
+      "note": "Left hook/punch to the head; misses over Hooker's head as Hooker ducks in for a clinch/takedown.",
+      "annotated_at": "2026-11-26T00:09:04.054708+00:00",
+      "action_id": "c520983976d24552b1ef521f95c06c47",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 906,
+      "end_frame": 913,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000896_000911.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000912_000927.jpg"
+      ],
+      "note": "Left hook/punch to the head on clinch separation; Barboza leans back to evade.",
+      "annotated_at": "2026-11-26T00:09:04.067287+00:00",
+      "action_id": "49aec1b2df564a8dbe3b151e12b4b80c",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 923,
+      "end_frame": 932,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000912_000927.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000928_000943.jpg"
+      ],
+      "note": "Lead left jab to the head/guard.",
+      "annotated_at": "2026-11-26T00:09:04.080158+00:00",
+      "action_id": "138b196d0b8545ec9113ba29c3498f49",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 934,
+      "end_frame": 938,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000928_000943.jpg"
+      ],
+      "note": "Rear right cross to the head/guard behind his left jab.",
+      "annotated_at": "2026-11-26T00:09:04.096035+00:00",
+      "action_id": "80050a650fa1461091577bba38f52b9f",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 939,
+      "end_frame": 946,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000928_000943.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000944_000959.jpg"
+      ],
+      "note": "Right overhand/hook to the head; misses/grazes over Hooker's shoulder.",
+      "annotated_at": "2026-11-26T00:09:04.108673+00:00",
+      "action_id": "7c0fac01307c40cbb0f8aa8ddcbe5144",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 951,
+      "end_frame": 960,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000944_000959.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000960_000975.jpg"
+      ],
+      "note": "Left punch/hook to the head at close range.",
+      "annotated_at": "2026-11-26T00:09:04.122150+00:00",
+      "action_id": "7a64811bbf454dbf858536e61113f3a1",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1018,
+      "end_frame": 1022,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001008_001023.jpg"
+      ],
+      "note": "Left punch to Hooker's head/guard as Barboza steps in.",
+      "annotated_at": "2026-11-26T00:09:04.133970+00:00",
+      "action_id": "addaac58f8af424181553533d2c9f03e",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1021,
+      "end_frame": 1029,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001008_001023.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001024_001039.jpg"
+      ],
+      "note": "Left body kick, partially blocked/caught against Barboza's right arm and ribs.",
+      "annotated_at": "2026-11-26T00:09:04.145437+00:00",
+      "action_id": "4f39ef16a905492ca184b0924b2b5b4c",
+      "label": "kick_body",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1065,
+      "end_frame": 1070,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001056_001071.jpg"
+      ],
+      "note": "Left jab to Hooker's head/guard.",
+      "annotated_at": "2026-11-26T00:09:04.157434+00:00",
+      "action_id": "e2b1b6bdf6494962ac37018d7f79bd10",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1077,
+      "end_frame": 1082,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001072_001087.jpg"
+      ],
+      "note": "Right outside leg kick landing on Hooker's lead left leg.",
+      "annotated_at": "2026-11-26T00:09:04.168460+00:00",
+      "action_id": "1521a04a3cb04baeb4805a404c6e421a",
+      "label": "kick_leg",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1080,
+      "end_frame": 1083,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001072_001087.jpg"
+      ],
+      "note": "Left punch to Hooker's head immediately following the leg kick.",
+      "annotated_at": "2026-11-26T00:09:04.182293+00:00",
+      "action_id": "db06bf3483844735a840871cc4f2df3f",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1084,
+      "end_frame": 1087,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001072_001087.jpg"
+      ],
+      "note": "Wide right hook attempt to the head that goes high over Hooker's head into the clinch.",
+      "annotated_at": "2026-11-26T00:09:04.194715+00:00",
+      "action_id": "e6d46a4959224d81979f8b4a04bf4178",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1084,
+      "end_frame": 1087,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001072_001087.jpg"
+      ],
+      "note": "Simultaneous right hook to Barboza's head before clinching.",
+      "annotated_at": "2026-11-26T00:09:04.207479+00:00",
+      "action_id": "6ed36c618a54415096eb08ce093cf175",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1335,
+      "end_frame": 1345,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001328_001343.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001344_001359.jpg"
+      ],
+      "note": "Dan Hooker throws a lead left leg kick to Edson Barboza's lead leg, landing around f1340-f1341 and retracting through f1345.",
+      "annotated_at": "2026-11-26T00:09:04.220063+00:00",
+      "action_id": "e72146a0b52f4e7ca7215922b6e20fae",
+      "label": "kick_leg",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1348,
+      "end_frame": 1351,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001344_001359.jpg"
+      ],
+      "note": "Dan Hooker steps forward and throws a left jab to Barboza's head/guard.",
+      "annotated_at": "2026-11-26T00:09:04.233431+00:00",
+      "action_id": "e838278484e245aaa779e24468eae5cc",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1351,
+      "end_frame": 1355,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001344_001359.jpg"
+      ],
+      "note": "Dan Hooker follows his jab with a right cross to Barboza's head/guard.",
+      "annotated_at": "2026-11-26T00:09:04.245695+00:00",
+      "action_id": "fe9c8a903cc748aa967389ce856091b3",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1355,
+      "end_frame": 1358,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001344_001359.jpg"
+      ],
+      "note": "Edson Barboza counters with a right cross toward Hooker's head as Hooker backs out.",
+      "annotated_at": "2026-11-26T00:09:04.257789+00:00",
+      "action_id": "8c8b58c0e8df4d758e4af6556988be07",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1373,
+      "end_frame": 1378,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001360_001375.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001376_001391.jpg"
+      ],
+      "note": "Dan Hooker steps forward and throws a left jab to Barboza's head/guard.",
+      "annotated_at": "2026-11-26T00:09:04.282805+00:00",
+      "action_id": "d25eb3671d9c48cfa89196f711c6a252",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1379,
+      "end_frame": 1382,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001376_001391.jpg"
+      ],
+      "note": "Dan Hooker throws a right cross to Barboza's head/guard before ducking into clinch range.",
+      "annotated_at": "2026-11-26T00:09:04.296672+00:00",
+      "action_id": "569e25e0671c42cbb2967cd1d16ed197",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1387,
+      "end_frame": 1390,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001376_001391.jpg"
+      ],
+      "note": "Edson Barboza throws a right hook to the side/back of Hooker's head as Hooker ducks in.",
+      "annotated_at": "2026-11-26T00:09:04.308159+00:00",
+      "action_id": "7c56fd45a03341d1a929581af9f3ea86",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1431,
+      "end_frame": 1442,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001424_001439.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001440_001455.jpg"
+      ],
+      "note": "Edson Barboza throws a right roundhouse body kick to Hooker's left ribs/midsection, landing around f1435-f1436 and finishing retraction at f1442.",
+      "annotated_at": "2026-11-26T00:09:04.322038+00:00",
+      "action_id": "6bfd62902bc44efa9e226aa368d38ff5",
+      "label": "kick_body",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1456,
+      "end_frame": 1462,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001456_001471.jpg"
+      ],
+      "note": "left jab to head",
+      "annotated_at": "2026-11-26T00:09:04.335019+00:00",
+      "action_id": "511487a10fd841fb8be9586448227b31",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1459,
+      "end_frame": 1463,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001456_001471.jpg"
+      ],
+      "note": "left jab to head overlapping with Barboza's jab",
+      "annotated_at": "2026-11-26T00:09:04.347644+00:00",
+      "action_id": "dc323b80ae214505a1ba03d5c9fe1800",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1472,
+      "end_frame": 1482,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001472_001487.jpg"
+      ],
+      "note": "extended left jab to head; Barboza ducks/slips",
+      "annotated_at": "2026-11-26T00:09:04.359585+00:00",
+      "action_id": "01b6cb426cbb47d88e4101411202e638",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1488,
+      "end_frame": 1494,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001488_001503.jpg"
+      ],
+      "note": "left jab to head/guard",
+      "annotated_at": "2026-11-26T00:09:04.372926+00:00",
+      "action_id": "a2c354d8c0e04bbbb48c32d4708651f4",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1494,
+      "end_frame": 1498,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001488_001503.jpg"
+      ],
+      "note": "left jab/hook to head",
+      "annotated_at": "2026-11-26T00:09:04.387422+00:00",
+      "action_id": "72da973b3a2343d89796608105e0a7f7",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1517,
+      "end_frame": 1526,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001504_001519.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001520_001535.jpg"
+      ],
+      "note": "left jab to head/guard",
+      "annotated_at": "2026-11-26T00:09:04.400723+00:00",
+      "action_id": "b5d3c6d2215c4965b183840dac10c5c2",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1528,
+      "end_frame": 1533,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001520_001535.jpg"
+      ],
+      "note": "left jab/hook to head transitioning into collar tie",
+      "annotated_at": "2026-11-26T00:09:04.413686+00:00",
+      "action_id": "7371ee04da6643e4a83f2e1cf6fa8f0f",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1562,
+      "end_frame": 1569,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001552_001567.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001568_001583.jpg"
+      ],
+      "note": "left jab to head/guard",
+      "annotated_at": "2026-11-26T00:09:04.426839+00:00",
+      "action_id": "c1f6d3ac6c034eee833d5ed378952118",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1578,
+      "end_frame": 1589,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001568_001583.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001584_001599.jpg"
+      ],
+      "note": "left jab to head/guard",
+      "annotated_at": "2026-11-26T00:09:04.439511+00:00",
+      "action_id": "09e1913694c7427ba35ca504bbed1902",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1589,
+      "end_frame": 1597,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001584_001599.jpg"
+      ],
+      "note": "right overhand/hook to head",
+      "annotated_at": "2026-11-26T00:09:04.453423+00:00",
+      "action_id": "d29942c0b4134b4983a78d038b67f831",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1605,
+      "end_frame": 1620,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001600_001615.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001616_001631.jpg"
+      ],
+      "note": "right knee to body/chest transitioning to push off as Barboza rises",
+      "annotated_at": "2026-11-26T00:09:04.467994+00:00",
+      "action_id": "f1dac0f66881414697998738bcde71d8",
+      "label": "other_strike",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1626,
+      "end_frame": 1636,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001616_001631.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001632_001647.jpg"
+      ],
+      "note": "left jab to head/guard near cage",
+      "annotated_at": "2026-11-26T00:09:04.489435+00:00",
+      "action_id": "5bb31f066f714f5c9a498fea1ea7400a",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1644,
+      "end_frame": 1652,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001632_001647.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001648_001663.jpg"
+      ],
+      "note": "left jab/hook over ducking Barboza",
+      "annotated_at": "2026-11-26T00:09:04.528554+00:00",
+      "action_id": "df13054eb17e4bdd88de0ac71c3865f9",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1737,
+      "end_frame": 1746,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001728_001743.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001744_001759.jpg"
+      ],
+      "note": "Right outside leg kick to Hooker's lead leg (checked by Hooker).",
+      "annotated_at": "2026-11-26T00:09:04.545652+00:00",
+      "action_id": "c70a52cb94ba478695b043d5a8d07c78",
+      "label": "kick_leg",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1751,
+      "end_frame": 1754,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001744_001759.jpg"
+      ],
+      "note": "Left jab to Hooker's head.",
+      "annotated_at": "2026-11-26T00:09:04.563898+00:00",
+      "action_id": "089c50446324444090f7d44e90ea5447",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1753,
+      "end_frame": 1756,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001744_001759.jpg"
+      ],
+      "note": "Right cross/straight to Barboza's head/guard.",
+      "annotated_at": "2026-11-26T00:09:04.576844+00:00",
+      "action_id": "c5728f2b8b3b4f4fad1faef2170d4e51",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1757,
+      "end_frame": 1761,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001744_001759.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001760_001775.jpg"
+      ],
+      "note": "Left hook/jab to Barboza's head/guard following the right hand.",
+      "annotated_at": "2026-11-26T00:09:04.609002+00:00",
+      "action_id": "6aa074b2654d4864a7cb50231838b55c",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1795,
+      "end_frame": 1799,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001792_001807.jpg"
+      ],
+      "note": "Left jab to Barboza's head/guard while closing distance to clinch.",
+      "annotated_at": "2026-11-26T00:09:04.628958+00:00",
+      "action_id": "c3ab4e6dee7b4d1680896e21d0b6e2b6",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1887,
+      "end_frame": 1898,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001872_001887.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001888_001903.jpg"
+      ],
+      "note": "Left knee to Hooker's body/thigh in the clinch against the cage.",
+      "annotated_at": "2026-11-26T00:09:04.643416+00:00",
+      "action_id": "281f0a660ea34c879459854a505fb259",
+      "label": "other_strike",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1910,
+      "end_frame": 1922,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001904_001919.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001920_001935.jpg"
+      ],
+      "note": "Left knee to Hooker's body/thigh in the clinch against the cage.",
+      "annotated_at": "2026-11-26T00:09:04.663037+00:00",
+      "action_id": "934073571ffb4ba5ba1323d8e2a9c8fe",
+      "label": "other_strike",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1977,
+      "end_frame": 1987,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001968_001983.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001984_001999.jpg"
+      ],
+      "note": "Left knee attempt by Hooker on clinch break as Barboza ducks out",
+      "annotated_at": "2026-11-26T00:09:04.679655+00:00",
+      "action_id": "9b5a38403e0d4e15a3f35b35a207e509",
+      "label": "other_strike",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2041,
+      "end_frame": 2046,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002032_002047.jpg"
+      ],
+      "note": "Left jab by Hooker to Barboza's head/guard",
+      "annotated_at": "2026-11-26T00:09:04.715369+00:00",
+      "action_id": "22411a451fbd4905acc540d4a23bb6bd",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2084,
+      "end_frame": 2086,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002080_002095.jpg"
+      ],
+      "note": "Left jab by Barboza stepping in",
+      "annotated_at": "2026-11-26T00:09:04.732798+00:00",
+      "action_id": "40a0acf0b80246d49f5bb4105b5cf60d",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2086,
+      "end_frame": 2091,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002080_002095.jpg"
+      ],
+      "note": "Right cross/hook by Barboza following the jab",
+      "annotated_at": "2026-11-26T00:09:04.752559+00:00",
+      "action_id": "396b18dafe8a46b98695d6bcd7e02b0b",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2091,
+      "end_frame": 2094,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002080_002095.jpg"
+      ],
+      "note": "Counter right punch by Hooker as Barboza steps back",
+      "annotated_at": "2026-11-26T00:09:04.765988+00:00",
+      "action_id": "d1f0eae555f643699c9053347339b877",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2112,
+      "end_frame": 2115,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002112_002127.jpg"
+      ],
+      "note": "Left jab by Hooker to Barboza's head/guard",
+      "annotated_at": "2026-11-26T00:09:04.785369+00:00",
+      "action_id": "7d68c8d7299f4ced9c32dc96ac0ceccc",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2115,
+      "end_frame": 2119,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002112_002127.jpg"
+      ],
+      "note": "Right cross by Hooker following the jab",
+      "annotated_at": "2026-11-26T00:09:04.799391+00:00",
+      "action_id": "4a530968dcf44be594d314b7056d0dad",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2132,
+      "end_frame": 2136,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002128_002143.jpg"
+      ],
+      "note": "Left jab by Hooker to Barboza's head/guard",
+      "annotated_at": "2026-11-26T00:09:04.813066+00:00",
+      "action_id": "4f68d09864084d19a6286930943fe5ac",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2135,
+      "end_frame": 2139,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002128_002143.jpg"
+      ],
+      "note": "Right cross by Hooker following the jab",
+      "annotated_at": "2026-11-26T00:09:04.827402+00:00",
+      "action_id": "956b1befe13a42ed9e44d0700f1d9157",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2138,
+      "end_frame": 2143,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002128_002143.jpg"
+      ],
+      "note": "Left hook/cross by Barboza to Hooker's head",
+      "annotated_at": "2026-11-26T00:09:04.844457+00:00",
+      "action_id": "5b88f0046dcf41289fc0cf9ac4d0469b",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2145,
+      "end_frame": 2151,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002144_002159.jpg"
+      ],
+      "note": "Left jab by Hooker to Barboza's head/guard",
+      "annotated_at": "2026-11-26T00:09:04.866609+00:00",
+      "action_id": "b76cb2831fc94e4180e69836ddec5290",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2151,
+      "end_frame": 2155,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002144_002159.jpg"
+      ],
+      "note": "Right cross by Hooker to Barboza's guard",
+      "annotated_at": "2026-11-26T00:09:04.880344+00:00",
+      "action_id": "2e276873174742ab97bb34848ae560ca",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2156,
+      "end_frame": 2162,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002144_002159.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002160_002175.jpg"
+      ],
+      "note": "Left hook/jab by Barboza to Hooker's head, finishing in lookahead sheet",
+      "annotated_at": "2026-11-26T00:09:04.895258+00:00",
+      "action_id": "6c161071e3504712857977defe564649",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2173,
+      "end_frame": 2180,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002160_002175.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002176_002191.jpg"
+      ],
+      "note": "Barboza left jab/hook to Hooker's head (starts f2173, reaches/lands f2176-2177, retracts f2178-2180).",
+      "annotated_at": "2026-11-26T00:09:04.907772+00:00",
+      "action_id": "1db64333fc1446e7ac85af227e4a07ea",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2178,
+      "end_frame": 2189,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002176_002191.jpg"
+      ],
+      "note": "Hooker left jab to Barboza's head (starts f2178, extends f2179-2183, retracts f2184-2189).",
+      "annotated_at": "2026-11-26T00:09:04.922059+00:00",
+      "action_id": "8feaa823bfb34f669518ca9a7b7f464b",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2190,
+      "end_frame": 2196,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002176_002191.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002192_002207.jpg"
+      ],
+      "note": "Barboza steps in with left jab/hook to Hooker's head (starts f2190, contacts f2192-2193, retracts/clinches f2194-2196).",
+      "annotated_at": "2026-11-26T00:09:04.939171+00:00",
+      "action_id": "a93b4137a0084ef88ef5a923bef4a2ff",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2201,
+      "end_frame": 2206,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002192_002207.jpg"
+      ],
+      "note": "Hooker right hook/cross to Barboza's head (starts f2201, extends f2202-2205, retracts f2206).",
+      "annotated_at": "2026-11-26T00:09:04.956551+00:00",
+      "action_id": "424713916228447c92003bd3918504c3",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2209,
+      "end_frame": 2217,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002208_002223.jpg"
+      ],
+      "note": "Barboza left jab/hook to Hooker's head (starts f2209, lands/reaches f2211-2213, retracts f2214-2217).",
+      "annotated_at": "2026-11-26T00:09:04.972593+00:00",
+      "action_id": "511a3953739f454c94b413c1fb8998a3",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2227,
+      "end_frame": 2244,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002224_002239.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002240_002255.jpg"
+      ],
+      "note": "Hooker left jab to Barboza's head (starts f2227, reaches guard f2231-2234, Barboza ducks under f2235-2241, retracts f2242-2244).",
+      "annotated_at": "2026-11-26T00:09:04.985382+00:00",
+      "action_id": "18637bf75f1443719935f2eea7d83b2c",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2262,
+      "end_frame": 2267,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002256_002271.jpg"
+      ],
+      "note": "Barboza left hook/jab to Hooker's head as they exit clinch (starts f2262, reaches head f2264-2265, retracts f2266-2267).",
+      "annotated_at": "2026-11-26T00:09:05.001154+00:00",
+      "action_id": "700fb2c120464df09d857134ac580d6c",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2272,
+      "end_frame": 2279,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002272_002287.jpg"
+      ],
+      "note": "Hooker left jab to Barboza's head; Barboza ducks under (starts f2272, extends f2275-2277, retracts f2278-2279).",
+      "annotated_at": "2026-11-26T00:09:05.013745+00:00",
+      "action_id": "464ff01c82944c77b5b943a380879b37",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2291,
+      "end_frame": 2299,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002288_002303.jpg"
+      ],
+      "note": "Hooker left jab to Barboza's head (starts f2291, reaches head f2295, retracts f2296-2299).",
+      "annotated_at": "2026-11-26T00:09:05.028582+00:00",
+      "action_id": "0212329824fe4f1681a51346aac331f8",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2303,
+      "end_frame": 2309,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002288_002303.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002304_002319.jpg"
+      ],
+      "note": "Barboza left hook/jab to Hooker's head into clinch (starts f2303, lands f2305-2306, wraps/retracts f2307-2309).",
+      "annotated_at": "2026-11-26T00:09:05.040631+00:00",
+      "action_id": "4d8b6e9bfc184e1c98802f8e1d62b17e",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2406,
+      "end_frame": 2423,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002400_002415.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002416_002431.jpg"
+      ],
+      "note": "Left front kick/teep to Barboza's body/midsection.",
+      "annotated_at": "2026-11-26T00:11:27.555149+00:00",
+      "action_id": "b4f3f1e5cdc24074925c1c87adc59cf6",
+      "label": "kick_body",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2501,
+      "end_frame": 2507,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002496_002511.jpg"
+      ],
+      "note": "Right hook/cross at Barboza's head on clinch break; Barboza leans back to evade.",
+      "annotated_at": "2026-11-26T00:11:27.568812+00:00",
+      "action_id": "e93c70b576f14ebaa2d358b869418f5a",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2514,
+      "end_frame": 2524,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002512_002527.jpg"
+      ],
+      "note": "Stepping left jab toward Hooker's head.",
+      "annotated_at": "2026-11-26T00:11:27.581201+00:00",
+      "action_id": "42fc2a35aa1c438cb6305d667ad67f8a",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2533,
+      "end_frame": 2540,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002528_002543.jpg"
+      ],
+      "note": "Left jab/punch to Barboza's head, blocked by Barboza's high guard.",
+      "annotated_at": "2026-11-26T00:11:27.593710+00:00",
+      "action_id": "0bcda578f0814610bd11ece73b34e9a8",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2547,
+      "end_frame": 2553,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002544_002559.jpg"
+      ],
+      "note": "Left punch at Hooker's head that misses over the top as Hooker ducks into a clinch.",
+      "annotated_at": "2026-11-26T00:11:27.609137+00:00",
+      "action_id": "efca518dcbe64442b8e37f236043c5be",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2637,
+      "end_frame": 2644,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002624_002639.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002640_002655.jpg"
+      ],
+      "note": "Stepping left jab to Barboza's head (followed by a right head kick starting at f2641, outside this chunk's start range).",
+      "annotated_at": "2026-11-26T00:11:27.622035+00:00",
+      "action_id": "82376eb744244284ae866f4e75f33277",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2805,
+      "end_frame": 2810,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002800_002815.jpg"
+      ],
+      "note": "Barboza on bottom raises his left arm (red tape) in f2805-f2807 and swings a ground punch down toward the side of Hooker's head in f2808-f2810.",
+      "annotated_at": "2026-11-26T00:11:27.635261+00:00",
+      "action_id": "222f8ca5764f4aa591233ad9409c2a9b",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2811,
+      "end_frame": 2815,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002800_002815.jpg"
+      ],
+      "note": "Barboza on bottom raises his left arm (red tape) again in f2811-f2813 and swings a second ground punch down toward Hooker's head in f2814-f2815.",
+      "annotated_at": "2026-11-26T00:11:27.647208+00:00",
+      "action_id": "2fdbb3e19a30430b94ef99f39ef343f8",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2818,
+      "end_frame": 2823,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002816_002831.jpg"
+      ],
+      "note": "Hooker on top lifts his left hand (blue tape) off the mat in f2818, winds up in f2819-f2820, and throws a ground punch down at Barboza's head/guard in f2821-f2823.",
+      "annotated_at": "2026-11-26T00:11:27.660263+00:00",
+      "action_id": "a93412f152d34ea5a98497096460c0f2",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3904,
+      "end_frame": 3912,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003904_003919.jpg"
+      ],
+      "note": "Barboza (bottom, red tape) raises his left hand (cocked in f3896..f3903) and throws a left punch/hammerfist down to the side of Hooker's head, landing around f3909..f3910 and finishing on the mat at f3912.",
+      "annotated_at": "2026-11-26T00:11:27.675716+00:00",
+      "action_id": "ea56162da156403586854fd7c08780af",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3924,
+      "end_frame": 3931,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003920_003935.jpg"
+      ],
+      "note": "Barboza (bottom, red tape) lifts his left hand and throws a left punch/hammerfist down onto the side/top of Hooker's head, landing around f3928..f3930.",
+      "annotated_at": "2026-11-26T00:11:27.689106+00:00",
+      "action_id": "80cb03b991b140b2bf2d06ad0b787029",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3939,
+      "end_frame": 3948,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003936_003951.jpg"
+      ],
+      "note": "Barboza (bottom, red tape) lifts his left hand and swings a left punch/hammerfist down at Hooker's head, finishing at f3948.",
+      "annotated_at": "2026-11-26T00:11:27.701223+00:00",
+      "action_id": "cc9a1e68126b4230bf8779b1ddc74a23",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4108,
+      "end_frame": 4111,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004096_004111.jpg"
+      ],
+      "note": "Dan Hooker on top winds up his left hand (blue tape) high at f4108-f4109 and lands a ground-and-pound punch to Edson Barboza's head at f4110-f4111.",
+      "annotated_at": "2026-11-26T00:11:27.715602+00:00",
+      "action_id": "7851afae9c6d4065a0608aae8484e764",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4248,
+      "end_frame": 4252,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004240_004255.jpg"
+      ],
+      "note": "Dan Hooker on top throws a left-hand ground-and-pound punch to Edson Barboza's head.",
+      "annotated_at": "2026-11-26T00:11:27.728650+00:00",
+      "action_id": "f9513ca974854aff9282bf9ba4087707",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4267,
+      "end_frame": 4271,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004256_004271.jpg"
+      ],
+      "note": "Dan Hooker on top cocks his left hand back and lands a ground-and-pound punch to Edson Barboza's head/jaw.",
+      "annotated_at": "2026-11-26T00:11:27.740608+00:00",
+      "action_id": "44a735950e7e45f7b51097f0c3f67762",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4283,
+      "end_frame": 4286,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004272_004287.jpg"
+      ],
+      "note": "Dan Hooker on top winds up his left hand and lands a downward ground-and-pound punch to Edson Barboza's ribs/body.",
+      "annotated_at": "2026-11-26T00:11:27.754407+00:00",
+      "action_id": "0a9394072b6e4992a6eba76e60c14100",
+      "label": "punch_body",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4290,
+      "end_frame": 4292,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004288_004303.jpg"
+      ],
+      "note": "Dan Hooker on top swings his left hand up from the body to land a ground-and-pound punch to Edson Barboza's head.",
+      "annotated_at": "2026-11-26T00:11:27.766425+00:00",
+      "action_id": "1f972eb37e1346d0bfb95e1d9e1d24d9",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4310,
+      "end_frame": 4313,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004304_004319.jpg"
+      ],
+      "note": "Dan Hooker on top throws a left-hand ground-and-pound punch to Edson Barboza's head/chin.",
+      "annotated_at": "2026-11-26T00:11:27.780287+00:00",
+      "action_id": "c5af81b422d8402e9f3d1cb7aadb1685",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4342,
+      "end_frame": 4358,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004336_004351.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004352_004367.jpg"
+      ],
+      "note": "Dan Hooker (top, blue glove tape) lifts his right hand from the mat at f4342, winds up wide to the left, and lands a right-hand ground-and-pound punch to Edson Barboza's ribs/body at f4358.",
+      "annotated_at": "2026-11-26T00:11:27.795360+00:00",
+      "action_id": "34d69eb4a987410fb5a5f34d4725021b",
+      "label": "punch_body",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4366,
+      "end_frame": 4380,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004352_004367.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004368_004383.jpg"
+      ],
+      "note": "Dan Hooker winds up his right hand to the left starting at f4366 and lands a right-hand punch to Barboza's body/ribs at f4380.",
+      "annotated_at": "2026-11-26T00:11:27.807901+00:00",
+      "action_id": "6f659ffb5a6a4cdf92d3a8e1017b43be",
+      "label": "punch_body",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4396,
+      "end_frame": 4407,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004384_004399.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004400_004415.jpg"
+      ],
+      "note": "Dan Hooker lifts his left hand at f4396, winds up to the right, and lands a left-hand ground-and-pound punch to Barboza's head at f4407.",
+      "annotated_at": "2026-11-26T00:11:27.820845+00:00",
+      "action_id": "cf5478a8a09f4719a966e303d9373682",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4414,
+      "end_frame": 4428,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004400_004415.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004416_004431.jpg"
+      ],
+      "note": "Dan Hooker pulls his left hand back at f4414, winds up to the right, and lands a left-hand punch to Barboza's head at f4428.",
+      "annotated_at": "2026-11-26T00:11:27.835894+00:00",
+      "action_id": "baba34bdbd2a4109a0dadc3ed92c81b7",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4436,
+      "end_frame": 4449,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004432_004447.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004448_004463.jpg"
+      ],
+      "note": "Dan Hooker lifts his left hand at f4436, winds up to the right, and lands a left-hand punch to Barboza's head at f4449.",
+      "annotated_at": "2026-11-26T00:11:27.849379+00:00",
+      "action_id": "ced04bf0d27b4421b5924a42a99d018b",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4457,
+      "end_frame": 4470,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004448_004463.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004464_004479.jpg"
+      ],
+      "note": "Dan Hooker pulls his left hand back at f4457, winds up to the right, and lands a left-hand punch to Barboza's head at f4470.",
+      "annotated_at": "2026-11-26T00:11:27.864045+00:00",
+      "action_id": "b198d38c55934104a7e57cd6bbebd119",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4482,
+      "end_frame": 4494,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004480_004495.jpg"
+      ],
+      "note": "Dan Hooker pulls his left hand back at f4482, winds up to the right, and lands a left-hand punch to Barboza's head at f4494.",
+      "annotated_at": "2026-11-26T00:11:27.878003+00:00",
+      "action_id": "7cfab4dd36a745b583601a8ebb6f3857",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4503,
+      "end_frame": 4516,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004496_004511.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004512_004527.jpg"
+      ],
+      "note": "Dan Hooker pulls his left hand back at f4503, winds up to the right, and lands a left-hand punch to Barboza's head at f4516.",
+      "annotated_at": "2026-11-26T00:11:27.890438+00:00",
+      "action_id": "96dddf9ee51340b7b7351d099bc00b02",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4526,
+      "end_frame": 4532,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004512_004527.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004528_004543.jpg"
+      ],
+      "note": "Dan Hooker pulls his left hand back slightly at f4526 and lands a short-range left-hand punch to Barboza's head at f4532.",
+      "annotated_at": "2026-11-26T00:11:27.905043+00:00",
+      "action_id": "5fc4f17f7ee347ebb26bee0b1f674552",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4568,
+      "end_frame": 4578,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004560_004575.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004576_004591.jpg"
+      ],
+      "note": "Dan Hooker on top throws a left ground punch to Edson Barboza's head.",
+      "annotated_at": "2026-11-26T00:11:27.931760+00:00",
+      "action_id": "d97a1c7f2fb04cd88e182fe4ddee49bc",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4638,
+      "end_frame": 4648,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004624_004639.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004640_004655.jpg"
+      ],
+      "note": "Dan Hooker on top winds up and throws a left ground punch to Edson Barboza's head.",
+      "annotated_at": "2026-11-26T00:11:27.945613+00:00",
+      "action_id": "ba46e1ae6018498cacf6c51485696160",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4658,
+      "end_frame": 4669,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004656_004671.jpg"
+      ],
+      "note": "Dan Hooker on top winds up and throws a left ground punch to Edson Barboza's head.",
+      "annotated_at": "2026-11-26T00:11:27.959650+00:00",
+      "action_id": "a2f3bfbf1be84188a337bc0356bfe575",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4679,
+      "end_frame": 4683,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004672_004687.jpg"
+      ],
+      "note": "Dan Hooker on top throws a short left ground punch to Edson Barboza's head.",
+      "annotated_at": "2026-11-26T00:11:27.973712+00:00",
+      "action_id": "b3a368a04eff4f81b3a1525f1643270c",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5031,
+      "end_frame": 5034,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005024_005039.jpg"
+      ],
+      "note": "Barboza throws a right hook to Hooker's head as Hooker steps in to clinch against the cage.",
+      "annotated_at": "2026-11-26T00:13:47.705471+00:00",
+      "action_id": "d67d943ecc7d4284a17f4c88d2cb4eca",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5099,
+      "end_frame": 5113,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005088_005103.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005104_005119.jpg"
+      ],
+      "note": "Lead left teep/push kick to Barboza's midsection.",
+      "annotated_at": "2026-11-26T00:13:47.723641+00:00",
+      "action_id": "fce03121818e44178eb3aa0e3cc69b45",
+      "label": "kick_body",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5142,
+      "end_frame": 5145,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005136_005151.jpg"
+      ],
+      "note": "Lead left jab to Barboza's head as Barboza steps in.",
+      "annotated_at": "2026-11-26T00:13:47.735017+00:00",
+      "action_id": "bdf08a3266fc4c958a6a45fd272cbcc2",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5144,
+      "end_frame": 5148,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005136_005151.jpg"
+      ],
+      "note": "Left punch to Hooker's head while stepping inside Hooker's jab.",
+      "annotated_at": "2026-11-26T00:13:47.750588+00:00",
+      "action_id": "fd84f3a31d31470fa5a73a9ca279f292",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5161,
+      "end_frame": 5166,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005152_005167.jpg"
+      ],
+      "note": "Right hook to Hooker's body/ribs in close quarters.",
+      "annotated_at": "2026-11-26T00:13:47.761855+00:00",
+      "action_id": "849b7e6644e548bba968fda08f85d1a5",
+      "label": "punch_body",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5229,
+      "end_frame": 5235,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005216_005231.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005232_005247.jpg"
+      ],
+      "note": "Wide left hook to Hooker's head on clinch exit; misses as Hooker leans back.",
+      "annotated_at": "2026-11-26T00:13:47.778220+00:00",
+      "action_id": "aed01562b9c746c8a28fa8de6bebf689",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5275,
+      "end_frame": 5284,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005264_005279.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005280_005295.jpg"
+      ],
+      "note": "Lead right jab from southpaw stance to Barboza's head/guard.",
+      "annotated_at": "2026-11-26T00:13:47.792194+00:00",
+      "action_id": "77f9e757de1548009a329c219c7d2220",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5285,
+      "end_frame": 5292,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005280_005295.jpg"
+      ],
+      "note": "Barboza slips Hooker's jab and throws an overhand right / right hook to the head (f5285-f5292).",
+      "annotated_at": "2026-11-26T00:13:47.820893+00:00",
+      "action_id": "6466138883294f22a4205261929ae6ca",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5297,
+      "end_frame": 5304,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005296_005311.jpg"
+      ],
+      "note": "Hooker throws a left jab toward Barboza's head (f5297-f5304).",
+      "annotated_at": "2026-11-26T00:13:47.833759+00:00",
+      "action_id": "e75f345656574fef9500d795f9790273",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5320,
+      "end_frame": 5332,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005312_005327.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005328_005343.jpg"
+      ],
+      "note": "Hooker steps in and throws a left jab to the head as Barboza ducks/slips (f5320-f5332).",
+      "annotated_at": "2026-11-26T00:13:47.848918+00:00",
+      "action_id": "c8a1b531c6fe4aa49633cca1b4e26ba4",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5403,
+      "end_frame": 5416,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005392_005407.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005408_005423.jpg"
+      ],
+      "note": "Barboza throws a left body kick to Hooker's right ribs (f5403-f5416).",
+      "annotated_at": "2026-11-26T00:13:47.863375+00:00",
+      "action_id": "62d1d96d2d094f6e8da60a9b7753c45c",
+      "label": "kick_body",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5457,
+      "end_frame": 5464,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005456_005471.jpg"
+      ],
+      "note": "Barboza throws a right hook / overhand right toward Hooker's head as Hooker steps into the clinch (f5457-f5464).",
+      "annotated_at": "2026-11-26T00:13:47.880043+00:00",
+      "action_id": "e22688ff4d844ab2a7d8670a6c42a3fa",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5539,
+      "end_frame": 5542,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005536_005551.jpg"
+      ],
+      "note": "Barboza throws a left jab to Hooker's head/guard.",
+      "annotated_at": "2026-11-26T00:13:47.908247+00:00",
+      "action_id": "f0c13bff07d34d699fde9695c372e061",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5545,
+      "end_frame": 5551,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005536_005551.jpg"
+      ],
+      "note": "Barboza throws an overhand right / right hook toward Hooker's head as Hooker leans back.",
+      "annotated_at": "2026-11-26T00:13:47.923619+00:00",
+      "action_id": "44d78a1668fe40b6be195972cd8c70d5",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5546,
+      "end_frame": 5554,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005536_005551.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005552_005567.jpg"
+      ],
+      "note": "knee: Hooker drives a left knee to Barboza's body while framing.",
+      "annotated_at": "2026-11-26T00:13:47.937710+00:00",
+      "action_id": "2fe7baa211d24b8fa228d160cc5f8a94",
+      "label": "other_strike",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5579,
+      "end_frame": 5584,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005568_005583.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005584_005599.jpg"
+      ],
+      "note": "Hooker steps in with a left jab to Barboza's head.",
+      "annotated_at": "2026-11-26T00:13:47.955632+00:00",
+      "action_id": "b6dacf7cec31408b9a44713cc6f23bde",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5587,
+      "end_frame": 5593,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005584_005599.jpg"
+      ],
+      "note": "Barboza swings a right hook/overhand that misses over Hooker's ducking head.",
+      "annotated_at": "2026-11-26T00:13:47.968725+00:00",
+      "action_id": "5f2f9ca2081948df8d67379a871d2314",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5607,
+      "end_frame": 5611,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005600_005615.jpg"
+      ],
+      "note": "Barboza lands a left hook/jab to Hooker's head.",
+      "annotated_at": "2026-11-26T00:13:47.985058+00:00",
+      "action_id": "fa405dc51881445d91cc1b8295f9d465",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5710,
+      "end_frame": 5714,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005696_005711.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005712_005727.jpg"
+      ],
+      "note": "Barboza throws a left hook toward Hooker's head.",
+      "annotated_at": "2026-11-26T00:13:47.997696+00:00",
+      "action_id": "a60920741aa049a4ad5ee643d090704f",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5764,
+      "end_frame": 5767,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005760_005775.jpg"
+      ],
+      "note": "Barboza throws a wide right hook aimed at Hooker's head that misses/wraps as Hooker ducks.",
+      "annotated_at": "2026-11-26T00:13:48.011242+00:00",
+      "action_id": "c2aba0b03a1846c7b8bf1b094f376ff8",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5798,
+      "end_frame": 5801,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005792_005807.jpg"
+      ],
+      "note": "Barboza throws a left hook to Hooker's head/guard.",
+      "annotated_at": "2026-11-26T00:13:48.025150+00:00",
+      "action_id": "0300ec3a71974e0ba969d480ad718c3b",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5814,
+      "end_frame": 5817,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005808_005823.jpg"
+      ],
+      "note": "Barboza throws a left punch aimed at bent-over Hooker's head, missing/grazing over the top.",
+      "annotated_at": "2026-11-26T00:13:48.040279+00:00",
+      "action_id": "7b47fc924a034bfe83a155776abc54a0",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5907,
+      "end_frame": 5910,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005904_005919.jpg"
+      ],
+      "note": "Hooker steps in and lands a lead left jab to Barboza's chin/face before transitioning to a collar tie.",
+      "annotated_at": "2026-11-26T00:13:48.058325+00:00",
+      "action_id": "2f3f3258acfe4f9086ec78746fbe0827",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5976,
+      "end_frame": 5980,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005968_005983.jpg"
+      ],
+      "note": "Hooker steps forward and throws a lead left jab to Barboza's head/guard.",
+      "annotated_at": "2026-11-26T00:13:48.073938+00:00",
+      "action_id": "c415984422414fb08990b140282bf04f",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5997,
+      "end_frame": 6004,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005984_005999.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006000_006015.jpg"
+      ],
+      "note": "Barboza throws a right body kick that lands on Hooker's left ribs/midsection (starts at f5997, finishes in lookahead sheet).",
+      "annotated_at": "2026-11-26T00:13:48.088948+00:00",
+      "action_id": "44ecaf9c9fcb49e197df9968a00dde44",
+      "label": "kick_body",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6042,
+      "end_frame": 6059,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006032_006047.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006048_006063.jpg"
+      ],
+      "note": "Spinning back kick to Dan Hooker's body/midsection, blocked/absorbed as Hooker steps in to clinch.",
+      "annotated_at": "2026-11-26T00:13:48.105135+00:00",
+      "action_id": "210e7d0622e342e58cc2c70fd78b4489",
+      "label": "kick_body",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6124,
+      "end_frame": 6131,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006112_006127.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006128_006143.jpg"
+      ],
+      "note": "Left jab to Edson Barboza's head/guard while stepping forward.",
+      "annotated_at": "2026-11-26T00:13:48.122792+00:00",
+      "action_id": "c5208fb7761b406ca9d3807dd8998ccd",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6153,
+      "end_frame": 6156,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006144_006159.jpg"
+      ],
+      "note": "Left hook to the head on the clinch break before re-engaging in a collar tie.",
+      "annotated_at": "2026-11-26T00:13:48.135816+00:00",
+      "action_id": "06befd19922a42b8b653c159581e3a73",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6244,
+      "end_frame": 6253,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006240_006255.jpg"
+      ],
+      "note": "Hooker throws a left jab to Barboza's head; Barboza slips/ducks under and Hooker keeps the arm extended to frame.",
+      "annotated_at": "2026-11-26T00:13:48.152764+00:00",
+      "action_id": "e7cf392e30f2403d85761ac6eff272c0",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6273,
+      "end_frame": 6280,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006272_006287.jpg"
+      ],
+      "note": "Barboza throws a right hook/cross to Hooker's head, blocked/partially blocked by Hooker's guard.",
+      "annotated_at": "2026-11-26T00:13:48.165975+00:00",
+      "action_id": "0ed90f9050bf49f49dc7d3936d5f65ea",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6279,
+      "end_frame": 6285,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006272_006287.jpg"
+      ],
+      "note": "Hooker throws a counter left jab toward Barboza's head as Barboza exits.",
+      "annotated_at": "2026-11-26T00:13:48.180773+00:00",
+      "action_id": "9bf13767f0934f8195cb0bc4dff03f7f",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6331,
+      "end_frame": 6340,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006320_006335.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006336_006351.jpg"
+      ],
+      "note": "Hooker throws a left jab to Barboza's head; Barboza ducks under it.",
+      "annotated_at": "2026-11-26T00:13:48.199010+00:00",
+      "action_id": "d600f22c520943e1970295ac36a7bd0e",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6422,
+      "end_frame": 6432,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006416_006431.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006432_006447.jpg"
+      ],
+      "note": "Hooker throws a left jab to Barboza's head.",
+      "annotated_at": "2026-11-26T00:13:48.217751+00:00",
+      "action_id": "2e3c9f1d7eaa46b4b4723cddc1dc4e61",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6430,
+      "end_frame": 6437,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006416_006431.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006432_006447.jpg"
+      ],
+      "note": "Barboza throws a counter right overhand/hook to Hooker's head over Hooker's jab.",
+      "annotated_at": "2026-11-26T00:13:48.233799+00:00",
+      "action_id": "53df0d68024c43a5b41c3078d3b3479a",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6450,
+      "end_frame": 6458,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006448_006463.jpg"
+      ],
+      "note": "Barboza steps in with a right overhand/hook to Hooker's head, blocked by Hooker's high guard.",
+      "annotated_at": "2026-11-26T00:13:48.249831+00:00",
+      "action_id": "88ee9d6b2971449cb8f9370c34657477",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6466,
+      "end_frame": 6476,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006464_006479.jpg"
+      ],
+      "note": "Hooker throws a left jab to Barboza's head.",
+      "annotated_at": "2026-11-26T00:13:48.265612+00:00",
+      "action_id": "202f0af088dd42928648a76b05725dc3",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6510,
+      "end_frame": 6515,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006496_006511.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006512_006527.jpg"
+      ],
+      "note": "Left jab to Barboza's head while stepping in as Barboza counters.",
+      "annotated_at": "2026-11-26T00:13:48.282248+00:00",
+      "action_id": "749c8ada7d9e444daae8568b67b0b928",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6512,
+      "end_frame": 6518,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006512_006527.jpg"
+      ],
+      "note": "Counter overhand right over Hooker's jab, landing/grazing the top of Hooker's head as he ducks.",
+      "annotated_at": "2026-11-26T00:13:48.300031+00:00",
+      "action_id": "51f86bf8113e4ee09c8b772d955e6ed4",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6533,
+      "end_frame": 6538,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006528_006543.jpg"
+      ],
+      "note": "Left hook to the head, grazing/landing on Hooker's chin/face.",
+      "annotated_at": "2026-11-26T00:13:48.314693+00:00",
+      "action_id": "a7c32073c3c9480fa51e39abf1b27de3",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6585,
+      "end_frame": 6591,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006576_006591.jpg"
+      ],
+      "note": "Left jab to Barboza's head/guard.",
+      "annotated_at": "2026-11-26T00:13:48.329744+00:00",
+      "action_id": "70bd478ee0cd48498a41ece57702b412",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6594,
+      "end_frame": 6598,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006592_006607.jpg"
+      ],
+      "note": "Counter left punch to Hooker's chin/face underneath Hooker's extended left arm.",
+      "annotated_at": "2026-11-26T00:13:48.344168+00:00",
+      "action_id": "4c658a917f5a4c96a567483a3856931a",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6630,
+      "end_frame": 6635,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006624_006639.jpg"
+      ],
+      "note": "Left jab to Hooker's high guard while stepping into the clinch.",
+      "annotated_at": "2026-11-26T00:13:48.358768+00:00",
+      "action_id": "aab1041be22544c5a50bcd9e06391a0c",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6914,
+      "end_frame": 6919,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006912_006927.jpg"
+      ],
+      "note": "Left jab toward Hooker's head, parried/blocked by Hooker's right hand before retracting.",
+      "annotated_at": "2026-11-26T00:13:48.375015+00:00",
+      "action_id": "84d9bb3372ea44dab7e9f5f55574b05a",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6918,
+      "end_frame": 6922,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006912_006927.jpg"
+      ],
+      "note": "Counter left punch toward Barboza's head immediately after parrying Barboza's jab.",
+      "annotated_at": "2026-11-26T00:13:48.389087+00:00",
+      "action_id": "63e8a3da8a4642cbb1f609435ca7f769",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6938,
+      "end_frame": 6941,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006928_006943.jpg"
+      ],
+      "note": "Right hook/punch aimed at Barboza's head, misses over Barboza as Barboza ducks/slips to his left.",
+      "annotated_at": "2026-11-26T00:13:48.404040+00:00",
+      "action_id": "c14846cabffb4d1a9a05b047f29651aa",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6942,
+      "end_frame": 6947,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006928_006943.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006944_006959.jpg"
+      ],
+      "note": "Left hook aimed at Barboza's head, misses as Barboza ducks and steps back.",
+      "annotated_at": "2026-11-26T00:13:48.418487+00:00",
+      "action_id": "69e72328cbe14f1ba6fabfbb095c3e4a",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7065,
+      "end_frame": 7068,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007056_007071.jpg"
+      ],
+      "note": "Left jab to Barboza's head/guard, transitioning into a collar tie.",
+      "annotated_at": "2026-11-26T00:13:48.449351+00:00",
+      "action_id": "d140839d1bc14b2b969757ece803f25c",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7106,
+      "end_frame": 7111,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007104_007119.jpg"
+      ],
+      "note": "Left jab/straight aimed at Barboza's head; Barboza slips/ducks underneath.",
+      "annotated_at": "2026-11-26T00:13:48.464249+00:00",
+      "action_id": "86cf2c8f12d445efa648e8710c11ea3b",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7118,
+      "end_frame": 7124,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007104_007119.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007120_007135.jpg"
+      ],
+      "note": "Right hook/overhand to Hooker's head/guard after slipping.",
+      "annotated_at": "2026-11-26T00:13:48.478322+00:00",
+      "action_id": "c8ba58d056194b6b93f705843362076f",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7154,
+      "end_frame": 7161,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007152_007167.jpg"
+      ],
+      "note": "Right hook/overhand to Hooker's head/guard.",
+      "annotated_at": "2026-11-26T00:13:48.494132+00:00",
+      "action_id": "847917b8f6d0407ba49e40ef89905e5a",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7457,
+      "end_frame": 7468,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007456_007471.jpg"
+      ],
+      "note": "Lead left jab to Barboza's head, holds/frames briefly before retracting.",
+      "annotated_at": "2026-11-26T00:16:16.899252+00:00",
+      "action_id": "dc328040ca234909b49fe7e6b7d6cdd5",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7462,
+      "end_frame": 7465,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007456_007471.jpg"
+      ],
+      "note": "Counter left punch to Hooker's head.",
+      "annotated_at": "2026-11-26T00:16:16.913553+00:00",
+      "action_id": "e65959a71e3242bda1c1f4b1ac2765f1",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7468,
+      "end_frame": 7471,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007456_007471.jpg"
+      ],
+      "note": "Right punch to Hooker's body/ribs.",
+      "annotated_at": "2026-11-26T00:16:16.928746+00:00",
+      "action_id": "aa6325c1866a4917ace3e9c16fc1b571",
+      "label": "punch_body",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7534,
+      "end_frame": 7542,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007520_007535.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007536_007551.jpg"
+      ],
+      "note": "Left jab to Hooker's head.",
+      "annotated_at": "2026-11-26T00:16:16.942486+00:00",
+      "action_id": "4998d42719b244688562c8bed569ac27",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7540,
+      "end_frame": 7548,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007536_007551.jpg"
+      ],
+      "note": "Counter left hook to Barboza's head/guard.",
+      "annotated_at": "2026-11-26T00:16:16.954817+00:00",
+      "action_id": "8ae7dbda6c294ba082978f13387e3368",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7597,
+      "end_frame": 7602,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007584_007599.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007600_007615.jpg"
+      ],
+      "note": "Left jab/hook to Hooker's head as Hooker steps in to clinch.",
+      "annotated_at": "2026-11-26T00:16:16.972152+00:00",
+      "action_id": "ed80dcfa57df479aaa933aa104c6db36",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7678,
+      "end_frame": 7690,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007664_007679.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007680_007695.jpg"
+      ],
+      "note": "Rear right inside leg kick to Barboza's lead leg, simultaneous with Barboza's jab.",
+      "annotated_at": "2026-11-26T00:16:16.986846+00:00",
+      "action_id": "debaba733ccd469c815e5b9c34b1c1e7",
+      "label": "kick_leg",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7678,
+      "end_frame": 7687,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007664_007679.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007680_007695.jpg"
+      ],
+      "note": "Lead left jab to Hooker's head, simultaneous with Hooker's leg kick.",
+      "annotated_at": "2026-11-26T00:16:17.002663+00:00",
+      "action_id": "b669e9b86b2b486fa067c2602116f782",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7738,
+      "end_frame": 7743,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007728_007743.jpg"
+      ],
+      "note": "Left jab to Barboza's head/guard",
+      "annotated_at": "2026-11-26T00:16:17.016918+00:00",
+      "action_id": "8ee498dc81d94a4b913177960e1727a7",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7742,
+      "end_frame": 7747,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007728_007743.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007744_007759.jpg"
+      ],
+      "note": "Left counter hook/punch to Hooker's head",
+      "annotated_at": "2026-11-26T00:16:17.032816+00:00",
+      "action_id": "e9d597124be440659c3ac596db674c2d",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7750,
+      "end_frame": 7761,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007744_007759.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007760_007775.jpg"
+      ],
+      "note": "Right overhand/cross to Barboza's head as Barboza backs away",
+      "annotated_at": "2026-11-26T00:16:17.046427+00:00",
+      "action_id": "0d62db0c70e84f94a493979718b5b2f7",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7821,
+      "end_frame": 7834,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007808_007823.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007824_007839.jpg"
+      ],
+      "note": "Left high kick aimed at Barboza's head, blocked by guard",
+      "annotated_at": "2026-11-26T00:16:17.063380+00:00",
+      "action_id": "0f15c643b58146fc97e8d6d6f72a6859",
+      "label": "kick_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7891,
+      "end_frame": 7897,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007888_007903.jpg"
+      ],
+      "note": "Right cross/overhand to Hooker's head/guard",
+      "annotated_at": "2026-11-26T00:16:17.078713+00:00",
+      "action_id": "be8808b3f8f0473384e2e6663ea204d4",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7898,
+      "end_frame": 7901,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007888_007903.jpg"
+      ],
+      "note": "Left hook to Hooker's head",
+      "annotated_at": "2026-11-26T00:16:17.094289+00:00",
+      "action_id": "950fc91f1501452692a50368d3285626",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7902,
+      "end_frame": 7908,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007888_007903.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007904_007919.jpg"
+      ],
+      "note": "Right cross to Hooker's head/guard",
+      "annotated_at": "2026-11-26T00:16:17.109183+00:00",
+      "action_id": "b4483ff0f7d54313b9ae9d45a8174316",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7916,
+      "end_frame": 7923,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007904_007919.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007920_007935.jpg"
+      ],
+      "note": "Left hook to Hooker's head/guard",
+      "annotated_at": "2026-11-26T00:16:17.125897+00:00",
+      "action_id": "18c79e7cbba6475aa41706959a73b4f0",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8163,
+      "end_frame": 8178,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008160_008175.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008176_008191.jpg"
+      ],
+      "note": "Barboza throws a spinning back kick to Hooker's midsection/body, landing around f8171-8173 and retracting through f8178.",
+      "annotated_at": "2026-11-26T00:16:17.139692+00:00",
+      "action_id": "defcb3a9c3d34e71be044f2b69bcbc67",
+      "label": "kick_body",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8219,
+      "end_frame": 8226,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008208_008223.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008224_008239.jpg"
+      ],
+      "note": "Hooker steps forward with a left jab/hook to Barboza's head before tying up in a clinch.",
+      "annotated_at": "2026-11-26T00:16:17.154544+00:00",
+      "action_id": "7dfbed8c619b4226bb9e54bf9d86c7df",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8276,
+      "end_frame": 8286,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008272_008287.jpg"
+      ],
+      "note": "Barboza throws a wide left hook at Hooker's head as Hooker ducks into a clinch.",
+      "annotated_at": "2026-11-26T00:16:17.170093+00:00",
+      "action_id": "4c03f64b5b1543299963e6e6809f48da",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8298,
+      "end_frame": 8308,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008288_008303.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008304_008319.jpg"
+      ],
+      "note": "After separating, Barboza throws a left jab/hook at Hooker's head, missing short as Hooker leans back.",
+      "annotated_at": "2026-11-26T00:16:17.185392+00:00",
+      "action_id": "6a04a88c59be4c91b132922074864a96",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8328,
+      "end_frame": 8337,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008320_008335.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008336_008351.jpg"
+      ],
+      "note": "Hooker steps in and lands a left jab to Barboza's head.",
+      "annotated_at": "2026-11-26T00:16:17.200720+00:00",
+      "action_id": "91cd8824752044b29b22edc3dd15cd45",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8337,
+      "end_frame": 8343,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008336_008351.jpg"
+      ],
+      "note": "Hooker follows immediately with a second left jab toward Barboza's head as Barboza slips/circles out.",
+      "annotated_at": "2026-11-26T00:16:17.215711+00:00",
+      "action_id": "b4c38cfadeda4f93b5d7240efac9acce",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8355,
+      "end_frame": 8367,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008352_008367.jpg"
+      ],
+      "note": "Hooker throws a left jab to Barboza's head/guard.",
+      "annotated_at": "2026-11-26T00:16:17.230334+00:00",
+      "action_id": "11617010ff5d41a69bda3888e9bf21c8",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8394,
+      "end_frame": 8398,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008384_008399.jpg"
+      ],
+      "note": "Barboza drives a left punch into Hooker's midsection/body.",
+      "annotated_at": "2026-11-26T00:16:17.246628+00:00",
+      "action_id": "a92b54de27ea492aa361575127b20ac5",
+      "label": "punch_body",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8395,
+      "end_frame": 8401,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008384_008399.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008400_008415.jpg"
+      ],
+      "note": "Hooker counters with a left punch/hook to Barboza's head during the exchange.",
+      "annotated_at": "2026-11-26T00:16:17.261755+00:00",
+      "action_id": "e0e5ec14a7b14fad902136e8642d5789",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8395,
+      "end_frame": 8402,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008384_008399.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008400_008415.jpg"
+      ],
+      "note": "Barboza loads and swings a right hook to Hooker's head/guard following his body shot.",
+      "annotated_at": "2026-11-26T00:16:17.280043+00:00",
+      "action_id": "c3287d4d75244d4287ee72db3952a9aa",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8445,
+      "end_frame": 8457,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008432_008447.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008448_008463.jpg"
+      ],
+      "note": "Barboza throws a rear right body kick to Hooker's midsection.",
+      "annotated_at": "2026-11-26T00:16:17.295194+00:00",
+      "action_id": "e3e9ef85a2ba43038e0443738adfbe09",
+      "label": "kick_body",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8501,
+      "end_frame": 8505,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008496_008511.jpg"
+      ],
+      "note": "Barboza steps in with a left jab toward Hooker's head.",
+      "annotated_at": "2026-11-26T00:16:17.310379+00:00",
+      "action_id": "3d264dc40d5d4920b3f2e14916c00415",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8505,
+      "end_frame": 8511,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008496_008511.jpg"
+      ],
+      "note": "Barboza follows up with a right cross to Hooker's head/guard.",
+      "annotated_at": "2026-11-26T00:16:17.329045+00:00",
+      "action_id": "f2441e6b7b714b92a0aac259f8a46aa2",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8553,
+      "end_frame": 8556,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008544_008559.jpg"
+      ],
+      "note": "Hooker throws a left jab toward Barboza's head.",
+      "annotated_at": "2026-11-26T00:16:17.347640+00:00",
+      "action_id": "e12fa8b1cd014390958987903025fd76",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8555,
+      "end_frame": 8563,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008544_008559.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008560_008575.jpg"
+      ],
+      "note": "Barboza counters with a right cross/overhand to Hooker's head/guard.",
+      "annotated_at": "2026-11-26T00:16:17.365548+00:00",
+      "action_id": "2c3606bfcd544cb696e689d508112e97",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8627,
+      "end_frame": 8635,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008624_008639.jpg"
+      ],
+      "note": "Barboza throws a right punch toward Hooker's head/guard.",
+      "annotated_at": "2026-11-26T00:16:17.380557+00:00",
+      "action_id": "fecfd38cbd9f4fb38a351bc226589853",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8641,
+      "end_frame": 8647,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008640_008655.jpg"
+      ],
+      "note": "Lead left jab toward Hooker's head/guard.",
+      "annotated_at": "2026-11-26T00:16:17.398680+00:00",
+      "action_id": "d05fd2412a0c4f48aec6651498bbb404",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8647,
+      "end_frame": 8651,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008640_008655.jpg"
+      ],
+      "note": "Right cross/hook toward Hooker's head/guard.",
+      "annotated_at": "2026-11-26T00:16:17.412282+00:00",
+      "action_id": "3cf49344098b4196b39ece209e047143",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8650,
+      "end_frame": 8657,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008640_008655.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008656_008671.jpg"
+      ],
+      "note": "Left jab/straight landing on Barboza's head before Hooker ducks.",
+      "annotated_at": "2026-11-26T00:16:17.428768+00:00",
+      "action_id": "ea59f4bba7a64a1fae8436b8429bb1f7",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8655,
+      "end_frame": 8660,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008640_008655.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008656_008671.jpg"
+      ],
+      "note": "Right overhand/hook swung at Hooker's head as Hooker ducks.",
+      "annotated_at": "2026-11-26T00:16:17.442844+00:00",
+      "action_id": "c7218ad9bb6d4308b408ddc0a455f095",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8703,
+      "end_frame": 8710,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008688_008703.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008704_008719.jpg"
+      ],
+      "note": "Wide right hook to Hooker's head from the clinch.",
+      "annotated_at": "2026-11-26T00:16:17.460107+00:00",
+      "action_id": "5a702fdd2c9346f98d7277e1d81b36df",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8734,
+      "end_frame": 8743,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008720_008735.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008736_008751.jpg"
+      ],
+      "note": "Right hook/overhand to Hooker's head while Hooker is bent over.",
+      "annotated_at": "2026-11-26T00:16:17.475923+00:00",
+      "action_id": "a72696f5d09348eab02fb5dea92519ca",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8812,
+      "end_frame": 8816,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008800_008815.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008816_008831.jpg"
+      ],
+      "note": "Left punch toward Barboza's head as Barboza ducks into clinch.",
+      "annotated_at": "2026-11-26T00:16:17.490122+00:00",
+      "action_id": "e9991b7dbd8b4110aface7807e6b9a64",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8872,
+      "end_frame": 8886,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008864_008879.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008880_008895.jpg"
+      ],
+      "note": "Right roundhouse kick landing to Hooker's body/ribs.",
+      "annotated_at": "2026-11-26T00:16:17.507049+00:00",
+      "action_id": "f7a086516d0140219fc5cce1815717f7",
+      "label": "kick_body",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8965,
+      "end_frame": 8969,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008960_008975.jpg"
+      ],
+      "note": "Right hook/overhand to Hooker's head, grazes/misses as Hooker pulls back.",
+      "annotated_at": "2026-11-26T00:16:17.523702+00:00",
+      "action_id": "fd5ff23ccb0a4edf96bb7822470a113a",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 9010,
+      "end_frame": 9015,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_009008_009023.jpg"
+      ],
+      "note": "Left jab to Barboza's head/guard before stepping into clinch.",
+      "annotated_at": "2026-11-26T00:16:17.541806+00:00",
+      "action_id": "3a3527e1cf3e478f8cb5e4341fe27e77",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 9066,
+      "end_frame": 9075,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_009056_009071.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_009072_009087.jpg"
+      ],
+      "note": "Stepping left jab to Barboza's head.",
+      "annotated_at": "2026-11-26T00:16:17.559900+00:00",
+      "action_id": "f2b858d915714230ab4972810c8f74a4",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 9071,
+      "end_frame": 9079,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_009056_009071.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_009072_009087.jpg"
+      ],
+      "note": "Counter right overhand/hook to Hooker's head.",
+      "annotated_at": "2026-11-26T00:16:17.576710+00:00",
+      "action_id": "1f6512d7a74841f69c15319cb3453342",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 9093,
+      "end_frame": 9097,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_009088_009103.jpg"
+      ],
+      "note": "Left jab/straight toward Hooker's head as Hooker leans back.",
+      "annotated_at": "2026-11-26T00:16:17.594763+00:00",
+      "action_id": "be548ffa17844f4fad7da2778e5c54fe",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 9098,
+      "end_frame": 9103,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_009088_009103.jpg"
+      ],
+      "note": "Wide right hook/overhand attempt toward Hooker's head, misses as Hooker backs out of range.",
+      "annotated_at": "2026-11-26T00:16:17.613694+00:00",
+      "action_id": "85ad1d78831b446eb559c5f82b39b36b",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 9113,
+      "end_frame": 9125,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_009104_009119.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_009120_009135.jpg"
+      ],
+      "note": "Stepping left jab to Barboza's head.",
+      "annotated_at": "2026-11-26T00:16:17.628391+00:00",
+      "action_id": "6c10d588bbcb4c47a8b4b9e01ce64288",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    },
+    {
+      "start_frame": 9129,
+      "end_frame": 9139,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_009120_009135.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_009136_009151.jpg"
+      ],
+      "note": "Dan Hooker throws a right hook/cross to Edson Barboza's head/guard, extending through and retracting.",
+      "annotated_at": "2026-11-26T00:16:17.660616+00:00",
+      "action_id": "94b223ba55c146d594de96c4e9d8fd77",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "track_slot": null
+    }
+  ],
+  "reviewed_ranges": [
+    {
+      "start_frame": 0,
+      "end_frame": 2399,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000000_000015.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000016_000031.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000032_000047.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000048_000063.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000064_000079.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000080_000095.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000096_000111.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000112_000127.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000128_000143.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000144_000159.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000160_000175.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000176_000191.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000192_000207.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000208_000223.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000224_000239.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000240_000255.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000256_000271.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000272_000287.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000288_000303.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000304_000319.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000320_000335.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000336_000351.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000352_000367.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000368_000383.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000384_000399.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000400_000415.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000416_000431.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000432_000447.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000448_000463.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000464_000479.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000480_000495.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000496_000511.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000512_000527.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000528_000543.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000544_000559.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000560_000575.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000576_000591.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000592_000607.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000608_000623.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000624_000639.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000640_000655.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000656_000671.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000672_000687.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000688_000703.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000704_000719.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000720_000735.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000736_000751.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000752_000767.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000768_000783.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000784_000799.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000800_000815.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000816_000831.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000832_000847.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000848_000863.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000864_000879.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000880_000895.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000896_000911.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000912_000927.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000928_000943.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000944_000959.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000960_000975.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000976_000991.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_000992_001007.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001008_001023.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001024_001039.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001040_001055.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001056_001071.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001072_001087.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001088_001103.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001104_001119.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001120_001135.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001136_001151.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001152_001167.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001168_001183.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001184_001199.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001200_001215.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001216_001231.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001232_001247.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001248_001263.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001264_001279.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001280_001295.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001296_001311.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001312_001327.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001328_001343.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001344_001359.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001360_001375.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001376_001391.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001392_001407.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001408_001423.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001424_001439.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001440_001455.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001456_001471.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001472_001487.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001488_001503.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001504_001519.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001520_001535.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001536_001551.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001552_001567.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001568_001583.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001584_001599.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001600_001615.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001616_001631.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001632_001647.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001648_001663.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001664_001679.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001680_001695.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001696_001711.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001712_001727.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001728_001743.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001744_001759.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001760_001775.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001776_001791.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001792_001807.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001808_001823.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001824_001839.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001840_001855.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001856_001871.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001872_001887.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001888_001903.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001904_001919.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001920_001935.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001936_001951.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001952_001967.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001968_001983.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_001984_001999.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002000_002015.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002016_002031.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002032_002047.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002048_002063.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002064_002079.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002080_002095.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002096_002111.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002112_002127.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002128_002143.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002144_002159.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002160_002175.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002176_002191.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002192_002207.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002208_002223.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002224_002239.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002240_002255.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002256_002271.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002272_002287.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002288_002303.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002304_002319.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002320_002335.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002336_002351.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002352_002367.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002368_002383.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002384_002399.jpg"
+      ],
+      "note": "RGB batch reviewed frames 0..2399",
+      "annotated_at": "2026-11-26T00:09:05.057017+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 4333,
+      "end_frame": 4335,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004320_004335.jpg"
+      ],
+      "note": "Camera cut at f4333 shows Dan Hooker's left hand blurred/moving toward Barboza's head and landing at f4334-4335; windup is not visible due to the camera cut.",
+      "annotated_at": "2026-11-26T00:11:27.919627+00:00",
+      "status": "ambiguous"
+    },
+    {
+      "start_frame": 2400,
+      "end_frame": 4799,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002400_002415.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002416_002431.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002432_002447.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002448_002463.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002464_002479.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002480_002495.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002496_002511.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002512_002527.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002528_002543.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002544_002559.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002560_002575.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002576_002591.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002592_002607.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002608_002623.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002624_002639.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002640_002655.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002656_002671.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002672_002687.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002688_002703.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002704_002719.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002720_002735.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002736_002751.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002752_002767.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002768_002783.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002784_002799.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002800_002815.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002816_002831.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002832_002847.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002848_002863.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002864_002879.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002880_002895.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002896_002911.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002912_002927.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002928_002943.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002944_002959.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002960_002975.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002976_002991.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_002992_003007.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003008_003023.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003024_003039.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003040_003055.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003056_003071.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003072_003087.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003088_003103.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003104_003119.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003120_003135.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003136_003151.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003152_003167.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003168_003183.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003184_003199.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003200_003215.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003216_003231.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003232_003247.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003248_003263.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003264_003279.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003280_003295.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003296_003311.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003312_003327.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003328_003343.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003344_003359.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003360_003375.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003376_003391.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003392_003407.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003408_003423.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003424_003439.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003440_003455.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003456_003471.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003472_003487.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003488_003503.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003504_003519.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003520_003535.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003536_003551.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003552_003567.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003568_003583.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003584_003599.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003600_003615.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003616_003631.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003632_003647.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003648_003663.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003664_003679.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003680_003695.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003696_003711.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003712_003727.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003728_003743.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003744_003759.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003760_003775.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003776_003791.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003792_003807.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003808_003823.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003824_003839.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003840_003855.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003856_003871.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003872_003887.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003888_003903.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003904_003919.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003920_003935.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003936_003951.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003952_003967.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003968_003983.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_003984_003999.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004000_004015.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004016_004031.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004032_004047.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004048_004063.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004064_004079.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004080_004095.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004096_004111.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004112_004127.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004128_004143.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004144_004159.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004160_004175.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004176_004191.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004192_004207.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004208_004223.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004224_004239.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004240_004255.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004256_004271.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004272_004287.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004288_004303.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004304_004319.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004320_004335.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004336_004351.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004352_004367.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004368_004383.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004384_004399.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004400_004415.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004416_004431.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004432_004447.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004448_004463.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004464_004479.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004480_004495.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004496_004511.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004512_004527.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004528_004543.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004544_004559.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004560_004575.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004576_004591.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004592_004607.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004608_004623.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004624_004639.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004640_004655.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004656_004671.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004672_004687.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004688_004703.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004704_004719.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004720_004735.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004736_004751.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004752_004767.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004768_004783.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004784_004799.jpg"
+      ],
+      "note": "RGB batch reviewed frames 2400..4799",
+      "annotated_at": "2026-11-26T00:11:27.994054+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 5221,
+      "end_frame": 5225,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005216_005231.jpg"
+      ],
+      "note": "Hooker's right arm extends at head height on clinch break; unclear if right hook attempt or clinch break/arm-freeing motion.",
+      "annotated_at": "2026-11-26T00:13:47.806551+00:00",
+      "status": "ambiguous"
+    },
+    {
+      "start_frame": 5401,
+      "end_frame": 5405,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005392_005407.jpg"
+      ],
+      "note": "At the f5402 camera cut, Hooker's left jab is already extended at Barboza's face and retracts through f5405; the start of the strike is occluded by the prior clinch and camera cut.",
+      "annotated_at": "2026-11-26T00:13:47.892990+00:00",
+      "status": "ambiguous"
+    },
+    {
+      "start_frame": 6937,
+      "end_frame": 6941,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006928_006943.jpg"
+      ],
+      "note": "Barboza lunges/ducks forward with his back to the camera; his right arm is occluded, so it is unclear whether he threw a right punch to the body/head or only slipped Hooker's right hook.",
+      "annotated_at": "2026-11-26T00:13:48.433517+00:00",
+      "status": "ambiguous"
+    },
+    {
+      "start_frame": 4800,
+      "end_frame": 7199,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004800_004815.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004816_004831.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004832_004847.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004848_004863.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004864_004879.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004880_004895.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004896_004911.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004912_004927.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004928_004943.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004944_004959.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004960_004975.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004976_004991.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_004992_005007.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005008_005023.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005024_005039.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005040_005055.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005056_005071.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005072_005087.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005088_005103.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005104_005119.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005120_005135.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005136_005151.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005152_005167.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005168_005183.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005184_005199.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005200_005215.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005216_005231.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005232_005247.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005248_005263.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005264_005279.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005280_005295.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005296_005311.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005312_005327.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005328_005343.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005344_005359.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005360_005375.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005376_005391.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005392_005407.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005408_005423.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005424_005439.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005440_005455.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005456_005471.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005472_005487.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005488_005503.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005504_005519.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005520_005535.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005536_005551.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005552_005567.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005568_005583.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005584_005599.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005600_005615.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005616_005631.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005632_005647.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005648_005663.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005664_005679.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005680_005695.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005696_005711.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005712_005727.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005728_005743.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005744_005759.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005760_005775.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005776_005791.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005792_005807.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005808_005823.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005824_005839.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005840_005855.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005856_005871.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005872_005887.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005888_005903.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005904_005919.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005920_005935.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005936_005951.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005952_005967.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005968_005983.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_005984_005999.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006000_006015.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006016_006031.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006032_006047.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006048_006063.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006064_006079.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006080_006095.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006096_006111.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006112_006127.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006128_006143.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006144_006159.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006160_006175.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006176_006191.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006192_006207.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006208_006223.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006224_006239.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006240_006255.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006256_006271.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006272_006287.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006288_006303.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006304_006319.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006320_006335.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006336_006351.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006352_006367.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006368_006383.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006384_006399.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006400_006415.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006416_006431.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006432_006447.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006448_006463.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006464_006479.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006480_006495.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006496_006511.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006512_006527.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006528_006543.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006544_006559.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006560_006575.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006576_006591.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006592_006607.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006608_006623.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006624_006639.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006640_006655.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006656_006671.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006672_006687.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006688_006703.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006704_006719.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006720_006735.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006736_006751.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006752_006767.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006768_006783.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006784_006799.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006800_006815.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006816_006831.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006832_006847.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006848_006863.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006864_006879.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006880_006895.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006896_006911.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006912_006927.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006928_006943.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006944_006959.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006960_006975.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006976_006991.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_006992_007007.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007008_007023.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007024_007039.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007040_007055.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007056_007071.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007072_007087.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007088_007103.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007104_007119.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007120_007135.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007136_007151.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007152_007167.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007168_007183.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007184_007199.jpg"
+      ],
+      "note": "RGB batch reviewed frames 4800..7199",
+      "annotated_at": "2026-11-26T00:13:48.510483+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 8936,
+      "end_frame": 8943,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008928_008943.jpg"
+      ],
+      "note": "Dan Hooker steps in and extends left arm toward Barboza's head/shoulder, occluded by Hooker's back; unclear if left jab or range-finder/clinch entry.",
+      "annotated_at": "2026-11-26T00:16:17.646265+00:00",
+      "status": "ambiguous"
+    },
+    {
+      "start_frame": 7200,
+      "end_frame": 9200,
+      "evidence": [
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007200_007215.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007216_007231.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007232_007247.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007248_007263.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007264_007279.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007280_007295.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007296_007311.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007312_007327.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007328_007343.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007344_007359.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007360_007375.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007376_007391.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007392_007407.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007408_007423.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007424_007439.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007440_007455.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007456_007471.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007472_007487.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007488_007503.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007504_007519.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007520_007535.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007536_007551.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007552_007567.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007568_007583.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007584_007599.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007600_007615.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007616_007631.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007632_007647.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007648_007663.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007664_007679.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007680_007695.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007696_007711.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007712_007727.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007728_007743.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007744_007759.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007760_007775.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007776_007791.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007792_007807.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007808_007823.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007824_007839.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007840_007855.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007856_007871.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007872_007887.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007888_007903.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007904_007919.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007920_007935.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007936_007951.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007952_007967.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007968_007983.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_007984_007999.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008000_008015.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008016_008031.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008032_008047.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008048_008063.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008064_008079.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008080_008095.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008096_008111.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008112_008127.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008128_008143.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008144_008159.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008160_008175.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008176_008191.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008192_008207.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008208_008223.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008224_008239.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008240_008255.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008256_008271.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008272_008287.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008288_008303.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008304_008319.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008320_008335.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008336_008351.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008352_008367.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008368_008383.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008384_008399.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008400_008415.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008416_008431.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008432_008447.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008448_008463.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008464_008479.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008480_008495.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008496_008511.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008512_008527.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008528_008543.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008544_008559.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008560_008575.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008576_008591.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008592_008607.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008608_008623.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008624_008639.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008640_008655.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008656_008671.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008672_008687.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008688_008703.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008704_008719.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008720_008735.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008736_008751.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008752_008767.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008768_008783.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008784_008799.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008800_008815.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008816_008831.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008832_008847.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008848_008863.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008864_008879.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008880_008895.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008896_008911.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008912_008927.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008928_008943.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008944_008959.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008960_008975.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008976_008991.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_008992_009007.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_009008_009023.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_009024_009039.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_009040_009055.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_009056_009071.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_009072_009087.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_009088_009103.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_009104_009119.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_009120_009135.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_009136_009151.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_009152_009167.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_009168_009183.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_009184_009199.jpg",
+        "output/annotation_audits/barboza_hooker/round2_all_frames/frames_009200_009200.jpg"
+      ],
+      "note": "RGB batch reviewed frames 7200..9200",
+      "annotated_at": "2026-11-26T00:16:17.678691+00:00",
+      "status": "reviewed"
+    }
+  ],
+  "tracking_notes": []
+}

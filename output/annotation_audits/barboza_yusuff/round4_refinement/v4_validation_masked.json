@@ -1,0 +1,461 @@
+{
+  "scope": "Technical check with an untrained v4 model. Visual approval and training publication are separate.",
+  "source_revision": 40,
+  "masks_sha256": "3049b313f588b1aff0fc3afcd529ed6f91a4774d538957aa9e8cb7025227eb89",
+  "identity_decisions_sha256": "ec36f46ef8607179e26628a1cb4ee7a423083f3c6607104b95e297c9086568b0",
+  "steps": 32,
+  "context_seconds": 0.8,
+  "results": {
+    "masked_context_model_smoke_pass": 19,
+    "model_smoke_pass": 16,
+    "masked_no_verified_attacker_during_action": 2,
+    "masked_no_usable_attacker_pose_during_action": 1
+  },
+  "results_by_class": {
+    "kick_body": {
+      "masked_context_model_smoke_pass": 4,
+      "model_smoke_pass": 1
+    },
+    "kick_leg": {
+      "masked_context_model_smoke_pass": 2
+    },
+    "other_strike": {
+      "masked_context_model_smoke_pass": 2
+    },
+    "punch_body": {
+      "model_smoke_pass": 1
+    },
+    "punch_head": {
+      "masked_context_model_smoke_pass": 11,
+      "model_smoke_pass": 14,
+      "masked_no_verified_attacker_during_action": 2,
+      "masked_no_usable_attacker_pose_during_action": 1
+    }
+  },
+  "model_forward_ran": true,
+  "allow_partial_identity_masks": true,
+  "partial_identity_policy": "Verified person poses are retained; absent, wrong-person, duplicate, and unresolved slots remain zero-masked. No identity is propagated or guessed. Samples with no verified attacker pose during the action are reported separately.",
+  "validation_status": "technical_model_forward_complete",
+  "validation_blocker": null,
+  "training_ready": false,
+  "actions": [
+    {
+      "action_id": "e01d168a9aa143dd9c90db0b36ad388f",
+      "label": "kick_body",
+      "result": "masked_context_model_smoke_pass",
+      "attacker_active_steps": 13,
+      "attacker_point_coverage": 0.873161792755127,
+      "actor_verified_event_frames": 14,
+      "opponent_verified_event_frames": 13,
+      "actor_event_frames": 14,
+      "review_window_fully_linked": false
+    },
+    {
+      "action_id": "a32c04a724fe483dbc77cdda73e43ad9",
+      "label": "punch_head",
+      "result": "masked_context_model_smoke_pass",
+      "attacker_active_steps": 6,
+      "attacker_point_coverage": 0.8547794222831726,
+      "actor_verified_event_frames": 5,
+      "opponent_verified_event_frames": 5,
+      "actor_event_frames": 5,
+      "review_window_fully_linked": false
+    },
+    {
+      "action_id": "f3993de77cb54ad8a5a3444b76083e78",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 6,
+      "attacker_point_coverage": 0.8823529481887817,
+      "actor_verified_event_frames": 5,
+      "opponent_verified_event_frames": 5,
+      "actor_event_frames": 5,
+      "review_window_fully_linked": true
+    },
+    {
+      "action_id": "6657d6b38c2e45ed813009306be31ca2",
+      "label": "punch_head",
+      "result": "masked_context_model_smoke_pass",
+      "attacker_active_steps": 6,
+      "attacker_point_coverage": 0.8823529481887817,
+      "actor_verified_event_frames": 5,
+      "opponent_verified_event_frames": 0,
+      "actor_event_frames": 5,
+      "review_window_fully_linked": false
+    },
+    {
+      "action_id": "1d1b889894d046f9b1fda4cdb5279cc3",
+      "label": "punch_head",
+      "result": "masked_context_model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.8823529481887817,
+      "actor_verified_event_frames": 6,
+      "opponent_verified_event_frames": 0,
+      "actor_event_frames": 6,
+      "review_window_fully_linked": false
+    },
+    {
+      "action_id": "712c4b0a24144cb581beb75931048116",
+      "label": "punch_head",
+      "result": "masked_no_verified_attacker_during_action",
+      "attacker_active_steps": 0,
+      "attacker_point_coverage": 0.03125,
+      "actor_verified_event_frames": 0,
+      "opponent_verified_event_frames": 4,
+      "actor_event_frames": 4,
+      "review_window_fully_linked": false
+    },
+    {
+      "action_id": "ff2e54c8c580478a99109fc2ab0b631d",
+      "label": "punch_head",
+      "result": "masked_no_verified_attacker_during_action",
+      "attacker_active_steps": 0,
+      "attacker_point_coverage": 0.0,
+      "actor_verified_event_frames": 0,
+      "opponent_verified_event_frames": 4,
+      "actor_event_frames": 4,
+      "review_window_fully_linked": false
+    },
+    {
+      "action_id": "aa69d594ae0547f8837091176f4bfb91",
+      "label": "punch_head",
+      "result": "masked_context_model_smoke_pass",
+      "attacker_active_steps": 6,
+      "attacker_point_coverage": 0.6066176295280457,
+      "actor_verified_event_frames": 4,
+      "opponent_verified_event_frames": 4,
+      "actor_event_frames": 4,
+      "review_window_fully_linked": false
+    },
+    {
+      "action_id": "328f91da1a5d4e888ce2dfcfac1617ae",
+      "label": "punch_head",
+      "result": "masked_context_model_smoke_pass",
+      "attacker_active_steps": 6,
+      "attacker_point_coverage": 0.6286764740943909,
+      "actor_verified_event_frames": 4,
+      "opponent_verified_event_frames": 1,
+      "actor_event_frames": 6,
+      "review_window_fully_linked": false
+    },
+    {
+      "action_id": "0c94f87f94584e4a9772f1447ee3b13c",
+      "label": "punch_head",
+      "result": "masked_context_model_smoke_pass",
+      "attacker_active_steps": 2,
+      "attacker_point_coverage": 0.6102941036224365,
+      "actor_verified_event_frames": 2,
+      "opponent_verified_event_frames": 3,
+      "actor_event_frames": 5,
+      "review_window_fully_linked": false
+    },
+    {
+      "action_id": "f7e245f0b38d42059b436a65ee86e0dd",
+      "label": "kick_leg",
+      "result": "masked_context_model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.5404411554336548,
+      "actor_verified_event_frames": 8,
+      "opponent_verified_event_frames": 8,
+      "actor_event_frames": 8,
+      "review_window_fully_linked": false
+    },
+    {
+      "action_id": "cbb7784eb0af4e12a3a56e4edae0687c",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 6,
+      "attacker_point_coverage": 0.9503676295280457,
+      "actor_verified_event_frames": 5,
+      "opponent_verified_event_frames": 5,
+      "actor_event_frames": 5,
+      "review_window_fully_linked": true
+    },
+    {
+      "action_id": "b690f67aba7e4b9f99555ce35a758f45",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.7224264740943909,
+      "actor_verified_event_frames": 6,
+      "opponent_verified_event_frames": 6,
+      "actor_event_frames": 6,
+      "review_window_fully_linked": true
+    },
+    {
+      "action_id": "52f56eefe5f74d31a3db26b46298ae5d",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 6,
+      "attacker_point_coverage": 0.716911792755127,
+      "actor_verified_event_frames": 4,
+      "opponent_verified_event_frames": 4,
+      "actor_event_frames": 4,
+      "review_window_fully_linked": true
+    },
+    {
+      "action_id": "2df1046dd2634c7f8e1342e25d5b847f",
+      "label": "punch_body",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 6,
+      "attacker_point_coverage": 0.7095588445663452,
+      "actor_verified_event_frames": 4,
+      "opponent_verified_event_frames": 4,
+      "actor_event_frames": 4,
+      "review_window_fully_linked": true
+    },
+    {
+      "action_id": "c5216e7769754422b21bd96d497b9778",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 6,
+      "attacker_point_coverage": 0.8823529481887817,
+      "actor_verified_event_frames": 4,
+      "opponent_verified_event_frames": 4,
+      "actor_event_frames": 4,
+      "review_window_fully_linked": true
+    },
+    {
+      "action_id": "2a174c5a68e941e98a084e4a17b5a005",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 6,
+      "attacker_point_coverage": 0.8823529481887817,
+      "actor_verified_event_frames": 4,
+      "opponent_verified_event_frames": 4,
+      "actor_event_frames": 4,
+      "review_window_fully_linked": true
+    },
+    {
+      "action_id": "81eebc0eb04a4f158834ab6393435b17",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 6,
+      "attacker_point_coverage": 0.8823529481887817,
+      "actor_verified_event_frames": 4,
+      "opponent_verified_event_frames": 4,
+      "actor_event_frames": 4,
+      "review_window_fully_linked": true
+    },
+    {
+      "action_id": "17f79479293c4e3580afed6de50eae50",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 6,
+      "attacker_point_coverage": 0.8823529481887817,
+      "actor_verified_event_frames": 5,
+      "opponent_verified_event_frames": 5,
+      "actor_event_frames": 5,
+      "review_window_fully_linked": true
+    },
+    {
+      "action_id": "07fd6fed09d54fb3a23bd7c07ab04fa5",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 4,
+      "attacker_point_coverage": 0.8823529481887817,
+      "actor_verified_event_frames": 3,
+      "opponent_verified_event_frames": 3,
+      "actor_event_frames": 3,
+      "review_window_fully_linked": true
+    },
+    {
+      "action_id": "4b424370e5984f5a8ae5dc4640176742",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 6,
+      "attacker_point_coverage": 0.8841911554336548,
+      "actor_verified_event_frames": 4,
+      "opponent_verified_event_frames": 4,
+      "actor_event_frames": 4,
+      "review_window_fully_linked": true
+    },
+    {
+      "action_id": "535b308e0835411389ef1fa0e1133a65",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.8805146813392639,
+      "actor_verified_event_frames": 6,
+      "opponent_verified_event_frames": 6,
+      "actor_event_frames": 6,
+      "review_window_fully_linked": true
+    },
+    {
+      "action_id": "3f75dbfdda7f4ced95d404266a6f9d63",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 6,
+      "attacker_point_coverage": 0.8805146813392639,
+      "actor_verified_event_frames": 5,
+      "opponent_verified_event_frames": 5,
+      "actor_event_frames": 5,
+      "review_window_fully_linked": true
+    },
+    {
+      "action_id": "aed862c7c86a461c9f407c725c39dca1",
+      "label": "punch_head",
+      "result": "masked_context_model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.7941176295280457,
+      "actor_verified_event_frames": 6,
+      "opponent_verified_event_frames": 6,
+      "actor_event_frames": 6,
+      "review_window_fully_linked": false
+    },
+    {
+      "action_id": "bea64e882ea14a8e9a71163548849f03",
+      "label": "kick_body",
+      "result": "masked_context_model_smoke_pass",
+      "attacker_active_steps": 9,
+      "attacker_point_coverage": 0.7941176295280457,
+      "actor_verified_event_frames": 9,
+      "opponent_verified_event_frames": 12,
+      "actor_event_frames": 12,
+      "review_window_fully_linked": false
+    },
+    {
+      "action_id": "3316044fd0d747bfb3358bdcbd2264f2",
+      "label": "kick_body",
+      "result": "masked_context_model_smoke_pass",
+      "attacker_active_steps": 11,
+      "attacker_point_coverage": 0.5790441036224365,
+      "actor_verified_event_frames": 11,
+      "opponent_verified_event_frames": 10,
+      "actor_event_frames": 12,
+      "review_window_fully_linked": false
+    },
+    {
+      "action_id": "840ad750131046e8a7eeb7c2c8abe8fd",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.8602941036224365,
+      "actor_verified_event_frames": 6,
+      "opponent_verified_event_frames": 6,
+      "actor_event_frames": 6,
+      "review_window_fully_linked": true
+    },
+    {
+      "action_id": "7cf8014cbd5c4cfdad59644b31a9703e",
+      "label": "punch_head",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.8786764740943909,
+      "actor_verified_event_frames": 7,
+      "opponent_verified_event_frames": 7,
+      "actor_event_frames": 7,
+      "review_window_fully_linked": true
+    },
+    {
+      "action_id": "5e6e7e7181c443a5839c68cb3c883329",
+      "label": "kick_body",
+      "result": "masked_context_model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.7279411554336548,
+      "actor_verified_event_frames": 9,
+      "opponent_verified_event_frames": 6,
+      "actor_event_frames": 10,
+      "review_window_fully_linked": false
+    },
+    {
+      "action_id": "26599cb4b6734470b4d8d59f219ef0c8",
+      "label": "kick_body",
+      "result": "model_smoke_pass",
+      "attacker_active_steps": 14,
+      "attacker_point_coverage": 0.689338207244873,
+      "actor_verified_event_frames": 14,
+      "opponent_verified_event_frames": 14,
+      "actor_event_frames": 14,
+      "review_window_fully_linked": true
+    },
+    {
+      "action_id": "7ae83d4eb114429eb8ef1b23fa3f0e08",
+      "label": "punch_head",
+      "result": "masked_context_model_smoke_pass",
+      "attacker_active_steps": 1,
+      "attacker_point_coverage": 0.625,
+      "actor_verified_event_frames": 1,
+      "opponent_verified_event_frames": 4,
+      "actor_event_frames": 4,
+      "review_window_fully_linked": false
+    },
+    {
+      "action_id": "1c47a6eb569646839d6851f9c33a82ce",
+      "label": "punch_head",
+      "result": "masked_no_usable_attacker_pose_during_action",
+      "attacker_active_steps": 0,
+      "attacker_point_coverage": 0.0,
+      "actor_verified_event_frames": 5,
+      "opponent_verified_event_frames": 5,
+      "actor_event_frames": 5,
+      "review_window_fully_linked": false
+    },
+    {
+      "action_id": "5caaab0b04c04306a46917649f8058c2",
+      "label": "punch_head",
+      "result": "masked_context_model_smoke_pass",
+      "attacker_active_steps": 6,
+      "attacker_point_coverage": 0.5110294222831726,
+      "actor_verified_event_frames": 5,
+      "opponent_verified_event_frames": 5,
+      "actor_event_frames": 5,
+      "review_window_fully_linked": false
+    },
+    {
+      "action_id": "459bbe91229b4774bc76e4a258570f17",
+      "label": "kick_leg",
+      "result": "masked_context_model_smoke_pass",
+      "attacker_active_steps": 10,
+      "attacker_point_coverage": 0.8786764740943909,
+      "actor_verified_event_frames": 8,
+      "opponent_verified_event_frames": 8,
+      "actor_event_frames": 8,
+      "review_window_fully_linked": false
+    },
+    {
+      "action_id": "b49dc054641040d5b36e85c30ed9034f",
+      "label": "punch_head",
+      "result": "masked_context_model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.658088207244873,
+      "actor_verified_event_frames": 6,
+      "opponent_verified_event_frames": 6,
+      "actor_event_frames": 6,
+      "review_window_fully_linked": false
+    },
+    {
+      "action_id": "3afba52e20ec46eaa34d255858abf513",
+      "label": "punch_head",
+      "result": "masked_context_model_smoke_pass",
+      "attacker_active_steps": 6,
+      "attacker_point_coverage": 0.7095588445663452,
+      "actor_verified_event_frames": 4,
+      "opponent_verified_event_frames": 4,
+      "actor_event_frames": 4,
+      "review_window_fully_linked": false
+    },
+    {
+      "action_id": "f7353ac6a7254ef29760740284c67e4a",
+      "label": "other_strike",
+      "result": "masked_context_model_smoke_pass",
+      "attacker_active_steps": 6,
+      "attacker_point_coverage": 0.6801470518112183,
+      "actor_verified_event_frames": 4,
+      "opponent_verified_event_frames": 0,
+      "actor_event_frames": 4,
+      "review_window_fully_linked": false
+    },
+    {
+      "action_id": "cbe04ca15bb04f68b20b8711867b6cf3",
+      "label": "other_strike",
+      "result": "masked_context_model_smoke_pass",
+      "attacker_active_steps": 8,
+      "attacker_point_coverage": 0.75,
+      "actor_verified_event_frames": 6,
+      "opponent_verified_event_frames": 0,
+      "actor_event_frames": 6,
+      "review_window_fully_linked": false
+    }
+  ]
+}

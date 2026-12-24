@@ -1,0 +1,2717 @@
+{
+  "source_revision": 165,
+  "annotations_sha256": "8b0d676faea6759cc0ab5f212d33836fe014e8d769964b728a7eb19a2633c49b",
+  "manifest_sha256": "8176029c20c6240071ab859347b59c8e7f1ff1e4046caf234ead1f069e81dbec",
+  "video_sha256": "68a9182af3d2ad765e69b09180f4122877a9f7167fcdbd01a8a711e0ef388e80",
+  "fps": 29.97002997002997,
+  "frame_count": 9650,
+  "reviewed_sheets": 604,
+  "review_range_status_counts": {
+    "ambiguous": 5,
+    "reviewed": 2
+  },
+  "frames_covered_by_review_ranges": 9650,
+  "frames_covered_by_actions": 942,
+  "frames_covered_by_both": 942,
+  "coverage_gaps": 0,
+  "class_counts": {
+    "punch_head": 129,
+    "kick_body": 7,
+    "kick_head": 9,
+    "kick_leg": 6,
+    "punch_body": 5,
+    "other_strike": 2
+  },
+  "fighter_counts": {
+    "al_iaquinta": {
+      "punch_head": 53,
+      "kick_body": 1,
+      "kick_head": 1,
+      "kick_leg": 3,
+      "punch_body": 4
+    },
+    "donald_cerrone": {
+      "punch_head": 76,
+      "kick_head": 8,
+      "kick_body": 6,
+      "other_strike": 2,
+      "kick_leg": 3,
+      "punch_body": 1
+    }
+  },
+  "simultaneous_positive_pairs": 14,
+  "candidate_overlay_sheets": 262,
+  "context_margin_frames": 12,
+  "visual_annotation_complete": true,
+  "identity_audit_complete": false,
+  "training_ready": false,
+  "actions": [
+    {
+      "action_id": "158f04e921694a2988eda087004716f7",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 14,
+      "end_frame": 21,
+      "review_window": [
+        2,
+        33
+      ],
+      "overlay_sheets": [
+        "frames_000000_000015.jpg",
+        "frames_000016_000031.jpg",
+        "frames_000032_000047.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "54328fbc8ef447a29104535bd895b83b",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 59,
+      "end_frame": 65,
+      "review_window": [
+        47,
+        77
+      ],
+      "overlay_sheets": [
+        "frames_000032_000047.jpg",
+        "frames_000048_000063.jpg",
+        "frames_000064_000079.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ac77ee38825f4b3d8cf1156151d98869",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 114,
+      "end_frame": 118,
+      "review_window": [
+        102,
+        130
+      ],
+      "overlay_sheets": [
+        "frames_000096_000111.jpg",
+        "frames_000112_000127.jpg",
+        "frames_000128_000143.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7fb740ac112241f0975f9006d726a9b6",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 164,
+      "end_frame": 168,
+      "review_window": [
+        152,
+        180
+      ],
+      "overlay_sheets": [
+        "frames_000144_000159.jpg",
+        "frames_000160_000175.jpg",
+        "frames_000176_000191.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c65b5a3d35dd44f0a4b90636f8d44c29",
+      "label": "kick_body",
+      "fighter": "al_iaquinta",
+      "start_frame": 169,
+      "end_frame": 181,
+      "review_window": [
+        157,
+        193
+      ],
+      "overlay_sheets": [
+        "frames_000144_000159.jpg",
+        "frames_000160_000175.jpg",
+        "frames_000176_000191.jpg",
+        "frames_000192_000207.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "e06c1af6f604406aabeba8fb067ce7d5",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 225,
+      "end_frame": 229,
+      "review_window": [
+        213,
+        241
+      ],
+      "overlay_sheets": [
+        "frames_000208_000223.jpg",
+        "frames_000224_000239.jpg",
+        "frames_000240_000255.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a3264685ffe64ef292951c3ee07654f4",
+      "label": "kick_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 229,
+      "end_frame": 244,
+      "review_window": [
+        217,
+        256
+      ],
+      "overlay_sheets": [
+        "frames_000208_000223.jpg",
+        "frames_000224_000239.jpg",
+        "frames_000240_000255.jpg",
+        "frames_000256_000271.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a2325d607d6f4c3896e7f840bdffdbe1",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 416,
+      "end_frame": 420,
+      "review_window": [
+        404,
+        432
+      ],
+      "overlay_sheets": [
+        "frames_000400_000415.jpg",
+        "frames_000416_000431.jpg",
+        "frames_000432_000447.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7d386e6a8ab4471c96e426c1f1b9370e",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 420,
+      "end_frame": 423,
+      "review_window": [
+        408,
+        435
+      ],
+      "overlay_sheets": [
+        "frames_000400_000415.jpg",
+        "frames_000416_000431.jpg",
+        "frames_000432_000447.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "53a9cbccafc442bbbb4d0c26fe00fd8e",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 432,
+      "end_frame": 435,
+      "review_window": [
+        420,
+        447
+      ],
+      "overlay_sheets": [
+        "frames_000416_000431.jpg",
+        "frames_000432_000447.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "34e942c08c51482cadeae323de429f8d",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 478,
+      "end_frame": 483,
+      "review_window": [
+        466,
+        495
+      ],
+      "overlay_sheets": [
+        "frames_000464_000479.jpg",
+        "frames_000480_000495.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ddecab16bd36400dab098e111e2e923b",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 483,
+      "end_frame": 485,
+      "review_window": [
+        471,
+        497
+      ],
+      "overlay_sheets": [
+        "frames_000464_000479.jpg",
+        "frames_000480_000495.jpg",
+        "frames_000496_000511.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "8d4ce84afc8345d0a83238c580e83e1d",
+      "label": "kick_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 484,
+      "end_frame": 496,
+      "review_window": [
+        472,
+        508
+      ],
+      "overlay_sheets": [
+        "frames_000464_000479.jpg",
+        "frames_000480_000495.jpg",
+        "frames_000496_000511.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a3c156682d674b4baeeb35bedd8cf5de",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 641,
+      "end_frame": 645,
+      "review_window": [
+        629,
+        657
+      ],
+      "overlay_sheets": [
+        "frames_000624_000639.jpg",
+        "frames_000640_000655.jpg",
+        "frames_000656_000671.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c93e30603089442da1f3f78d2d76a33d",
+      "label": "kick_leg",
+      "fighter": "al_iaquinta",
+      "start_frame": 838,
+      "end_frame": 847,
+      "review_window": [
+        826,
+        859
+      ],
+      "overlay_sheets": [
+        "frames_000816_000831.jpg",
+        "frames_000832_000847.jpg",
+        "frames_000848_000863.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "2a3d1c8831e942b9bcd4ecce4bfa7376",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 881,
+      "end_frame": 884,
+      "review_window": [
+        869,
+        896
+      ],
+      "overlay_sheets": [
+        "frames_000864_000879.jpg",
+        "frames_000880_000895.jpg",
+        "frames_000896_000911.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b36cdee117c340feb82ac2b91a08b84d",
+      "label": "kick_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 885,
+      "end_frame": 898,
+      "review_window": [
+        873,
+        910
+      ],
+      "overlay_sheets": [
+        "frames_000864_000879.jpg",
+        "frames_000880_000895.jpg",
+        "frames_000896_000911.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "55afb3b7e5434f4daafdd5c608f4ccd2",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 1015,
+      "end_frame": 1023,
+      "review_window": [
+        1003,
+        1035
+      ],
+      "overlay_sheets": [
+        "frames_000992_001007.jpg",
+        "frames_001008_001023.jpg",
+        "frames_001024_001039.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6a96734974f24f2aa91aa833d63e7aef",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 1041,
+      "end_frame": 1045,
+      "review_window": [
+        1029,
+        1057
+      ],
+      "overlay_sheets": [
+        "frames_001024_001039.jpg",
+        "frames_001040_001055.jpg",
+        "frames_001056_001071.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "26819b90ef044266aaa241e3b2394ebd",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 1046,
+      "end_frame": 1052,
+      "review_window": [
+        1034,
+        1064
+      ],
+      "overlay_sheets": [
+        "frames_001024_001039.jpg",
+        "frames_001040_001055.jpg",
+        "frames_001056_001071.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "0b69c28732b140bb8150990da49132c7",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 1185,
+      "end_frame": 1192,
+      "review_window": [
+        1173,
+        1204
+      ],
+      "overlay_sheets": [
+        "frames_001168_001183.jpg",
+        "frames_001184_001199.jpg",
+        "frames_001200_001215.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "e6179ae672da4214b9069866ccc7dba4",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 1401,
+      "end_frame": 1413,
+      "review_window": [
+        1389,
+        1425
+      ],
+      "overlay_sheets": [
+        "frames_001376_001391.jpg",
+        "frames_001392_001407.jpg",
+        "frames_001408_001423.jpg",
+        "frames_001424_001439.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "055f11d5f3ee4ead8f6d616533db9267",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 1604,
+      "end_frame": 1612,
+      "review_window": [
+        1592,
+        1624
+      ],
+      "overlay_sheets": [
+        "frames_001584_001599.jpg",
+        "frames_001600_001615.jpg",
+        "frames_001616_001631.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "50b82fd4423245db947a1c97bc59010c",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 1692,
+      "end_frame": 1699,
+      "review_window": [
+        1680,
+        1711
+      ],
+      "overlay_sheets": [
+        "frames_001680_001695.jpg",
+        "frames_001696_001711.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a1821c2e83a44f95a0cd6b3d533436f2",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 1694,
+      "end_frame": 1700,
+      "review_window": [
+        1682,
+        1712
+      ],
+      "overlay_sheets": [
+        "frames_001680_001695.jpg",
+        "frames_001696_001711.jpg",
+        "frames_001712_001727.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "76d3eb4122ff4264aae5d94562682db5",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 1717,
+      "end_frame": 1724,
+      "review_window": [
+        1705,
+        1736
+      ],
+      "overlay_sheets": [
+        "frames_001696_001711.jpg",
+        "frames_001712_001727.jpg",
+        "frames_001728_001743.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d09ca9e9c4cf444796fc723ccc06a7a0",
+      "label": "punch_body",
+      "fighter": "al_iaquinta",
+      "start_frame": 1752,
+      "end_frame": 1766,
+      "review_window": [
+        1740,
+        1778
+      ],
+      "overlay_sheets": [
+        "frames_001728_001743.jpg",
+        "frames_001744_001759.jpg",
+        "frames_001760_001775.jpg",
+        "frames_001776_001791.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "2f711be5b0064431a2e0ca6a497522ec",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 1794,
+      "end_frame": 1802,
+      "review_window": [
+        1782,
+        1814
+      ],
+      "overlay_sheets": [
+        "frames_001776_001791.jpg",
+        "frames_001792_001807.jpg",
+        "frames_001808_001823.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f1ed5d2a0a6f4d32b152ecc336bd4b58",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 1806,
+      "end_frame": 1812,
+      "review_window": [
+        1794,
+        1824
+      ],
+      "overlay_sheets": [
+        "frames_001792_001807.jpg",
+        "frames_001808_001823.jpg",
+        "frames_001824_001839.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "407aed4f872148d7847f21bdcec38c08",
+      "label": "kick_body",
+      "fighter": "donald_cerrone",
+      "start_frame": 1812,
+      "end_frame": 1827,
+      "review_window": [
+        1800,
+        1839
+      ],
+      "overlay_sheets": [
+        "frames_001792_001807.jpg",
+        "frames_001808_001823.jpg",
+        "frames_001824_001839.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d7f0437dc1ec430a83caca7a35db3b57",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 1872,
+      "end_frame": 1877,
+      "review_window": [
+        1860,
+        1889
+      ],
+      "overlay_sheets": [
+        "frames_001856_001871.jpg",
+        "frames_001872_001887.jpg",
+        "frames_001888_001903.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "e589f4ce350945b7b2d16d3c42443d34",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 2057,
+      "end_frame": 2061,
+      "review_window": [
+        2045,
+        2073
+      ],
+      "overlay_sheets": [
+        "frames_002032_002047.jpg",
+        "frames_002048_002063.jpg",
+        "frames_002064_002079.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "cf21ad597eda4a26ab4055dda073ee03",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 2059,
+      "end_frame": 2065,
+      "review_window": [
+        2047,
+        2077
+      ],
+      "overlay_sheets": [
+        "frames_002032_002047.jpg",
+        "frames_002048_002063.jpg",
+        "frames_002064_002079.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "1b2a0ea5fcb64ff7a55c80f317d5448b",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 2134,
+      "end_frame": 2144,
+      "review_window": [
+        2122,
+        2156
+      ],
+      "overlay_sheets": [
+        "frames_002112_002127.jpg",
+        "frames_002128_002143.jpg",
+        "frames_002144_002159.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c6a5886bd4db4cf69d5021b85aea5549",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 2154,
+      "end_frame": 2165,
+      "review_window": [
+        2142,
+        2177
+      ],
+      "overlay_sheets": [
+        "frames_002128_002143.jpg",
+        "frames_002144_002159.jpg",
+        "frames_002160_002175.jpg",
+        "frames_002176_002191.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a0991efe3ba84f71a61e65c8ccef0e58",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 2231,
+      "end_frame": 2235,
+      "review_window": [
+        2219,
+        2247
+      ],
+      "overlay_sheets": [
+        "frames_002208_002223.jpg",
+        "frames_002224_002239.jpg",
+        "frames_002240_002255.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "0af4204afdc94773b1a93d09decbf0f3",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 2233,
+      "end_frame": 2238,
+      "review_window": [
+        2221,
+        2250
+      ],
+      "overlay_sheets": [
+        "frames_002208_002223.jpg",
+        "frames_002224_002239.jpg",
+        "frames_002240_002255.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b4b157df29c1418bb5a3124ac16947a3",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 2242,
+      "end_frame": 2249,
+      "review_window": [
+        2230,
+        2261
+      ],
+      "overlay_sheets": [
+        "frames_002224_002239.jpg",
+        "frames_002240_002255.jpg",
+        "frames_002256_002271.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "e241ccfc521f4924bf10b92c11d4daae",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 2309,
+      "end_frame": 2312,
+      "review_window": [
+        2297,
+        2324
+      ],
+      "overlay_sheets": [
+        "frames_002288_002303.jpg",
+        "frames_002304_002319.jpg",
+        "frames_002320_002335.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "fe4c7faca6ca4ec6875a342e59f35bf0",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 2320,
+      "end_frame": 2324,
+      "review_window": [
+        2308,
+        2336
+      ],
+      "overlay_sheets": [
+        "frames_002304_002319.jpg",
+        "frames_002320_002335.jpg",
+        "frames_002336_002351.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c164648251e743d6b698b5f39fee7251",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 2328,
+      "end_frame": 2332,
+      "review_window": [
+        2316,
+        2344
+      ],
+      "overlay_sheets": [
+        "frames_002304_002319.jpg",
+        "frames_002320_002335.jpg",
+        "frames_002336_002351.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "24a964e1a471454f8b2dd09d92417f14",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 2350,
+      "end_frame": 2353,
+      "review_window": [
+        2338,
+        2365
+      ],
+      "overlay_sheets": [
+        "frames_002336_002351.jpg",
+        "frames_002352_002367.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "8ee315bbe13849ccb593bf13f2478604",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 2446,
+      "end_frame": 2449,
+      "review_window": [
+        2434,
+        2461
+      ],
+      "overlay_sheets": [
+        "frames_002432_002447.jpg",
+        "frames_002448_002463.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "94d27b8a8de74d489d37b1ef59424aff",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 2451,
+      "end_frame": 2457,
+      "review_window": [
+        2439,
+        2469
+      ],
+      "overlay_sheets": [
+        "frames_002432_002447.jpg",
+        "frames_002448_002463.jpg",
+        "frames_002464_002479.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d7b576d69ac74885abcb00db4ebc0e67",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 2575,
+      "end_frame": 2581,
+      "review_window": [
+        2563,
+        2593
+      ],
+      "overlay_sheets": [
+        "frames_002560_002575.jpg",
+        "frames_002576_002591.jpg",
+        "frames_002592_002607.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "763f6a0f3f8a4886b38d378819ff77c4",
+      "label": "other_strike",
+      "fighter": "donald_cerrone",
+      "start_frame": 2699,
+      "end_frame": 2707,
+      "review_window": [
+        2687,
+        2719
+      ],
+      "overlay_sheets": [
+        "frames_002672_002687.jpg",
+        "frames_002688_002703.jpg",
+        "frames_002704_002719.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "86de854850034641a5fb59d317922eda",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 2757,
+      "end_frame": 2762,
+      "review_window": [
+        2745,
+        2774
+      ],
+      "overlay_sheets": [
+        "frames_002736_002751.jpg",
+        "frames_002752_002767.jpg",
+        "frames_002768_002783.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "1b4d85c733dd4163834d1c69bb84351b",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 2870,
+      "end_frame": 2872,
+      "review_window": [
+        2858,
+        2884
+      ],
+      "overlay_sheets": [
+        "frames_002848_002863.jpg",
+        "frames_002864_002879.jpg",
+        "frames_002880_002895.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f6a95c8db9584a6993297998156ad970",
+      "label": "other_strike",
+      "fighter": "donald_cerrone",
+      "start_frame": 2876,
+      "end_frame": 2882,
+      "review_window": [
+        2864,
+        2894
+      ],
+      "overlay_sheets": [
+        "frames_002864_002879.jpg",
+        "frames_002880_002895.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f9f44f85d32448119494a3525464e17a",
+      "label": "kick_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 2998,
+      "end_frame": 3013,
+      "review_window": [
+        2986,
+        3025
+      ],
+      "overlay_sheets": [
+        "frames_002976_002991.jpg",
+        "frames_002992_003007.jpg",
+        "frames_003008_003023.jpg",
+        "frames_003024_003039.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4308826b946e40ff92b71f13cd6b084b",
+      "label": "kick_leg",
+      "fighter": "donald_cerrone",
+      "start_frame": 3097,
+      "end_frame": 3112,
+      "review_window": [
+        3085,
+        3124
+      ],
+      "overlay_sheets": [
+        "frames_003072_003087.jpg",
+        "frames_003088_003103.jpg",
+        "frames_003104_003119.jpg",
+        "frames_003120_003135.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "249f033f405c4914af3e3d6103783bfd",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 3230,
+      "end_frame": 3235,
+      "review_window": [
+        3218,
+        3247
+      ],
+      "overlay_sheets": [
+        "frames_003216_003231.jpg",
+        "frames_003232_003247.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f76f94b4d2554bb38e3f0cab9d756dbe",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 3234,
+      "end_frame": 3238,
+      "review_window": [
+        3222,
+        3250
+      ],
+      "overlay_sheets": [
+        "frames_003216_003231.jpg",
+        "frames_003232_003247.jpg",
+        "frames_003248_003263.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "3a7c8f481cbc4c03a8c93a532780e385",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 3369,
+      "end_frame": 3372,
+      "review_window": [
+        3357,
+        3384
+      ],
+      "overlay_sheets": [
+        "frames_003344_003359.jpg",
+        "frames_003360_003375.jpg",
+        "frames_003376_003391.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d27e7437ac5c4331ad840095a28e36aa",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 3372,
+      "end_frame": 3375,
+      "review_window": [
+        3360,
+        3387
+      ],
+      "overlay_sheets": [
+        "frames_003360_003375.jpg",
+        "frames_003376_003391.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ea3485ddb09f4e0389370e4d23d0cd09",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 3375,
+      "end_frame": 3377,
+      "review_window": [
+        3363,
+        3389
+      ],
+      "overlay_sheets": [
+        "frames_003360_003375.jpg",
+        "frames_003376_003391.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "5219855743a743cca0f467eff5c0e98c",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 3424,
+      "end_frame": 3426,
+      "review_window": [
+        3412,
+        3438
+      ],
+      "overlay_sheets": [
+        "frames_003408_003423.jpg",
+        "frames_003424_003439.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "1fecba63c27642c0814a85b9f63229f0",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 3427,
+      "end_frame": 3429,
+      "review_window": [
+        3415,
+        3441
+      ],
+      "overlay_sheets": [
+        "frames_003408_003423.jpg",
+        "frames_003424_003439.jpg",
+        "frames_003440_003455.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ce0dbd5ae2f9409a98246adad6662c50",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 3430,
+      "end_frame": 3434,
+      "review_window": [
+        3418,
+        3446
+      ],
+      "overlay_sheets": [
+        "frames_003408_003423.jpg",
+        "frames_003424_003439.jpg",
+        "frames_003440_003455.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "56cbd3ae4fe048a7a35e95b42eab8c97",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 3478,
+      "end_frame": 3485,
+      "review_window": [
+        3466,
+        3497
+      ],
+      "overlay_sheets": [
+        "frames_003456_003471.jpg",
+        "frames_003472_003487.jpg",
+        "frames_003488_003503.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "924c2a69fd514bd1b53d526592303491",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 3490,
+      "end_frame": 3495,
+      "review_window": [
+        3478,
+        3507
+      ],
+      "overlay_sheets": [
+        "frames_003472_003487.jpg",
+        "frames_003488_003503.jpg",
+        "frames_003504_003519.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "00a19d7de36a457db7b9993d7eac6ac7",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 3575,
+      "end_frame": 3579,
+      "review_window": [
+        3563,
+        3591
+      ],
+      "overlay_sheets": [
+        "frames_003552_003567.jpg",
+        "frames_003568_003583.jpg",
+        "frames_003584_003599.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "89b46fd5b82d47e78bb7d643873eddbd",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 3618,
+      "end_frame": 3623,
+      "review_window": [
+        3606,
+        3635
+      ],
+      "overlay_sheets": [
+        "frames_003600_003615.jpg",
+        "frames_003616_003631.jpg",
+        "frames_003632_003647.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "e2553f3e0bef4690897f405e375dda17",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 3691,
+      "end_frame": 3695,
+      "review_window": [
+        3679,
+        3707
+      ],
+      "overlay_sheets": [
+        "frames_003664_003679.jpg",
+        "frames_003680_003695.jpg",
+        "frames_003696_003711.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "00d9708e50514bcbba5c3c0d914d104d",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 3693,
+      "end_frame": 3696,
+      "review_window": [
+        3681,
+        3708
+      ],
+      "overlay_sheets": [
+        "frames_003680_003695.jpg",
+        "frames_003696_003711.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "54b9d8e66126422d9841ec40462a888a",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 3837,
+      "end_frame": 3845,
+      "review_window": [
+        3825,
+        3857
+      ],
+      "overlay_sheets": [
+        "frames_003824_003839.jpg",
+        "frames_003840_003855.jpg",
+        "frames_003856_003871.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6d90a6296eff45368b896345a7e9971c",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 4031,
+      "end_frame": 4035,
+      "review_window": [
+        4019,
+        4047
+      ],
+      "overlay_sheets": [
+        "frames_004016_004031.jpg",
+        "frames_004032_004047.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7bb3ac0796f64b3e8b3f3a60a8ed6463",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 4120,
+      "end_frame": 4124,
+      "review_window": [
+        4108,
+        4136
+      ],
+      "overlay_sheets": [
+        "frames_004096_004111.jpg",
+        "frames_004112_004127.jpg",
+        "frames_004128_004143.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "48c42a30e9a24904826dd952e5208cb8",
+      "label": "punch_body",
+      "fighter": "al_iaquinta",
+      "start_frame": 4124,
+      "end_frame": 4128,
+      "review_window": [
+        4112,
+        4140
+      ],
+      "overlay_sheets": [
+        "frames_004112_004127.jpg",
+        "frames_004128_004143.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "3a241963c8c1402ca3811b0fbd7a7e5c",
+      "label": "kick_body",
+      "fighter": "donald_cerrone",
+      "start_frame": 4140,
+      "end_frame": 4153,
+      "review_window": [
+        4128,
+        4165
+      ],
+      "overlay_sheets": [
+        "frames_004128_004143.jpg",
+        "frames_004144_004159.jpg",
+        "frames_004160_004175.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "9b2c112809a14d7686f2f61db5c85726",
+      "label": "kick_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 4313,
+      "end_frame": 4318,
+      "review_window": [
+        4301,
+        4330
+      ],
+      "overlay_sheets": [
+        "frames_004288_004303.jpg",
+        "frames_004304_004319.jpg",
+        "frames_004320_004335.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "3c898f20f7dd478f8673cc2a83fc82e2",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 4333,
+      "end_frame": 4335,
+      "review_window": [
+        4321,
+        4347
+      ],
+      "overlay_sheets": [
+        "frames_004320_004335.jpg",
+        "frames_004336_004351.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "1c0cd1c4b14d4cfe8f121f5b447838b8",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 4443,
+      "end_frame": 4446,
+      "review_window": [
+        4431,
+        4458
+      ],
+      "overlay_sheets": [
+        "frames_004416_004431.jpg",
+        "frames_004432_004447.jpg",
+        "frames_004448_004463.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ab1ce692d41c44f99858b3d78a11e478",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 4447,
+      "end_frame": 4449,
+      "review_window": [
+        4435,
+        4461
+      ],
+      "overlay_sheets": [
+        "frames_004432_004447.jpg",
+        "frames_004448_004463.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "1f582278488f4db5ac659f1a9e711627",
+      "label": "kick_leg",
+      "fighter": "donald_cerrone",
+      "start_frame": 4450,
+      "end_frame": 4458,
+      "review_window": [
+        4438,
+        4470
+      ],
+      "overlay_sheets": [
+        "frames_004432_004447.jpg",
+        "frames_004448_004463.jpg",
+        "frames_004464_004479.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "60656f7ad7a34bdfb42de865ca0624df",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 4518,
+      "end_frame": 4521,
+      "review_window": [
+        4506,
+        4533
+      ],
+      "overlay_sheets": [
+        "frames_004496_004511.jpg",
+        "frames_004512_004527.jpg",
+        "frames_004528_004543.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "083c8a1bb5d2491db90cc9942c35d9ea",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 4521,
+      "end_frame": 4524,
+      "review_window": [
+        4509,
+        4536
+      ],
+      "overlay_sheets": [
+        "frames_004496_004511.jpg",
+        "frames_004512_004527.jpg",
+        "frames_004528_004543.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "acc0bd4cf7214c998ff39bdb8b51371b",
+      "label": "kick_leg",
+      "fighter": "al_iaquinta",
+      "start_frame": 4524,
+      "end_frame": 4531,
+      "review_window": [
+        4512,
+        4543
+      ],
+      "overlay_sheets": [
+        "frames_004512_004527.jpg",
+        "frames_004528_004543.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "79be1b1fbed442a1bc44dfd61bfc388c",
+      "label": "kick_leg",
+      "fighter": "donald_cerrone",
+      "start_frame": 4613,
+      "end_frame": 4617,
+      "review_window": [
+        4601,
+        4629
+      ],
+      "overlay_sheets": [
+        "frames_004592_004607.jpg",
+        "frames_004608_004623.jpg",
+        "frames_004624_004639.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "9805bbd2afcc4d5687cf1d6fbbeb1146",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 4722,
+      "end_frame": 4725,
+      "review_window": [
+        4710,
+        4737
+      ],
+      "overlay_sheets": [
+        "frames_004704_004719.jpg",
+        "frames_004720_004735.jpg",
+        "frames_004736_004751.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "274be02b35ee4fcb98a1df273f23eca8",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 4723,
+      "end_frame": 4725,
+      "review_window": [
+        4711,
+        4737
+      ],
+      "overlay_sheets": [
+        "frames_004704_004719.jpg",
+        "frames_004720_004735.jpg",
+        "frames_004736_004751.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "199afda8e4ec478b8e5f7db0e3c961bf",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 4725,
+      "end_frame": 4728,
+      "review_window": [
+        4713,
+        4740
+      ],
+      "overlay_sheets": [
+        "frames_004704_004719.jpg",
+        "frames_004720_004735.jpg",
+        "frames_004736_004751.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "05f221c5c1174e72959c874856cdd88c",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 4725,
+      "end_frame": 4728,
+      "review_window": [
+        4713,
+        4740
+      ],
+      "overlay_sheets": [
+        "frames_004704_004719.jpg",
+        "frames_004720_004735.jpg",
+        "frames_004736_004751.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "82fef814d8ec4771b4eb92fd483e1b08",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 4865,
+      "end_frame": 4867,
+      "review_window": [
+        4853,
+        4879
+      ],
+      "overlay_sheets": [
+        "frames_004848_004863.jpg",
+        "frames_004864_004879.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "89d87cb8ca814b2ea9f18f900f561c7c",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 4868,
+      "end_frame": 4871,
+      "review_window": [
+        4856,
+        4883
+      ],
+      "overlay_sheets": [
+        "frames_004848_004863.jpg",
+        "frames_004864_004879.jpg",
+        "frames_004880_004895.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "e07d2a04abb540709e3f288fadd445b6",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 4952,
+      "end_frame": 4956,
+      "review_window": [
+        4940,
+        4968
+      ],
+      "overlay_sheets": [
+        "frames_004928_004943.jpg",
+        "frames_004944_004959.jpg",
+        "frames_004960_004975.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6e6e98b6fc5a4bf4ba00d70990d6fc82",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 4957,
+      "end_frame": 4959,
+      "review_window": [
+        4945,
+        4971
+      ],
+      "overlay_sheets": [
+        "frames_004944_004959.jpg",
+        "frames_004960_004975.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "5822327daddb4ca1bf0a6492b0af3665",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 4959,
+      "end_frame": 4964,
+      "review_window": [
+        4947,
+        4976
+      ],
+      "overlay_sheets": [
+        "frames_004944_004959.jpg",
+        "frames_004960_004975.jpg",
+        "frames_004976_004991.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4795296dacb64ff2b503c56c305bcd2d",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 5048,
+      "end_frame": 5051,
+      "review_window": [
+        5036,
+        5063
+      ],
+      "overlay_sheets": [
+        "frames_005024_005039.jpg",
+        "frames_005040_005055.jpg",
+        "frames_005056_005071.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4ea99bbd7d1f45f2bded91a4f6a0394d",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 5051,
+      "end_frame": 5055,
+      "review_window": [
+        5039,
+        5067
+      ],
+      "overlay_sheets": [
+        "frames_005024_005039.jpg",
+        "frames_005040_005055.jpg",
+        "frames_005056_005071.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a0efc85ade1a4c748d384ec8210ce279",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 5064,
+      "end_frame": 5067,
+      "review_window": [
+        5052,
+        5079
+      ],
+      "overlay_sheets": [
+        "frames_005040_005055.jpg",
+        "frames_005056_005071.jpg",
+        "frames_005072_005087.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "e6d116a9e52a490c9262789a832de130",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 5067,
+      "end_frame": 5070,
+      "review_window": [
+        5055,
+        5082
+      ],
+      "overlay_sheets": [
+        "frames_005040_005055.jpg",
+        "frames_005056_005071.jpg",
+        "frames_005072_005087.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "de4e78848ddb4209abcd829998e9b6e3",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 5278,
+      "end_frame": 5286,
+      "review_window": [
+        5266,
+        5298
+      ],
+      "overlay_sheets": [
+        "frames_005264_005279.jpg",
+        "frames_005280_005295.jpg",
+        "frames_005296_005311.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "5329204fd0374c5c9af4d07e5fa68f9a",
+      "label": "kick_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 5526,
+      "end_frame": 5543,
+      "review_window": [
+        5514,
+        5555
+      ],
+      "overlay_sheets": [
+        "frames_005504_005519.jpg",
+        "frames_005520_005535.jpg",
+        "frames_005536_005551.jpg",
+        "frames_005552_005567.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "513882c9daeb4d278c5dbaa5ae8b0b68",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 5583,
+      "end_frame": 5593,
+      "review_window": [
+        5571,
+        5605
+      ],
+      "overlay_sheets": [
+        "frames_005568_005583.jpg",
+        "frames_005584_005599.jpg",
+        "frames_005600_005615.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4490200cf7e0437fae2f5e868b8c4964",
+      "label": "kick_body",
+      "fighter": "donald_cerrone",
+      "start_frame": 5629,
+      "end_frame": 5637,
+      "review_window": [
+        5617,
+        5649
+      ],
+      "overlay_sheets": [
+        "frames_005616_005631.jpg",
+        "frames_005632_005647.jpg",
+        "frames_005648_005663.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4eaefd9716dd48c5bffdbd85c898231f",
+      "label": "kick_leg",
+      "fighter": "al_iaquinta",
+      "start_frame": 5718,
+      "end_frame": 5727,
+      "review_window": [
+        5706,
+        5739
+      ],
+      "overlay_sheets": [
+        "frames_005696_005711.jpg",
+        "frames_005712_005727.jpg",
+        "frames_005728_005743.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "21ff080d179740168d16d27c526e5469",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 5828,
+      "end_frame": 5835,
+      "review_window": [
+        5816,
+        5847
+      ],
+      "overlay_sheets": [
+        "frames_005808_005823.jpg",
+        "frames_005824_005839.jpg",
+        "frames_005840_005855.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "764db8807c5b49a2b3e794f35b954c82",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 5839,
+      "end_frame": 5844,
+      "review_window": [
+        5827,
+        5856
+      ],
+      "overlay_sheets": [
+        "frames_005824_005839.jpg",
+        "frames_005840_005855.jpg",
+        "frames_005856_005871.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "bcf37c16c52d457f8e3cc4053ba92224",
+      "label": "punch_body",
+      "fighter": "al_iaquinta",
+      "start_frame": 5844,
+      "end_frame": 5849,
+      "review_window": [
+        5832,
+        5861
+      ],
+      "overlay_sheets": [
+        "frames_005824_005839.jpg",
+        "frames_005840_005855.jpg",
+        "frames_005856_005871.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7a3cff05f2754a1ba329d830e8993547",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 5885,
+      "end_frame": 5891,
+      "review_window": [
+        5873,
+        5903
+      ],
+      "overlay_sheets": [
+        "frames_005872_005887.jpg",
+        "frames_005888_005903.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4fa78b20d4f240039435355c8778cb15",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 5894,
+      "end_frame": 5897,
+      "review_window": [
+        5882,
+        5909
+      ],
+      "overlay_sheets": [
+        "frames_005872_005887.jpg",
+        "frames_005888_005903.jpg",
+        "frames_005904_005919.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "5f82210284e740c3a976cd81eed0e61d",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 5902,
+      "end_frame": 5905,
+      "review_window": [
+        5890,
+        5917
+      ],
+      "overlay_sheets": [
+        "frames_005888_005903.jpg",
+        "frames_005904_005919.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "386c01cdea2f48a3b2d96c89aed663f1",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 6038,
+      "end_frame": 6041,
+      "review_window": [
+        6026,
+        6053
+      ],
+      "overlay_sheets": [
+        "frames_006016_006031.jpg",
+        "frames_006032_006047.jpg",
+        "frames_006048_006063.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "9f81419a38be4315a2fe3e9d8d8ecea5",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 6061,
+      "end_frame": 6063,
+      "review_window": [
+        6049,
+        6075
+      ],
+      "overlay_sheets": [
+        "frames_006048_006063.jpg",
+        "frames_006064_006079.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f4595d7ebe7843fe937f727684194cd7",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 6138,
+      "end_frame": 6142,
+      "review_window": [
+        6126,
+        6154
+      ],
+      "overlay_sheets": [
+        "frames_006112_006127.jpg",
+        "frames_006128_006143.jpg",
+        "frames_006144_006159.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a6e43f43ffc946ec873b526bc085d816",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 6143,
+      "end_frame": 6145,
+      "review_window": [
+        6131,
+        6157
+      ],
+      "overlay_sheets": [
+        "frames_006128_006143.jpg",
+        "frames_006144_006159.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "5e47abd100a045f0a8c3ae9ecfbb94d8",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 6146,
+      "end_frame": 6150,
+      "review_window": [
+        6134,
+        6162
+      ],
+      "overlay_sheets": [
+        "frames_006128_006143.jpg",
+        "frames_006144_006159.jpg",
+        "frames_006160_006175.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "3c939b2551f94239bf431a10f817da5b",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 6193,
+      "end_frame": 6198,
+      "review_window": [
+        6181,
+        6210
+      ],
+      "overlay_sheets": [
+        "frames_006176_006191.jpg",
+        "frames_006192_006207.jpg",
+        "frames_006208_006223.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "cbe9f55e3154485988d2840c55eae6cc",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 6207,
+      "end_frame": 6211,
+      "review_window": [
+        6195,
+        6223
+      ],
+      "overlay_sheets": [
+        "frames_006192_006207.jpg",
+        "frames_006208_006223.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ac23be0b95d54cc0a056bae4bb62344d",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 6213,
+      "end_frame": 6217,
+      "review_window": [
+        6201,
+        6229
+      ],
+      "overlay_sheets": [
+        "frames_006192_006207.jpg",
+        "frames_006208_006223.jpg",
+        "frames_006224_006239.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c8021f312eab48a39a7a69f0503aa223",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 6229,
+      "end_frame": 6234,
+      "review_window": [
+        6217,
+        6246
+      ],
+      "overlay_sheets": [
+        "frames_006208_006223.jpg",
+        "frames_006224_006239.jpg",
+        "frames_006240_006255.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "14d44b147d0d49409919a5de8364d455",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 6234,
+      "end_frame": 6239,
+      "review_window": [
+        6222,
+        6251
+      ],
+      "overlay_sheets": [
+        "frames_006208_006223.jpg",
+        "frames_006224_006239.jpg",
+        "frames_006240_006255.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7d1949a676d34b488b481424bb1b8bfd",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 6239,
+      "end_frame": 6241,
+      "review_window": [
+        6227,
+        6253
+      ],
+      "overlay_sheets": [
+        "frames_006224_006239.jpg",
+        "frames_006240_006255.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "e87b230b0ca94ab58a6a99049c3bd3e1",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 6242,
+      "end_frame": 6245,
+      "review_window": [
+        6230,
+        6257
+      ],
+      "overlay_sheets": [
+        "frames_006224_006239.jpg",
+        "frames_006240_006255.jpg",
+        "frames_006256_006271.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "89223085d1114286a8eff6c29ec7afbc",
+      "label": "punch_body",
+      "fighter": "al_iaquinta",
+      "start_frame": 6245,
+      "end_frame": 6247,
+      "review_window": [
+        6233,
+        6259
+      ],
+      "overlay_sheets": [
+        "frames_006224_006239.jpg",
+        "frames_006240_006255.jpg",
+        "frames_006256_006271.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b7d41b8c6cca48b8a14e79c66181cdae",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 6258,
+      "end_frame": 6261,
+      "review_window": [
+        6246,
+        6273
+      ],
+      "overlay_sheets": [
+        "frames_006240_006255.jpg",
+        "frames_006256_006271.jpg",
+        "frames_006272_006287.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "61e95752e4a648dcae2444eb0f44f5af",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 6261,
+      "end_frame": 6263,
+      "review_window": [
+        6249,
+        6275
+      ],
+      "overlay_sheets": [
+        "frames_006240_006255.jpg",
+        "frames_006256_006271.jpg",
+        "frames_006272_006287.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "8e795e472f764b4ca1a63ce7bf026a6c",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 6263,
+      "end_frame": 6265,
+      "review_window": [
+        6251,
+        6277
+      ],
+      "overlay_sheets": [
+        "frames_006240_006255.jpg",
+        "frames_006256_006271.jpg",
+        "frames_006272_006287.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ef7460b1c05d46bbb89eadcd1e42475e",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 6648,
+      "end_frame": 6658,
+      "review_window": [
+        6636,
+        6670
+      ],
+      "overlay_sheets": [
+        "frames_006624_006639.jpg",
+        "frames_006640_006655.jpg",
+        "frames_006656_006671.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "0c8d4625b8a84a1493d83fb82a2bca48",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 6667,
+      "end_frame": 6675,
+      "review_window": [
+        6655,
+        6687
+      ],
+      "overlay_sheets": [
+        "frames_006640_006655.jpg",
+        "frames_006656_006671.jpg",
+        "frames_006672_006687.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6c0c62f2f8ea47d590e0fd8bb905d3a3",
+      "label": "kick_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 6738,
+      "end_frame": 6748,
+      "review_window": [
+        6726,
+        6760
+      ],
+      "overlay_sheets": [
+        "frames_006720_006735.jpg",
+        "frames_006736_006751.jpg",
+        "frames_006752_006767.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ea9c2050bbae4091a5ebde3b924f8c05",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 6952,
+      "end_frame": 6957,
+      "review_window": [
+        6940,
+        6969
+      ],
+      "overlay_sheets": [
+        "frames_006928_006943.jpg",
+        "frames_006944_006959.jpg",
+        "frames_006960_006975.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "26afd9cc29f04ccd92acc3189f100669",
+      "label": "kick_body",
+      "fighter": "donald_cerrone",
+      "start_frame": 6958,
+      "end_frame": 6968,
+      "review_window": [
+        6946,
+        6980
+      ],
+      "overlay_sheets": [
+        "frames_006944_006959.jpg",
+        "frames_006960_006975.jpg",
+        "frames_006976_006991.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "961be287d8764f4cb3d38b9f52475f1c",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 6998,
+      "end_frame": 7002,
+      "review_window": [
+        6986,
+        7014
+      ],
+      "overlay_sheets": [
+        "frames_006976_006991.jpg",
+        "frames_006992_007007.jpg",
+        "frames_007008_007023.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d178fd13ece74546a9c4daade7088ffe",
+      "label": "kick_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 7003,
+      "end_frame": 7009,
+      "review_window": [
+        6991,
+        7021
+      ],
+      "overlay_sheets": [
+        "frames_006976_006991.jpg",
+        "frames_006992_007007.jpg",
+        "frames_007008_007023.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6b659063e7114cfe8606d088e8fff7f7",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 7049,
+      "end_frame": 7052,
+      "review_window": [
+        7037,
+        7064
+      ],
+      "overlay_sheets": [
+        "frames_007024_007039.jpg",
+        "frames_007040_007055.jpg",
+        "frames_007056_007071.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "bd44659efb8e4998967856d504dbbea9",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 7155,
+      "end_frame": 7158,
+      "review_window": [
+        7143,
+        7170
+      ],
+      "overlay_sheets": [
+        "frames_007136_007151.jpg",
+        "frames_007152_007167.jpg",
+        "frames_007168_007183.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "11e243ccd5b34f4bb3bf65e2e96fe62f",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 7158,
+      "end_frame": 7161,
+      "review_window": [
+        7146,
+        7173
+      ],
+      "overlay_sheets": [
+        "frames_007136_007151.jpg",
+        "frames_007152_007167.jpg",
+        "frames_007168_007183.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "fa8164689bdd466b8f4fe06d1e3588c6",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 7160,
+      "end_frame": 7163,
+      "review_window": [
+        7148,
+        7175
+      ],
+      "overlay_sheets": [
+        "frames_007136_007151.jpg",
+        "frames_007152_007167.jpg",
+        "frames_007168_007183.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "2ccaf8529b0f452c80a82d784b296034",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 7210,
+      "end_frame": 7217,
+      "review_window": [
+        7198,
+        7229
+      ],
+      "overlay_sheets": [
+        "frames_007184_007199.jpg",
+        "frames_007200_007215.jpg",
+        "frames_007216_007231.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "185bab85e3e947c1a8cea9b1c8e39d57",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 7422,
+      "end_frame": 7426,
+      "review_window": [
+        7410,
+        7438
+      ],
+      "overlay_sheets": [
+        "frames_007408_007423.jpg",
+        "frames_007424_007439.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b24fb685c2a747a48f2ce96e78486c4a",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 7449,
+      "end_frame": 7452,
+      "review_window": [
+        7437,
+        7464
+      ],
+      "overlay_sheets": [
+        "frames_007424_007439.jpg",
+        "frames_007440_007455.jpg",
+        "frames_007456_007471.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "bdb2375ee5ea47b096a71d2798862bd3",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 7505,
+      "end_frame": 7508,
+      "review_window": [
+        7493,
+        7520
+      ],
+      "overlay_sheets": [
+        "frames_007488_007503.jpg",
+        "frames_007504_007519.jpg",
+        "frames_007520_007535.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "2023a6f2072245f2a5351185497b4bc8",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 7595,
+      "end_frame": 7601,
+      "review_window": [
+        7583,
+        7613
+      ],
+      "overlay_sheets": [
+        "frames_007568_007583.jpg",
+        "frames_007584_007599.jpg",
+        "frames_007600_007615.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "753b62c84a4f44f48652f8ed1cacde66",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 7743,
+      "end_frame": 7746,
+      "review_window": [
+        7731,
+        7758
+      ],
+      "overlay_sheets": [
+        "frames_007728_007743.jpg",
+        "frames_007744_007759.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "1e53028dcb2649039ffee4882c818c97",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 7749,
+      "end_frame": 7753,
+      "review_window": [
+        7737,
+        7765
+      ],
+      "overlay_sheets": [
+        "frames_007728_007743.jpg",
+        "frames_007744_007759.jpg",
+        "frames_007760_007775.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "43474ce76be8414aafbffe4e134cf71b",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 7866,
+      "end_frame": 7869,
+      "review_window": [
+        7854,
+        7881
+      ],
+      "overlay_sheets": [
+        "frames_007840_007855.jpg",
+        "frames_007856_007871.jpg",
+        "frames_007872_007887.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "792deb7d0a47408aa39c56bfee542c68",
+      "label": "kick_body",
+      "fighter": "donald_cerrone",
+      "start_frame": 7869,
+      "end_frame": 7876,
+      "review_window": [
+        7857,
+        7888
+      ],
+      "overlay_sheets": [
+        "frames_007856_007871.jpg",
+        "frames_007872_007887.jpg",
+        "frames_007888_007903.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "1ef7f1b1c1ad4fdaa75678d76f88a00b",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 7870,
+      "end_frame": 7874,
+      "review_window": [
+        7858,
+        7886
+      ],
+      "overlay_sheets": [
+        "frames_007856_007871.jpg",
+        "frames_007872_007887.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ca744a45c06f4d42bc332eeb3bbb9773",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 7878,
+      "end_frame": 7881,
+      "review_window": [
+        7866,
+        7893
+      ],
+      "overlay_sheets": [
+        "frames_007856_007871.jpg",
+        "frames_007872_007887.jpg",
+        "frames_007888_007903.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c3bb9256cda94d24807e3ccfaebe3d7a",
+      "label": "kick_body",
+      "fighter": "donald_cerrone",
+      "start_frame": 7952,
+      "end_frame": 7968,
+      "review_window": [
+        7940,
+        7980
+      ],
+      "overlay_sheets": [
+        "frames_007936_007951.jpg",
+        "frames_007952_007967.jpg",
+        "frames_007968_007983.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "dfb749b33b044e0a8101af582da17564",
+      "label": "kick_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 8149,
+      "end_frame": 8169,
+      "review_window": [
+        8137,
+        8181
+      ],
+      "overlay_sheets": [
+        "frames_008128_008143.jpg",
+        "frames_008144_008159.jpg",
+        "frames_008160_008175.jpg",
+        "frames_008176_008191.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "39856847cf0a41d0a7e0836a9c2159d3",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 8247,
+      "end_frame": 8250,
+      "review_window": [
+        8235,
+        8262
+      ],
+      "overlay_sheets": [
+        "frames_008224_008239.jpg",
+        "frames_008240_008255.jpg",
+        "frames_008256_008271.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "64bdf861bc8a42c7b5a18b93d5a61969",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "start_frame": 8251,
+      "end_frame": 8255,
+      "review_window": [
+        8239,
+        8267
+      ],
+      "overlay_sheets": [
+        "frames_008224_008239.jpg",
+        "frames_008240_008255.jpg",
+        "frames_008256_008271.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "e9f1d2c4ad944f9f871ae852b984911b",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 8705,
+      "end_frame": 8708,
+      "review_window": [
+        8693,
+        8720
+      ],
+      "overlay_sheets": [
+        "frames_008688_008703.jpg",
+        "frames_008704_008719.jpg",
+        "frames_008720_008735.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "bd82db4e10764c1fae34bb4754d942ad",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 8779,
+      "end_frame": 8783,
+      "review_window": [
+        8767,
+        8795
+      ],
+      "overlay_sheets": [
+        "frames_008752_008767.jpg",
+        "frames_008768_008783.jpg",
+        "frames_008784_008799.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7c9b192008db41fb83cde0703d2e1654",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 8784,
+      "end_frame": 8786,
+      "review_window": [
+        8772,
+        8798
+      ],
+      "overlay_sheets": [
+        "frames_008768_008783.jpg",
+        "frames_008784_008799.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "400c9167c938402c9c469bc6fd4e47a4",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 8824,
+      "end_frame": 8828,
+      "review_window": [
+        8812,
+        8840
+      ],
+      "overlay_sheets": [
+        "frames_008800_008815.jpg",
+        "frames_008816_008831.jpg",
+        "frames_008832_008847.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4a16380db5aa453ab716f5769bee36e1",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 8853,
+      "end_frame": 8855,
+      "review_window": [
+        8841,
+        8867
+      ],
+      "overlay_sheets": [
+        "frames_008832_008847.jpg",
+        "frames_008848_008863.jpg",
+        "frames_008864_008879.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "82d4bf376c3f4ab299fa6f4ff28c3195",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 8862,
+      "end_frame": 8866,
+      "review_window": [
+        8850,
+        8878
+      ],
+      "overlay_sheets": [
+        "frames_008848_008863.jpg",
+        "frames_008864_008879.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6d03bec8a1e64272b07e9573550d42b2",
+      "label": "punch_body",
+      "fighter": "donald_cerrone",
+      "start_frame": 8873,
+      "end_frame": 8875,
+      "review_window": [
+        8861,
+        8887
+      ],
+      "overlay_sheets": [
+        "frames_008848_008863.jpg",
+        "frames_008864_008879.jpg",
+        "frames_008880_008895.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "04714403ae524c93939bc3a122b17750",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 8880,
+      "end_frame": 8883,
+      "review_window": [
+        8868,
+        8895
+      ],
+      "overlay_sheets": [
+        "frames_008864_008879.jpg",
+        "frames_008880_008895.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "617106f1593c4b5cbb90e0ab333a97e7",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 8892,
+      "end_frame": 8896,
+      "review_window": [
+        8880,
+        8908
+      ],
+      "overlay_sheets": [
+        "frames_008880_008895.jpg",
+        "frames_008896_008911.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "79561a2f77c24e788bab60320df07bc8",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 8904,
+      "end_frame": 8906,
+      "review_window": [
+        8892,
+        8918
+      ],
+      "overlay_sheets": [
+        "frames_008880_008895.jpg",
+        "frames_008896_008911.jpg",
+        "frames_008912_008927.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b60495a014b64b0cb2a9303b7c57a349",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 8920,
+      "end_frame": 8923,
+      "review_window": [
+        8908,
+        8935
+      ],
+      "overlay_sheets": [
+        "frames_008896_008911.jpg",
+        "frames_008912_008927.jpg",
+        "frames_008928_008943.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "003a7a1d5bad428984272408ef7df775",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 8933,
+      "end_frame": 8935,
+      "review_window": [
+        8921,
+        8947
+      ],
+      "overlay_sheets": [
+        "frames_008912_008927.jpg",
+        "frames_008928_008943.jpg",
+        "frames_008944_008959.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f53f951ec3bf4f11b52a8c1c2dbe7de0",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "start_frame": 8936,
+      "end_frame": 8938,
+      "review_window": [
+        8924,
+        8950
+      ],
+      "overlay_sheets": [
+        "frames_008912_008927.jpg",
+        "frames_008928_008943.jpg",
+        "frames_008944_008959.jpg"
+      ],
+      "identity_review": "pending"
+    }
+  ],
+  "pose_sha256": "d29c9d70c541d7cfb67fefb78488fb39809e05503b29f4e387c178df7c0574b6",
+  "tracking_sha256": "1a233d7fd4f749202a31ae07b99e83ef013bfefe7fd5a31ac2b622562942aa23",
+  "overlay_sheets_generated": 262
+}

@@ -1,0 +1,2828 @@
+{
+  "source_revision": 1,
+  "annotations_sha256": "5c61fbd50233e0718e9667aee3f9ed25712f4d39c54c059a51b5c8b3703dc4b9",
+  "manifest_sha256": "7c8c70dd4ffbaa5236470aed05a72259f90237e211a80543a325c14a6b3637da",
+  "video_sha256": "358a3551e7f6790ca44172129ce3a04791159e9e11f2e6c663fc02903e6fe909",
+  "fps": 25.0,
+  "frame_count": 7150,
+  "reviewed_sheets": 447,
+  "review_range_status_counts": {
+    "reviewed": 1
+  },
+  "frames_covered_by_review_ranges": 7150,
+  "frames_covered_by_actions": 1219,
+  "frames_covered_by_both": 1219,
+  "coverage_gaps": 0,
+  "class_counts": {
+    "punch_head": 137,
+    "kick_body": 9,
+    "kick_leg": 7,
+    "punch_body": 2,
+    "kick_head": 6,
+    "other_strike": 5
+  },
+  "fighter_counts": {
+    "renan_barao": {
+      "kick_body": 3,
+      "punch_head": 67,
+      "kick_leg": 2,
+      "kick_head": 5,
+      "other_strike": 1
+    },
+    "tj_dillashaw": {
+      "punch_head": 70,
+      "kick_leg": 5,
+      "kick_body": 6,
+      "punch_body": 2,
+      "other_strike": 4,
+      "kick_head": 1
+    }
+  },
+  "simultaneous_positive_pairs": 44,
+  "candidate_overlay_sheets": 237,
+  "context_margin_frames": 10,
+  "visual_annotation_complete": true,
+  "identity_audit_complete": false,
+  "training_ready": false,
+  "actions": [
+    {
+      "action_id": "r3_a0001",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 43,
+      "end_frame": 46,
+      "review_window": [
+        33,
+        56
+      ],
+      "overlay_sheets": [
+        "frames_000032_000047.jpg",
+        "frames_000048_000063.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0002",
+      "label": "kick_body",
+      "fighter": "renan_barao",
+      "start_frame": 45,
+      "end_frame": 50,
+      "review_window": [
+        35,
+        60
+      ],
+      "overlay_sheets": [
+        "frames_000032_000047.jpg",
+        "frames_000048_000063.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0003",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 60,
+      "end_frame": 66,
+      "review_window": [
+        50,
+        76
+      ],
+      "overlay_sheets": [
+        "frames_000048_000063.jpg",
+        "frames_000064_000079.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0004",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 67,
+      "end_frame": 75,
+      "review_window": [
+        57,
+        85
+      ],
+      "overlay_sheets": [
+        "frames_000048_000063.jpg",
+        "frames_000064_000079.jpg",
+        "frames_000080_000095.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0005",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 114,
+      "end_frame": 117,
+      "review_window": [
+        104,
+        127
+      ],
+      "overlay_sheets": [
+        "frames_000096_000111.jpg",
+        "frames_000112_000127.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0006",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 118,
+      "end_frame": 126,
+      "review_window": [
+        108,
+        136
+      ],
+      "overlay_sheets": [
+        "frames_000096_000111.jpg",
+        "frames_000112_000127.jpg",
+        "frames_000128_000143.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0007",
+      "label": "kick_leg",
+      "fighter": "tj_dillashaw",
+      "start_frame": 194,
+      "end_frame": 201,
+      "review_window": [
+        184,
+        211
+      ],
+      "overlay_sheets": [
+        "frames_000176_000191.jpg",
+        "frames_000192_000207.jpg",
+        "frames_000208_000223.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0008",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 195,
+      "end_frame": 201,
+      "review_window": [
+        185,
+        211
+      ],
+      "overlay_sheets": [
+        "frames_000176_000191.jpg",
+        "frames_000192_000207.jpg",
+        "frames_000208_000223.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0009",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 202,
+      "end_frame": 210,
+      "review_window": [
+        192,
+        220
+      ],
+      "overlay_sheets": [
+        "frames_000192_000207.jpg",
+        "frames_000208_000223.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0010",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 263,
+      "end_frame": 270,
+      "review_window": [
+        253,
+        280
+      ],
+      "overlay_sheets": [
+        "frames_000240_000255.jpg",
+        "frames_000256_000271.jpg",
+        "frames_000272_000287.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0011",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 265,
+      "end_frame": 272,
+      "review_window": [
+        255,
+        282
+      ],
+      "overlay_sheets": [
+        "frames_000240_000255.jpg",
+        "frames_000256_000271.jpg",
+        "frames_000272_000287.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0012",
+      "label": "kick_leg",
+      "fighter": "tj_dillashaw",
+      "start_frame": 271,
+      "end_frame": 280,
+      "review_window": [
+        261,
+        290
+      ],
+      "overlay_sheets": [
+        "frames_000256_000271.jpg",
+        "frames_000272_000287.jpg",
+        "frames_000288_000303.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0013",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 272,
+      "end_frame": 280,
+      "review_window": [
+        262,
+        290
+      ],
+      "overlay_sheets": [
+        "frames_000256_000271.jpg",
+        "frames_000272_000287.jpg",
+        "frames_000288_000303.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0014",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 430,
+      "end_frame": 433,
+      "review_window": [
+        420,
+        443
+      ],
+      "overlay_sheets": [
+        "frames_000416_000431.jpg",
+        "frames_000432_000447.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0015",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 431,
+      "end_frame": 438,
+      "review_window": [
+        421,
+        448
+      ],
+      "overlay_sheets": [
+        "frames_000416_000431.jpg",
+        "frames_000432_000447.jpg",
+        "frames_000448_000463.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0016",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 439,
+      "end_frame": 445,
+      "review_window": [
+        429,
+        455
+      ],
+      "overlay_sheets": [
+        "frames_000416_000431.jpg",
+        "frames_000432_000447.jpg",
+        "frames_000448_000463.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0017",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 482,
+      "end_frame": 490,
+      "review_window": [
+        472,
+        500
+      ],
+      "overlay_sheets": [
+        "frames_000464_000479.jpg",
+        "frames_000480_000495.jpg",
+        "frames_000496_000511.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0018",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 585,
+      "end_frame": 590,
+      "review_window": [
+        575,
+        600
+      ],
+      "overlay_sheets": [
+        "frames_000560_000575.jpg",
+        "frames_000576_000591.jpg",
+        "frames_000592_000607.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0019",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 645,
+      "end_frame": 655,
+      "review_window": [
+        635,
+        665
+      ],
+      "overlay_sheets": [
+        "frames_000624_000639.jpg",
+        "frames_000640_000655.jpg",
+        "frames_000656_000671.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0020",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 784,
+      "end_frame": 793,
+      "review_window": [
+        774,
+        803
+      ],
+      "overlay_sheets": [
+        "frames_000768_000783.jpg",
+        "frames_000784_000799.jpg",
+        "frames_000800_000815.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0021",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 874,
+      "end_frame": 881,
+      "review_window": [
+        864,
+        891
+      ],
+      "overlay_sheets": [
+        "frames_000864_000879.jpg",
+        "frames_000880_000895.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0022",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 881,
+      "end_frame": 887,
+      "review_window": [
+        871,
+        897
+      ],
+      "overlay_sheets": [
+        "frames_000864_000879.jpg",
+        "frames_000880_000895.jpg",
+        "frames_000896_000911.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0023",
+      "label": "kick_body",
+      "fighter": "tj_dillashaw",
+      "start_frame": 890,
+      "end_frame": 900,
+      "review_window": [
+        880,
+        910
+      ],
+      "overlay_sheets": [
+        "frames_000880_000895.jpg",
+        "frames_000896_000911.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0024",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 890,
+      "end_frame": 900,
+      "review_window": [
+        880,
+        910
+      ],
+      "overlay_sheets": [
+        "frames_000880_000895.jpg",
+        "frames_000896_000911.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0025",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 955,
+      "end_frame": 964,
+      "review_window": [
+        945,
+        974
+      ],
+      "overlay_sheets": [
+        "frames_000944_000959.jpg",
+        "frames_000960_000975.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0026",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 963,
+      "end_frame": 970,
+      "review_window": [
+        953,
+        980
+      ],
+      "overlay_sheets": [
+        "frames_000944_000959.jpg",
+        "frames_000960_000975.jpg",
+        "frames_000976_000991.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0027",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 1220,
+      "end_frame": 1232,
+      "review_window": [
+        1210,
+        1242
+      ],
+      "overlay_sheets": [
+        "frames_001200_001215.jpg",
+        "frames_001216_001231.jpg",
+        "frames_001232_001247.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0028",
+      "label": "punch_body",
+      "fighter": "tj_dillashaw",
+      "start_frame": 1224,
+      "end_frame": 1234,
+      "review_window": [
+        1214,
+        1244
+      ],
+      "overlay_sheets": [
+        "frames_001200_001215.jpg",
+        "frames_001216_001231.jpg",
+        "frames_001232_001247.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0029",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 1237,
+      "end_frame": 1244,
+      "review_window": [
+        1227,
+        1254
+      ],
+      "overlay_sheets": [
+        "frames_001216_001231.jpg",
+        "frames_001232_001247.jpg",
+        "frames_001248_001263.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0030",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 1291,
+      "end_frame": 1300,
+      "review_window": [
+        1281,
+        1310
+      ],
+      "overlay_sheets": [
+        "frames_001280_001295.jpg",
+        "frames_001296_001311.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0031",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 1298,
+      "end_frame": 1305,
+      "review_window": [
+        1288,
+        1315
+      ],
+      "overlay_sheets": [
+        "frames_001280_001295.jpg",
+        "frames_001296_001311.jpg",
+        "frames_001312_001327.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0032",
+      "label": "kick_leg",
+      "fighter": "tj_dillashaw",
+      "start_frame": 1337,
+      "end_frame": 1345,
+      "review_window": [
+        1327,
+        1355
+      ],
+      "overlay_sheets": [
+        "frames_001312_001327.jpg",
+        "frames_001328_001343.jpg",
+        "frames_001344_001359.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0033",
+      "label": "kick_leg",
+      "fighter": "renan_barao",
+      "start_frame": 1343,
+      "end_frame": 1350,
+      "review_window": [
+        1333,
+        1360
+      ],
+      "overlay_sheets": [
+        "frames_001328_001343.jpg",
+        "frames_001344_001359.jpg",
+        "frames_001360_001375.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0034",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 1476,
+      "end_frame": 1484,
+      "review_window": [
+        1466,
+        1494
+      ],
+      "overlay_sheets": [
+        "frames_001456_001471.jpg",
+        "frames_001472_001487.jpg",
+        "frames_001488_001503.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0035",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 1496,
+      "end_frame": 1500,
+      "review_window": [
+        1486,
+        1510
+      ],
+      "overlay_sheets": [
+        "frames_001472_001487.jpg",
+        "frames_001488_001503.jpg",
+        "frames_001504_001519.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0036",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 1501,
+      "end_frame": 1507,
+      "review_window": [
+        1491,
+        1517
+      ],
+      "overlay_sheets": [
+        "frames_001488_001503.jpg",
+        "frames_001504_001519.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0037",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 1683,
+      "end_frame": 1691,
+      "review_window": [
+        1673,
+        1701
+      ],
+      "overlay_sheets": [
+        "frames_001664_001679.jpg",
+        "frames_001680_001695.jpg",
+        "frames_001696_001711.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0038",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 1828,
+      "end_frame": 1837,
+      "review_window": [
+        1818,
+        1847
+      ],
+      "overlay_sheets": [
+        "frames_001808_001823.jpg",
+        "frames_001824_001839.jpg",
+        "frames_001840_001855.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0039",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 1849,
+      "end_frame": 1857,
+      "review_window": [
+        1839,
+        1867
+      ],
+      "overlay_sheets": [
+        "frames_001824_001839.jpg",
+        "frames_001840_001855.jpg",
+        "frames_001856_001871.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0040",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 1858,
+      "end_frame": 1864,
+      "review_window": [
+        1848,
+        1874
+      ],
+      "overlay_sheets": [
+        "frames_001840_001855.jpg",
+        "frames_001856_001871.jpg",
+        "frames_001872_001887.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0041",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 1861,
+      "end_frame": 1872,
+      "review_window": [
+        1851,
+        1882
+      ],
+      "overlay_sheets": [
+        "frames_001840_001855.jpg",
+        "frames_001856_001871.jpg",
+        "frames_001872_001887.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0042",
+      "label": "kick_head",
+      "fighter": "renan_barao",
+      "start_frame": 1952,
+      "end_frame": 1967,
+      "review_window": [
+        1942,
+        1977
+      ],
+      "overlay_sheets": [
+        "frames_001936_001951.jpg",
+        "frames_001952_001967.jpg",
+        "frames_001968_001983.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0043",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 2073,
+      "end_frame": 2085,
+      "review_window": [
+        2063,
+        2095
+      ],
+      "overlay_sheets": [
+        "frames_002048_002063.jpg",
+        "frames_002064_002079.jpg",
+        "frames_002080_002095.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0044",
+      "label": "punch_body",
+      "fighter": "tj_dillashaw",
+      "start_frame": 2144,
+      "end_frame": 2147,
+      "review_window": [
+        2134,
+        2157
+      ],
+      "overlay_sheets": [
+        "frames_002128_002143.jpg",
+        "frames_002144_002159.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0045",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 2147,
+      "end_frame": 2152,
+      "review_window": [
+        2137,
+        2162
+      ],
+      "overlay_sheets": [
+        "frames_002128_002143.jpg",
+        "frames_002144_002159.jpg",
+        "frames_002160_002175.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0046",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 2203,
+      "end_frame": 2210,
+      "review_window": [
+        2193,
+        2220
+      ],
+      "overlay_sheets": [
+        "frames_002192_002207.jpg",
+        "frames_002208_002223.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0047",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 2211,
+      "end_frame": 2217,
+      "review_window": [
+        2201,
+        2227
+      ],
+      "overlay_sheets": [
+        "frames_002192_002207.jpg",
+        "frames_002208_002223.jpg",
+        "frames_002224_002239.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0048",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 2213,
+      "end_frame": 2220,
+      "review_window": [
+        2203,
+        2230
+      ],
+      "overlay_sheets": [
+        "frames_002192_002207.jpg",
+        "frames_002208_002223.jpg",
+        "frames_002224_002239.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0049",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 2220,
+      "end_frame": 2226,
+      "review_window": [
+        2210,
+        2236
+      ],
+      "overlay_sheets": [
+        "frames_002208_002223.jpg",
+        "frames_002224_002239.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0050",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 2241,
+      "end_frame": 2248,
+      "review_window": [
+        2231,
+        2258
+      ],
+      "overlay_sheets": [
+        "frames_002224_002239.jpg",
+        "frames_002240_002255.jpg",
+        "frames_002256_002271.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0051",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 2304,
+      "end_frame": 2309,
+      "review_window": [
+        2294,
+        2319
+      ],
+      "overlay_sheets": [
+        "frames_002288_002303.jpg",
+        "frames_002304_002319.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0052",
+      "label": "kick_body",
+      "fighter": "tj_dillashaw",
+      "start_frame": 2306,
+      "end_frame": 2315,
+      "review_window": [
+        2296,
+        2325
+      ],
+      "overlay_sheets": [
+        "frames_002288_002303.jpg",
+        "frames_002304_002319.jpg",
+        "frames_002320_002335.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0053",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 2311,
+      "end_frame": 2321,
+      "review_window": [
+        2301,
+        2331
+      ],
+      "overlay_sheets": [
+        "frames_002288_002303.jpg",
+        "frames_002304_002319.jpg",
+        "frames_002320_002335.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0054",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 2315,
+      "end_frame": 2320,
+      "review_window": [
+        2305,
+        2330
+      ],
+      "overlay_sheets": [
+        "frames_002304_002319.jpg",
+        "frames_002320_002335.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0055",
+      "label": "kick_body",
+      "fighter": "renan_barao",
+      "start_frame": 2356,
+      "end_frame": 2367,
+      "review_window": [
+        2346,
+        2377
+      ],
+      "overlay_sheets": [
+        "frames_002336_002351.jpg",
+        "frames_002352_002367.jpg",
+        "frames_002368_002383.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0056",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 2434,
+      "end_frame": 2442,
+      "review_window": [
+        2424,
+        2452
+      ],
+      "overlay_sheets": [
+        "frames_002416_002431.jpg",
+        "frames_002432_002447.jpg",
+        "frames_002448_002463.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0057",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 2443,
+      "end_frame": 2451,
+      "review_window": [
+        2433,
+        2461
+      ],
+      "overlay_sheets": [
+        "frames_002432_002447.jpg",
+        "frames_002448_002463.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0058",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 2454,
+      "end_frame": 2462,
+      "review_window": [
+        2444,
+        2472
+      ],
+      "overlay_sheets": [
+        "frames_002432_002447.jpg",
+        "frames_002448_002463.jpg",
+        "frames_002464_002479.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0059",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 2486,
+      "end_frame": 2495,
+      "review_window": [
+        2476,
+        2505
+      ],
+      "overlay_sheets": [
+        "frames_002464_002479.jpg",
+        "frames_002480_002495.jpg",
+        "frames_002496_002511.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0060",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 2544,
+      "end_frame": 2552,
+      "review_window": [
+        2534,
+        2562
+      ],
+      "overlay_sheets": [
+        "frames_002528_002543.jpg",
+        "frames_002544_002559.jpg",
+        "frames_002560_002575.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0061",
+      "label": "kick_body",
+      "fighter": "renan_barao",
+      "start_frame": 2610,
+      "end_frame": 2616,
+      "review_window": [
+        2600,
+        2626
+      ],
+      "overlay_sheets": [
+        "frames_002592_002607.jpg",
+        "frames_002608_002623.jpg",
+        "frames_002624_002639.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0062",
+      "label": "kick_leg",
+      "fighter": "tj_dillashaw",
+      "start_frame": 2856,
+      "end_frame": 2862,
+      "review_window": [
+        2846,
+        2872
+      ],
+      "overlay_sheets": [
+        "frames_002832_002847.jpg",
+        "frames_002848_002863.jpg",
+        "frames_002864_002879.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0063",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 2856,
+      "end_frame": 2862,
+      "review_window": [
+        2846,
+        2872
+      ],
+      "overlay_sheets": [
+        "frames_002832_002847.jpg",
+        "frames_002848_002863.jpg",
+        "frames_002864_002879.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0064",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 2867,
+      "end_frame": 2874,
+      "review_window": [
+        2857,
+        2884
+      ],
+      "overlay_sheets": [
+        "frames_002848_002863.jpg",
+        "frames_002864_002879.jpg",
+        "frames_002880_002895.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0065",
+      "label": "kick_leg",
+      "fighter": "renan_barao",
+      "start_frame": 2937,
+      "end_frame": 2946,
+      "review_window": [
+        2927,
+        2956
+      ],
+      "overlay_sheets": [
+        "frames_002912_002927.jpg",
+        "frames_002928_002943.jpg",
+        "frames_002944_002959.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0066",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 2968,
+      "end_frame": 2975,
+      "review_window": [
+        2958,
+        2985
+      ],
+      "overlay_sheets": [
+        "frames_002944_002959.jpg",
+        "frames_002960_002975.jpg",
+        "frames_002976_002991.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0067",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 2991,
+      "end_frame": 2997,
+      "review_window": [
+        2981,
+        3007
+      ],
+      "overlay_sheets": [
+        "frames_002976_002991.jpg",
+        "frames_002992_003007.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0068",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 3035,
+      "end_frame": 3041,
+      "review_window": [
+        3025,
+        3051
+      ],
+      "overlay_sheets": [
+        "frames_003024_003039.jpg",
+        "frames_003040_003055.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0069",
+      "label": "kick_body",
+      "fighter": "tj_dillashaw",
+      "start_frame": 3046,
+      "end_frame": 3050,
+      "review_window": [
+        3036,
+        3060
+      ],
+      "overlay_sheets": [
+        "frames_003024_003039.jpg",
+        "frames_003040_003055.jpg",
+        "frames_003056_003071.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0070",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 3102,
+      "end_frame": 3108,
+      "review_window": [
+        3092,
+        3118
+      ],
+      "overlay_sheets": [
+        "frames_003088_003103.jpg",
+        "frames_003104_003119.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0071",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 3109,
+      "end_frame": 3115,
+      "review_window": [
+        3099,
+        3125
+      ],
+      "overlay_sheets": [
+        "frames_003088_003103.jpg",
+        "frames_003104_003119.jpg",
+        "frames_003120_003135.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0072",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 3152,
+      "end_frame": 3159,
+      "review_window": [
+        3142,
+        3169
+      ],
+      "overlay_sheets": [
+        "frames_003136_003151.jpg",
+        "frames_003152_003167.jpg",
+        "frames_003168_003183.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0073",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 3160,
+      "end_frame": 3167,
+      "review_window": [
+        3150,
+        3177
+      ],
+      "overlay_sheets": [
+        "frames_003136_003151.jpg",
+        "frames_003152_003167.jpg",
+        "frames_003168_003183.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0074",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 3240,
+      "end_frame": 3255,
+      "review_window": [
+        3230,
+        3265
+      ],
+      "overlay_sheets": [
+        "frames_003216_003231.jpg",
+        "frames_003232_003247.jpg",
+        "frames_003248_003263.jpg",
+        "frames_003264_003279.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0075",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 3255,
+      "end_frame": 3264,
+      "review_window": [
+        3245,
+        3274
+      ],
+      "overlay_sheets": [
+        "frames_003232_003247.jpg",
+        "frames_003248_003263.jpg",
+        "frames_003264_003279.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0076",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 3259,
+      "end_frame": 3268,
+      "review_window": [
+        3249,
+        3278
+      ],
+      "overlay_sheets": [
+        "frames_003248_003263.jpg",
+        "frames_003264_003279.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0077",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 3271,
+      "end_frame": 3281,
+      "review_window": [
+        3261,
+        3291
+      ],
+      "overlay_sheets": [
+        "frames_003248_003263.jpg",
+        "frames_003264_003279.jpg",
+        "frames_003280_003295.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0078",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 3309,
+      "end_frame": 3318,
+      "review_window": [
+        3299,
+        3328
+      ],
+      "overlay_sheets": [
+        "frames_003296_003311.jpg",
+        "frames_003312_003327.jpg",
+        "frames_003328_003343.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0079",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 3322,
+      "end_frame": 3332,
+      "review_window": [
+        3312,
+        3342
+      ],
+      "overlay_sheets": [
+        "frames_003312_003327.jpg",
+        "frames_003328_003343.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0080",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 3333,
+      "end_frame": 3345,
+      "review_window": [
+        3323,
+        3355
+      ],
+      "overlay_sheets": [
+        "frames_003312_003327.jpg",
+        "frames_003328_003343.jpg",
+        "frames_003344_003359.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0081",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 3344,
+      "end_frame": 3353,
+      "review_window": [
+        3334,
+        3363
+      ],
+      "overlay_sheets": [
+        "frames_003328_003343.jpg",
+        "frames_003344_003359.jpg",
+        "frames_003360_003375.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0082",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 3348,
+      "end_frame": 3356,
+      "review_window": [
+        3338,
+        3366
+      ],
+      "overlay_sheets": [
+        "frames_003328_003343.jpg",
+        "frames_003344_003359.jpg",
+        "frames_003360_003375.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0083",
+      "label": "kick_body",
+      "fighter": "tj_dillashaw",
+      "start_frame": 3358,
+      "end_frame": 3368,
+      "review_window": [
+        3348,
+        3378
+      ],
+      "overlay_sheets": [
+        "frames_003344_003359.jpg",
+        "frames_003360_003375.jpg",
+        "frames_003376_003391.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0084",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 3510,
+      "end_frame": 3518,
+      "review_window": [
+        3500,
+        3528
+      ],
+      "overlay_sheets": [
+        "frames_003488_003503.jpg",
+        "frames_003504_003519.jpg",
+        "frames_003520_003535.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0085",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 3517,
+      "end_frame": 3526,
+      "review_window": [
+        3507,
+        3536
+      ],
+      "overlay_sheets": [
+        "frames_003504_003519.jpg",
+        "frames_003520_003535.jpg",
+        "frames_003536_003551.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0086",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 3519,
+      "end_frame": 3526,
+      "review_window": [
+        3509,
+        3536
+      ],
+      "overlay_sheets": [
+        "frames_003504_003519.jpg",
+        "frames_003520_003535.jpg",
+        "frames_003536_003551.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0087",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 3636,
+      "end_frame": 3650,
+      "review_window": [
+        3626,
+        3660
+      ],
+      "overlay_sheets": [
+        "frames_003616_003631.jpg",
+        "frames_003632_003647.jpg",
+        "frames_003648_003663.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0088",
+      "label": "kick_leg",
+      "fighter": "tj_dillashaw",
+      "start_frame": 3684,
+      "end_frame": 3690,
+      "review_window": [
+        3674,
+        3700
+      ],
+      "overlay_sheets": [
+        "frames_003664_003679.jpg",
+        "frames_003680_003695.jpg",
+        "frames_003696_003711.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0089",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 3733,
+      "end_frame": 3743,
+      "review_window": [
+        3723,
+        3753
+      ],
+      "overlay_sheets": [
+        "frames_003712_003727.jpg",
+        "frames_003728_003743.jpg",
+        "frames_003744_003759.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0090",
+      "label": "other_strike",
+      "fighter": "tj_dillashaw",
+      "start_frame": 3955,
+      "end_frame": 3963,
+      "review_window": [
+        3945,
+        3973
+      ],
+      "overlay_sheets": [
+        "frames_003936_003951.jpg",
+        "frames_003952_003967.jpg",
+        "frames_003968_003983.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0091",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 3963,
+      "end_frame": 3971,
+      "review_window": [
+        3953,
+        3981
+      ],
+      "overlay_sheets": [
+        "frames_003952_003967.jpg",
+        "frames_003968_003983.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0092",
+      "label": "kick_head",
+      "fighter": "renan_barao",
+      "start_frame": 3993,
+      "end_frame": 4006,
+      "review_window": [
+        3983,
+        4016
+      ],
+      "overlay_sheets": [
+        "frames_003968_003983.jpg",
+        "frames_003984_003999.jpg",
+        "frames_004000_004015.jpg",
+        "frames_004016_004031.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0093",
+      "label": "other_strike",
+      "fighter": "renan_barao",
+      "start_frame": 4062,
+      "end_frame": 4068,
+      "review_window": [
+        4052,
+        4078
+      ],
+      "overlay_sheets": [
+        "frames_004048_004063.jpg",
+        "frames_004064_004079.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0094",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 4079,
+      "end_frame": 4086,
+      "review_window": [
+        4069,
+        4096
+      ],
+      "overlay_sheets": [
+        "frames_004064_004079.jpg",
+        "frames_004080_004095.jpg",
+        "frames_004096_004111.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0095",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 4135,
+      "end_frame": 4141,
+      "review_window": [
+        4125,
+        4151
+      ],
+      "overlay_sheets": [
+        "frames_004112_004127.jpg",
+        "frames_004128_004143.jpg",
+        "frames_004144_004159.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0096",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 4148,
+      "end_frame": 4155,
+      "review_window": [
+        4138,
+        4165
+      ],
+      "overlay_sheets": [
+        "frames_004128_004143.jpg",
+        "frames_004144_004159.jpg",
+        "frames_004160_004175.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0097",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 4186,
+      "end_frame": 4194,
+      "review_window": [
+        4176,
+        4204
+      ],
+      "overlay_sheets": [
+        "frames_004176_004191.jpg",
+        "frames_004192_004207.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0098",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 4196,
+      "end_frame": 4204,
+      "review_window": [
+        4186,
+        4214
+      ],
+      "overlay_sheets": [
+        "frames_004176_004191.jpg",
+        "frames_004192_004207.jpg",
+        "frames_004208_004223.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0099",
+      "label": "kick_head",
+      "fighter": "renan_barao",
+      "start_frame": 4260,
+      "end_frame": 4276,
+      "review_window": [
+        4250,
+        4286
+      ],
+      "overlay_sheets": [
+        "frames_004240_004255.jpg",
+        "frames_004256_004271.jpg",
+        "frames_004272_004287.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0100",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 4401,
+      "end_frame": 4409,
+      "review_window": [
+        4391,
+        4419
+      ],
+      "overlay_sheets": [
+        "frames_004384_004399.jpg",
+        "frames_004400_004415.jpg",
+        "frames_004416_004431.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0101",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 4405,
+      "end_frame": 4412,
+      "review_window": [
+        4395,
+        4422
+      ],
+      "overlay_sheets": [
+        "frames_004384_004399.jpg",
+        "frames_004400_004415.jpg",
+        "frames_004416_004431.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0102",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 4454,
+      "end_frame": 4459,
+      "review_window": [
+        4444,
+        4469
+      ],
+      "overlay_sheets": [
+        "frames_004432_004447.jpg",
+        "frames_004448_004463.jpg",
+        "frames_004464_004479.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0103",
+      "label": "kick_head",
+      "fighter": "renan_barao",
+      "start_frame": 4460,
+      "end_frame": 4472,
+      "review_window": [
+        4450,
+        4482
+      ],
+      "overlay_sheets": [
+        "frames_004448_004463.jpg",
+        "frames_004464_004479.jpg",
+        "frames_004480_004495.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0104",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 4516,
+      "end_frame": 4521,
+      "review_window": [
+        4506,
+        4531
+      ],
+      "overlay_sheets": [
+        "frames_004496_004511.jpg",
+        "frames_004512_004527.jpg",
+        "frames_004528_004543.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0105",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 4519,
+      "end_frame": 4524,
+      "review_window": [
+        4509,
+        4534
+      ],
+      "overlay_sheets": [
+        "frames_004496_004511.jpg",
+        "frames_004512_004527.jpg",
+        "frames_004528_004543.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0106",
+      "label": "kick_body",
+      "fighter": "tj_dillashaw",
+      "start_frame": 4522,
+      "end_frame": 4527,
+      "review_window": [
+        4512,
+        4537
+      ],
+      "overlay_sheets": [
+        "frames_004512_004527.jpg",
+        "frames_004528_004543.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0107",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 4562,
+      "end_frame": 4568,
+      "review_window": [
+        4552,
+        4578
+      ],
+      "overlay_sheets": [
+        "frames_004544_004559.jpg",
+        "frames_004560_004575.jpg",
+        "frames_004576_004591.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0108",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 4572,
+      "end_frame": 4578,
+      "review_window": [
+        4562,
+        4588
+      ],
+      "overlay_sheets": [
+        "frames_004560_004575.jpg",
+        "frames_004576_004591.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0109",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 4620,
+      "end_frame": 4626,
+      "review_window": [
+        4610,
+        4636
+      ],
+      "overlay_sheets": [
+        "frames_004608_004623.jpg",
+        "frames_004624_004639.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0110",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 4626,
+      "end_frame": 4631,
+      "review_window": [
+        4616,
+        4641
+      ],
+      "overlay_sheets": [
+        "frames_004608_004623.jpg",
+        "frames_004624_004639.jpg",
+        "frames_004640_004655.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0111",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 4629,
+      "end_frame": 4635,
+      "review_window": [
+        4619,
+        4645
+      ],
+      "overlay_sheets": [
+        "frames_004608_004623.jpg",
+        "frames_004624_004639.jpg",
+        "frames_004640_004655.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0112",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 4640,
+      "end_frame": 4645,
+      "review_window": [
+        4630,
+        4655
+      ],
+      "overlay_sheets": [
+        "frames_004624_004639.jpg",
+        "frames_004640_004655.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0113",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 4651,
+      "end_frame": 4658,
+      "review_window": [
+        4641,
+        4668
+      ],
+      "overlay_sheets": [
+        "frames_004640_004655.jpg",
+        "frames_004656_004671.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0114",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 4673,
+      "end_frame": 4678,
+      "review_window": [
+        4663,
+        4688
+      ],
+      "overlay_sheets": [
+        "frames_004656_004671.jpg",
+        "frames_004672_004687.jpg",
+        "frames_004688_004703.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0115",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 4675,
+      "end_frame": 4681,
+      "review_window": [
+        4665,
+        4691
+      ],
+      "overlay_sheets": [
+        "frames_004656_004671.jpg",
+        "frames_004672_004687.jpg",
+        "frames_004688_004703.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0116",
+      "label": "kick_body",
+      "fighter": "tj_dillashaw",
+      "start_frame": 4740,
+      "end_frame": 4754,
+      "review_window": [
+        4730,
+        4764
+      ],
+      "overlay_sheets": [
+        "frames_004720_004735.jpg",
+        "frames_004736_004751.jpg",
+        "frames_004752_004767.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0117",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 4760,
+      "end_frame": 4772,
+      "review_window": [
+        4750,
+        4782
+      ],
+      "overlay_sheets": [
+        "frames_004736_004751.jpg",
+        "frames_004752_004767.jpg",
+        "frames_004768_004783.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0118",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 4776,
+      "end_frame": 4782,
+      "review_window": [
+        4766,
+        4792
+      ],
+      "overlay_sheets": [
+        "frames_004752_004767.jpg",
+        "frames_004768_004783.jpg",
+        "frames_004784_004799.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0119",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 4781,
+      "end_frame": 4788,
+      "review_window": [
+        4771,
+        4798
+      ],
+      "overlay_sheets": [
+        "frames_004768_004783.jpg",
+        "frames_004784_004799.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0120",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 4800,
+      "end_frame": 4806,
+      "review_window": [
+        4790,
+        4816
+      ],
+      "overlay_sheets": [
+        "frames_004784_004799.jpg",
+        "frames_004800_004815.jpg",
+        "frames_004816_004831.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0121",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 4854,
+      "end_frame": 4860,
+      "review_window": [
+        4844,
+        4870
+      ],
+      "overlay_sheets": [
+        "frames_004832_004847.jpg",
+        "frames_004848_004863.jpg",
+        "frames_004864_004879.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0122",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 4993,
+      "end_frame": 5002,
+      "review_window": [
+        4983,
+        5012
+      ],
+      "overlay_sheets": [
+        "frames_004976_004991.jpg",
+        "frames_004992_005007.jpg",
+        "frames_005008_005023.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0123",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 5200,
+      "end_frame": 5205,
+      "review_window": [
+        5190,
+        5215
+      ],
+      "overlay_sheets": [
+        "frames_005184_005199.jpg",
+        "frames_005200_005215.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0124",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 5207,
+      "end_frame": 5216,
+      "review_window": [
+        5197,
+        5226
+      ],
+      "overlay_sheets": [
+        "frames_005184_005199.jpg",
+        "frames_005200_005215.jpg",
+        "frames_005216_005231.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0125",
+      "label": "kick_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 5213,
+      "end_frame": 5226,
+      "review_window": [
+        5203,
+        5236
+      ],
+      "overlay_sheets": [
+        "frames_005200_005215.jpg",
+        "frames_005216_005231.jpg",
+        "frames_005232_005247.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0126",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 5218,
+      "end_frame": 5226,
+      "review_window": [
+        5208,
+        5236
+      ],
+      "overlay_sheets": [
+        "frames_005200_005215.jpg",
+        "frames_005216_005231.jpg",
+        "frames_005232_005247.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0127",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 5285,
+      "end_frame": 5296,
+      "review_window": [
+        5275,
+        5306
+      ],
+      "overlay_sheets": [
+        "frames_005264_005279.jpg",
+        "frames_005280_005295.jpg",
+        "frames_005296_005311.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0128",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 5289,
+      "end_frame": 5299,
+      "review_window": [
+        5279,
+        5309
+      ],
+      "overlay_sheets": [
+        "frames_005264_005279.jpg",
+        "frames_005280_005295.jpg",
+        "frames_005296_005311.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0129",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 5295,
+      "end_frame": 5306,
+      "review_window": [
+        5285,
+        5316
+      ],
+      "overlay_sheets": [
+        "frames_005280_005295.jpg",
+        "frames_005296_005311.jpg",
+        "frames_005312_005327.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0130",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 5390,
+      "end_frame": 5398,
+      "review_window": [
+        5380,
+        5408
+      ],
+      "overlay_sheets": [
+        "frames_005376_005391.jpg",
+        "frames_005392_005407.jpg",
+        "frames_005408_005423.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0131",
+      "label": "kick_head",
+      "fighter": "renan_barao",
+      "start_frame": 5396,
+      "end_frame": 5407,
+      "review_window": [
+        5386,
+        5417
+      ],
+      "overlay_sheets": [
+        "frames_005376_005391.jpg",
+        "frames_005392_005407.jpg",
+        "frames_005408_005423.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0132",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 5581,
+      "end_frame": 5594,
+      "review_window": [
+        5571,
+        5604
+      ],
+      "overlay_sheets": [
+        "frames_005568_005583.jpg",
+        "frames_005584_005599.jpg",
+        "frames_005600_005615.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0133",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 5671,
+      "end_frame": 5680,
+      "review_window": [
+        5661,
+        5690
+      ],
+      "overlay_sheets": [
+        "frames_005648_005663.jpg",
+        "frames_005664_005679.jpg",
+        "frames_005680_005695.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0134",
+      "label": "other_strike",
+      "fighter": "tj_dillashaw",
+      "start_frame": 5692,
+      "end_frame": 5701,
+      "review_window": [
+        5682,
+        5711
+      ],
+      "overlay_sheets": [
+        "frames_005680_005695.jpg",
+        "frames_005696_005711.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0135",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 5699,
+      "end_frame": 5708,
+      "review_window": [
+        5689,
+        5718
+      ],
+      "overlay_sheets": [
+        "frames_005680_005695.jpg",
+        "frames_005696_005711.jpg",
+        "frames_005712_005727.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0136",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 5791,
+      "end_frame": 5797,
+      "review_window": [
+        5781,
+        5807
+      ],
+      "overlay_sheets": [
+        "frames_005776_005791.jpg",
+        "frames_005792_005807.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0137",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 5798,
+      "end_frame": 5805,
+      "review_window": [
+        5788,
+        5815
+      ],
+      "overlay_sheets": [
+        "frames_005776_005791.jpg",
+        "frames_005792_005807.jpg",
+        "frames_005808_005823.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0138",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 5805,
+      "end_frame": 5811,
+      "review_window": [
+        5795,
+        5821
+      ],
+      "overlay_sheets": [
+        "frames_005792_005807.jpg",
+        "frames_005808_005823.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0139",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 5870,
+      "end_frame": 5876,
+      "review_window": [
+        5860,
+        5886
+      ],
+      "overlay_sheets": [
+        "frames_005856_005871.jpg",
+        "frames_005872_005887.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0140",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 5884,
+      "end_frame": 5890,
+      "review_window": [
+        5874,
+        5900
+      ],
+      "overlay_sheets": [
+        "frames_005872_005887.jpg",
+        "frames_005888_005903.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0141",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 5886,
+      "end_frame": 5892,
+      "review_window": [
+        5876,
+        5902
+      ],
+      "overlay_sheets": [
+        "frames_005872_005887.jpg",
+        "frames_005888_005903.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0142",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 5898,
+      "end_frame": 5908,
+      "review_window": [
+        5888,
+        5918
+      ],
+      "overlay_sheets": [
+        "frames_005888_005903.jpg",
+        "frames_005904_005919.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0143",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 5906,
+      "end_frame": 5914,
+      "review_window": [
+        5896,
+        5924
+      ],
+      "overlay_sheets": [
+        "frames_005888_005903.jpg",
+        "frames_005904_005919.jpg",
+        "frames_005920_005935.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0144",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 5929,
+      "end_frame": 5935,
+      "review_window": [
+        5919,
+        5945
+      ],
+      "overlay_sheets": [
+        "frames_005904_005919.jpg",
+        "frames_005920_005935.jpg",
+        "frames_005936_005951.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0145",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 5938,
+      "end_frame": 5947,
+      "review_window": [
+        5928,
+        5957
+      ],
+      "overlay_sheets": [
+        "frames_005920_005935.jpg",
+        "frames_005936_005951.jpg",
+        "frames_005952_005967.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0146",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 6104,
+      "end_frame": 6109,
+      "review_window": [
+        6094,
+        6119
+      ],
+      "overlay_sheets": [
+        "frames_006080_006095.jpg",
+        "frames_006096_006111.jpg",
+        "frames_006112_006127.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0147",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 6112,
+      "end_frame": 6117,
+      "review_window": [
+        6102,
+        6127
+      ],
+      "overlay_sheets": [
+        "frames_006096_006111.jpg",
+        "frames_006112_006127.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0148",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 6119,
+      "end_frame": 6124,
+      "review_window": [
+        6109,
+        6134
+      ],
+      "overlay_sheets": [
+        "frames_006096_006111.jpg",
+        "frames_006112_006127.jpg",
+        "frames_006128_006143.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0149",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 6130,
+      "end_frame": 6136,
+      "review_window": [
+        6120,
+        6146
+      ],
+      "overlay_sheets": [
+        "frames_006112_006127.jpg",
+        "frames_006128_006143.jpg",
+        "frames_006144_006159.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0150",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 6219,
+      "end_frame": 6226,
+      "review_window": [
+        6209,
+        6236
+      ],
+      "overlay_sheets": [
+        "frames_006208_006223.jpg",
+        "frames_006224_006239.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0151",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 6221,
+      "end_frame": 6227,
+      "review_window": [
+        6211,
+        6237
+      ],
+      "overlay_sheets": [
+        "frames_006208_006223.jpg",
+        "frames_006224_006239.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0152",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 6227,
+      "end_frame": 6232,
+      "review_window": [
+        6217,
+        6242
+      ],
+      "overlay_sheets": [
+        "frames_006208_006223.jpg",
+        "frames_006224_006239.jpg",
+        "frames_006240_006255.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0153",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 6229,
+      "end_frame": 6234,
+      "review_window": [
+        6219,
+        6244
+      ],
+      "overlay_sheets": [
+        "frames_006208_006223.jpg",
+        "frames_006224_006239.jpg",
+        "frames_006240_006255.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0154",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 6352,
+      "end_frame": 6358,
+      "review_window": [
+        6342,
+        6368
+      ],
+      "overlay_sheets": [
+        "frames_006336_006351.jpg",
+        "frames_006352_006367.jpg",
+        "frames_006368_006383.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0155",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 6362,
+      "end_frame": 6368,
+      "review_window": [
+        6352,
+        6378
+      ],
+      "overlay_sheets": [
+        "frames_006352_006367.jpg",
+        "frames_006368_006383.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0156",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 6466,
+      "end_frame": 6472,
+      "review_window": [
+        6456,
+        6482
+      ],
+      "overlay_sheets": [
+        "frames_006448_006463.jpg",
+        "frames_006464_006479.jpg",
+        "frames_006480_006495.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0157",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 6505,
+      "end_frame": 6512,
+      "review_window": [
+        6495,
+        6522
+      ],
+      "overlay_sheets": [
+        "frames_006480_006495.jpg",
+        "frames_006496_006511.jpg",
+        "frames_006512_006527.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0158",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 6511,
+      "end_frame": 6516,
+      "review_window": [
+        6501,
+        6526
+      ],
+      "overlay_sheets": [
+        "frames_006496_006511.jpg",
+        "frames_006512_006527.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0159",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 6524,
+      "end_frame": 6532,
+      "review_window": [
+        6514,
+        6542
+      ],
+      "overlay_sheets": [
+        "frames_006512_006527.jpg",
+        "frames_006528_006543.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0160",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 6525,
+      "end_frame": 6532,
+      "review_window": [
+        6515,
+        6542
+      ],
+      "overlay_sheets": [
+        "frames_006512_006527.jpg",
+        "frames_006528_006543.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0161",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 6550,
+      "end_frame": 6555,
+      "review_window": [
+        6540,
+        6565
+      ],
+      "overlay_sheets": [
+        "frames_006528_006543.jpg",
+        "frames_006544_006559.jpg",
+        "frames_006560_006575.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0162",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 6556,
+      "end_frame": 6563,
+      "review_window": [
+        6546,
+        6573
+      ],
+      "overlay_sheets": [
+        "frames_006544_006559.jpg",
+        "frames_006560_006575.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0163",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "start_frame": 6565,
+      "end_frame": 6571,
+      "review_window": [
+        6555,
+        6581
+      ],
+      "overlay_sheets": [
+        "frames_006544_006559.jpg",
+        "frames_006560_006575.jpg",
+        "frames_006576_006591.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0164",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "start_frame": 6568,
+      "end_frame": 6574,
+      "review_window": [
+        6558,
+        6584
+      ],
+      "overlay_sheets": [
+        "frames_006544_006559.jpg",
+        "frames_006560_006575.jpg",
+        "frames_006576_006591.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0165",
+      "label": "other_strike",
+      "fighter": "tj_dillashaw",
+      "start_frame": 7112,
+      "end_frame": 7118,
+      "review_window": [
+        7102,
+        7128
+      ],
+      "overlay_sheets": [
+        "frames_007088_007103.jpg",
+        "frames_007104_007119.jpg",
+        "frames_007120_007135.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r3_a0166",
+      "label": "other_strike",
+      "fighter": "tj_dillashaw",
+      "start_frame": 7120,
+      "end_frame": 7127,
+      "review_window": [
+        7110,
+        7137
+      ],
+      "overlay_sheets": [
+        "frames_007104_007119.jpg",
+        "frames_007120_007135.jpg",
+        "frames_007136_007149.jpg"
+      ],
+      "identity_review": "pending"
+    }
+  ],
+  "pose_sha256": "1192544cf900cc2a43787ba2c673955e490d76a246f504a8cf8c3e6c28e51571",
+  "tracking_sha256": "0c4c28fa8afde8436c8fbf9f7311e479fa48047e912c386ddcbdecd3a60793e8",
+  "overlay_sheets_generated": 237
+}

@@ -1,0 +1,2499 @@
+{
+  "schema_version": 1,
+  "identity_decisions_sha256": "e1d0a1d44adc19ce0d3b1fb69eaf7486cf5bb1c7a6dacc75dc4c408cd38a67bd",
+  "exclusions": [
+    {
+      "frames": [
+        571,
+        571
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_elbow",
+      "reason": "left_shoulder (5) and left_elbow (7) are on Thompson's torso/arm"
+    },
+    {
+      "frames": [
+        571,
+        571
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_shoulder",
+      "reason": "left_shoulder (5) and left_elbow (7) are on Thompson's torso/arm"
+    },
+    {
+      "frames": [
+        1756,
+        1756
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_ear",
+      "reason": "head keypoints (0-4) and right_shoulder (6) are collapsed onto Holland's hip/shorts"
+    },
+    {
+      "frames": [
+        1756,
+        1756
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_eye",
+      "reason": "head keypoints (0-4) and right_shoulder (6) are collapsed onto Holland's hip/shorts"
+    },
+    {
+      "frames": [
+        1756,
+        1756
+      ],
+      "fighter": "kevin_holland",
+      "joint": "nose",
+      "reason": "head keypoints (0-4) and right_shoulder (6) are collapsed onto Holland's hip/shorts"
+    },
+    {
+      "frames": [
+        1756,
+        1756
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_ear",
+      "reason": "head keypoints (0-4) and right_shoulder (6) are collapsed onto Holland's hip/shorts"
+    },
+    {
+      "frames": [
+        1756,
+        1756
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_eye",
+      "reason": "head keypoints (0-4) and right_shoulder (6) are collapsed onto Holland's hip/shorts"
+    },
+    {
+      "frames": [
+        1756,
+        1756
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_shoulder",
+      "reason": "head keypoints (0-4) and right_shoulder (6) are collapsed onto Holland's hip/shorts"
+    },
+    {
+      "frames": [
+        1763,
+        1763
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_elbow",
+      "reason": "left_elbow (7) is floating high above the cage/head"
+    },
+    {
+      "frames": [
+        2926,
+        2926
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_elbow",
+      "reason": "upper body and hip keypoints are stolen from Thompson"
+    },
+    {
+      "frames": [
+        2926,
+        2926
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_hip",
+      "reason": "upper body and hip keypoints are stolen from Thompson"
+    },
+    {
+      "frames": [
+        2926,
+        2926
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_shoulder",
+      "reason": "upper body and hip keypoints are stolen from Thompson"
+    },
+    {
+      "frames": [
+        2926,
+        2926
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_hip",
+      "reason": "upper body and hip keypoints are stolen from Thompson"
+    },
+    {
+      "frames": [
+        2926,
+        2926
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_shoulder",
+      "reason": "upper body and hip keypoints are stolen from Thompson"
+    },
+    {
+      "frames": [
+        4582,
+        4582
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_ankle",
+      "reason": "lower leg keypoints (14, 15, 16) are on Thompson's kicking leg"
+    },
+    {
+      "frames": [
+        4582,
+        4582
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_ankle",
+      "reason": "lower leg keypoints (14, 15, 16) are on Thompson's kicking leg"
+    },
+    {
+      "frames": [
+        4582,
+        4582
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_knee",
+      "reason": "lower leg keypoints (14, 15, 16) are on Thompson's kicking leg"
+    },
+    {
+      "frames": [
+        5096,
+        5096
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_ankle",
+      "reason": "left_knee (13) and left_ankle (15) are floating on Thompson's head/shoulder"
+    },
+    {
+      "frames": [
+        5096,
+        5096
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_knee",
+      "reason": "left_knee (13) and left_ankle (15) are floating on Thompson's head/shoulder"
+    },
+    {
+      "frames": [
+        5808,
+        5808
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_hip",
+      "reason": "right_hip (12) is on Thompson's thigh"
+    },
+    {
+      "frames": [
+        5809,
+        5809
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_hip",
+      "reason": "right_hip (12) is on Thompson's thigh"
+    },
+    {
+      "frames": [
+        5815,
+        5815
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_hip",
+      "reason": "right_hip (12) and right_knee (14) are on Thompson's thigh"
+    },
+    {
+      "frames": [
+        5815,
+        5815
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_knee",
+      "reason": "right_hip (12) and right_knee (14) are on Thompson's thigh"
+    },
+    {
+      "frames": [
+        5816,
+        5816
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_hip",
+      "reason": "right_hip (12) and right_knee (14) are on Thompson's thigh"
+    },
+    {
+      "frames": [
+        5816,
+        5816
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_knee",
+      "reason": "right_hip (12) and right_knee (14) are on Thompson's thigh"
+    },
+    {
+      "frames": [
+        6223,
+        6223
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_ankle",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6223,
+        6223
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_ear",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6223,
+        6223
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_elbow",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6223,
+        6223
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_eye",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6223,
+        6223
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_hip",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6223,
+        6223
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_knee",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6223,
+        6223
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_shoulder",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6223,
+        6223
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_wrist",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6223,
+        6223
+      ],
+      "fighter": "kevin_holland",
+      "joint": "nose",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6223,
+        6223
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_ankle",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6223,
+        6223
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_ear",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6223,
+        6223
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_elbow",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6223,
+        6223
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_eye",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6223,
+        6223
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_hip",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6223,
+        6223
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_knee",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6223,
+        6223
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_shoulder",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6223,
+        6223
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_wrist",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6224,
+        6224
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_ankle",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6224,
+        6224
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_ear",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6224,
+        6224
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_elbow",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6224,
+        6224
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_eye",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6224,
+        6224
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_hip",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6224,
+        6224
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_knee",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6224,
+        6224
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_shoulder",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6224,
+        6224
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_wrist",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6224,
+        6224
+      ],
+      "fighter": "kevin_holland",
+      "joint": "nose",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6224,
+        6224
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_ankle",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6224,
+        6224
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_ear",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6224,
+        6224
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_elbow",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6224,
+        6224
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_eye",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6224,
+        6224
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_hip",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6224,
+        6224
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_knee",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6224,
+        6224
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_shoulder",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        6224,
+        6224
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_wrist",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_ankle",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_ear",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_elbow",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_eye",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_hip",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_knee",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_shoulder",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_wrist",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "kevin_holland",
+      "joint": "nose",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_ankle",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_ear",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_elbow",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_eye",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_hip",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_knee",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_shoulder",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_wrist",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_ankle",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_ear",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_elbow",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_eye",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_hip",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_knee",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_shoulder",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_wrist",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "nose",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_ankle",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_ear",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_elbow",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_eye",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_hip",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_knee",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_shoulder",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7042,
+        7042
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_wrist",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7250,
+        7250
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_ankle",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7250,
+        7250
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_ear",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7250,
+        7250
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_elbow",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7250,
+        7250
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_eye",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7250,
+        7250
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_hip",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7250,
+        7250
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_knee",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7250,
+        7250
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_shoulder",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7250,
+        7250
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_wrist",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7250,
+        7250
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "nose",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7250,
+        7250
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_ankle",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7250,
+        7250
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_ear",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7250,
+        7250
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_elbow",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7250,
+        7250
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_eye",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7250,
+        7250
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_hip",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7250,
+        7250
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_knee",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7250,
+        7250
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_shoulder",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7250,
+        7250
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_wrist",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7253,
+        7253
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_ankle",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7253,
+        7253
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_ear",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7253,
+        7253
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_elbow",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7253,
+        7253
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_eye",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7253,
+        7253
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_hip",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7253,
+        7253
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_knee",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7253,
+        7253
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_shoulder",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7253,
+        7253
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_wrist",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7253,
+        7253
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "nose",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7253,
+        7253
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_ankle",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7253,
+        7253
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_ear",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7253,
+        7253
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_elbow",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7253,
+        7253
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_eye",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7253,
+        7253
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_hip",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7253,
+        7253
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_knee",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7253,
+        7253
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_shoulder",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7253,
+        7253
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_wrist",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7254,
+        7254
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_ankle",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7254,
+        7254
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_ear",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7254,
+        7254
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_elbow",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7254,
+        7254
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_eye",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7254,
+        7254
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_hip",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7254,
+        7254
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_knee",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7254,
+        7254
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_shoulder",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7254,
+        7254
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_wrist",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7254,
+        7254
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "nose",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7254,
+        7254
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_ankle",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7254,
+        7254
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_ear",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7254,
+        7254
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_elbow",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7254,
+        7254
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_eye",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7254,
+        7254
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_hip",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7254,
+        7254
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_knee",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7254,
+        7254
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_shoulder",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7254,
+        7254
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_wrist",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7255,
+        7255
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_ankle",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7255,
+        7255
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_ear",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7255,
+        7255
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_elbow",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7255,
+        7255
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_eye",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7255,
+        7255
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_hip",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7255,
+        7255
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_knee",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7255,
+        7255
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_shoulder",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7255,
+        7255
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_wrist",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7255,
+        7255
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "nose",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7255,
+        7255
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_ankle",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7255,
+        7255
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_ear",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7255,
+        7255
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_elbow",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7255,
+        7255
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_eye",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7255,
+        7255
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_hip",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7255,
+        7255
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_knee",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7255,
+        7255
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_shoulder",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7255,
+        7255
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_wrist",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7256,
+        7256
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_ankle",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7256,
+        7256
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_ear",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7256,
+        7256
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_elbow",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7256,
+        7256
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_eye",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7256,
+        7256
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_hip",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7256,
+        7256
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_knee",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7256,
+        7256
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_shoulder",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7256,
+        7256
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_wrist",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7256,
+        7256
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "nose",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7256,
+        7256
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_ankle",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7256,
+        7256
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_ear",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7256,
+        7256
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_elbow",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7256,
+        7256
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_eye",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7256,
+        7256
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_hip",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7256,
+        7256
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_knee",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7256,
+        7256
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_shoulder",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7256,
+        7256
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_wrist",
+      "reason": "wrong_person: blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        7535,
+        7535
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_ankle",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7535,
+        7535
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_ear",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7535,
+        7535
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_elbow",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7535,
+        7535
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_eye",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7535,
+        7535
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_hip",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7535,
+        7535
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_knee",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7535,
+        7535
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_shoulder",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7535,
+        7535
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_wrist",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7535,
+        7535
+      ],
+      "fighter": "kevin_holland",
+      "joint": "nose",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7535,
+        7535
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_ankle",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7535,
+        7535
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_ear",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7535,
+        7535
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_elbow",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7535,
+        7535
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_eye",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7535,
+        7535
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_hip",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7535,
+        7535
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_knee",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7535,
+        7535
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_shoulder",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        7535,
+        7535
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_wrist",
+      "reason": "wrong_person: green keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        8318,
+        8318
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_ear",
+      "reason": "stolen from opponent: green head and right arm keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        8318,
+        8318
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_eye",
+      "reason": "stolen from opponent: green head and right arm keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        8318,
+        8318
+      ],
+      "fighter": "kevin_holland",
+      "joint": "nose",
+      "reason": "stolen from opponent: green head and right arm keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        8318,
+        8318
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_ear",
+      "reason": "stolen from opponent: green head and right arm keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        8318,
+        8318
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_elbow",
+      "reason": "stolen from opponent: green head and right arm keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        8318,
+        8318
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_eye",
+      "reason": "stolen from opponent: green head and right arm keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        8318,
+        8318
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_shoulder",
+      "reason": "stolen from opponent: green head and right arm keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        8318,
+        8318
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_wrist",
+      "reason": "stolen from opponent: green head and right arm keypoints are on Stephen Thompson"
+    },
+    {
+      "frames": [
+        8319,
+        8319
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_ankle",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        8319,
+        8319
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_ear",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        8319,
+        8319
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_elbow",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        8319,
+        8319
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_eye",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        8319,
+        8319
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_hip",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        8319,
+        8319
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_knee",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        8319,
+        8319
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_shoulder",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        8319,
+        8319
+      ],
+      "fighter": "kevin_holland",
+      "joint": "left_wrist",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        8319,
+        8319
+      ],
+      "fighter": "kevin_holland",
+      "joint": "nose",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        8319,
+        8319
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_ankle",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        8319,
+        8319
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_ear",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        8319,
+        8319
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_elbow",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        8319,
+        8319
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_eye",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        8319,
+        8319
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_hip",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        8319,
+        8319
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_knee",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        8319,
+        8319
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_shoulder",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        8319,
+        8319
+      ],
+      "fighter": "kevin_holland",
+      "joint": "right_wrist",
+      "reason": "wrong_person: green keypoints are mostly on Stephen Thompson"
+    },
+    {
+      "frames": [
+        8631,
+        8631
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_ankle",
+      "reason": "stolen from opponent: right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8631,
+        8631
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_elbow",
+      "reason": "stolen from opponent: right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8631,
+        8631
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_hip",
+      "reason": "stolen from opponent: right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8631,
+        8631
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_knee",
+      "reason": "stolen from opponent: right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8631,
+        8631
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_shoulder",
+      "reason": "stolen from opponent: right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8632,
+        8632
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_ankle",
+      "reason": "stolen from opponent: right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8632,
+        8632
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_elbow",
+      "reason": "stolen from opponent: right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8632,
+        8632
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_hip",
+      "reason": "stolen from opponent: right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8632,
+        8632
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_knee",
+      "reason": "stolen from opponent: right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8632,
+        8632
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_shoulder",
+      "reason": "stolen from opponent: right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8632,
+        8632
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_wrist",
+      "reason": "stolen from opponent: right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8633,
+        8633
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_ankle",
+      "reason": "stolen from opponent: right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8633,
+        8633
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_elbow",
+      "reason": "stolen from opponent: right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8633,
+        8633
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_hip",
+      "reason": "stolen from opponent: right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8633,
+        8633
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_knee",
+      "reason": "stolen from opponent: right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8633,
+        8633
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_shoulder",
+      "reason": "stolen from opponent: right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8633,
+        8633
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_wrist",
+      "reason": "stolen from opponent: right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8634,
+        8634
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_ear",
+      "reason": "stolen from opponent: head and right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8634,
+        8634
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_eye",
+      "reason": "stolen from opponent: head and right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8634,
+        8634
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "nose",
+      "reason": "stolen from opponent: head and right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8634,
+        8634
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_ankle",
+      "reason": "stolen from opponent: head and right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8634,
+        8634
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_ear",
+      "reason": "stolen from opponent: head and right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8634,
+        8634
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_elbow",
+      "reason": "stolen from opponent: head and right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8634,
+        8634
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_eye",
+      "reason": "stolen from opponent: head and right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8634,
+        8634
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_hip",
+      "reason": "stolen from opponent: head and right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8634,
+        8634
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_knee",
+      "reason": "stolen from opponent: head and right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8634,
+        8634
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_shoulder",
+      "reason": "stolen from opponent: head and right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8634,
+        8634
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_wrist",
+      "reason": "stolen from opponent: head and right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8635,
+        8635
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_ear",
+      "reason": "stolen from opponent: head and right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8635,
+        8635
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_eye",
+      "reason": "stolen from opponent: head and right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8635,
+        8635
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "nose",
+      "reason": "stolen from opponent: head and right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8635,
+        8635
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_ankle",
+      "reason": "stolen from opponent: head and right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8635,
+        8635
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_ear",
+      "reason": "stolen from opponent: head and right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8635,
+        8635
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_elbow",
+      "reason": "stolen from opponent: head and right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8635,
+        8635
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_eye",
+      "reason": "stolen from opponent: head and right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8635,
+        8635
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_hip",
+      "reason": "stolen from opponent: head and right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8635,
+        8635
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_knee",
+      "reason": "stolen from opponent: head and right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8635,
+        8635
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_shoulder",
+      "reason": "stolen from opponent: head and right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8635,
+        8635
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_wrist",
+      "reason": "stolen from opponent: head and right side blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8636,
+        8636
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_ear",
+      "reason": "stolen from opponent: upper body blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8636,
+        8636
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_elbow",
+      "reason": "stolen from opponent: upper body blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8636,
+        8636
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_eye",
+      "reason": "stolen from opponent: upper body blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8636,
+        8636
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_shoulder",
+      "reason": "stolen from opponent: upper body blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8636,
+        8636
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "nose",
+      "reason": "stolen from opponent: upper body blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8636,
+        8636
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_ear",
+      "reason": "stolen from opponent: upper body blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8636,
+        8636
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_elbow",
+      "reason": "stolen from opponent: upper body blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8636,
+        8636
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_eye",
+      "reason": "stolen from opponent: upper body blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8636,
+        8636
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_shoulder",
+      "reason": "stolen from opponent: upper body blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8636,
+        8636
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_wrist",
+      "reason": "stolen from opponent: upper body blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8637,
+        8637
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_ear",
+      "reason": "stolen from opponent: head and upper body blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8637,
+        8637
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_elbow",
+      "reason": "stolen from opponent: head and upper body blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8637,
+        8637
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_eye",
+      "reason": "stolen from opponent: head and upper body blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8637,
+        8637
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "left_shoulder",
+      "reason": "stolen from opponent: head and upper body blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8637,
+        8637
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "nose",
+      "reason": "stolen from opponent: head and upper body blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8637,
+        8637
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_ear",
+      "reason": "stolen from opponent: head and upper body blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8637,
+        8637
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_eye",
+      "reason": "stolen from opponent: head and upper body blue keypoints are on Kevin Holland"
+    },
+    {
+      "frames": [
+        8637,
+        8637
+      ],
+      "fighter": "stephen_thompson",
+      "joint": "right_wrist",
+      "reason": "stolen from opponent: head and upper body blue keypoints are on Kevin Holland"
+    }
+  ]
+}

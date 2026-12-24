@@ -1,0 +1,2095 @@
+{
+  "source_revision": 124,
+  "annotations_sha256": "1188a3f42fbefc1e7371f360ddc624a3a9d00fb47adcc42277ddedb49ddcc62e",
+  "manifest_sha256": "c81de8ac9b4e650db2dd03bd80f46fe93b05c9b34e7a185e9daa9c384c93883c",
+  "video_sha256": "849ebf250feb359d24d406cd4fe688a2426f9826e47fa28c66850dcc3a652644",
+  "fps": 29.97002997002997,
+  "frame_count": 9290,
+  "reviewed_sheets": 581,
+  "review_range_status_counts": {
+    "reviewed": 4
+  },
+  "frames_covered_by_review_ranges": 9290,
+  "frames_covered_by_actions": 1047,
+  "frames_covered_by_both": 1047,
+  "coverage_gaps": 0,
+  "class_counts": {
+    "punch_head": 85,
+    "kick_body": 11,
+    "kick_head": 6,
+    "kick_leg": 12,
+    "punch_body": 2,
+    "other_strike": 4
+  },
+  "fighter_counts": {
+    "kevin_holland": {
+      "kick_body": 7,
+      "punch_head": 39,
+      "kick_leg": 10,
+      "other_strike": 2
+    },
+    "stephen_thompson": {
+      "punch_head": 46,
+      "kick_head": 6,
+      "kick_body": 4,
+      "kick_leg": 2,
+      "punch_body": 2,
+      "other_strike": 2
+    }
+  },
+  "simultaneous_positive_pairs": 12,
+  "candidate_overlay_sheets": 223,
+  "context_margin_frames": 12,
+  "visual_annotation_complete": true,
+  "identity_audit_complete": false,
+  "training_ready": false,
+  "actions": [
+    {
+      "action_id": "45f7a3182d3641c480106f26699c0a51",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 413,
+      "end_frame": 422,
+      "review_window": [
+        401,
+        434
+      ],
+      "overlay_sheets": [
+        "frames_000400_000415.jpg",
+        "frames_000416_000431.jpg",
+        "frames_000432_000447.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "327b0257f4bf4136abbdf102ab802c15",
+      "label": "kick_body",
+      "fighter": "kevin_holland",
+      "start_frame": 482,
+      "end_frame": 495,
+      "review_window": [
+        470,
+        507
+      ],
+      "overlay_sheets": [
+        "frames_000464_000479.jpg",
+        "frames_000480_000495.jpg",
+        "frames_000496_000511.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "63834fcc5da0448ab05ca639b6c8f6fa",
+      "label": "kick_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 546,
+      "end_frame": 557,
+      "review_window": [
+        534,
+        569
+      ],
+      "overlay_sheets": [
+        "frames_000528_000543.jpg",
+        "frames_000544_000559.jpg",
+        "frames_000560_000575.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "e7245557942f4831a0ef7b2f36b87746",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 555,
+      "end_frame": 559,
+      "review_window": [
+        543,
+        571
+      ],
+      "overlay_sheets": [
+        "frames_000528_000543.jpg",
+        "frames_000544_000559.jpg",
+        "frames_000560_000575.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7e6603fc455447419bdd241ef110dd7b",
+      "label": "kick_body",
+      "fighter": "kevin_holland",
+      "start_frame": 748,
+      "end_frame": 758,
+      "review_window": [
+        736,
+        770
+      ],
+      "overlay_sheets": [
+        "frames_000736_000751.jpg",
+        "frames_000752_000767.jpg",
+        "frames_000768_000783.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6682f9ef7e1a4227aa4a9a78e496b96a",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 759,
+      "end_frame": 771,
+      "review_window": [
+        747,
+        783
+      ],
+      "overlay_sheets": [
+        "frames_000736_000751.jpg",
+        "frames_000752_000767.jpg",
+        "frames_000768_000783.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "0a73533dc64d4cd0adbe2c82c3c6292d",
+      "label": "kick_body",
+      "fighter": "kevin_holland",
+      "start_frame": 934,
+      "end_frame": 948,
+      "review_window": [
+        922,
+        960
+      ],
+      "overlay_sheets": [
+        "frames_000912_000927.jpg",
+        "frames_000928_000943.jpg",
+        "frames_000944_000959.jpg",
+        "frames_000960_000975.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4f2882a9ddbd469cb38b3f86f65d1596",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 950,
+      "end_frame": 955,
+      "review_window": [
+        938,
+        967
+      ],
+      "overlay_sheets": [
+        "frames_000928_000943.jpg",
+        "frames_000944_000959.jpg",
+        "frames_000960_000975.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4664c62580eb471da6a4874c5b1237c7",
+      "label": "kick_leg",
+      "fighter": "kevin_holland",
+      "start_frame": 1007,
+      "end_frame": 1022,
+      "review_window": [
+        995,
+        1034
+      ],
+      "overlay_sheets": [
+        "frames_000992_001007.jpg",
+        "frames_001008_001023.jpg",
+        "frames_001024_001039.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "14ae4bd4295944e2afa6adb81574b6de",
+      "label": "kick_body",
+      "fighter": "stephen_thompson",
+      "start_frame": 1076,
+      "end_frame": 1088,
+      "review_window": [
+        1064,
+        1100
+      ],
+      "overlay_sheets": [
+        "frames_001056_001071.jpg",
+        "frames_001072_001087.jpg",
+        "frames_001088_001103.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b2daf34ff28841459fe0ee4160d8e950",
+      "label": "kick_leg",
+      "fighter": "stephen_thompson",
+      "start_frame": 1214,
+      "end_frame": 1218,
+      "review_window": [
+        1202,
+        1230
+      ],
+      "overlay_sheets": [
+        "frames_001200_001215.jpg",
+        "frames_001216_001231.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ad10dab4f5cc4a8ba313455e4382048c",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 1314,
+      "end_frame": 1319,
+      "review_window": [
+        1302,
+        1331
+      ],
+      "overlay_sheets": [
+        "frames_001296_001311.jpg",
+        "frames_001312_001327.jpg",
+        "frames_001328_001343.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "47aed31b68e84ef488f515f51efe64c4",
+      "label": "punch_body",
+      "fighter": "stephen_thompson",
+      "start_frame": 1320,
+      "end_frame": 1324,
+      "review_window": [
+        1308,
+        1336
+      ],
+      "overlay_sheets": [
+        "frames_001296_001311.jpg",
+        "frames_001312_001327.jpg",
+        "frames_001328_001343.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c5c0e097ab574a7881898c27f07d38fc",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 1426,
+      "end_frame": 1431,
+      "review_window": [
+        1414,
+        1443
+      ],
+      "overlay_sheets": [
+        "frames_001408_001423.jpg",
+        "frames_001424_001439.jpg",
+        "frames_001440_001455.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a46857eb08c0404fa51cdb5676497d0d",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 1434,
+      "end_frame": 1441,
+      "review_window": [
+        1422,
+        1453
+      ],
+      "overlay_sheets": [
+        "frames_001408_001423.jpg",
+        "frames_001424_001439.jpg",
+        "frames_001440_001455.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d9f1963215624382bbb5e94628319c6e",
+      "label": "kick_leg",
+      "fighter": "kevin_holland",
+      "start_frame": 1595,
+      "end_frame": 1608,
+      "review_window": [
+        1583,
+        1620
+      ],
+      "overlay_sheets": [
+        "frames_001568_001583.jpg",
+        "frames_001584_001599.jpg",
+        "frames_001600_001615.jpg",
+        "frames_001616_001631.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "990649de143546daa0819c3d880c7ccc",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 1739,
+      "end_frame": 1746,
+      "review_window": [
+        1727,
+        1758
+      ],
+      "overlay_sheets": [
+        "frames_001712_001727.jpg",
+        "frames_001728_001743.jpg",
+        "frames_001744_001759.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "08686a2d10ae4e28abf31166f244663a",
+      "label": "kick_body",
+      "fighter": "kevin_holland",
+      "start_frame": 1748,
+      "end_frame": 1766,
+      "review_window": [
+        1736,
+        1778
+      ],
+      "overlay_sheets": [
+        "frames_001728_001743.jpg",
+        "frames_001744_001759.jpg",
+        "frames_001760_001775.jpg",
+        "frames_001776_001791.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "11bf8f023271401f8487b2cfd0c1818c",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 1851,
+      "end_frame": 1862,
+      "review_window": [
+        1839,
+        1874
+      ],
+      "overlay_sheets": [
+        "frames_001824_001839.jpg",
+        "frames_001840_001855.jpg",
+        "frames_001856_001871.jpg",
+        "frames_001872_001887.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6cdc329c9020474883bef77a0f474a5f",
+      "label": "kick_leg",
+      "fighter": "stephen_thompson",
+      "start_frame": 1898,
+      "end_frame": 1912,
+      "review_window": [
+        1886,
+        1924
+      ],
+      "overlay_sheets": [
+        "frames_001872_001887.jpg",
+        "frames_001888_001903.jpg",
+        "frames_001904_001919.jpg",
+        "frames_001920_001935.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "97c0ac646bd548c2868aa43f4b445e27",
+      "label": "punch_body",
+      "fighter": "stephen_thompson",
+      "start_frame": 1940,
+      "end_frame": 1947,
+      "review_window": [
+        1928,
+        1959
+      ],
+      "overlay_sheets": [
+        "frames_001920_001935.jpg",
+        "frames_001936_001951.jpg",
+        "frames_001952_001967.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "25ec693d0cc0435a8a1be4da720f5850",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 1948,
+      "end_frame": 1954,
+      "review_window": [
+        1936,
+        1966
+      ],
+      "overlay_sheets": [
+        "frames_001936_001951.jpg",
+        "frames_001952_001967.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "2ba88a5290f64542b49e4d1fd98b64c5",
+      "label": "kick_leg",
+      "fighter": "kevin_holland",
+      "start_frame": 2006,
+      "end_frame": 2011,
+      "review_window": [
+        1994,
+        2023
+      ],
+      "overlay_sheets": [
+        "frames_001984_001999.jpg",
+        "frames_002000_002015.jpg",
+        "frames_002016_002031.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "69f5869cdc5641d082b3bf969c25f49d",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 2012,
+      "end_frame": 2019,
+      "review_window": [
+        2000,
+        2031
+      ],
+      "overlay_sheets": [
+        "frames_002000_002015.jpg",
+        "frames_002016_002031.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ac3bbfeb71414028bad023cb00021fc9",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 2115,
+      "end_frame": 2119,
+      "review_window": [
+        2103,
+        2131
+      ],
+      "overlay_sheets": [
+        "frames_002096_002111.jpg",
+        "frames_002112_002127.jpg",
+        "frames_002128_002143.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6baee8e649eb4dfeb1b276946f8356d6",
+      "label": "kick_leg",
+      "fighter": "kevin_holland",
+      "start_frame": 2120,
+      "end_frame": 2129,
+      "review_window": [
+        2108,
+        2141
+      ],
+      "overlay_sheets": [
+        "frames_002096_002111.jpg",
+        "frames_002112_002127.jpg",
+        "frames_002128_002143.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4d34c407cdcc42a995461c919ca62cef",
+      "label": "other_strike",
+      "fighter": "kevin_holland",
+      "start_frame": 2295,
+      "end_frame": 2305,
+      "review_window": [
+        2283,
+        2317
+      ],
+      "overlay_sheets": [
+        "frames_002272_002287.jpg",
+        "frames_002288_002303.jpg",
+        "frames_002304_002319.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "be2e24be5c8f4d7c8f20f4dbbe8d57d2",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 2791,
+      "end_frame": 2797,
+      "review_window": [
+        2779,
+        2809
+      ],
+      "overlay_sheets": [
+        "frames_002768_002783.jpg",
+        "frames_002784_002799.jpg",
+        "frames_002800_002815.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "1e7c92716fcf48cdb69457cba648552a",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 2798,
+      "end_frame": 2805,
+      "review_window": [
+        2786,
+        2817
+      ],
+      "overlay_sheets": [
+        "frames_002784_002799.jpg",
+        "frames_002800_002815.jpg",
+        "frames_002816_002831.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "684d837f58f2496ab516ae0253be6ac7",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 2803,
+      "end_frame": 2807,
+      "review_window": [
+        2791,
+        2819
+      ],
+      "overlay_sheets": [
+        "frames_002784_002799.jpg",
+        "frames_002800_002815.jpg",
+        "frames_002816_002831.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "1c91006611ee4a3c821bf42b9240ad91",
+      "label": "kick_leg",
+      "fighter": "kevin_holland",
+      "start_frame": 2809,
+      "end_frame": 2816,
+      "review_window": [
+        2797,
+        2828
+      ],
+      "overlay_sheets": [
+        "frames_002784_002799.jpg",
+        "frames_002800_002815.jpg",
+        "frames_002816_002831.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "344b5aaefc1744e5a906b7c936062316",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 2900,
+      "end_frame": 2908,
+      "review_window": [
+        2888,
+        2920
+      ],
+      "overlay_sheets": [
+        "frames_002880_002895.jpg",
+        "frames_002896_002911.jpg",
+        "frames_002912_002927.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "5e60623068854cbda8de7a4f45afcf4a",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 2910,
+      "end_frame": 2916,
+      "review_window": [
+        2898,
+        2928
+      ],
+      "overlay_sheets": [
+        "frames_002896_002911.jpg",
+        "frames_002912_002927.jpg",
+        "frames_002928_002943.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a97f606e6ac542488be9a95ce18c624c",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 2917,
+      "end_frame": 2920,
+      "review_window": [
+        2905,
+        2932
+      ],
+      "overlay_sheets": [
+        "frames_002896_002911.jpg",
+        "frames_002912_002927.jpg",
+        "frames_002928_002943.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "3c9d279a139243d2824a923759103ff0",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 2919,
+      "end_frame": 2924,
+      "review_window": [
+        2907,
+        2936
+      ],
+      "overlay_sheets": [
+        "frames_002896_002911.jpg",
+        "frames_002912_002927.jpg",
+        "frames_002928_002943.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f4e6b6072dc8497f9b11e6472e513631",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 2926,
+      "end_frame": 2929,
+      "review_window": [
+        2914,
+        2941
+      ],
+      "overlay_sheets": [
+        "frames_002912_002927.jpg",
+        "frames_002928_002943.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4f5d75da5bb149fb85ef5caf33ad4cf1",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 2929,
+      "end_frame": 2933,
+      "review_window": [
+        2917,
+        2945
+      ],
+      "overlay_sheets": [
+        "frames_002912_002927.jpg",
+        "frames_002928_002943.jpg",
+        "frames_002944_002959.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "aa6e154f0689463ebb770d437998cc02",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 3067,
+      "end_frame": 3074,
+      "review_window": [
+        3055,
+        3086
+      ],
+      "overlay_sheets": [
+        "frames_003040_003055.jpg",
+        "frames_003056_003071.jpg",
+        "frames_003072_003087.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "44c21bfa3dd44d1d9efd631b7134cc25",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 3076,
+      "end_frame": 3082,
+      "review_window": [
+        3064,
+        3094
+      ],
+      "overlay_sheets": [
+        "frames_003056_003071.jpg",
+        "frames_003072_003087.jpg",
+        "frames_003088_003103.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "e0eea3802719420bb98c77067dcbe09d",
+      "label": "kick_body",
+      "fighter": "stephen_thompson",
+      "start_frame": 3375,
+      "end_frame": 3390,
+      "review_window": [
+        3363,
+        3402
+      ],
+      "overlay_sheets": [
+        "frames_003360_003375.jpg",
+        "frames_003376_003391.jpg",
+        "frames_003392_003407.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f3b7434ad680410189c4fe5470409178",
+      "label": "kick_body",
+      "fighter": "kevin_holland",
+      "start_frame": 3442,
+      "end_frame": 3450,
+      "review_window": [
+        3430,
+        3462
+      ],
+      "overlay_sheets": [
+        "frames_003424_003439.jpg",
+        "frames_003440_003455.jpg",
+        "frames_003456_003471.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "81c3682d176c4a4fb7a35d0f49ad98c3",
+      "label": "kick_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 3445,
+      "end_frame": 3455,
+      "review_window": [
+        3433,
+        3467
+      ],
+      "overlay_sheets": [
+        "frames_003424_003439.jpg",
+        "frames_003440_003455.jpg",
+        "frames_003456_003471.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "1b8a1fe3ef6e404882e44fcfcbdc3855",
+      "label": "kick_body",
+      "fighter": "kevin_holland",
+      "start_frame": 3657,
+      "end_frame": 3670,
+      "review_window": [
+        3645,
+        3682
+      ],
+      "overlay_sheets": [
+        "frames_003632_003647.jpg",
+        "frames_003648_003663.jpg",
+        "frames_003664_003679.jpg",
+        "frames_003680_003695.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "85eda2f88db5457e88ff2ba916c08059",
+      "label": "kick_leg",
+      "fighter": "kevin_holland",
+      "start_frame": 3798,
+      "end_frame": 3806,
+      "review_window": [
+        3786,
+        3818
+      ],
+      "overlay_sheets": [
+        "frames_003776_003791.jpg",
+        "frames_003792_003807.jpg",
+        "frames_003808_003823.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d8921599d7644fa0bb0b90c2850fb5da",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 3806,
+      "end_frame": 3810,
+      "review_window": [
+        3794,
+        3822
+      ],
+      "overlay_sheets": [
+        "frames_003792_003807.jpg",
+        "frames_003808_003823.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "69219f244c86448b85b8b561a4fffeb9",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 3811,
+      "end_frame": 3815,
+      "review_window": [
+        3799,
+        3827
+      ],
+      "overlay_sheets": [
+        "frames_003792_003807.jpg",
+        "frames_003808_003823.jpg",
+        "frames_003824_003839.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "e9477487f8924142b5238721a0dd451b",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 3956,
+      "end_frame": 3964,
+      "review_window": [
+        3944,
+        3976
+      ],
+      "overlay_sheets": [
+        "frames_003936_003951.jpg",
+        "frames_003952_003967.jpg",
+        "frames_003968_003983.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "1cc0826646244f1ea2dd70ae2d431654",
+      "label": "kick_leg",
+      "fighter": "kevin_holland",
+      "start_frame": 3962,
+      "end_frame": 3969,
+      "review_window": [
+        3950,
+        3981
+      ],
+      "overlay_sheets": [
+        "frames_003936_003951.jpg",
+        "frames_003952_003967.jpg",
+        "frames_003968_003983.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "15b86f38776c4dd7a8619810e078a605",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 4022,
+      "end_frame": 4027,
+      "review_window": [
+        4010,
+        4039
+      ],
+      "overlay_sheets": [
+        "frames_004000_004015.jpg",
+        "frames_004016_004031.jpg",
+        "frames_004032_004047.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "1a576fdcbb80497996d2bc6dac71e8d6",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 4028,
+      "end_frame": 4033,
+      "review_window": [
+        4016,
+        4045
+      ],
+      "overlay_sheets": [
+        "frames_004016_004031.jpg",
+        "frames_004032_004047.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f076f70211684c2490e6aba60d193ada",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 4214,
+      "end_frame": 4223,
+      "review_window": [
+        4202,
+        4235
+      ],
+      "overlay_sheets": [
+        "frames_004192_004207.jpg",
+        "frames_004208_004223.jpg",
+        "frames_004224_004239.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c6b0c6bb72634980bc516c886a056cf3",
+      "label": "kick_leg",
+      "fighter": "kevin_holland",
+      "start_frame": 4350,
+      "end_frame": 4356,
+      "review_window": [
+        4338,
+        4368
+      ],
+      "overlay_sheets": [
+        "frames_004336_004351.jpg",
+        "frames_004352_004367.jpg",
+        "frames_004368_004383.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "3abe2846b81b437a8350fc7c6e7a32a8",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 4359,
+      "end_frame": 4365,
+      "review_window": [
+        4347,
+        4377
+      ],
+      "overlay_sheets": [
+        "frames_004336_004351.jpg",
+        "frames_004352_004367.jpg",
+        "frames_004368_004383.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d7702611755b4e75a1c6babc2c6c34c3",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 4438,
+      "end_frame": 4444,
+      "review_window": [
+        4426,
+        4456
+      ],
+      "overlay_sheets": [
+        "frames_004416_004431.jpg",
+        "frames_004432_004447.jpg",
+        "frames_004448_004463.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "9bb22ac3f04747fe8184695197612285",
+      "label": "kick_body",
+      "fighter": "stephen_thompson",
+      "start_frame": 4520,
+      "end_frame": 4534,
+      "review_window": [
+        4508,
+        4546
+      ],
+      "overlay_sheets": [
+        "frames_004496_004511.jpg",
+        "frames_004512_004527.jpg",
+        "frames_004528_004543.jpg",
+        "frames_004544_004559.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "55668ded73464318a7417d4930a49775",
+      "label": "kick_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 4571,
+      "end_frame": 4591,
+      "review_window": [
+        4559,
+        4603
+      ],
+      "overlay_sheets": [
+        "frames_004544_004559.jpg",
+        "frames_004560_004575.jpg",
+        "frames_004576_004591.jpg",
+        "frames_004592_004607.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "0578575389ea432f8c409c92b739966f",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 4648,
+      "end_frame": 4653,
+      "review_window": [
+        4636,
+        4665
+      ],
+      "overlay_sheets": [
+        "frames_004624_004639.jpg",
+        "frames_004640_004655.jpg",
+        "frames_004656_004671.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "16bf9c08d2434e3a896430ded54ab188",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 4653,
+      "end_frame": 4660,
+      "review_window": [
+        4641,
+        4672
+      ],
+      "overlay_sheets": [
+        "frames_004640_004655.jpg",
+        "frames_004656_004671.jpg",
+        "frames_004672_004687.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c5aead0291fa435782f80ab70be09634",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 4797,
+      "end_frame": 4803,
+      "review_window": [
+        4785,
+        4815
+      ],
+      "overlay_sheets": [
+        "frames_004784_004799.jpg",
+        "frames_004800_004815.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "33a48cce33784a3d924d95f0ef162dc1",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 4900,
+      "end_frame": 4905,
+      "review_window": [
+        4888,
+        4917
+      ],
+      "overlay_sheets": [
+        "frames_004880_004895.jpg",
+        "frames_004896_004911.jpg",
+        "frames_004912_004927.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b3aed7c9780b4741b40147cd906045fd",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 4905,
+      "end_frame": 4913,
+      "review_window": [
+        4893,
+        4925
+      ],
+      "overlay_sheets": [
+        "frames_004880_004895.jpg",
+        "frames_004896_004911.jpg",
+        "frames_004912_004927.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "913cf73c5ffc4433a3866c344c3c26df",
+      "label": "kick_leg",
+      "fighter": "kevin_holland",
+      "start_frame": 5029,
+      "end_frame": 5041,
+      "review_window": [
+        5017,
+        5053
+      ],
+      "overlay_sheets": [
+        "frames_005008_005023.jpg",
+        "frames_005024_005039.jpg",
+        "frames_005040_005055.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "31484338c3ac4d3c891eabedc6ef6ea7",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 5084,
+      "end_frame": 5093,
+      "review_window": [
+        5072,
+        5105
+      ],
+      "overlay_sheets": [
+        "frames_005072_005087.jpg",
+        "frames_005088_005103.jpg",
+        "frames_005104_005119.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ee9609b491ef4472bde232fd2cb6e06f",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 5259,
+      "end_frame": 5265,
+      "review_window": [
+        5247,
+        5277
+      ],
+      "overlay_sheets": [
+        "frames_005232_005247.jpg",
+        "frames_005248_005263.jpg",
+        "frames_005264_005279.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7ef08687f26140488c0b5a5cb27aec25",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 5465,
+      "end_frame": 5470,
+      "review_window": [
+        5453,
+        5482
+      ],
+      "overlay_sheets": [
+        "frames_005440_005455.jpg",
+        "frames_005456_005471.jpg",
+        "frames_005472_005487.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4dc93659733e496f819018af831e4ffd",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 5526,
+      "end_frame": 5533,
+      "review_window": [
+        5514,
+        5545
+      ],
+      "overlay_sheets": [
+        "frames_005504_005519.jpg",
+        "frames_005520_005535.jpg",
+        "frames_005536_005551.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "3871fe25ce22449fa1b3dbdb04793eaf",
+      "label": "other_strike",
+      "fighter": "stephen_thompson",
+      "start_frame": 5693,
+      "end_frame": 5703,
+      "review_window": [
+        5681,
+        5715
+      ],
+      "overlay_sheets": [
+        "frames_005680_005695.jpg",
+        "frames_005696_005711.jpg",
+        "frames_005712_005727.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "fb3f311fec1448ecb1ce09ca0820775b",
+      "label": "other_strike",
+      "fighter": "kevin_holland",
+      "start_frame": 5797,
+      "end_frame": 5806,
+      "review_window": [
+        5785,
+        5818
+      ],
+      "overlay_sheets": [
+        "frames_005776_005791.jpg",
+        "frames_005792_005807.jpg",
+        "frames_005808_005823.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "5c009fe159e543dd90e042326408ddc6",
+      "label": "other_strike",
+      "fighter": "stephen_thompson",
+      "start_frame": 5816,
+      "end_frame": 5825,
+      "review_window": [
+        5804,
+        5837
+      ],
+      "overlay_sheets": [
+        "frames_005792_005807.jpg",
+        "frames_005808_005823.jpg",
+        "frames_005824_005839.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "459848d5ee7145f5ab8486eea29d5330",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 6016,
+      "end_frame": 6025,
+      "review_window": [
+        6004,
+        6037
+      ],
+      "overlay_sheets": [
+        "frames_006000_006015.jpg",
+        "frames_006016_006031.jpg",
+        "frames_006032_006047.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f21ecaa70968450dacf9a6caec4b0c0a",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 6027,
+      "end_frame": 6034,
+      "review_window": [
+        6015,
+        6046
+      ],
+      "overlay_sheets": [
+        "frames_006000_006015.jpg",
+        "frames_006016_006031.jpg",
+        "frames_006032_006047.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c35cad41d2c84d389e81d3aeb1ececfe",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 6034,
+      "end_frame": 6041,
+      "review_window": [
+        6022,
+        6053
+      ],
+      "overlay_sheets": [
+        "frames_006016_006031.jpg",
+        "frames_006032_006047.jpg",
+        "frames_006048_006063.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "0484d14f8bfe4616b77ffb8490b1c32f",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 6053,
+      "end_frame": 6060,
+      "review_window": [
+        6041,
+        6072
+      ],
+      "overlay_sheets": [
+        "frames_006032_006047.jpg",
+        "frames_006048_006063.jpg",
+        "frames_006064_006079.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "37e90845c8204923910ab219e9dbafbf",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 6069,
+      "end_frame": 6076,
+      "review_window": [
+        6057,
+        6088
+      ],
+      "overlay_sheets": [
+        "frames_006048_006063.jpg",
+        "frames_006064_006079.jpg",
+        "frames_006080_006095.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d79fe8036e674e1c9d1482e25d839a2f",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 6184,
+      "end_frame": 6193,
+      "review_window": [
+        6172,
+        6205
+      ],
+      "overlay_sheets": [
+        "frames_006160_006175.jpg",
+        "frames_006176_006191.jpg",
+        "frames_006192_006207.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "59ca6b1e221842cfa325821cf2276d7b",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 6204,
+      "end_frame": 6212,
+      "review_window": [
+        6192,
+        6224
+      ],
+      "overlay_sheets": [
+        "frames_006192_006207.jpg",
+        "frames_006208_006223.jpg",
+        "frames_006224_006239.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "974a606615f2416184e86da77fc9fb83",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 6381,
+      "end_frame": 6390,
+      "review_window": [
+        6369,
+        6402
+      ],
+      "overlay_sheets": [
+        "frames_006368_006383.jpg",
+        "frames_006384_006399.jpg",
+        "frames_006400_006415.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f5d72fa494f84305a8590aed59748558",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 6422,
+      "end_frame": 6429,
+      "review_window": [
+        6410,
+        6441
+      ],
+      "overlay_sheets": [
+        "frames_006400_006415.jpg",
+        "frames_006416_006431.jpg",
+        "frames_006432_006447.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f8842d6f77184a20816468fa2d90f0b3",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 6520,
+      "end_frame": 6524,
+      "review_window": [
+        6508,
+        6536
+      ],
+      "overlay_sheets": [
+        "frames_006496_006511.jpg",
+        "frames_006512_006527.jpg",
+        "frames_006528_006543.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f6008b1a4ab84e01b7fb64ae264d534f",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 6774,
+      "end_frame": 6779,
+      "review_window": [
+        6762,
+        6791
+      ],
+      "overlay_sheets": [
+        "frames_006752_006767.jpg",
+        "frames_006768_006783.jpg",
+        "frames_006784_006799.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c77328ec721a440796b12d12f0a93cd6",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 6790,
+      "end_frame": 6794,
+      "review_window": [
+        6778,
+        6806
+      ],
+      "overlay_sheets": [
+        "frames_006768_006783.jpg",
+        "frames_006784_006799.jpg",
+        "frames_006800_006815.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "57972a036858468db1b204e6ee21266f",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 7003,
+      "end_frame": 7010,
+      "review_window": [
+        6991,
+        7022
+      ],
+      "overlay_sheets": [
+        "frames_006976_006991.jpg",
+        "frames_006992_007007.jpg",
+        "frames_007008_007023.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "e1e0edb2aad04c55938878417ca17a75",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 7028,
+      "end_frame": 7035,
+      "review_window": [
+        7016,
+        7047
+      ],
+      "overlay_sheets": [
+        "frames_007008_007023.jpg",
+        "frames_007024_007039.jpg",
+        "frames_007040_007055.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "643c4aeb55ad424c98575a6962248f09",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 7198,
+      "end_frame": 7208,
+      "review_window": [
+        7186,
+        7220
+      ],
+      "overlay_sheets": [
+        "frames_007184_007199.jpg",
+        "frames_007200_007215.jpg",
+        "frames_007216_007231.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "599d51d0449546169f49914d5121a016",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 7221,
+      "end_frame": 7225,
+      "review_window": [
+        7209,
+        7237
+      ],
+      "overlay_sheets": [
+        "frames_007200_007215.jpg",
+        "frames_007216_007231.jpg",
+        "frames_007232_007247.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "771ac91509b74eb2afe0dffbdc2cd97d",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 7225,
+      "end_frame": 7230,
+      "review_window": [
+        7213,
+        7242
+      ],
+      "overlay_sheets": [
+        "frames_007200_007215.jpg",
+        "frames_007216_007231.jpg",
+        "frames_007232_007247.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d37e71c0ce0c46cd906e709bb2ec1808",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 7231,
+      "end_frame": 7236,
+      "review_window": [
+        7219,
+        7248
+      ],
+      "overlay_sheets": [
+        "frames_007216_007231.jpg",
+        "frames_007232_007247.jpg",
+        "frames_007248_007263.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b7fbb4b0e7c84e3a960e95ce9b34fbb4",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 7237,
+      "end_frame": 7241,
+      "review_window": [
+        7225,
+        7253
+      ],
+      "overlay_sheets": [
+        "frames_007216_007231.jpg",
+        "frames_007232_007247.jpg",
+        "frames_007248_007263.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "79c45e4592c6487c835f486dee2faf0a",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 7241,
+      "end_frame": 7249,
+      "review_window": [
+        7229,
+        7261
+      ],
+      "overlay_sheets": [
+        "frames_007216_007231.jpg",
+        "frames_007232_007247.jpg",
+        "frames_007248_007263.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "5ac6fe67b5e54da2b472b8b48a21ec11",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 7531,
+      "end_frame": 7540,
+      "review_window": [
+        7519,
+        7552
+      ],
+      "overlay_sheets": [
+        "frames_007504_007519.jpg",
+        "frames_007520_007535.jpg",
+        "frames_007536_007551.jpg",
+        "frames_007552_007567.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c713c5cc15914f80b37a82fbbf37d0f8",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 7601,
+      "end_frame": 7607,
+      "review_window": [
+        7589,
+        7619
+      ],
+      "overlay_sheets": [
+        "frames_007584_007599.jpg",
+        "frames_007600_007615.jpg",
+        "frames_007616_007631.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "5e1d011d530a45b8aabb139996561b64",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 7611,
+      "end_frame": 7617,
+      "review_window": [
+        7599,
+        7629
+      ],
+      "overlay_sheets": [
+        "frames_007584_007599.jpg",
+        "frames_007600_007615.jpg",
+        "frames_007616_007631.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c1d62425595d40bfb8657be10be133db",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 7637,
+      "end_frame": 7642,
+      "review_window": [
+        7625,
+        7654
+      ],
+      "overlay_sheets": [
+        "frames_007616_007631.jpg",
+        "frames_007632_007647.jpg",
+        "frames_007648_007663.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4d962f2717314d9cb9d31e7fef2f0bd2",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 7658,
+      "end_frame": 7667,
+      "review_window": [
+        7646,
+        7679
+      ],
+      "overlay_sheets": [
+        "frames_007632_007647.jpg",
+        "frames_007648_007663.jpg",
+        "frames_007664_007679.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "cea8522c86824a2697547295e5f3b60d",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 7688,
+      "end_frame": 7694,
+      "review_window": [
+        7676,
+        7706
+      ],
+      "overlay_sheets": [
+        "frames_007664_007679.jpg",
+        "frames_007680_007695.jpg",
+        "frames_007696_007711.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "09348cc656e047048baada8e57643a00",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 7705,
+      "end_frame": 7714,
+      "review_window": [
+        7693,
+        7726
+      ],
+      "overlay_sheets": [
+        "frames_007680_007695.jpg",
+        "frames_007696_007711.jpg",
+        "frames_007712_007727.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a383bcefb23a4b15a85ab2786806c859",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 7715,
+      "end_frame": 7724,
+      "review_window": [
+        7703,
+        7736
+      ],
+      "overlay_sheets": [
+        "frames_007696_007711.jpg",
+        "frames_007712_007727.jpg",
+        "frames_007728_007743.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "caeed262351d4a38b47258f28d246e34",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 7726,
+      "end_frame": 7736,
+      "review_window": [
+        7714,
+        7748
+      ],
+      "overlay_sheets": [
+        "frames_007712_007727.jpg",
+        "frames_007728_007743.jpg",
+        "frames_007744_007759.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "86038a082de445a294948ebeee817d1e",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 7735,
+      "end_frame": 7744,
+      "review_window": [
+        7723,
+        7756
+      ],
+      "overlay_sheets": [
+        "frames_007712_007727.jpg",
+        "frames_007728_007743.jpg",
+        "frames_007744_007759.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "5732dc21e22c45669473cd26c053a4c2",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 7758,
+      "end_frame": 7767,
+      "review_window": [
+        7746,
+        7779
+      ],
+      "overlay_sheets": [
+        "frames_007744_007759.jpg",
+        "frames_007760_007775.jpg",
+        "frames_007776_007791.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4a4764cb6981479cb8809c34f337959d",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 7790,
+      "end_frame": 7799,
+      "review_window": [
+        7778,
+        7811
+      ],
+      "overlay_sheets": [
+        "frames_007776_007791.jpg",
+        "frames_007792_007807.jpg",
+        "frames_007808_007823.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d5ec9a3aeab24adb9786f3aabccd450b",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 7800,
+      "end_frame": 7809,
+      "review_window": [
+        7788,
+        7821
+      ],
+      "overlay_sheets": [
+        "frames_007776_007791.jpg",
+        "frames_007792_007807.jpg",
+        "frames_007808_007823.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "e02489dee7074dbebfb2dddac844f85d",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 7821,
+      "end_frame": 7829,
+      "review_window": [
+        7809,
+        7841
+      ],
+      "overlay_sheets": [
+        "frames_007808_007823.jpg",
+        "frames_007824_007839.jpg",
+        "frames_007840_007855.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "fa521391a05e4c4bb8f7ad819a58ca0a",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 7833,
+      "end_frame": 7843,
+      "review_window": [
+        7821,
+        7855
+      ],
+      "overlay_sheets": [
+        "frames_007808_007823.jpg",
+        "frames_007824_007839.jpg",
+        "frames_007840_007855.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4ea355e82a414ca68f970c1f98ade964",
+      "label": "kick_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 7854,
+      "end_frame": 7873,
+      "review_window": [
+        7842,
+        7885
+      ],
+      "overlay_sheets": [
+        "frames_007840_007855.jpg",
+        "frames_007856_007871.jpg",
+        "frames_007872_007887.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d3943ffa209842c09ccbf943e161adc8",
+      "label": "kick_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 8160,
+      "end_frame": 8169,
+      "review_window": [
+        8148,
+        8181
+      ],
+      "overlay_sheets": [
+        "frames_008144_008159.jpg",
+        "frames_008160_008175.jpg",
+        "frames_008176_008191.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4d0ff42f88ee4b2bad86086a0775a22a",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 8283,
+      "end_frame": 8291,
+      "review_window": [
+        8271,
+        8303
+      ],
+      "overlay_sheets": [
+        "frames_008256_008271.jpg",
+        "frames_008272_008287.jpg",
+        "frames_008288_008303.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c4f903c32bb94d21a0beb52eb57a90ea",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 8294,
+      "end_frame": 8300,
+      "review_window": [
+        8282,
+        8312
+      ],
+      "overlay_sheets": [
+        "frames_008272_008287.jpg",
+        "frames_008288_008303.jpg",
+        "frames_008304_008319.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c41948be744142f4829b512f2286fa2a",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 8306,
+      "end_frame": 8313,
+      "review_window": [
+        8294,
+        8325
+      ],
+      "overlay_sheets": [
+        "frames_008288_008303.jpg",
+        "frames_008304_008319.jpg",
+        "frames_008320_008335.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d3bded9fbefd438a9be24d690a7241bf",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 8315,
+      "end_frame": 8322,
+      "review_window": [
+        8303,
+        8334
+      ],
+      "overlay_sheets": [
+        "frames_008288_008303.jpg",
+        "frames_008304_008319.jpg",
+        "frames_008320_008335.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "8472470a2398489da59e0a02dcf3a5f6",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 8328,
+      "end_frame": 8335,
+      "review_window": [
+        8316,
+        8347
+      ],
+      "overlay_sheets": [
+        "frames_008304_008319.jpg",
+        "frames_008320_008335.jpg",
+        "frames_008336_008351.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "8f6b01087c734133b7b77925591720e7",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 8373,
+      "end_frame": 8380,
+      "review_window": [
+        8361,
+        8392
+      ],
+      "overlay_sheets": [
+        "frames_008352_008367.jpg",
+        "frames_008368_008383.jpg",
+        "frames_008384_008399.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6f21c1d261784b1babf60e69af7a12c5",
+      "label": "kick_body",
+      "fighter": "stephen_thompson",
+      "start_frame": 8503,
+      "end_frame": 8516,
+      "review_window": [
+        8491,
+        8528
+      ],
+      "overlay_sheets": [
+        "frames_008480_008495.jpg",
+        "frames_008496_008511.jpg",
+        "frames_008512_008527.jpg",
+        "frames_008528_008543.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ab6abaf7bcb547cebe6465aede3f3425",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 8517,
+      "end_frame": 8523,
+      "review_window": [
+        8505,
+        8535
+      ],
+      "overlay_sheets": [
+        "frames_008496_008511.jpg",
+        "frames_008512_008527.jpg",
+        "frames_008528_008543.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "8e037bb30daa48cdbba3ebf942f1d78f",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 8614,
+      "end_frame": 8620,
+      "review_window": [
+        8602,
+        8632
+      ],
+      "overlay_sheets": [
+        "frames_008592_008607.jpg",
+        "frames_008608_008623.jpg",
+        "frames_008624_008639.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "55a0ba5003e04c40b153e5d297babee5",
+      "label": "punch_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 8621,
+      "end_frame": 8625,
+      "review_window": [
+        8609,
+        8637
+      ],
+      "overlay_sheets": [
+        "frames_008608_008623.jpg",
+        "frames_008624_008639.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6c4b303e1ef7473fbfced5b060c7f47d",
+      "label": "kick_head",
+      "fighter": "stephen_thompson",
+      "start_frame": 8759,
+      "end_frame": 8773,
+      "review_window": [
+        8747,
+        8785
+      ],
+      "overlay_sheets": [
+        "frames_008736_008751.jpg",
+        "frames_008752_008767.jpg",
+        "frames_008768_008783.jpg",
+        "frames_008784_008799.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "dff47d9576764938a3c6f1af23aac4ab",
+      "label": "kick_leg",
+      "fighter": "kevin_holland",
+      "start_frame": 8819,
+      "end_frame": 8831,
+      "review_window": [
+        8807,
+        8843
+      ],
+      "overlay_sheets": [
+        "frames_008800_008815.jpg",
+        "frames_008816_008831.jpg",
+        "frames_008832_008847.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "026ac6220c81438ebd34c927380e46dd",
+      "label": "kick_body",
+      "fighter": "kevin_holland",
+      "start_frame": 8890,
+      "end_frame": 8902,
+      "review_window": [
+        8878,
+        8914
+      ],
+      "overlay_sheets": [
+        "frames_008864_008879.jpg",
+        "frames_008880_008895.jpg",
+        "frames_008896_008911.jpg",
+        "frames_008912_008927.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7c0794d087c64192b42b3eb3bf43eb8b",
+      "label": "punch_head",
+      "fighter": "kevin_holland",
+      "start_frame": 8906,
+      "end_frame": 8913,
+      "review_window": [
+        8894,
+        8925
+      ],
+      "overlay_sheets": [
+        "frames_008880_008895.jpg",
+        "frames_008896_008911.jpg",
+        "frames_008912_008927.jpg"
+      ],
+      "identity_review": "pending"
+    }
+  ],
+  "pose_sha256": "ef2430421e38ee60474ea6d3ae3b1e9dcd1d8009efa17ec9def1ca95d6365a90",
+  "tracking_sha256": "16e63ef961c38954c448656021bfcf4945df6fa5a8450f74654d5f4b567b0ecc",
+  "overlay_sheets_generated": 223
+}

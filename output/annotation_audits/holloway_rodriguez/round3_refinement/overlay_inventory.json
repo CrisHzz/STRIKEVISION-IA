@@ -1,0 +1,2081 @@
+{
+  "source_revision": 124,
+  "annotations_sha256": "76ee7631b38b33cf8afef533f5c5b8920faee6f171e9b14aaf6301d36fac1e8c",
+  "manifest_sha256": "7065c262c5a86569b4e19c46ff0ebdc618443230407b9fed531d91d84d34024c",
+  "video_sha256": "d1aa77bce804875d7457435bc67d6e0bdc32917b43ed4f66294212f76e6eed2d",
+  "fps": 29.97002997002997,
+  "frame_count": 8751,
+  "reviewed_sheets": 547,
+  "review_range_status_counts": {
+    "reviewed": 4
+  },
+  "frames_covered_by_review_ranges": 8751,
+  "frames_covered_by_actions": 816,
+  "frames_covered_by_both": 816,
+  "coverage_gaps": 0,
+  "class_counts": {
+    "punch_head": 110,
+    "punch_body": 3,
+    "other_strike": 3,
+    "kick_head": 1,
+    "kick_body": 3
+  },
+  "fighter_counts": {
+    "max_holloway": {
+      "punch_head": 83,
+      "punch_body": 1,
+      "other_strike": 3,
+      "kick_body": 2
+    },
+    "yair_rodriguez": {
+      "punch_head": 27,
+      "kick_head": 1,
+      "kick_body": 1,
+      "punch_body": 2
+    }
+  },
+  "simultaneous_positive_pairs": 9,
+  "candidate_overlay_sheets": 199,
+  "context_margin_frames": 12,
+  "visual_annotation_complete": true,
+  "identity_audit_complete": false,
+  "training_ready": false,
+  "actions": [
+    {
+      "action_id": "328bb4d76d6e4fd98c6898496518fca7",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "start_frame": 100,
+      "end_frame": 105,
+      "review_window": [
+        88,
+        117
+      ],
+      "overlay_sheets": [
+        "frames_000080_000095.jpg",
+        "frames_000096_000111.jpg",
+        "frames_000112_000127.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "dc480a71199840f199f4b491164de851",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 155,
+      "end_frame": 161,
+      "review_window": [
+        143,
+        173
+      ],
+      "overlay_sheets": [
+        "frames_000128_000143.jpg",
+        "frames_000144_000159.jpg",
+        "frames_000160_000175.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4120ec86f39e42f3859acc8e151f7036",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 242,
+      "end_frame": 247,
+      "review_window": [
+        230,
+        259
+      ],
+      "overlay_sheets": [
+        "frames_000224_000239.jpg",
+        "frames_000240_000255.jpg",
+        "frames_000256_000271.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7c2c0c556f894ffcabef7edbb05c6533",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 249,
+      "end_frame": 255,
+      "review_window": [
+        237,
+        267
+      ],
+      "overlay_sheets": [
+        "frames_000224_000239.jpg",
+        "frames_000240_000255.jpg",
+        "frames_000256_000271.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "3ea690b369484850a2517bcac13730a4",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 257,
+      "end_frame": 261,
+      "review_window": [
+        245,
+        273
+      ],
+      "overlay_sheets": [
+        "frames_000240_000255.jpg",
+        "frames_000256_000271.jpg",
+        "frames_000272_000287.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6bcb60aff1fa44d7a9a604905b8cd101",
+      "label": "punch_body",
+      "fighter": "max_holloway",
+      "start_frame": 261,
+      "end_frame": 265,
+      "review_window": [
+        249,
+        277
+      ],
+      "overlay_sheets": [
+        "frames_000240_000255.jpg",
+        "frames_000256_000271.jpg",
+        "frames_000272_000287.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "1d7d2e5d51e44914a88d21deafea31e6",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "start_frame": 340,
+      "end_frame": 347,
+      "review_window": [
+        328,
+        359
+      ],
+      "overlay_sheets": [
+        "frames_000320_000335.jpg",
+        "frames_000336_000351.jpg",
+        "frames_000352_000367.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "e249c933705f4aec8cb26347e3ae6e97",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "start_frame": 410,
+      "end_frame": 419,
+      "review_window": [
+        398,
+        431
+      ],
+      "overlay_sheets": [
+        "frames_000384_000399.jpg",
+        "frames_000400_000415.jpg",
+        "frames_000416_000431.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c18c5761d9d543b9bc9d3f3025fe6e12",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 421,
+      "end_frame": 428,
+      "review_window": [
+        409,
+        440
+      ],
+      "overlay_sheets": [
+        "frames_000400_000415.jpg",
+        "frames_000416_000431.jpg",
+        "frames_000432_000447.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "636f3031661f44d7aa098b7ea69b47b2",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 441,
+      "end_frame": 446,
+      "review_window": [
+        429,
+        458
+      ],
+      "overlay_sheets": [
+        "frames_000416_000431.jpg",
+        "frames_000432_000447.jpg",
+        "frames_000448_000463.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "df7893ca4c8b4f6f9dc6c8a8881746c5",
+      "label": "other_strike",
+      "fighter": "max_holloway",
+      "start_frame": 646,
+      "end_frame": 659,
+      "review_window": [
+        634,
+        671
+      ],
+      "overlay_sheets": [
+        "frames_000624_000639.jpg",
+        "frames_000640_000655.jpg",
+        "frames_000656_000671.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "8465b26d9e54481c91a024c6de8a948a",
+      "label": "other_strike",
+      "fighter": "max_holloway",
+      "start_frame": 758,
+      "end_frame": 764,
+      "review_window": [
+        746,
+        776
+      ],
+      "overlay_sheets": [
+        "frames_000736_000751.jpg",
+        "frames_000752_000767.jpg",
+        "frames_000768_000783.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "5d4ed1f5af2746eeaecac32ce5315f48",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 860,
+      "end_frame": 865,
+      "review_window": [
+        848,
+        877
+      ],
+      "overlay_sheets": [
+        "frames_000848_000863.jpg",
+        "frames_000864_000879.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6530846264744dfca102b92d18ed40be",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 866,
+      "end_frame": 870,
+      "review_window": [
+        854,
+        882
+      ],
+      "overlay_sheets": [
+        "frames_000848_000863.jpg",
+        "frames_000864_000879.jpg",
+        "frames_000880_000895.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "81d047a9f5a34c868a7ab47da54814a3",
+      "label": "kick_head",
+      "fighter": "yair_rodriguez",
+      "start_frame": 915,
+      "end_frame": 930,
+      "review_window": [
+        903,
+        942
+      ],
+      "overlay_sheets": [
+        "frames_000896_000911.jpg",
+        "frames_000912_000927.jpg",
+        "frames_000928_000943.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f93614dc4060495f9e5dcb9ca50dcdc6",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "start_frame": 941,
+      "end_frame": 947,
+      "review_window": [
+        929,
+        959
+      ],
+      "overlay_sheets": [
+        "frames_000928_000943.jpg",
+        "frames_000944_000959.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ec9027daab0b4ff09ed84eacc0c30772",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "start_frame": 947,
+      "end_frame": 952,
+      "review_window": [
+        935,
+        964
+      ],
+      "overlay_sheets": [
+        "frames_000928_000943.jpg",
+        "frames_000944_000959.jpg",
+        "frames_000960_000975.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "00a44a6d98b2497ab3bb04e39a93c898",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 1073,
+      "end_frame": 1078,
+      "review_window": [
+        1061,
+        1090
+      ],
+      "overlay_sheets": [
+        "frames_001056_001071.jpg",
+        "frames_001072_001087.jpg",
+        "frames_001088_001103.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "2c6f357fbcf3461b956400c72474aa67",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "start_frame": 1079,
+      "end_frame": 1085,
+      "review_window": [
+        1067,
+        1097
+      ],
+      "overlay_sheets": [
+        "frames_001056_001071.jpg",
+        "frames_001072_001087.jpg",
+        "frames_001088_001103.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "46546ee2cc224bf2814096df3141d6f6",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 1128,
+      "end_frame": 1135,
+      "review_window": [
+        1116,
+        1147
+      ],
+      "overlay_sheets": [
+        "frames_001104_001119.jpg",
+        "frames_001120_001135.jpg",
+        "frames_001136_001151.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "99535ea98d834eb6af745837e5c7c291",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 1148,
+      "end_frame": 1158,
+      "review_window": [
+        1136,
+        1170
+      ],
+      "overlay_sheets": [
+        "frames_001136_001151.jpg",
+        "frames_001152_001167.jpg",
+        "frames_001168_001183.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c555caa4d3d3493bb9dcec0aabeea8c9",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "start_frame": 1296,
+      "end_frame": 1304,
+      "review_window": [
+        1284,
+        1316
+      ],
+      "overlay_sheets": [
+        "frames_001280_001295.jpg",
+        "frames_001296_001311.jpg",
+        "frames_001312_001327.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c3422901f3cf433eb48d0ed3115575fa",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 1360,
+      "end_frame": 1367,
+      "review_window": [
+        1348,
+        1379
+      ],
+      "overlay_sheets": [
+        "frames_001344_001359.jpg",
+        "frames_001360_001375.jpg",
+        "frames_001376_001391.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f334cde9e53b48d6b33c12b3fbc85900",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 1387,
+      "end_frame": 1393,
+      "review_window": [
+        1375,
+        1405
+      ],
+      "overlay_sheets": [
+        "frames_001360_001375.jpg",
+        "frames_001376_001391.jpg",
+        "frames_001392_001407.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b8bbc90be3994b4eb797fe6152514eda",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 1398,
+      "end_frame": 1402,
+      "review_window": [
+        1386,
+        1414
+      ],
+      "overlay_sheets": [
+        "frames_001376_001391.jpg",
+        "frames_001392_001407.jpg",
+        "frames_001408_001423.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a701d8fa431e43c584f3ee15c8b48905",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 1402,
+      "end_frame": 1406,
+      "review_window": [
+        1390,
+        1418
+      ],
+      "overlay_sheets": [
+        "frames_001376_001391.jpg",
+        "frames_001392_001407.jpg",
+        "frames_001408_001423.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "2d85ee720f7a4bf2bf7fcc8833d05fee",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 1406,
+      "end_frame": 1410,
+      "review_window": [
+        1394,
+        1422
+      ],
+      "overlay_sheets": [
+        "frames_001392_001407.jpg",
+        "frames_001408_001423.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a02d64ee6e9544928b46f60fe3848709",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "start_frame": 1493,
+      "end_frame": 1499,
+      "review_window": [
+        1481,
+        1511
+      ],
+      "overlay_sheets": [
+        "frames_001472_001487.jpg",
+        "frames_001488_001503.jpg",
+        "frames_001504_001519.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "fa2ce4fb75614e93b9c9065c27ed0b51",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "start_frame": 1499,
+      "end_frame": 1503,
+      "review_window": [
+        1487,
+        1515
+      ],
+      "overlay_sheets": [
+        "frames_001472_001487.jpg",
+        "frames_001488_001503.jpg",
+        "frames_001504_001519.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "814239f1fd3940d1b38304033dbabb36",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 1504,
+      "end_frame": 1509,
+      "review_window": [
+        1492,
+        1521
+      ],
+      "overlay_sheets": [
+        "frames_001488_001503.jpg",
+        "frames_001504_001519.jpg",
+        "frames_001520_001535.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f654fc4c2ac24aecacb2108aab15c402",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 1513,
+      "end_frame": 1517,
+      "review_window": [
+        1501,
+        1529
+      ],
+      "overlay_sheets": [
+        "frames_001488_001503.jpg",
+        "frames_001504_001519.jpg",
+        "frames_001520_001535.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "06a3e2c6ab5b4119ba0296f6f2d44cd7",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "start_frame": 1517,
+      "end_frame": 1522,
+      "review_window": [
+        1505,
+        1534
+      ],
+      "overlay_sheets": [
+        "frames_001504_001519.jpg",
+        "frames_001520_001535.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "331dbe541bd445c1bd5d0814d0abb209",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 1520,
+      "end_frame": 1527,
+      "review_window": [
+        1508,
+        1539
+      ],
+      "overlay_sheets": [
+        "frames_001504_001519.jpg",
+        "frames_001520_001535.jpg",
+        "frames_001536_001551.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "37bf4241b88a405f832ae7534e922ec1",
+      "label": "kick_body",
+      "fighter": "max_holloway",
+      "start_frame": 1578,
+      "end_frame": 1588,
+      "review_window": [
+        1566,
+        1600
+      ],
+      "overlay_sheets": [
+        "frames_001552_001567.jpg",
+        "frames_001568_001583.jpg",
+        "frames_001584_001599.jpg",
+        "frames_001600_001615.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "746084c13bad4ef7afad1028d3471cc3",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "start_frame": 1590,
+      "end_frame": 1594,
+      "review_window": [
+        1578,
+        1606
+      ],
+      "overlay_sheets": [
+        "frames_001568_001583.jpg",
+        "frames_001584_001599.jpg",
+        "frames_001600_001615.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "9f1e4ef12143425aa75934efa6441461",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "start_frame": 1633,
+      "end_frame": 1637,
+      "review_window": [
+        1621,
+        1649
+      ],
+      "overlay_sheets": [
+        "frames_001616_001631.jpg",
+        "frames_001632_001647.jpg",
+        "frames_001648_001663.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a46f42f930344c3f8e94945c361d9567",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 1688,
+      "end_frame": 1692,
+      "review_window": [
+        1676,
+        1704
+      ],
+      "overlay_sheets": [
+        "frames_001664_001679.jpg",
+        "frames_001680_001695.jpg",
+        "frames_001696_001711.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6019df5138a0476e935e5761fefcd523",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 1844,
+      "end_frame": 1850,
+      "review_window": [
+        1832,
+        1862
+      ],
+      "overlay_sheets": [
+        "frames_001824_001839.jpg",
+        "frames_001840_001855.jpg",
+        "frames_001856_001871.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7b13eebbca7a41088f27df32128eeb62",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 1850,
+      "end_frame": 1856,
+      "review_window": [
+        1838,
+        1868
+      ],
+      "overlay_sheets": [
+        "frames_001824_001839.jpg",
+        "frames_001840_001855.jpg",
+        "frames_001856_001871.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "32090645fc124c44b05cedfad13720e2",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 1856,
+      "end_frame": 1861,
+      "review_window": [
+        1844,
+        1873
+      ],
+      "overlay_sheets": [
+        "frames_001840_001855.jpg",
+        "frames_001856_001871.jpg",
+        "frames_001872_001887.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ac40d707a6ac47a98195dd12e72257a4",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 1867,
+      "end_frame": 1874,
+      "review_window": [
+        1855,
+        1886
+      ],
+      "overlay_sheets": [
+        "frames_001840_001855.jpg",
+        "frames_001856_001871.jpg",
+        "frames_001872_001887.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6722bf3350874ad89693adc7f18d8309",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 1876,
+      "end_frame": 1883,
+      "review_window": [
+        1864,
+        1895
+      ],
+      "overlay_sheets": [
+        "frames_001856_001871.jpg",
+        "frames_001872_001887.jpg",
+        "frames_001888_001903.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c03521a5375c4a79b9dae159f4701678",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 1946,
+      "end_frame": 1953,
+      "review_window": [
+        1934,
+        1965
+      ],
+      "overlay_sheets": [
+        "frames_001920_001935.jpg",
+        "frames_001936_001951.jpg",
+        "frames_001952_001967.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c32af1c065b24fbab3ee2eed6f805258",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 2129,
+      "end_frame": 2138,
+      "review_window": [
+        2117,
+        2150
+      ],
+      "overlay_sheets": [
+        "frames_002112_002127.jpg",
+        "frames_002128_002143.jpg",
+        "frames_002144_002159.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "2289c02049104e5fa31e0781cce3838a",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 2145,
+      "end_frame": 2154,
+      "review_window": [
+        2133,
+        2166
+      ],
+      "overlay_sheets": [
+        "frames_002128_002143.jpg",
+        "frames_002144_002159.jpg",
+        "frames_002160_002175.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "179616543073416d8bc23d3b7678f607",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 2176,
+      "end_frame": 2183,
+      "review_window": [
+        2164,
+        2195
+      ],
+      "overlay_sheets": [
+        "frames_002160_002175.jpg",
+        "frames_002176_002191.jpg",
+        "frames_002192_002207.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d3a4110ee5ce4e3ab6b6f1d158d30720",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 2195,
+      "end_frame": 2200,
+      "review_window": [
+        2183,
+        2212
+      ],
+      "overlay_sheets": [
+        "frames_002176_002191.jpg",
+        "frames_002192_002207.jpg",
+        "frames_002208_002223.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "12f853702f5d46e2b1cdad0211ac557c",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 2201,
+      "end_frame": 2206,
+      "review_window": [
+        2189,
+        2218
+      ],
+      "overlay_sheets": [
+        "frames_002176_002191.jpg",
+        "frames_002192_002207.jpg",
+        "frames_002208_002223.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "89a2c22cac1b4831babf75fb70c2db6b",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 2224,
+      "end_frame": 2227,
+      "review_window": [
+        2212,
+        2239
+      ],
+      "overlay_sheets": [
+        "frames_002208_002223.jpg",
+        "frames_002224_002239.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a26b732ae7bc488ca4facb636add05fd",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 2245,
+      "end_frame": 2249,
+      "review_window": [
+        2233,
+        2261
+      ],
+      "overlay_sheets": [
+        "frames_002224_002239.jpg",
+        "frames_002240_002255.jpg",
+        "frames_002256_002271.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7dfdd8e0174049889f9a291d9e92afd1",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 2868,
+      "end_frame": 2872,
+      "review_window": [
+        2856,
+        2884
+      ],
+      "overlay_sheets": [
+        "frames_002848_002863.jpg",
+        "frames_002864_002879.jpg",
+        "frames_002880_002895.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ae00b9251ce24cdd8bf09c49cb5710fd",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 2928,
+      "end_frame": 2935,
+      "review_window": [
+        2916,
+        2947
+      ],
+      "overlay_sheets": [
+        "frames_002912_002927.jpg",
+        "frames_002928_002943.jpg",
+        "frames_002944_002959.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "eea3ad02b3bc4f83bd0ac072040af6f5",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 3045,
+      "end_frame": 3051,
+      "review_window": [
+        3033,
+        3063
+      ],
+      "overlay_sheets": [
+        "frames_003024_003039.jpg",
+        "frames_003040_003055.jpg",
+        "frames_003056_003071.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "47104e3157684b5d849f1276767c1116",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 3094,
+      "end_frame": 3099,
+      "review_window": [
+        3082,
+        3111
+      ],
+      "overlay_sheets": [
+        "frames_003072_003087.jpg",
+        "frames_003088_003103.jpg",
+        "frames_003104_003119.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f66f5de947c64a7b86720155bf23064c",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 3490,
+      "end_frame": 3493,
+      "review_window": [
+        3478,
+        3505
+      ],
+      "overlay_sheets": [
+        "frames_003472_003487.jpg",
+        "frames_003488_003503.jpg",
+        "frames_003504_003519.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "279bcb24cdb24f938c5d10ad3262de6a",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 3499,
+      "end_frame": 3502,
+      "review_window": [
+        3487,
+        3514
+      ],
+      "overlay_sheets": [
+        "frames_003472_003487.jpg",
+        "frames_003488_003503.jpg",
+        "frames_003504_003519.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "fcda63b29a1b4fbaaf40297fd73b2a08",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 3844,
+      "end_frame": 3848,
+      "review_window": [
+        3832,
+        3860
+      ],
+      "overlay_sheets": [
+        "frames_003824_003839.jpg",
+        "frames_003840_003855.jpg",
+        "frames_003856_003871.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6eff054e1a124dd0a8c4a5610fccc62a",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 3850,
+      "end_frame": 3855,
+      "review_window": [
+        3838,
+        3867
+      ],
+      "overlay_sheets": [
+        "frames_003824_003839.jpg",
+        "frames_003840_003855.jpg",
+        "frames_003856_003871.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a0ddcf6a08d04169893bec444d184b26",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 3856,
+      "end_frame": 3859,
+      "review_window": [
+        3844,
+        3871
+      ],
+      "overlay_sheets": [
+        "frames_003840_003855.jpg",
+        "frames_003856_003871.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c99ee17324c94649ace897b874f83d87",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 3864,
+      "end_frame": 3871,
+      "review_window": [
+        3852,
+        3883
+      ],
+      "overlay_sheets": [
+        "frames_003840_003855.jpg",
+        "frames_003856_003871.jpg",
+        "frames_003872_003887.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f26db967e62345ef9492c73f0313bab5",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 3881,
+      "end_frame": 3892,
+      "review_window": [
+        3869,
+        3904
+      ],
+      "overlay_sheets": [
+        "frames_003856_003871.jpg",
+        "frames_003872_003887.jpg",
+        "frames_003888_003903.jpg",
+        "frames_003904_003919.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d8d44c599d124236b9e0dd2b3b35d82f",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 3912,
+      "end_frame": 3914,
+      "review_window": [
+        3900,
+        3926
+      ],
+      "overlay_sheets": [
+        "frames_003888_003903.jpg",
+        "frames_003904_003919.jpg",
+        "frames_003920_003935.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "9445184fa7e64f25a0a7aca3c03352de",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 4103,
+      "end_frame": 4116,
+      "review_window": [
+        4091,
+        4128
+      ],
+      "overlay_sheets": [
+        "frames_004080_004095.jpg",
+        "frames_004096_004111.jpg",
+        "frames_004112_004127.jpg",
+        "frames_004128_004143.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d749ec035ea1440e8efd8357a5b56cc3",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 4144,
+      "end_frame": 4150,
+      "review_window": [
+        4132,
+        4162
+      ],
+      "overlay_sheets": [
+        "frames_004128_004143.jpg",
+        "frames_004144_004159.jpg",
+        "frames_004160_004175.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "102caf1a853c4f079bc147c7fdc5c9b5",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 4152,
+      "end_frame": 4156,
+      "review_window": [
+        4140,
+        4168
+      ],
+      "overlay_sheets": [
+        "frames_004128_004143.jpg",
+        "frames_004144_004159.jpg",
+        "frames_004160_004175.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "340b82b540b04669a24b3155dd960dc9",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 4157,
+      "end_frame": 4160,
+      "review_window": [
+        4145,
+        4172
+      ],
+      "overlay_sheets": [
+        "frames_004144_004159.jpg",
+        "frames_004160_004175.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f69a87c03fdb4655be1975eb8d495daf",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 4175,
+      "end_frame": 4183,
+      "review_window": [
+        4163,
+        4195
+      ],
+      "overlay_sheets": [
+        "frames_004160_004175.jpg",
+        "frames_004176_004191.jpg",
+        "frames_004192_004207.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "10fbacae84474c8793efa13eb4e83697",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 4190,
+      "end_frame": 4197,
+      "review_window": [
+        4178,
+        4209
+      ],
+      "overlay_sheets": [
+        "frames_004176_004191.jpg",
+        "frames_004192_004207.jpg",
+        "frames_004208_004223.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "69e8e9dee9f54adfa78d92fd9475dca8",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 4326,
+      "end_frame": 4340,
+      "review_window": [
+        4314,
+        4352
+      ],
+      "overlay_sheets": [
+        "frames_004304_004319.jpg",
+        "frames_004320_004335.jpg",
+        "frames_004336_004351.jpg",
+        "frames_004352_004367.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "9cfa3cb015df476abbc4481e77ecb07c",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 4356,
+      "end_frame": 4360,
+      "review_window": [
+        4344,
+        4372
+      ],
+      "overlay_sheets": [
+        "frames_004336_004351.jpg",
+        "frames_004352_004367.jpg",
+        "frames_004368_004383.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "9a833ac30d0541cc9a32475d54fe336a",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 4364,
+      "end_frame": 4368,
+      "review_window": [
+        4352,
+        4380
+      ],
+      "overlay_sheets": [
+        "frames_004352_004367.jpg",
+        "frames_004368_004383.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "5040a07515304dc3817460d35c79ddbd",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 4523,
+      "end_frame": 4536,
+      "review_window": [
+        4511,
+        4548
+      ],
+      "overlay_sheets": [
+        "frames_004496_004511.jpg",
+        "frames_004512_004527.jpg",
+        "frames_004528_004543.jpg",
+        "frames_004544_004559.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7d287c2cf1f345379c469f9be403e715",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 4542,
+      "end_frame": 4551,
+      "review_window": [
+        4530,
+        4563
+      ],
+      "overlay_sheets": [
+        "frames_004528_004543.jpg",
+        "frames_004544_004559.jpg",
+        "frames_004560_004575.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "20e5a974fb424d46b4c8272b4848b67b",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 4890,
+      "end_frame": 4905,
+      "review_window": [
+        4878,
+        4917
+      ],
+      "overlay_sheets": [
+        "frames_004864_004879.jpg",
+        "frames_004880_004895.jpg",
+        "frames_004896_004911.jpg",
+        "frames_004912_004927.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f2b3743dfc2b4934907e0128438fb309",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 4941,
+      "end_frame": 4954,
+      "review_window": [
+        4929,
+        4966
+      ],
+      "overlay_sheets": [
+        "frames_004928_004943.jpg",
+        "frames_004944_004959.jpg",
+        "frames_004960_004975.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "1ebe01b7fc804611adf01bdacf444162",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "start_frame": 5880,
+      "end_frame": 5885,
+      "review_window": [
+        5868,
+        5897
+      ],
+      "overlay_sheets": [
+        "frames_005856_005871.jpg",
+        "frames_005872_005887.jpg",
+        "frames_005888_005903.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "9c682cb710dc4ffa9e66bd6d9532146f",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 5884,
+      "end_frame": 5888,
+      "review_window": [
+        5872,
+        5900
+      ],
+      "overlay_sheets": [
+        "frames_005872_005887.jpg",
+        "frames_005888_005903.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "32941952e52a41709ff4659adf2043af",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 5891,
+      "end_frame": 5896,
+      "review_window": [
+        5879,
+        5908
+      ],
+      "overlay_sheets": [
+        "frames_005872_005887.jpg",
+        "frames_005888_005903.jpg",
+        "frames_005904_005919.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "e53f5113d78a46f4b15f8d32c48f2752",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 5901,
+      "end_frame": 5905,
+      "review_window": [
+        5889,
+        5917
+      ],
+      "overlay_sheets": [
+        "frames_005888_005903.jpg",
+        "frames_005904_005919.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "36f9cb18d35b4a009bc855e235cc1203",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 5905,
+      "end_frame": 5909,
+      "review_window": [
+        5893,
+        5921
+      ],
+      "overlay_sheets": [
+        "frames_005888_005903.jpg",
+        "frames_005904_005919.jpg",
+        "frames_005920_005935.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c205b445d5834e0f822dfa3538d04ba9",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "start_frame": 5931,
+      "end_frame": 5937,
+      "review_window": [
+        5919,
+        5949
+      ],
+      "overlay_sheets": [
+        "frames_005904_005919.jpg",
+        "frames_005920_005935.jpg",
+        "frames_005936_005951.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6c4c595a172d4362896975446ba9eca3",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "start_frame": 5989,
+      "end_frame": 5993,
+      "review_window": [
+        5977,
+        6005
+      ],
+      "overlay_sheets": [
+        "frames_005968_005983.jpg",
+        "frames_005984_005999.jpg",
+        "frames_006000_006015.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "9cfbc27dd006435d963f23216c024f06",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "start_frame": 6030,
+      "end_frame": 6034,
+      "review_window": [
+        6018,
+        6046
+      ],
+      "overlay_sheets": [
+        "frames_006016_006031.jpg",
+        "frames_006032_006047.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a5354d93bef64180b94a1855b245e2c0",
+      "label": "kick_body",
+      "fighter": "yair_rodriguez",
+      "start_frame": 6035,
+      "end_frame": 6045,
+      "review_window": [
+        6023,
+        6057
+      ],
+      "overlay_sheets": [
+        "frames_006016_006031.jpg",
+        "frames_006032_006047.jpg",
+        "frames_006048_006063.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "bfb20178213d4b5ab1fa9c4e9a3f0f4e",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 6078,
+      "end_frame": 6083,
+      "review_window": [
+        6066,
+        6095
+      ],
+      "overlay_sheets": [
+        "frames_006064_006079.jpg",
+        "frames_006080_006095.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a07612220e1f4844ab695344e8706cc0",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 6467,
+      "end_frame": 6471,
+      "review_window": [
+        6455,
+        6483
+      ],
+      "overlay_sheets": [
+        "frames_006448_006463.jpg",
+        "frames_006464_006479.jpg",
+        "frames_006480_006495.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "824f923152b44fc4ad24f58d16156fa4",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 6491,
+      "end_frame": 6494,
+      "review_window": [
+        6479,
+        6506
+      ],
+      "overlay_sheets": [
+        "frames_006464_006479.jpg",
+        "frames_006480_006495.jpg",
+        "frames_006496_006511.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "0969443eb4ff4469b87c5f16446c5237",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "start_frame": 6613,
+      "end_frame": 6620,
+      "review_window": [
+        6601,
+        6632
+      ],
+      "overlay_sheets": [
+        "frames_006592_006607.jpg",
+        "frames_006608_006623.jpg",
+        "frames_006624_006639.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "3c12c6ad8e0f417ea40b177da05a871a",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 6624,
+      "end_frame": 6630,
+      "review_window": [
+        6612,
+        6642
+      ],
+      "overlay_sheets": [
+        "frames_006608_006623.jpg",
+        "frames_006624_006639.jpg",
+        "frames_006640_006655.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "1f726c0b52a447cc85ace76600a3373e",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "start_frame": 6682,
+      "end_frame": 6690,
+      "review_window": [
+        6670,
+        6702
+      ],
+      "overlay_sheets": [
+        "frames_006656_006671.jpg",
+        "frames_006672_006687.jpg",
+        "frames_006688_006703.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6cd74b4b73294c36970ff47bcad9451b",
+      "label": "other_strike",
+      "fighter": "max_holloway",
+      "start_frame": 6690,
+      "end_frame": 6696,
+      "review_window": [
+        6678,
+        6708
+      ],
+      "overlay_sheets": [
+        "frames_006672_006687.jpg",
+        "frames_006688_006703.jpg",
+        "frames_006704_006719.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4c50a7f88dbd45c58924a181a18474aa",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 6697,
+      "end_frame": 6702,
+      "review_window": [
+        6685,
+        6714
+      ],
+      "overlay_sheets": [
+        "frames_006672_006687.jpg",
+        "frames_006688_006703.jpg",
+        "frames_006704_006719.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "124123b0b6394e329bcb57bd6a9b6944",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "start_frame": 6701,
+      "end_frame": 6708,
+      "review_window": [
+        6689,
+        6720
+      ],
+      "overlay_sheets": [
+        "frames_006688_006703.jpg",
+        "frames_006704_006719.jpg",
+        "frames_006720_006735.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6888213647834ddb9395b11ffde06430",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 6703,
+      "end_frame": 6709,
+      "review_window": [
+        6691,
+        6721
+      ],
+      "overlay_sheets": [
+        "frames_006688_006703.jpg",
+        "frames_006704_006719.jpg",
+        "frames_006720_006735.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a03e0a9f34d14e1783dc5da842fd1056",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 6754,
+      "end_frame": 6759,
+      "review_window": [
+        6742,
+        6771
+      ],
+      "overlay_sheets": [
+        "frames_006736_006751.jpg",
+        "frames_006752_006767.jpg",
+        "frames_006768_006783.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "697927228476460b956def00892ad5b3",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "start_frame": 6757,
+      "end_frame": 6763,
+      "review_window": [
+        6745,
+        6775
+      ],
+      "overlay_sheets": [
+        "frames_006736_006751.jpg",
+        "frames_006752_006767.jpg",
+        "frames_006768_006783.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "96eaafa18b5f4afb8854ce4dfd1c717c",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 6772,
+      "end_frame": 6777,
+      "review_window": [
+        6760,
+        6789
+      ],
+      "overlay_sheets": [
+        "frames_006752_006767.jpg",
+        "frames_006768_006783.jpg",
+        "frames_006784_006799.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a87c937df110468e8e088ea0060a41a4",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 6777,
+      "end_frame": 6785,
+      "review_window": [
+        6765,
+        6797
+      ],
+      "overlay_sheets": [
+        "frames_006752_006767.jpg",
+        "frames_006768_006783.jpg",
+        "frames_006784_006799.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "33913a4024314886b9357ff3a771f4a6",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "start_frame": 6824,
+      "end_frame": 6829,
+      "review_window": [
+        6812,
+        6841
+      ],
+      "overlay_sheets": [
+        "frames_006800_006815.jpg",
+        "frames_006816_006831.jpg",
+        "frames_006832_006847.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "604faaf005764ca9b3f44baa6acfc51b",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 6857,
+      "end_frame": 6864,
+      "review_window": [
+        6845,
+        6876
+      ],
+      "overlay_sheets": [
+        "frames_006832_006847.jpg",
+        "frames_006848_006863.jpg",
+        "frames_006864_006879.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "8ca83941ec694d68a9ed993dc3b0d13d",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "start_frame": 6921,
+      "end_frame": 6926,
+      "review_window": [
+        6909,
+        6938
+      ],
+      "overlay_sheets": [
+        "frames_006896_006911.jpg",
+        "frames_006912_006927.jpg",
+        "frames_006928_006943.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "045f82b0f8db4385af50730100755bab",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 6928,
+      "end_frame": 6933,
+      "review_window": [
+        6916,
+        6945
+      ],
+      "overlay_sheets": [
+        "frames_006912_006927.jpg",
+        "frames_006928_006943.jpg",
+        "frames_006944_006959.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ad8858425339489a9476520a80ec41cc",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 7044,
+      "end_frame": 7048,
+      "review_window": [
+        7032,
+        7060
+      ],
+      "overlay_sheets": [
+        "frames_007024_007039.jpg",
+        "frames_007040_007055.jpg",
+        "frames_007056_007071.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "733f60da392b40b0b31a4638f69da826",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "start_frame": 7104,
+      "end_frame": 7110,
+      "review_window": [
+        7092,
+        7122
+      ],
+      "overlay_sheets": [
+        "frames_007088_007103.jpg",
+        "frames_007104_007119.jpg",
+        "frames_007120_007135.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6aa1a78525ba4724ac077a6516ef4809",
+      "label": "punch_body",
+      "fighter": "yair_rodriguez",
+      "start_frame": 7112,
+      "end_frame": 7116,
+      "review_window": [
+        7100,
+        7128
+      ],
+      "overlay_sheets": [
+        "frames_007088_007103.jpg",
+        "frames_007104_007119.jpg",
+        "frames_007120_007135.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "2b7002ac5fc6483798a224a3cb2e4390",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 7149,
+      "end_frame": 7153,
+      "review_window": [
+        7137,
+        7165
+      ],
+      "overlay_sheets": [
+        "frames_007136_007151.jpg",
+        "frames_007152_007167.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "0951903f359b47058bc9c7281c27fbe3",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 7153,
+      "end_frame": 7158,
+      "review_window": [
+        7141,
+        7170
+      ],
+      "overlay_sheets": [
+        "frames_007136_007151.jpg",
+        "frames_007152_007167.jpg",
+        "frames_007168_007183.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "3329e99b0f6440b3b544864a472d6685",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "start_frame": 7158,
+      "end_frame": 7162,
+      "review_window": [
+        7146,
+        7174
+      ],
+      "overlay_sheets": [
+        "frames_007136_007151.jpg",
+        "frames_007152_007167.jpg",
+        "frames_007168_007183.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "3d6064f132384070bf31256352a02286",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "start_frame": 7185,
+      "end_frame": 7191,
+      "review_window": [
+        7173,
+        7203
+      ],
+      "overlay_sheets": [
+        "frames_007168_007183.jpg",
+        "frames_007184_007199.jpg",
+        "frames_007200_007215.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "db44ed9c36e44ac6aa303a9b727e79bf",
+      "label": "punch_body",
+      "fighter": "yair_rodriguez",
+      "start_frame": 7191,
+      "end_frame": 7196,
+      "review_window": [
+        7179,
+        7208
+      ],
+      "overlay_sheets": [
+        "frames_007168_007183.jpg",
+        "frames_007184_007199.jpg",
+        "frames_007200_007215.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "5f6865970cda4ad092c67c9727f67001",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "start_frame": 7201,
+      "end_frame": 7205,
+      "review_window": [
+        7189,
+        7217
+      ],
+      "overlay_sheets": [
+        "frames_007184_007199.jpg",
+        "frames_007200_007215.jpg",
+        "frames_007216_007231.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "8213b3c45a88492d9f5bfaa98b0a9222",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "start_frame": 7205,
+      "end_frame": 7209,
+      "review_window": [
+        7193,
+        7221
+      ],
+      "overlay_sheets": [
+        "frames_007184_007199.jpg",
+        "frames_007200_007215.jpg",
+        "frames_007216_007231.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "dc9b4d20e8384b019b92ab2c48a35dc1",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 7207,
+      "end_frame": 7211,
+      "review_window": [
+        7195,
+        7223
+      ],
+      "overlay_sheets": [
+        "frames_007184_007199.jpg",
+        "frames_007200_007215.jpg",
+        "frames_007216_007231.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "1f783117e3fc45cfbad100a78c2e161b",
+      "label": "kick_body",
+      "fighter": "max_holloway",
+      "start_frame": 7256,
+      "end_frame": 7268,
+      "review_window": [
+        7244,
+        7280
+      ],
+      "overlay_sheets": [
+        "frames_007232_007247.jpg",
+        "frames_007248_007263.jpg",
+        "frames_007264_007279.jpg",
+        "frames_007280_007295.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b3e94f7b53cc427582e227e8c691e36e",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 7373,
+      "end_frame": 7376,
+      "review_window": [
+        7361,
+        7388
+      ],
+      "overlay_sheets": [
+        "frames_007360_007375.jpg",
+        "frames_007376_007391.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "78f4e7a64d1d4163971e49fe90852b77",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 7408,
+      "end_frame": 7415,
+      "review_window": [
+        7396,
+        7427
+      ],
+      "overlay_sheets": [
+        "frames_007392_007407.jpg",
+        "frames_007408_007423.jpg",
+        "frames_007424_007439.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "fb4048bdccd6402e9843fd64d5f68243",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 7440,
+      "end_frame": 7448,
+      "review_window": [
+        7428,
+        7460
+      ],
+      "overlay_sheets": [
+        "frames_007424_007439.jpg",
+        "frames_007440_007455.jpg",
+        "frames_007456_007471.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "bbdd24b3daec4b9b8fe62d2b7ec3c4e5",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 7456,
+      "end_frame": 7465,
+      "review_window": [
+        7444,
+        7477
+      ],
+      "overlay_sheets": [
+        "frames_007440_007455.jpg",
+        "frames_007456_007471.jpg",
+        "frames_007472_007487.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "eea4eb239aa04628bfd587264c2832a3",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 7715,
+      "end_frame": 7721,
+      "review_window": [
+        7703,
+        7733
+      ],
+      "overlay_sheets": [
+        "frames_007696_007711.jpg",
+        "frames_007712_007727.jpg",
+        "frames_007728_007743.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "041085d85f03476997cf2777bfb829fd",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "start_frame": 8358,
+      "end_frame": 8365,
+      "review_window": [
+        8346,
+        8377
+      ],
+      "overlay_sheets": [
+        "frames_008336_008351.jpg",
+        "frames_008352_008367.jpg",
+        "frames_008368_008383.jpg"
+      ],
+      "identity_review": "pending"
+    }
+  ],
+  "pose_sha256": "a7ef9131b05cbced626f91cbb9fe271764761b0464945d30c523bb819b1abdee",
+  "tracking_sha256": "36345f876b9b3c715b2088bb979091fd196374af0be859bd9c5f9944c6aefce4",
+  "overlay_sheets_generated": 199
+}

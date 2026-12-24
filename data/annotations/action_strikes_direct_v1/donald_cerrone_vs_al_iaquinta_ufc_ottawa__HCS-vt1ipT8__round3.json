@@ -1,0 +1,2800 @@
+{
+  "schema_version": "direct_strike_actions_v1",
+  "source_type": "frame_review_manifest",
+  "source_sha256": "8176029c20c6240071ab859347b59c8e7f1ff1e4046caf234ead1f069e81dbec",
+  "video": "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\data\\splits\\fights_remaining_mixed\\donald_cerrone_vs_al_iaquinta_ufc_ottawa__HCS-vt1ipT8__round3.mp4",
+  "fps": 29.97002997002997,
+  "frame_count": 9650,
+  "revision": 165,
+  "actions": [
+    {
+      "start_frame": 14,
+      "end_frame": 21,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000000_000015.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000016_000031.jpg"
+      ],
+      "note": "Lead left jab to head, misses/evaded as Iaquinta leans back",
+      "annotated_at": "2026-12-09T14:40:25.217049+00:00",
+      "action_id": "158f04e921694a2988eda087004716f7",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 59,
+      "end_frame": 65,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000048_000063.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000064_000079.jpg"
+      ],
+      "note": "Lead left jab to head, blocked/slipped by Cerrone",
+      "annotated_at": "2026-12-09T14:40:25.239050+00:00",
+      "action_id": "54328fbc8ef447a29104535bd895b83b",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 114,
+      "end_frame": 118,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000112_000127.jpg"
+      ],
+      "note": "Lead left jab to head, parried/blocked by Cerrone's right hand",
+      "annotated_at": "2026-12-09T14:40:25.256395+00:00",
+      "action_id": "ac77ee38825f4b3d8cf1156151d98869",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 164,
+      "end_frame": 168,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000160_000175.jpg"
+      ],
+      "note": "Lead left jab to head, blocked by Cerrone, setting up kick",
+      "annotated_at": "2026-12-09T14:40:25.272610+00:00",
+      "action_id": "7fb740ac112241f0975f9006d726a9b6",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 169,
+      "end_frame": 181,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000160_000175.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000176_000191.jpg"
+      ],
+      "note": "Left roundhouse kick to Cerrone's body/upper ribs, blocked/partially landed",
+      "annotated_at": "2026-12-09T14:40:25.286135+00:00",
+      "action_id": "c65b5a3d35dd44f0a4b90636f8d44c29",
+      "label": "kick_body",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 225,
+      "end_frame": 229,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000224_000239.jpg"
+      ],
+      "note": "Lead left jab to head, setting up right high kick",
+      "annotated_at": "2026-12-09T14:40:25.299395+00:00",
+      "action_id": "e06c1af6f604406aabeba8fb067ce7d5",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 229,
+      "end_frame": 244,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000224_000239.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000240_000255.jpg"
+      ],
+      "note": "Right high kick to head, blocked high by Cerrone's guard",
+      "annotated_at": "2026-12-09T14:40:25.313354+00:00",
+      "action_id": "a3264685ffe64ef292951c3ee07654f4",
+      "label": "kick_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 416,
+      "end_frame": 420,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000416_000431.jpg"
+      ],
+      "note": "Al Iaquinta steps in and throws a right overhand/cross to Donald Cerrone's head, who ducks/covers.",
+      "annotated_at": "2026-12-09T14:40:25.326502+00:00",
+      "action_id": "a2325d607d6f4c3896e7f840bdffdbe1",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 420,
+      "end_frame": 423,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000416_000431.jpg"
+      ],
+      "note": "Al Iaquinta follows up with a left hook aimed at Donald Cerrone's head.",
+      "annotated_at": "2026-12-09T14:40:25.338502+00:00",
+      "action_id": "7d386e6a8ab4471c96e426c1f1b9370e",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 432,
+      "end_frame": 435,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000432_000447.jpg"
+      ],
+      "note": "Donald Cerrone steps forward and throws a left jab toward Al Iaquinta's head as Iaquinta backs away.",
+      "annotated_at": "2026-12-09T14:40:25.349259+00:00",
+      "action_id": "53a9cbccafc442bbbb4d0c26fe00fd8e",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 478,
+      "end_frame": 483,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000464_000479.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000480_000495.jpg"
+      ],
+      "note": "Al Iaquinta steps in and throws a left jab to Donald Cerrone's head (starts at f478, peaks at f481-f482, retracts at f483).",
+      "annotated_at": "2026-12-09T14:40:25.363249+00:00",
+      "action_id": "34e942c08c51482cadeae323de429f8d",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 483,
+      "end_frame": 485,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000480_000495.jpg"
+      ],
+      "note": "Right cross toward Cerrone's head following the lead jab; Cerrone leans back.",
+      "annotated_at": "2026-12-09T14:40:25.373531+00:00",
+      "action_id": "ddecab16bd36400dab098e111e2e923b",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 484,
+      "end_frame": 496,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000480_000495.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000496_000511.jpg"
+      ],
+      "note": "Left high kick aimed at Iaquinta's head/high guard, landing around f487-f488 and returning to the mat at f496.",
+      "annotated_at": "2026-12-09T14:40:25.387751+00:00",
+      "action_id": "8d4ce84afc8345d0a83238c580e83e1d",
+      "label": "kick_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 641,
+      "end_frame": 645,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000640_000655.jpg"
+      ],
+      "note": "Left jab to Iaquinta's head/high guard, landing on the guard around f643-f644.",
+      "annotated_at": "2026-12-09T14:40:25.398772+00:00",
+      "action_id": "a3c156682d674b4baeeb35bedd8cf5de",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 838,
+      "end_frame": 847,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000832_000847.jpg"
+      ],
+      "note": "Al Iaquinta lifts his lead left leg and throws a leg kick to Donald Cerrone's lead leg.",
+      "annotated_at": "2026-12-09T14:40:25.410391+00:00",
+      "action_id": "c93e30603089442da1f3f78d2d76a33d",
+      "label": "kick_leg",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 881,
+      "end_frame": 884,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000880_000895.jpg"
+      ],
+      "note": "Donald Cerrone steps in and throws a lead left jab toward Al Iaquinta's head/guard.",
+      "annotated_at": "2026-12-09T14:40:25.423830+00:00",
+      "action_id": "2a3d1c8831e942b9bcd4ecce4bfa7376",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 885,
+      "end_frame": 898,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000880_000895.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000896_000911.jpg"
+      ],
+      "note": "Donald Cerrone follows the jab with a right high head kick; Iaquinta blocks/leans away as it lands/grazes.",
+      "annotated_at": "2026-12-09T14:40:25.437323+00:00",
+      "action_id": "b36cdee117c340feb82ac2b91a08b84d",
+      "label": "kick_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1015,
+      "end_frame": 1023,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001008_001023.jpg"
+      ],
+      "note": "Cerrone steps in and throws a lead left jab to Iaquinta's head as Iaquinta steps back.",
+      "annotated_at": "2026-12-09T14:40:25.451113+00:00",
+      "action_id": "55afb3b7e5434f4daafdd5c608f4ccd2",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1041,
+      "end_frame": 1045,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001040_001055.jpg"
+      ],
+      "note": "Iaquinta lunges in and throws a lead left punch to Cerrone's high guard.",
+      "annotated_at": "2026-12-09T14:40:25.467801+00:00",
+      "action_id": "6a96734974f24f2aa91aa833d63e7aef",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1046,
+      "end_frame": 1052,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001040_001055.jpg"
+      ],
+      "note": "Iaquinta follows up with a right cross to Cerrone's guard.",
+      "annotated_at": "2026-12-09T14:40:25.480698+00:00",
+      "action_id": "26819b90ef044266aaa241e3b2394ebd",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1185,
+      "end_frame": 1192,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001184_001199.jpg"
+      ],
+      "note": "Cerrone steps in and throws a lead left jab to Iaquinta's high guard.",
+      "annotated_at": "2026-12-09T14:40:25.496444+00:00",
+      "action_id": "0b69c28732b140bb8150990da49132c7",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1401,
+      "end_frame": 1413,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001392_001407.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001408_001423.jpg"
+      ],
+      "note": "Left jab to Iaquinta's head/guard; peaks at f1408 and retracts by f1413.",
+      "annotated_at": "2026-12-09T14:40:25.530353+00:00",
+      "action_id": "e6179ae672da4214b9069866ccc7dba4",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1604,
+      "end_frame": 1612,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001600_001615.jpg"
+      ],
+      "note": "Cerrone steps forward and throws a left jab toward Iaquinta's head/guard, retracting by f1612.",
+      "annotated_at": "2026-12-09T14:40:25.546395+00:00",
+      "action_id": "055f11d5f3ee4ead8f6d616533db9267",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1692,
+      "end_frame": 1699,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001680_001695.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001696_001711.jpg"
+      ],
+      "note": "Stepping lead left jab toward Cerrone's head/guard.",
+      "annotated_at": "2026-12-09T14:40:25.590715+00:00",
+      "action_id": "50b82fd4423245db947a1c97bc59010c",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1694,
+      "end_frame": 1700,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001680_001695.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001696_001711.jpg"
+      ],
+      "note": "Counter lead left jab toward Iaquinta's head.",
+      "annotated_at": "2026-12-09T14:40:25.609312+00:00",
+      "action_id": "a1821c2e83a44f95a0cd6b3d533436f2",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1717,
+      "end_frame": 1724,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001712_001727.jpg"
+      ],
+      "note": "Lead left jab to Cerrone's head/guard, blocked by Cerrone's right glove.",
+      "annotated_at": "2026-12-09T14:40:25.630378+00:00",
+      "action_id": "76d3eb4122ff4264aae5d94562682db5",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1752,
+      "end_frame": 1766,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001744_001759.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001760_001775.jpg"
+      ],
+      "note": "Level-change right cross to Cerrone's body.",
+      "annotated_at": "2026-12-09T14:40:25.645456+00:00",
+      "action_id": "d09ca9e9c4cf444796fc723ccc06a7a0",
+      "label": "punch_body",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1794,
+      "end_frame": 1802,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001792_001807.jpg"
+      ],
+      "note": "Lead left jab toward Iaquinta's head.",
+      "annotated_at": "2026-12-09T14:40:25.661727+00:00",
+      "action_id": "2f711be5b0064431a2e0ca6a497522ec",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1806,
+      "end_frame": 1812,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001792_001807.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001808_001823.jpg"
+      ],
+      "note": "Stepping left jab to Cerrone's head/guard.",
+      "annotated_at": "2026-12-09T14:40:25.677760+00:00",
+      "action_id": "f1ed5d2a0a6f4d32b152ecc336bd4b58",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1812,
+      "end_frame": 1827,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001808_001823.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001824_001839.jpg"
+      ],
+      "note": "Left body kick, partially blocked/caught briefly by Iaquinta before releasing.",
+      "annotated_at": "2026-12-09T14:40:25.697542+00:00",
+      "action_id": "407aed4f872148d7847f21bdcec38c08",
+      "label": "kick_body",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1872,
+      "end_frame": 1877,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001872_001887.jpg"
+      ],
+      "note": "Lead left jab toward Iaquinta's head; Iaquinta ducks/slips underneath.",
+      "annotated_at": "2026-12-09T14:40:25.713107+00:00",
+      "action_id": "d7f0437dc1ec430a83caca7a35db3b57",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2057,
+      "end_frame": 2061,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002048_002063.jpg"
+      ],
+      "note": "Iaquinta steps in and throws a lead left jab toward Cerrone's head.",
+      "annotated_at": "2026-12-09T14:40:25.728741+00:00",
+      "action_id": "e589f4ce350945b7b2d16d3c42443d34",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2059,
+      "end_frame": 2065,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002048_002063.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002064_002079.jpg"
+      ],
+      "note": "Cerrone counters with a lead left jab to Iaquinta's head/guard.",
+      "annotated_at": "2026-12-09T14:40:25.743445+00:00",
+      "action_id": "cf21ad597eda4a26ab4055dda073ee03",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2134,
+      "end_frame": 2144,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002128_002143.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002144_002159.jpg"
+      ],
+      "note": "Cerrone steps in and throws a lead left jab to Iaquinta's head/high guard.",
+      "annotated_at": "2026-12-09T14:40:25.757472+00:00",
+      "action_id": "1b2a0ea5fcb64ff7a55c80f317d5448b",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2154,
+      "end_frame": 2165,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002144_002159.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002160_002175.jpg"
+      ],
+      "note": "Cerrone throws a lead left jab to Iaquinta's head/high guard.",
+      "annotated_at": "2026-12-09T14:40:25.774506+00:00",
+      "action_id": "c6a5886bd4db4cf69d5021b85aea5549",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2231,
+      "end_frame": 2235,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002224_002239.jpg"
+      ],
+      "note": "Left jab to Iaquinta's head/guard",
+      "annotated_at": "2026-12-09T14:40:25.799359+00:00",
+      "action_id": "a0991efe3ba84f71a61e65c8ccef0e58",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2233,
+      "end_frame": 2238,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002224_002239.jpg"
+      ],
+      "note": "Counter right cross/overhand to Cerrone's head",
+      "annotated_at": "2026-12-09T14:40:25.812925+00:00",
+      "action_id": "0af4204afdc94773b1a93d09decbf0f3",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2242,
+      "end_frame": 2249,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002240_002255.jpg"
+      ],
+      "note": "Left jab/hook to Cerrone's head/guard",
+      "annotated_at": "2026-12-09T14:40:25.825517+00:00",
+      "action_id": "b4b157df29c1418bb5a3124ac16947a3",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2309,
+      "end_frame": 2312,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002304_002319.jpg"
+      ],
+      "note": "Stepping left jab to Cerrone's head",
+      "annotated_at": "2026-12-09T14:40:25.844560+00:00",
+      "action_id": "e241ccfc521f4924bf10b92c11d4daae",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2320,
+      "end_frame": 2324,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002320_002335.jpg"
+      ],
+      "note": "Left jab to Cerrone's head",
+      "annotated_at": "2026-12-09T14:40:25.858694+00:00",
+      "action_id": "fe4c7faca6ca4ec6875a342e59f35bf0",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2328,
+      "end_frame": 2332,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002320_002335.jpg"
+      ],
+      "note": "Right cross/hook to Cerrone's head before clinch",
+      "annotated_at": "2026-12-09T14:40:25.872627+00:00",
+      "action_id": "c164648251e743d6b698b5f39fee7251",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2350,
+      "end_frame": 2353,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002336_002351.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002352_002367.jpg"
+      ],
+      "note": "Stepping left jab to Cerrone's head/guard",
+      "annotated_at": "2026-12-09T14:40:25.885167+00:00",
+      "action_id": "24a964e1a471454f8b2dd09d92417f14",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2446,
+      "end_frame": 2449,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002432_002447.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002448_002463.jpg"
+      ],
+      "note": "Left jab to Cerrone's head/guard as Iaquinta steps forward",
+      "annotated_at": "2026-12-09T14:40:25.897316+00:00",
+      "action_id": "8ee315bbe13849ccb593bf13f2478604",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2451,
+      "end_frame": 2457,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002448_002463.jpg"
+      ],
+      "note": "Left jab to Iaquinta's head as Iaquinta ducks/steps in",
+      "annotated_at": "2026-12-09T14:40:25.910321+00:00",
+      "action_id": "94d27b8a8de74d489d37b1ef59424aff",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2575,
+      "end_frame": 2581,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002560_002575.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002576_002591.jpg"
+      ],
+      "note": "Left jab to Iaquinta's head/guard",
+      "annotated_at": "2026-12-09T14:40:25.924642+00:00",
+      "action_id": "d7b576d69ac74885abcb00db4ebc0e67",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2699,
+      "end_frame": 2707,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002688_002703.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002704_002719.jpg"
+      ],
+      "note": "Right knee to body in the clinch; knee lifts at f2699, drives into Iaquinta's midsection f2700-f2705, foot lands f2707.",
+      "annotated_at": "2026-12-09T14:40:25.955988+00:00",
+      "action_id": "763f6a0f3f8a4886b38d378819ff77c4",
+      "label": "other_strike",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2757,
+      "end_frame": 2762,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002752_002767.jpg"
+      ],
+      "note": "Lunging overhand right / right cross to head, blocked by Cerrone's high guard at f2760.",
+      "annotated_at": "2026-12-09T14:40:25.970090+00:00",
+      "action_id": "86de854850034641a5fb59d317922eda",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2870,
+      "end_frame": 2872,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002864_002879.jpg"
+      ],
+      "note": "Stepping left jab to head as Cerrone closes distance into the clinch.",
+      "annotated_at": "2026-12-09T14:40:25.984712+00:00",
+      "action_id": "1b4d85c733dd4163834d1c69bb84351b",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2876,
+      "end_frame": 2882,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002864_002879.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002880_002895.jpg"
+      ],
+      "note": "Right knee to body from the clinch; knee lifts f2876, drives into midsection f2878-f2879, foot lands f2882.",
+      "annotated_at": "2026-12-09T14:40:25.999395+00:00",
+      "action_id": "f6a95c8db9584a6993297998156ad970",
+      "label": "other_strike",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2998,
+      "end_frame": 3013,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002992_003007.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003008_003023.jpg"
+      ],
+      "note": "Cerrone pivots and throws a left high/head kick toward Iaquinta's head/guard, retracting by f3013.",
+      "annotated_at": "2026-12-09T14:40:26.013642+00:00",
+      "action_id": "f9f44f85d32448119494a3525464e17a",
+      "label": "kick_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3097,
+      "end_frame": 3112,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003088_003103.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003104_003119.jpg"
+      ],
+      "note": "Cerrone throws a right leg kick to Iaquinta's lead left thigh (contact around f3105-f3106), retracting to the mat by f3112.",
+      "annotated_at": "2026-12-09T14:40:26.026932+00:00",
+      "action_id": "4308826b946e40ff92b71f13cd6b084b",
+      "label": "kick_leg",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3230,
+      "end_frame": 3235,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003216_003231.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003232_003247.jpg"
+      ],
+      "note": "Cerrone steps in and throws a left jab toward Iaquinta's head/guard.",
+      "annotated_at": "2026-12-09T14:40:26.045825+00:00",
+      "action_id": "249f033f405c4914af3e3d6103783bfd",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3234,
+      "end_frame": 3238,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003232_003247.jpg"
+      ],
+      "note": "Cerrone follows the jab immediately with a right cross toward Iaquinta's head/guard.",
+      "annotated_at": "2026-12-09T14:40:26.067361+00:00",
+      "action_id": "f76f94b4d2554bb38e3f0cab9d756dbe",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3369,
+      "end_frame": 3372,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003360_003375.jpg"
+      ],
+      "note": "Left jab to the head",
+      "annotated_at": "2026-12-09T14:40:26.084302+00:00",
+      "action_id": "3a7c8f481cbc4c03a8c93a532780e385",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3372,
+      "end_frame": 3375,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003360_003375.jpg"
+      ],
+      "note": "Right cross to the head",
+      "annotated_at": "2026-12-09T14:40:26.098828+00:00",
+      "action_id": "d27e7437ac5c4331ad840095a28e36aa",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3375,
+      "end_frame": 3377,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003360_003375.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003376_003391.jpg"
+      ],
+      "note": "Left jab/hook to the head finishing a 1-2-1 combo",
+      "annotated_at": "2026-12-09T14:40:26.111480+00:00",
+      "action_id": "ea3485ddb09f4e0389370e4d23d0cd09",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3424,
+      "end_frame": 3426,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003424_003439.jpg"
+      ],
+      "note": "Left jab to the head",
+      "annotated_at": "2026-12-09T14:40:26.127253+00:00",
+      "action_id": "5219855743a743cca0f467eff5c0e98c",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3427,
+      "end_frame": 3429,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003424_003439.jpg"
+      ],
+      "note": "Right cross/overhand to the head",
+      "annotated_at": "2026-12-09T14:40:26.140912+00:00",
+      "action_id": "1fecba63c27642c0814a85b9f63229f0",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3430,
+      "end_frame": 3434,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003424_003439.jpg"
+      ],
+      "note": "Left hook to the head as Iaquinta ducks/turns",
+      "annotated_at": "2026-12-09T14:40:26.153401+00:00",
+      "action_id": "ce0dbd5ae2f9409a98246adad6662c50",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3478,
+      "end_frame": 3485,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003472_003487.jpg"
+      ],
+      "note": "Left jab to the head, lands on guard at f3481 and retracts",
+      "annotated_at": "2026-12-09T14:40:26.170457+00:00",
+      "action_id": "56cbd3ae4fe048a7a35e95b42eab8c97",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3490,
+      "end_frame": 3495,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003488_003503.jpg"
+      ],
+      "note": "Left jab to the head",
+      "annotated_at": "2026-12-09T14:40:26.184102+00:00",
+      "action_id": "924c2a69fd514bd1b53d526592303491",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3575,
+      "end_frame": 3579,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003568_003583.jpg"
+      ],
+      "note": "Wide right hook to the head from the clinch",
+      "annotated_at": "2026-12-09T14:40:26.197667+00:00",
+      "action_id": "00a19d7de36a457db7b9993d7eac6ac7",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3618,
+      "end_frame": 3623,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003616_003631.jpg"
+      ],
+      "note": "Left jab to the head, blocked/caught by Cerrone's guard.",
+      "annotated_at": "2026-12-09T14:40:26.224431+00:00",
+      "action_id": "89b46fd5b82d47e78bb7d643873eddbd",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3691,
+      "end_frame": 3695,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003680_003695.jpg"
+      ],
+      "note": "Steps in with a left hook/jab to the head as both fighters collide into a clinch.",
+      "annotated_at": "2026-12-09T14:40:26.243969+00:00",
+      "action_id": "e2553f3e0bef4690897f405e375dda17",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3693,
+      "end_frame": 3696,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003680_003695.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003696_003711.jpg"
+      ],
+      "note": "Counter left punch to the head/neck area while stepping into the clinch.",
+      "annotated_at": "2026-12-09T14:40:26.257052+00:00",
+      "action_id": "00d9708e50514bcbba5c3c0d914d104d",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3837,
+      "end_frame": 3845,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003824_003839.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003840_003855.jpg"
+      ],
+      "note": "Stepping left jab to the head, landing on Iaquinta's high guard/forehead.",
+      "annotated_at": "2026-12-09T14:40:26.272306+00:00",
+      "action_id": "54b9d8e66126422d9841ec40462a888a",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4031,
+      "end_frame": 4035,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004016_004031.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004032_004047.jpg"
+      ],
+      "note": "Al Iaquinta steps in and throws a right hook/overhand toward Cerrone's head, initiating at f4031 and following through into a brief clinch at f4035.",
+      "annotated_at": "2026-12-09T14:40:26.284585+00:00",
+      "action_id": "6d90a6296eff45368b896345a7e9971c",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4120,
+      "end_frame": 4124,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004112_004127.jpg"
+      ],
+      "note": "Left jab/counter thrown as Iaquinta ducks in; misses over Iaquinta's head/back.",
+      "annotated_at": "2026-12-09T14:40:26.299671+00:00",
+      "action_id": "7bb3ac0796f64b3e8b3f3a60a8ed6463",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4124,
+      "end_frame": 4128,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004112_004127.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004128_004143.jpg"
+      ],
+      "note": "Right hand to Cerrone's torso/ribs after ducking under Cerrone's left jab.",
+      "annotated_at": "2026-12-09T14:40:26.311427+00:00",
+      "action_id": "48c42a30e9a24904826dd952e5208cb8",
+      "label": "punch_body",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4140,
+      "end_frame": 4153,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004128_004143.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004144_004159.jpg"
+      ],
+      "note": "Right roundhouse kick to the body/chest, blocked by Iaquinta's forearms.",
+      "annotated_at": "2026-12-09T14:40:26.323223+00:00",
+      "action_id": "3a241963c8c1402ca3811b0fbd7a7e5c",
+      "label": "kick_body",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4313,
+      "end_frame": 4318,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004304_004319.jpg"
+      ],
+      "note": "Right high kick aimed at Iaquinta's head/neck on clinch break; blocked and caught by Iaquinta's left arm.",
+      "annotated_at": "2026-12-09T14:40:26.335805+00:00",
+      "action_id": "9b2c112809a14d7686f2f61db5c85726",
+      "label": "kick_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4333,
+      "end_frame": 4335,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004320_004335.jpg"
+      ],
+      "note": "Right punch thrown at Cerrone's head on the break as Cerrone frees his caught leg and ducks out.",
+      "annotated_at": "2026-12-09T14:40:26.349635+00:00",
+      "action_id": "3c898f20f7dd478f8673cc2a83fc82e2",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4443,
+      "end_frame": 4446,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004432_004447.jpg"
+      ],
+      "note": "Left jab toward Iaquinta's head.",
+      "annotated_at": "2026-12-09T14:40:26.361658+00:00",
+      "action_id": "1c0cd1c4b14d4cfe8f121f5b447838b8",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4447,
+      "end_frame": 4449,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004432_004447.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004448_004463.jpg"
+      ],
+      "note": "Right cross following the jab toward Iaquinta's head.",
+      "annotated_at": "2026-12-09T14:40:26.372801+00:00",
+      "action_id": "ab1ce692d41c44f99858b3d78a11e478",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4450,
+      "end_frame": 4458,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004448_004463.jpg"
+      ],
+      "note": "Lead left leg kick landing on Iaquinta's lead thigh.",
+      "annotated_at": "2026-12-09T14:40:26.389329+00:00",
+      "action_id": "1f582278488f4db5ac659f1a9e711627",
+      "label": "kick_leg",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4518,
+      "end_frame": 4521,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004512_004527.jpg"
+      ],
+      "note": "Left jab toward Cerrone's head.",
+      "annotated_at": "2026-12-09T14:40:26.403377+00:00",
+      "action_id": "60656f7ad7a34bdfb42de865ca0624df",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4521,
+      "end_frame": 4524,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004512_004527.jpg"
+      ],
+      "note": "Right cross following the jab toward Cerrone's head.",
+      "annotated_at": "2026-12-09T14:40:26.416937+00:00",
+      "action_id": "083c8a1bb5d2491db90cc9942c35d9ea",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4524,
+      "end_frame": 4531,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004512_004527.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004528_004543.jpg"
+      ],
+      "note": "Right leg kick aimed at Cerrone's lead leg.",
+      "annotated_at": "2026-12-09T14:40:26.430572+00:00",
+      "action_id": "acc0bd4cf7214c998ff39bdb8b51371b",
+      "label": "kick_leg",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4613,
+      "end_frame": 4617,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004608_004623.jpg"
+      ],
+      "note": "Lead left inside leg kick attempt at range; misses short of Iaquinta's lead leg.",
+      "annotated_at": "2026-12-09T14:40:26.443105+00:00",
+      "action_id": "79be1b1fbed442a1bc44dfd61bfc388c",
+      "label": "kick_leg",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4722,
+      "end_frame": 4725,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004720_004735.jpg"
+      ],
+      "note": "Stepping lead left jab toward Iaquinta's head/guard.",
+      "annotated_at": "2026-12-09T14:40:26.459811+00:00",
+      "action_id": "9805bbd2afcc4d5687cf1d6fbbeb1146",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4723,
+      "end_frame": 4725,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004720_004735.jpg"
+      ],
+      "note": "Counter left jab/hook toward Cerrone's head during the entry exchange.",
+      "annotated_at": "2026-12-09T14:40:26.472433+00:00",
+      "action_id": "274be02b35ee4fcb98a1df273f23eca8",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4725,
+      "end_frame": 4728,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004720_004735.jpg"
+      ],
+      "note": "Follow-up right hand to the head/guard before entering the clinch.",
+      "annotated_at": "2026-12-09T14:40:26.485705+00:00",
+      "action_id": "199afda8e4ec478b8e5f7db0e3c961bf",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4725,
+      "end_frame": 4728,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004720_004735.jpg"
+      ],
+      "note": "Right cross/overhand toward Cerrone's head before tying up in the clinch.",
+      "annotated_at": "2026-12-09T14:40:26.500738+00:00",
+      "action_id": "05f221c5c1174e72959c874856cdd88c",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4865,
+      "end_frame": 4867,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004864_004879.jpg"
+      ],
+      "note": "Iaquinta steps forward and throws a left jab at Cerrone's head after the clinch break.",
+      "annotated_at": "2026-12-09T14:43:06.217586+00:00",
+      "action_id": "82fef814d8ec4771b4eb92fd483e1b08",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4868,
+      "end_frame": 4871,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004864_004879.jpg"
+      ],
+      "note": "Iaquinta follows up with a right cross toward Cerrone's head.",
+      "annotated_at": "2026-12-09T14:43:06.230734+00:00",
+      "action_id": "89d87cb8ca814b2ea9f18f900f561c7c",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4952,
+      "end_frame": 4956,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004944_004959.jpg"
+      ],
+      "note": "Cerrone steps forward and throws a left jab to Iaquinta's head/guard.",
+      "annotated_at": "2026-12-09T14:43:06.242774+00:00",
+      "action_id": "e07d2a04abb540709e3f288fadd445b6",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4957,
+      "end_frame": 4959,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004944_004959.jpg"
+      ],
+      "note": "Cerrone follows the jab with a right cross toward Iaquinta's head.",
+      "annotated_at": "2026-12-09T14:43:06.255379+00:00",
+      "action_id": "6e6e98b6fc5a4bf4ba00d70990d6fc82",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4959,
+      "end_frame": 4964,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004944_004959.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004960_004975.jpg"
+      ],
+      "note": "Iaquinta counters with a left punch to Cerrone's head before transitioning into the clinch.",
+      "annotated_at": "2026-12-09T14:43:06.268546+00:00",
+      "action_id": "5822327daddb4ca1bf0a6492b0af3665",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5048,
+      "end_frame": 5051,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005040_005055.jpg"
+      ],
+      "note": "Cerrone steps in and throws a left jab to Iaquinta's head/guard.",
+      "annotated_at": "2026-12-09T14:43:06.293751+00:00",
+      "action_id": "4795296dacb64ff2b503c56c305bcd2d",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5051,
+      "end_frame": 5055,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005040_005055.jpg"
+      ],
+      "note": "Cerrone follows the jab with a right cross to Iaquinta's head/guard.",
+      "annotated_at": "2026-12-09T14:43:06.307289+00:00",
+      "action_id": "4ea99bbd7d1f45f2bded91a4f6a0394d",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5064,
+      "end_frame": 5067,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005056_005071.jpg"
+      ],
+      "note": "Iaquinta throws a left hook toward Cerrone's head as they separate from the clinch.",
+      "annotated_at": "2026-12-09T14:43:06.320509+00:00",
+      "action_id": "a0efc85ade1a4c748d384ec8210ce279",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5067,
+      "end_frame": 5070,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005056_005071.jpg"
+      ],
+      "note": "Iaquinta follows with a right hook/overhand toward Cerrone's head.",
+      "annotated_at": "2026-12-09T14:43:06.333534+00:00",
+      "action_id": "e6d116a9e52a490c9262789a832de130",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5278,
+      "end_frame": 5286,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005264_005279.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005280_005295.jpg"
+      ],
+      "note": "Cerrone steps in and throws a left jab to Iaquinta's head, starting at f5278 and finishing in the lookahead sheet at f5286.",
+      "annotated_at": "2026-12-09T14:43:06.349572+00:00",
+      "action_id": "de4e78848ddb4209abcd829998e9b6e3",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5526,
+      "end_frame": 5543,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005520_005535.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005536_005551.jpg"
+      ],
+      "note": "Lead left high kick aimed at Iaquinta's head/chin, peaking around f5533 and retracting through f5543.",
+      "annotated_at": "2026-12-09T14:43:06.376324+00:00",
+      "action_id": "5329204fd0374c5c9af4d07e5fa68f9a",
+      "label": "kick_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5583,
+      "end_frame": 5593,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005568_005583.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005584_005599.jpg"
+      ],
+      "note": "Lead left jab stepping forward toward Iaquinta's head, reaching full extension around f5589-f5590 and retracting by f5593.",
+      "annotated_at": "2026-12-09T14:43:06.387354+00:00",
+      "action_id": "513882c9daeb4d278c5dbaa5ae8b0b68",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5629,
+      "end_frame": 5637,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005616_005631.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005632_005647.jpg"
+      ],
+      "note": "Left leg kick toward Iaquinta's midsection/hip across a camera angle switch between f5631 and f5632, retracting through f5637.",
+      "annotated_at": "2026-12-09T14:43:06.400213+00:00",
+      "action_id": "4490200cf7e0437fae2f5e868b8c4964",
+      "label": "kick_body",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5718,
+      "end_frame": 5727,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005712_005727.jpg"
+      ],
+      "note": "Right leg kick aimed at Cerrone's lead leg, peaking around f5723-f5724 and landing back on the mat by f5727.",
+      "annotated_at": "2026-12-09T14:43:06.413500+00:00",
+      "action_id": "4eaefd9716dd48c5bffdbd85c898231f",
+      "label": "kick_leg",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5828,
+      "end_frame": 5835,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005824_005839.jpg"
+      ],
+      "note": "Lead left jab to Iaquinta's head/guard",
+      "annotated_at": "2026-12-09T14:43:06.426730+00:00",
+      "action_id": "21ff080d179740168d16d27c526e5469",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5839,
+      "end_frame": 5844,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005824_005839.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005840_005855.jpg"
+      ],
+      "note": "Left jab to Cerrone's head",
+      "annotated_at": "2026-12-09T14:43:06.439791+00:00",
+      "action_id": "764db8807c5b49a2b3e794f35b954c82",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5844,
+      "end_frame": 5849,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005840_005855.jpg"
+      ],
+      "note": "Right cross to Cerrone's chest/body",
+      "annotated_at": "2026-12-09T14:43:06.452412+00:00",
+      "action_id": "bcf37c16c52d457f8e3cc4053ba92224",
+      "label": "punch_body",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5885,
+      "end_frame": 5891,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005872_005887.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005888_005903.jpg"
+      ],
+      "note": "Lead left jab to Iaquinta's head/guard",
+      "annotated_at": "2026-12-09T14:43:06.463431+00:00",
+      "action_id": "7a3cff05f2754a1ba329d830e8993547",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5894,
+      "end_frame": 5897,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005888_005903.jpg"
+      ],
+      "note": "Left jab to Iaquinta's head/guard",
+      "annotated_at": "2026-12-09T14:43:06.474524+00:00",
+      "action_id": "4fa78b20d4f240039435355c8778cb15",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5902,
+      "end_frame": 5905,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005888_005903.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005904_005919.jpg"
+      ],
+      "note": "Right hook to Iaquinta's head before clinching",
+      "annotated_at": "2026-12-09T14:43:06.488586+00:00",
+      "action_id": "5f82210284e740c3a976cd81eed0e61d",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6038,
+      "end_frame": 6041,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006032_006047.jpg"
+      ],
+      "note": "Cerrone throws a left jab/hook toward Iaquinta's head as Iaquinta ducks in for a clinch.",
+      "annotated_at": "2026-12-09T14:43:06.501150+00:00",
+      "action_id": "386c01cdea2f48a3b2d96c89aed663f1",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6061,
+      "end_frame": 6063,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006048_006063.jpg"
+      ],
+      "note": "Cerrone swings a right hook toward Iaquinta's head on the clinch break.",
+      "annotated_at": "2026-12-09T14:43:06.512754+00:00",
+      "action_id": "9f81419a38be4315a2fe3e9d8d8ecea5",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6138,
+      "end_frame": 6142,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006128_006143.jpg"
+      ],
+      "note": "Cerrone steps in and throws a wide right hook/overhand toward Iaquinta's head.",
+      "annotated_at": "2026-12-09T14:43:06.524362+00:00",
+      "action_id": "f4595d7ebe7843fe937f727684194cd7",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6143,
+      "end_frame": 6145,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006128_006143.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006144_006159.jpg"
+      ],
+      "note": "Iaquinta throws a left hook over the top toward Cerrone's head.",
+      "annotated_at": "2026-12-09T14:43:06.538892+00:00",
+      "action_id": "a6e43f43ffc946ec873b526bc085d816",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6146,
+      "end_frame": 6150,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006144_006159.jpg"
+      ],
+      "note": "Iaquinta follows with a right cross/hook to Cerrone's head.",
+      "annotated_at": "2026-12-09T14:43:06.552445+00:00",
+      "action_id": "5e47abd100a045f0a8c3ae9ecfbb94d8",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6193,
+      "end_frame": 6198,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006192_006207.jpg"
+      ],
+      "note": "Iaquinta steps in and lands an overhand right to Cerrone's head.",
+      "annotated_at": "2026-12-09T14:43:06.565487+00:00",
+      "action_id": "3c939b2551f94239bf431a10f817da5b",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6207,
+      "end_frame": 6211,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006192_006207.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006208_006223.jpg"
+      ],
+      "note": "Cerrone throws a left jab toward Iaquinta's head.",
+      "annotated_at": "2026-12-09T14:43:06.578648+00:00",
+      "action_id": "cbe9f55e3154485988d2840c55eae6cc",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6213,
+      "end_frame": 6217,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006208_006223.jpg"
+      ],
+      "note": "Cerrone throws a sharp left jab to Iaquinta's head/guard.",
+      "annotated_at": "2026-12-09T14:43:06.590705+00:00",
+      "action_id": "ac23be0b95d54cc0a056bae4bb62344d",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6229,
+      "end_frame": 6234,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006224_006239.jpg"
+      ],
+      "note": "Iaquinta steps in with a left jab to Cerrone's head/guard.",
+      "annotated_at": "2026-12-09T14:43:06.603486+00:00",
+      "action_id": "c8021f312eab48a39a7a69f0503aa223",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6234,
+      "end_frame": 6239,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006224_006239.jpg"
+      ],
+      "note": "Iaquinta follows with a right cross to Cerrone's head/guard.",
+      "annotated_at": "2026-12-09T14:43:06.615172+00:00",
+      "action_id": "14d44b147d0d49409919a5de8364d455",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6239,
+      "end_frame": 6241,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006224_006239.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006240_006255.jpg"
+      ],
+      "note": "Iaquinta throws a quick left jab/hook in continuation of his combination.",
+      "annotated_at": "2026-12-09T14:43:06.627716+00:00",
+      "action_id": "7d1949a676d34b488b481424bb1b8bfd",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6242,
+      "end_frame": 6245,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006240_006255.jpg"
+      ],
+      "note": "Iaquinta throws a lead left punch to Cerrone's head/chin, extending in f6243, landing in f6244, and retracting in f6245.",
+      "annotated_at": "2026-12-09T14:43:06.642407+00:00",
+      "action_id": "e87b230b0ca94ab58a6a99049c3bd3e1",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6245,
+      "end_frame": 6247,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006240_006255.jpg"
+      ],
+      "note": "Iaquinta follows with a right straight to Cerrone's chest/solar plexus, extending in f6245, landing in f6246, and retracting in f6247.",
+      "annotated_at": "2026-12-09T14:43:06.653471+00:00",
+      "action_id": "89223085d1114286a8eff6c29ec7afbc",
+      "label": "punch_body",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6258,
+      "end_frame": 6261,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006256_006271.jpg"
+      ],
+      "note": "Cerrone throws a right hook/cross to Iaquinta's head/guard, chambering in f6258, throwing in f6259, landing on the guard in f6260, and retracting in f6261.",
+      "annotated_at": "2026-12-09T14:43:06.666667+00:00",
+      "action_id": "b7d41b8c6cca48b8a14e79c66181cdae",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6261,
+      "end_frame": 6263,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006256_006271.jpg"
+      ],
+      "note": "Cerrone throws a left punch to Iaquinta's head/guard, extending in f6261, landing on the guard in f6262, and retracting in f6263.",
+      "annotated_at": "2026-12-09T14:43:06.689374+00:00",
+      "action_id": "61e95752e4a648dcae2444eb0f44f5af",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6263,
+      "end_frame": 6265,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006256_006271.jpg"
+      ],
+      "note": "Cerrone throws a right cross to Iaquinta's head/guard, extending in f6263-f6264 and retracting in f6265.",
+      "annotated_at": "2026-12-09T14:43:06.703461+00:00",
+      "action_id": "8e795e472f764b4ca1a63ce7bf026a6c",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6648,
+      "end_frame": 6658,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006640_006655.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006656_006671.jpg"
+      ],
+      "note": "Cerrone throws a left jab toward Iaquinta's head; Iaquinta slips/leans back.",
+      "annotated_at": "2026-12-09T14:43:06.717489+00:00",
+      "action_id": "ef7460b1c05d46bbb89eadcd1e42475e",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6667,
+      "end_frame": 6675,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006656_006671.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006672_006687.jpg"
+      ],
+      "note": "Iaquinta steps in and throws a left hook/jab toward Cerrone's head, missing as Cerrone leans back, then ducks out.",
+      "annotated_at": "2026-12-09T14:43:06.732707+00:00",
+      "action_id": "0c8d4625b8a84a1493d83fb82a2bca48",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6738,
+      "end_frame": 6748,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006736_006751.jpg"
+      ],
+      "note": "Left high kick to the head, blocked by Iaquinta's high guard.",
+      "annotated_at": "2026-12-09T14:43:06.745732+00:00",
+      "action_id": "6c0c62f2f8ea47d590e0fd8bb905d3a3",
+      "label": "kick_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6952,
+      "end_frame": 6957,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006944_006959.jpg"
+      ],
+      "note": "Looping right hook/overhand punch to the head.",
+      "annotated_at": "2026-12-09T14:43:06.758783+00:00",
+      "action_id": "ea9c2050bbae4091a5ebde3b924f8c05",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6958,
+      "end_frame": 6968,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006944_006959.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006960_006975.jpg"
+      ],
+      "note": "Right front/push kick to the body immediately following the right hook.",
+      "annotated_at": "2026-12-09T14:43:06.772461+00:00",
+      "action_id": "26afd9cc29f04ccd92acc3189f100669",
+      "label": "kick_body",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6998,
+      "end_frame": 7002,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006992_007007.jpg"
+      ],
+      "note": "Right cross/overhand to Iaquinta's head; Iaquinta ducks under it.",
+      "annotated_at": "2026-12-09T14:43:06.785494+00:00",
+      "action_id": "961be287d8764f4cb3d38b9f52475f1c",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7003,
+      "end_frame": 7009,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006992_007007.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007008_007023.jpg"
+      ],
+      "note": "Right high kick toward Iaquinta's head as Iaquinta ducks; Cerrone falls to the mat.",
+      "annotated_at": "2026-12-09T14:43:06.800038+00:00",
+      "action_id": "d178fd13ece74546a9c4daade7088ffe",
+      "label": "kick_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7049,
+      "end_frame": 7052,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007040_007055.jpg"
+      ],
+      "note": "Left punch to Cerrone's head/guard as they break from the clinch.",
+      "annotated_at": "2026-12-09T14:43:06.812755+00:00",
+      "action_id": "6b659063e7114cfe8606d088e8fff7f7",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7155,
+      "end_frame": 7158,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007152_007167.jpg"
+      ],
+      "note": "Left jab to Iaquinta's head.",
+      "annotated_at": "2026-12-09T14:43:06.828807+00:00",
+      "action_id": "bd44659efb8e4998967856d504dbbea9",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7158,
+      "end_frame": 7161,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007152_007167.jpg"
+      ],
+      "note": "Right cross to Iaquinta's head following the jab; Iaquinta slips/ducks.",
+      "annotated_at": "2026-12-09T14:43:06.842444+00:00",
+      "action_id": "11e243ccd5b34f4bb3bf65e2e96fe62f",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7160,
+      "end_frame": 7163,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007152_007167.jpg"
+      ],
+      "note": "Right hook/overhand counter toward Cerrone's head/guard.",
+      "annotated_at": "2026-12-09T14:43:06.858472+00:00",
+      "action_id": "fa8164689bdd466b8f4fe06d1e3588c6",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7210,
+      "end_frame": 7217,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007200_007215.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007216_007231.jpg"
+      ],
+      "note": "Cerrone (left, blue trunks) throws a lead left jab toward Iaquinta's head/guard.",
+      "annotated_at": "2026-12-09T14:43:06.871600+00:00",
+      "action_id": "2ccaf8529b0f452c80a82d784b296034",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7422,
+      "end_frame": 7426,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007408_007423.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007424_007439.jpg"
+      ],
+      "note": "Iaquinta (left, black trunks) lunges forward and throws an overhand right toward Cerrone's head as Cerrone ducks into the clinch.",
+      "annotated_at": "2026-12-09T14:43:06.885616+00:00",
+      "action_id": "185bab85e3e947c1a8cea9b1c8e39d57",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7449,
+      "end_frame": 7452,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007440_007455.jpg"
+      ],
+      "note": "Right hand punch to the head thrown on the clinch break as Cerrone steps back",
+      "annotated_at": "2026-12-09T14:43:06.904655+00:00",
+      "action_id": "b24fb685c2a747a48f2ce96e78486c4a",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7505,
+      "end_frame": 7508,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007504_007519.jpg"
+      ],
+      "note": "Left jab to the head as Iaquinta ducks in to close distance",
+      "annotated_at": "2026-12-09T14:43:06.918677+00:00",
+      "action_id": "bdb2375ee5ea47b096a71d2798862bd3",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7595,
+      "end_frame": 7601,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007584_007599.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007600_007615.jpg"
+      ],
+      "note": "Left jab to Iaquinta's high guard at head level",
+      "annotated_at": "2026-12-09T14:43:06.932871+00:00",
+      "action_id": "2023a6f2072245f2a5351185497b4bc8",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7743,
+      "end_frame": 7746,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007728_007743.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007744_007759.jpg"
+      ],
+      "note": "Al Iaquinta steps forward and throws a left jab to Cerrone's head/guard.",
+      "annotated_at": "2026-12-09T14:43:06.946422+00:00",
+      "action_id": "753b62c84a4f44f48652f8ed1cacde66",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7749,
+      "end_frame": 7753,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007744_007759.jpg"
+      ],
+      "note": "Al Iaquinta throws a right cross/overhand to Cerrone's head before entering the clinch.",
+      "annotated_at": "2026-12-09T14:43:06.961999+00:00",
+      "action_id": "1e53028dcb2649039ffee4882c818c97",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7866,
+      "end_frame": 7869,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007856_007871.jpg"
+      ],
+      "note": "Donald Cerrone extends a left jab toward Iaquinta's head.",
+      "annotated_at": "2026-12-09T14:43:06.976029+00:00",
+      "action_id": "43474ce76be8414aafbffe4e134cf71b",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7869,
+      "end_frame": 7876,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007856_007871.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007872_007887.jpg"
+      ],
+      "note": "Donald Cerrone throws a right roundhouse kick to Iaquinta's body/ribs.",
+      "annotated_at": "2026-12-09T14:43:06.989715+00:00",
+      "action_id": "792deb7d0a47408aa39c56bfee542c68",
+      "label": "kick_body",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7870,
+      "end_frame": 7874,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007856_007871.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007872_007887.jpg"
+      ],
+      "note": "Al Iaquinta counters Cerrone's kick with a right cross/overhand to the head.",
+      "annotated_at": "2026-12-09T14:43:07.001811+00:00",
+      "action_id": "1ef7f1b1c1ad4fdaa75678d76f88a00b",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7878,
+      "end_frame": 7881,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007872_007887.jpg"
+      ],
+      "note": "Donald Cerrone follows up after his kick with a right cross to Iaquinta's head.",
+      "annotated_at": "2026-12-09T14:43:07.015380+00:00",
+      "action_id": "ca744a45c06f4d42bc332eeb3bbb9773",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7952,
+      "end_frame": 7968,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007952_007967.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007968_007983.jpg"
+      ],
+      "note": "Cerrone throws a right body kick to Iaquinta's left side/guard, landing around f7959-7960 and retracting through f7968.",
+      "annotated_at": "2026-12-09T14:43:07.027414+00:00",
+      "action_id": "c3bb9256cda94d24807e3ccfaebe3d7a",
+      "label": "kick_body",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8149,
+      "end_frame": 8169,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008144_008159.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008160_008175.jpg"
+      ],
+      "note": "Cerrone steps into a switch left head kick starting at f8149, connecting high on Iaquinta's head/guard around f8156-8159 and retracting to the mat by f8169.",
+      "annotated_at": "2026-12-09T14:43:07.042649+00:00",
+      "action_id": "dfb749b33b044e0a8101af582da17564",
+      "label": "kick_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8247,
+      "end_frame": 8250,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008240_008255.jpg"
+      ],
+      "note": "Cerrone steps in and throws a left jab toward Iaquinta's head/guard.",
+      "annotated_at": "2026-12-09T14:43:07.057684+00:00",
+      "action_id": "39856847cf0a41d0a7e0836a9c2159d3",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8251,
+      "end_frame": 8255,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008240_008255.jpg"
+      ],
+      "note": "Iaquinta ducks and swings a wide right hook/overhand toward Cerrone's head as Cerrone pivots away.",
+      "annotated_at": "2026-12-09T14:43:07.071738+00:00",
+      "action_id": "64bdf861bc8a42c7b5a18b93d5a61969",
+      "label": "punch_head",
+      "fighter": "al_iaquinta",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8705,
+      "end_frame": 8708,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008704_008719.jpg"
+      ],
+      "note": "Left ground-and-pound punch to head as Cerrone settles on top.",
+      "annotated_at": "2026-12-09T14:43:07.084494+00:00",
+      "action_id": "e9f1d2c4ad944f9f871ae852b984911b",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8779,
+      "end_frame": 8783,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008768_008783.jpg"
+      ],
+      "note": "Right ground-and-pound punch to head from top guard.",
+      "annotated_at": "2026-12-09T14:43:07.097472+00:00",
+      "action_id": "bd82db4e10764c1fae34bb4754d942ad",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8784,
+      "end_frame": 8786,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008784_008799.jpg"
+      ],
+      "note": "Follow-up right ground-and-pound punch to head from top guard.",
+      "annotated_at": "2026-12-09T14:43:07.109793+00:00",
+      "action_id": "7c9b192008db41fb83cde0703d2e1654",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8824,
+      "end_frame": 8828,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008816_008831.jpg"
+      ],
+      "note": "Left ground-and-pound punch to head from top guard.",
+      "annotated_at": "2026-12-09T14:43:07.122325+00:00",
+      "action_id": "400c9167c938402c9c469bc6fd4e47a4",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8853,
+      "end_frame": 8855,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008848_008863.jpg"
+      ],
+      "note": "Left ground-and-pound punch to head from top guard.",
+      "annotated_at": "2026-12-09T14:43:07.135365+00:00",
+      "action_id": "4a16380db5aa453ab716f5769bee36e1",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8862,
+      "end_frame": 8866,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008848_008863.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008864_008879.jpg"
+      ],
+      "note": "Right ground-and-pound punch to head from top guard.",
+      "annotated_at": "2026-12-09T14:43:07.151480+00:00",
+      "action_id": "82d4bf376c3f4ab299fa6f4ff28c3195",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8873,
+      "end_frame": 8875,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008864_008879.jpg"
+      ],
+      "note": "Right ground-and-pound punch toward body from top guard.",
+      "annotated_at": "2026-12-09T14:43:07.164001+00:00",
+      "action_id": "6d03bec8a1e64272b07e9573550d42b2",
+      "label": "punch_body",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8880,
+      "end_frame": 8883,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008880_008895.jpg"
+      ],
+      "note": "Right ground-and-pound punch from top guard toward Iaquinta's head/guard",
+      "annotated_at": "2026-12-09T14:43:07.179704+00:00",
+      "action_id": "04714403ae524c93939bc3a122b17750",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8892,
+      "end_frame": 8896,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008880_008895.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008896_008911.jpg"
+      ],
+      "note": "Left ground-and-pound hook/punch from top guard toward Iaquinta's head",
+      "annotated_at": "2026-12-09T14:43:07.192727+00:00",
+      "action_id": "617106f1593c4b5cbb90e0ab333a97e7",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8904,
+      "end_frame": 8906,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008896_008911.jpg"
+      ],
+      "note": "Right downward ground-and-pound punch from top guard toward Iaquinta's head",
+      "annotated_at": "2026-12-09T14:43:07.205875+00:00",
+      "action_id": "79561a2f77c24e788bab60320df07bc8",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8920,
+      "end_frame": 8923,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008912_008927.jpg"
+      ],
+      "note": "Right ground-and-pound punch from top guard toward Iaquinta's head/guard",
+      "annotated_at": "2026-12-09T14:43:07.219443+00:00",
+      "action_id": "b60495a014b64b0cb2a9303b7c57a349",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8933,
+      "end_frame": 8935,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008928_008943.jpg"
+      ],
+      "note": "Right ground-and-pound punch from top guard toward Iaquinta's head/guard",
+      "annotated_at": "2026-12-09T14:43:07.233557+00:00",
+      "action_id": "003a7a1d5bad428984272408ef7df775",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8936,
+      "end_frame": 8938,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008928_008943.jpg"
+      ],
+      "note": "Quick follow-up right ground-and-pound punch from top guard toward Iaquinta's head/guard before the round ends",
+      "annotated_at": "2026-12-09T14:43:07.250707+00:00",
+      "action_id": "f53f951ec3bf4f11b52a8c1c2dbe7de0",
+      "label": "punch_head",
+      "fighter": "donald_cerrone",
+      "track_slot": null
+    }
+  ],
+  "reviewed_ranges": [
+    {
+      "start_frame": 1080,
+      "end_frame": 1086,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001072_001087.jpg"
+      ],
+      "note": "Close-range exchange occluded by Cerrone's back; both fighters' arms swing/reach as they enter a clinch.",
+      "annotated_at": "2026-12-09T14:40:25.512331+00:00",
+      "status": "ambiguous"
+    },
+    {
+      "start_frame": 2460,
+      "end_frame": 2464,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002448_002463.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002464_002479.jpg"
+      ],
+      "note": "Iaquinta cocks his right arm far back and swings it forward into his guard as Cerrone circles out; unclear if aborted windup or whiffed short right hook",
+      "annotated_at": "2026-12-09T14:40:25.941152+00:00",
+      "status": "ambiguous"
+    },
+    {
+      "start_frame": 3455,
+      "end_frame": 3456,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003440_003455.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003456_003471.jpg"
+      ],
+      "note": "Camera cut at f3455 shows Cerrone's left arm extended toward Iaquinta's head/guard and retracting at f3456; unclear if it is a jab or a range-finder paw due to the camera cut.",
+      "annotated_at": "2026-12-09T14:40:26.211115+00:00",
+      "status": "ambiguous"
+    },
+    {
+      "start_frame": 0,
+      "end_frame": 4799,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000000_000015.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000016_000031.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000032_000047.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000048_000063.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000064_000079.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000080_000095.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000096_000111.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000112_000127.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000128_000143.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000144_000159.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000160_000175.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000176_000191.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000192_000207.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000208_000223.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000224_000239.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000240_000255.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000256_000271.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000272_000287.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000288_000303.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000304_000319.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000320_000335.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000336_000351.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000352_000367.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000368_000383.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000384_000399.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000400_000415.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000416_000431.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000432_000447.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000448_000463.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000464_000479.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000480_000495.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000496_000511.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000512_000527.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000528_000543.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000544_000559.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000560_000575.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000576_000591.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000592_000607.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000608_000623.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000624_000639.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000640_000655.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000656_000671.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000672_000687.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000688_000703.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000704_000719.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000720_000735.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000736_000751.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000752_000767.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000768_000783.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000784_000799.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000800_000815.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000816_000831.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000832_000847.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000848_000863.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000864_000879.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000880_000895.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000896_000911.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000912_000927.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000928_000943.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000944_000959.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000960_000975.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000976_000991.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_000992_001007.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001008_001023.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001024_001039.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001040_001055.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001056_001071.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001072_001087.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001088_001103.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001104_001119.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001120_001135.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001136_001151.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001152_001167.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001168_001183.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001184_001199.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001200_001215.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001216_001231.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001232_001247.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001248_001263.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001264_001279.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001280_001295.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001296_001311.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001312_001327.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001328_001343.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001344_001359.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001360_001375.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001376_001391.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001392_001407.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001408_001423.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001424_001439.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001440_001455.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001456_001471.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001472_001487.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001488_001503.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001504_001519.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001520_001535.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001536_001551.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001552_001567.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001568_001583.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001584_001599.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001600_001615.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001616_001631.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001632_001647.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001648_001663.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001664_001679.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001680_001695.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001696_001711.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001712_001727.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001728_001743.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001744_001759.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001760_001775.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001776_001791.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001792_001807.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001808_001823.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001824_001839.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001840_001855.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001856_001871.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001872_001887.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001888_001903.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001904_001919.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001920_001935.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001936_001951.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001952_001967.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001968_001983.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_001984_001999.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002000_002015.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002016_002031.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002032_002047.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002048_002063.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002064_002079.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002080_002095.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002096_002111.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002112_002127.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002128_002143.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002144_002159.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002160_002175.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002176_002191.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002192_002207.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002208_002223.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002224_002239.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002240_002255.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002256_002271.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002272_002287.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002288_002303.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002304_002319.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002320_002335.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002336_002351.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002352_002367.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002368_002383.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002384_002399.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002400_002415.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002416_002431.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002432_002447.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002448_002463.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002464_002479.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002480_002495.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002496_002511.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002512_002527.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002528_002543.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002544_002559.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002560_002575.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002576_002591.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002592_002607.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002608_002623.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002624_002639.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002640_002655.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002656_002671.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002672_002687.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002688_002703.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002704_002719.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002720_002735.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002736_002751.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002752_002767.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002768_002783.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002784_002799.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002800_002815.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002816_002831.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002832_002847.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002848_002863.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002864_002879.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002880_002895.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002896_002911.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002912_002927.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002928_002943.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002944_002959.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002960_002975.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002976_002991.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_002992_003007.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003008_003023.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003024_003039.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003040_003055.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003056_003071.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003072_003087.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003088_003103.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003104_003119.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003120_003135.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003136_003151.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003152_003167.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003168_003183.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003184_003199.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003200_003215.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003216_003231.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003232_003247.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003248_003263.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003264_003279.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003280_003295.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003296_003311.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003312_003327.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003328_003343.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003344_003359.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003360_003375.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003376_003391.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003392_003407.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003408_003423.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003424_003439.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003440_003455.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003456_003471.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003472_003487.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003488_003503.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003504_003519.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003520_003535.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003536_003551.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003552_003567.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003568_003583.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003584_003599.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003600_003615.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003616_003631.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003632_003647.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003648_003663.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003664_003679.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003680_003695.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003696_003711.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003712_003727.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003728_003743.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003744_003759.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003760_003775.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003776_003791.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003792_003807.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003808_003823.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003824_003839.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003840_003855.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003856_003871.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003872_003887.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003888_003903.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003904_003919.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003920_003935.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003936_003951.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003952_003967.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003968_003983.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_003984_003999.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004000_004015.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004016_004031.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004032_004047.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004048_004063.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004064_004079.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004080_004095.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004096_004111.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004112_004127.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004128_004143.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004144_004159.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004160_004175.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004176_004191.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004192_004207.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004208_004223.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004224_004239.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004240_004255.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004256_004271.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004272_004287.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004288_004303.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004304_004319.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004320_004335.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004336_004351.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004352_004367.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004368_004383.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004384_004399.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004400_004415.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004416_004431.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004432_004447.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004448_004463.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004464_004479.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004480_004495.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004496_004511.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004512_004527.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004528_004543.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004544_004559.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004560_004575.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004576_004591.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004592_004607.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004608_004623.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004624_004639.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004640_004655.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004656_004671.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004672_004687.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004688_004703.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004704_004719.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004720_004735.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004736_004751.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004752_004767.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004768_004783.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004784_004799.jpg"
+      ],
+      "note": "RGB batch reviewed frames 0..4799",
+      "annotated_at": "2026-12-09T14:40:26.517139+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 4849,
+      "end_frame": 4854,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004848_004863.jpg"
+      ],
+      "note": "Cerrone's right knee lifts toward Iaquinta's midsection during the clinch break, unclear whether it is an intentional knee strike or balance/footwork while being shoved.",
+      "annotated_at": "2026-12-09T14:43:06.281178+00:00",
+      "status": "ambiguous"
+    },
+    {
+      "start_frame": 5420,
+      "end_frame": 5426,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005408_005423.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005424_005439.jpg"
+      ],
+      "note": "Cerrone (back to camera) steps in and extends his left arm toward Iaquinta's head/neck; occluded by Cerrone's back/shoulder, unclear whether this is a left punch_head or a collar-tie/clinch entry.",
+      "annotated_at": "2026-12-09T14:43:06.362757+00:00",
+      "status": "ambiguous"
+    },
+    {
+      "start_frame": 4800,
+      "end_frame": 9649,
+      "evidence": [
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004800_004815.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004816_004831.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004832_004847.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004848_004863.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004864_004879.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004880_004895.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004896_004911.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004912_004927.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004928_004943.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004944_004959.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004960_004975.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004976_004991.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_004992_005007.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005008_005023.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005024_005039.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005040_005055.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005056_005071.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005072_005087.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005088_005103.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005104_005119.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005120_005135.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005136_005151.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005152_005167.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005168_005183.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005184_005199.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005200_005215.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005216_005231.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005232_005247.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005248_005263.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005264_005279.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005280_005295.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005296_005311.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005312_005327.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005328_005343.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005344_005359.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005360_005375.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005376_005391.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005392_005407.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005408_005423.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005424_005439.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005440_005455.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005456_005471.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005472_005487.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005488_005503.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005504_005519.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005520_005535.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005536_005551.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005552_005567.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005568_005583.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005584_005599.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005600_005615.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005616_005631.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005632_005647.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005648_005663.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005664_005679.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005680_005695.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005696_005711.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005712_005727.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005728_005743.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005744_005759.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005760_005775.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005776_005791.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005792_005807.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005808_005823.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005824_005839.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005840_005855.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005856_005871.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005872_005887.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005888_005903.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005904_005919.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005920_005935.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005936_005951.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005952_005967.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005968_005983.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_005984_005999.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006000_006015.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006016_006031.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006032_006047.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006048_006063.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006064_006079.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006080_006095.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006096_006111.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006112_006127.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006128_006143.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006144_006159.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006160_006175.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006176_006191.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006192_006207.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006208_006223.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006224_006239.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006240_006255.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006256_006271.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006272_006287.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006288_006303.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006304_006319.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006320_006335.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006336_006351.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006352_006367.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006368_006383.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006384_006399.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006400_006415.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006416_006431.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006432_006447.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006448_006463.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006464_006479.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006480_006495.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006496_006511.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006512_006527.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006528_006543.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006544_006559.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006560_006575.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006576_006591.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006592_006607.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006608_006623.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006624_006639.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006640_006655.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006656_006671.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006672_006687.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006688_006703.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006704_006719.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006720_006735.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006736_006751.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006752_006767.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006768_006783.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006784_006799.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006800_006815.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006816_006831.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006832_006847.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006848_006863.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006864_006879.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006880_006895.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006896_006911.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006912_006927.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006928_006943.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006944_006959.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006960_006975.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006976_006991.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_006992_007007.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007008_007023.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007024_007039.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007040_007055.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007056_007071.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007072_007087.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007088_007103.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007104_007119.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007120_007135.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007136_007151.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007152_007167.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007168_007183.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007184_007199.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007200_007215.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007216_007231.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007232_007247.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007248_007263.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007264_007279.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007280_007295.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007296_007311.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007312_007327.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007328_007343.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007344_007359.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007360_007375.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007376_007391.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007392_007407.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007408_007423.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007424_007439.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007440_007455.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007456_007471.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007472_007487.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007488_007503.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007504_007519.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007520_007535.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007536_007551.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007552_007567.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007568_007583.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007584_007599.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007600_007615.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007616_007631.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007632_007647.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007648_007663.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007664_007679.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007680_007695.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007696_007711.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007712_007727.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007728_007743.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007744_007759.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007760_007775.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007776_007791.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007792_007807.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007808_007823.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007824_007839.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007840_007855.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007856_007871.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007872_007887.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007888_007903.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007904_007919.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007920_007935.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007936_007951.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007952_007967.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007968_007983.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_007984_007999.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008000_008015.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008016_008031.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008032_008047.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008048_008063.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008064_008079.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008080_008095.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008096_008111.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008112_008127.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008128_008143.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008144_008159.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008160_008175.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008176_008191.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008192_008207.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008208_008223.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008224_008239.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008240_008255.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008256_008271.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008272_008287.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008288_008303.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008304_008319.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008320_008335.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008336_008351.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008352_008367.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008368_008383.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008384_008399.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008400_008415.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008416_008431.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008432_008447.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008448_008463.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008464_008479.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008480_008495.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008496_008511.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008512_008527.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008528_008543.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008544_008559.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008560_008575.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008576_008591.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008592_008607.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008608_008623.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008624_008639.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008640_008655.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008656_008671.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008672_008687.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008688_008703.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008704_008719.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008720_008735.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008736_008751.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008752_008767.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008768_008783.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008784_008799.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008800_008815.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008816_008831.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008832_008847.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008848_008863.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008864_008879.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008880_008895.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008896_008911.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008912_008927.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008928_008943.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008944_008959.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008960_008975.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008976_008991.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_008992_009007.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009008_009023.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009024_009039.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009040_009055.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009056_009071.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009072_009087.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009088_009103.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009104_009119.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009120_009135.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009136_009151.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009152_009167.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009168_009183.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009184_009199.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009200_009215.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009216_009231.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009232_009247.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009248_009263.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009264_009279.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009280_009295.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009296_009311.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009312_009327.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009328_009343.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009344_009359.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009360_009375.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009376_009391.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009392_009407.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009408_009423.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009424_009439.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009440_009455.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009456_009471.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009472_009487.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009488_009503.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009504_009519.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009520_009535.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009536_009551.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009552_009567.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009568_009583.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009584_009599.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009600_009615.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009616_009631.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009632_009647.jpg",
+        "output/annotation_audits/cerrone_iaquinta/round3_all_frames/frames_009648_009649.jpg"
+      ],
+      "note": "RGB batch reviewed frames 4800..9649",
+      "annotated_at": "2026-12-09T14:43:07.265329+00:00",
+      "status": "reviewed"
+    }
+  ],
+  "tracking_notes": []
+}

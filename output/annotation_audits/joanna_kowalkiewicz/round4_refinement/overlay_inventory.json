@@ -1,0 +1,2888 @@
+{
+  "source_revision": 1,
+  "annotations_sha256": "812926766737b7ecaa921d2141e04d3a837b08ffc4eede786a754afdfcf098be",
+  "manifest_sha256": "71d950309f9e7d77fd749d7ae8b43c8ddbeec8982e95d1d4fe172113618c8ea7",
+  "video_sha256": "5f751b63c7bc6c7ceb946b52b476a8f5e998df21148f5f0df03e7e5bb113e129",
+  "fps": 25.0,
+  "frame_count": 7075,
+  "reviewed_sheets": 443,
+  "review_range_status_counts": {
+    "reviewed": 1
+  },
+  "frames_covered_by_review_ranges": 7075,
+  "frames_covered_by_actions": 1243,
+  "frames_covered_by_both": 1243,
+  "coverage_gaps": 0,
+  "class_counts": {
+    "punch_head": 136,
+    "kick_leg": 11,
+    "kick_head": 3,
+    "kick_body": 12,
+    "other_strike": 8
+  },
+  "fighter_counts": {
+    "joanna_jedrzejczyk": {
+      "punch_head": 53,
+      "kick_leg": 10,
+      "kick_head": 3,
+      "kick_body": 12,
+      "other_strike": 6
+    },
+    "karolina_kowalkiewicz": {
+      "punch_head": 83,
+      "other_strike": 2,
+      "kick_leg": 1
+    }
+  },
+  "simultaneous_positive_pairs": 26,
+  "candidate_overlay_sheets": 211,
+  "context_margin_frames": 10,
+  "visual_annotation_complete": true,
+  "identity_audit_complete": false,
+  "training_ready": false,
+  "actions": [
+    {
+      "action_id": "r4_a0001",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 37,
+      "end_frame": 44,
+      "review_window": [
+        27,
+        54
+      ],
+      "overlay_sheets": [
+        "frames_000016_000031.jpg",
+        "frames_000032_000047.jpg",
+        "frames_000048_000063.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0002",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 54,
+      "end_frame": 61,
+      "review_window": [
+        44,
+        71
+      ],
+      "overlay_sheets": [
+        "frames_000032_000047.jpg",
+        "frames_000048_000063.jpg",
+        "frames_000064_000079.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0003",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 69,
+      "end_frame": 76,
+      "review_window": [
+        59,
+        86
+      ],
+      "overlay_sheets": [
+        "frames_000048_000063.jpg",
+        "frames_000064_000079.jpg",
+        "frames_000080_000095.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0004",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 86,
+      "end_frame": 94,
+      "review_window": [
+        76,
+        104
+      ],
+      "overlay_sheets": [
+        "frames_000064_000079.jpg",
+        "frames_000080_000095.jpg",
+        "frames_000096_000111.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0005",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 98,
+      "end_frame": 106,
+      "review_window": [
+        88,
+        116
+      ],
+      "overlay_sheets": [
+        "frames_000080_000095.jpg",
+        "frames_000096_000111.jpg",
+        "frames_000112_000127.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0006",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 111,
+      "end_frame": 117,
+      "review_window": [
+        101,
+        127
+      ],
+      "overlay_sheets": [
+        "frames_000096_000111.jpg",
+        "frames_000112_000127.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0007",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 113,
+      "end_frame": 117,
+      "review_window": [
+        103,
+        127
+      ],
+      "overlay_sheets": [
+        "frames_000096_000111.jpg",
+        "frames_000112_000127.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0008",
+      "label": "kick_leg",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 118,
+      "end_frame": 124,
+      "review_window": [
+        108,
+        134
+      ],
+      "overlay_sheets": [
+        "frames_000096_000111.jpg",
+        "frames_000112_000127.jpg",
+        "frames_000128_000143.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0009",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 141,
+      "end_frame": 147,
+      "review_window": [
+        131,
+        157
+      ],
+      "overlay_sheets": [
+        "frames_000128_000143.jpg",
+        "frames_000144_000159.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0010",
+      "label": "kick_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 148,
+      "end_frame": 160,
+      "review_window": [
+        138,
+        170
+      ],
+      "overlay_sheets": [
+        "frames_000128_000143.jpg",
+        "frames_000144_000159.jpg",
+        "frames_000160_000175.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0011",
+      "label": "kick_body",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 194,
+      "end_frame": 206,
+      "review_window": [
+        184,
+        216
+      ],
+      "overlay_sheets": [
+        "frames_000176_000191.jpg",
+        "frames_000192_000207.jpg",
+        "frames_000208_000223.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0012",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 241,
+      "end_frame": 248,
+      "review_window": [
+        231,
+        258
+      ],
+      "overlay_sheets": [
+        "frames_000224_000239.jpg",
+        "frames_000240_000255.jpg",
+        "frames_000256_000271.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0013",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 288,
+      "end_frame": 295,
+      "review_window": [
+        278,
+        305
+      ],
+      "overlay_sheets": [
+        "frames_000272_000287.jpg",
+        "frames_000288_000303.jpg",
+        "frames_000304_000319.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0014",
+      "label": "other_strike",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 318,
+      "end_frame": 326,
+      "review_window": [
+        308,
+        336
+      ],
+      "overlay_sheets": [
+        "frames_000304_000319.jpg",
+        "frames_000320_000335.jpg",
+        "frames_000336_000351.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0015",
+      "label": "other_strike",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 327,
+      "end_frame": 337,
+      "review_window": [
+        317,
+        347
+      ],
+      "overlay_sheets": [
+        "frames_000304_000319.jpg",
+        "frames_000320_000335.jpg",
+        "frames_000336_000351.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0016",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 336,
+      "end_frame": 342,
+      "review_window": [
+        326,
+        352
+      ],
+      "overlay_sheets": [
+        "frames_000320_000335.jpg",
+        "frames_000336_000351.jpg",
+        "frames_000352_000367.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0017",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 353,
+      "end_frame": 358,
+      "review_window": [
+        343,
+        368
+      ],
+      "overlay_sheets": [
+        "frames_000336_000351.jpg",
+        "frames_000352_000367.jpg",
+        "frames_000368_000383.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0018",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 359,
+      "end_frame": 364,
+      "review_window": [
+        349,
+        374
+      ],
+      "overlay_sheets": [
+        "frames_000336_000351.jpg",
+        "frames_000352_000367.jpg",
+        "frames_000368_000383.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0019",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 1243,
+      "end_frame": 1248,
+      "review_window": [
+        1233,
+        1258
+      ],
+      "overlay_sheets": [
+        "frames_001232_001247.jpg",
+        "frames_001248_001263.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0020",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 1247,
+      "end_frame": 1251,
+      "review_window": [
+        1237,
+        1261
+      ],
+      "overlay_sheets": [
+        "frames_001232_001247.jpg",
+        "frames_001248_001263.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0021",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 1360,
+      "end_frame": 1365,
+      "review_window": [
+        1350,
+        1375
+      ],
+      "overlay_sheets": [
+        "frames_001344_001359.jpg",
+        "frames_001360_001375.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0022",
+      "label": "kick_leg",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 1365,
+      "end_frame": 1371,
+      "review_window": [
+        1355,
+        1381
+      ],
+      "overlay_sheets": [
+        "frames_001344_001359.jpg",
+        "frames_001360_001375.jpg",
+        "frames_001376_001391.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0023",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 1373,
+      "end_frame": 1379,
+      "review_window": [
+        1363,
+        1389
+      ],
+      "overlay_sheets": [
+        "frames_001360_001375.jpg",
+        "frames_001376_001391.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0024",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 1377,
+      "end_frame": 1384,
+      "review_window": [
+        1367,
+        1394
+      ],
+      "overlay_sheets": [
+        "frames_001360_001375.jpg",
+        "frames_001376_001391.jpg",
+        "frames_001392_001407.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0025",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 1438,
+      "end_frame": 1445,
+      "review_window": [
+        1428,
+        1455
+      ],
+      "overlay_sheets": [
+        "frames_001424_001439.jpg",
+        "frames_001440_001455.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0026",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 1438,
+      "end_frame": 1445,
+      "review_window": [
+        1428,
+        1455
+      ],
+      "overlay_sheets": [
+        "frames_001424_001439.jpg",
+        "frames_001440_001455.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0027",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 1490,
+      "end_frame": 1497,
+      "review_window": [
+        1480,
+        1507
+      ],
+      "overlay_sheets": [
+        "frames_001472_001487.jpg",
+        "frames_001488_001503.jpg",
+        "frames_001504_001519.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0028",
+      "label": "kick_leg",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 1514,
+      "end_frame": 1523,
+      "review_window": [
+        1504,
+        1533
+      ],
+      "overlay_sheets": [
+        "frames_001504_001519.jpg",
+        "frames_001520_001535.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0029",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 1561,
+      "end_frame": 1567,
+      "review_window": [
+        1551,
+        1577
+      ],
+      "overlay_sheets": [
+        "frames_001536_001551.jpg",
+        "frames_001552_001567.jpg",
+        "frames_001568_001583.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0030",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 1594,
+      "end_frame": 1601,
+      "review_window": [
+        1584,
+        1611
+      ],
+      "overlay_sheets": [
+        "frames_001584_001599.jpg",
+        "frames_001600_001615.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0031",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 1606,
+      "end_frame": 1613,
+      "review_window": [
+        1596,
+        1623
+      ],
+      "overlay_sheets": [
+        "frames_001584_001599.jpg",
+        "frames_001600_001615.jpg",
+        "frames_001616_001631.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0032",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 1668,
+      "end_frame": 1676,
+      "review_window": [
+        1658,
+        1686
+      ],
+      "overlay_sheets": [
+        "frames_001648_001663.jpg",
+        "frames_001664_001679.jpg",
+        "frames_001680_001695.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0033",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 1681,
+      "end_frame": 1688,
+      "review_window": [
+        1671,
+        1698
+      ],
+      "overlay_sheets": [
+        "frames_001664_001679.jpg",
+        "frames_001680_001695.jpg",
+        "frames_001696_001711.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0034",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 1705,
+      "end_frame": 1712,
+      "review_window": [
+        1695,
+        1722
+      ],
+      "overlay_sheets": [
+        "frames_001680_001695.jpg",
+        "frames_001696_001711.jpg",
+        "frames_001712_001727.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0035",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 1715,
+      "end_frame": 1722,
+      "review_window": [
+        1705,
+        1732
+      ],
+      "overlay_sheets": [
+        "frames_001696_001711.jpg",
+        "frames_001712_001727.jpg",
+        "frames_001728_001743.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0036",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 1716,
+      "end_frame": 1723,
+      "review_window": [
+        1706,
+        1733
+      ],
+      "overlay_sheets": [
+        "frames_001696_001711.jpg",
+        "frames_001712_001727.jpg",
+        "frames_001728_001743.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0037",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 1724,
+      "end_frame": 1732,
+      "review_window": [
+        1714,
+        1742
+      ],
+      "overlay_sheets": [
+        "frames_001712_001727.jpg",
+        "frames_001728_001743.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0038",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 1842,
+      "end_frame": 1849,
+      "review_window": [
+        1832,
+        1859
+      ],
+      "overlay_sheets": [
+        "frames_001824_001839.jpg",
+        "frames_001840_001855.jpg",
+        "frames_001856_001871.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0039",
+      "label": "kick_leg",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 1858,
+      "end_frame": 1866,
+      "review_window": [
+        1848,
+        1876
+      ],
+      "overlay_sheets": [
+        "frames_001840_001855.jpg",
+        "frames_001856_001871.jpg",
+        "frames_001872_001887.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0040",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 1895,
+      "end_frame": 1903,
+      "review_window": [
+        1885,
+        1913
+      ],
+      "overlay_sheets": [
+        "frames_001872_001887.jpg",
+        "frames_001888_001903.jpg",
+        "frames_001904_001919.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0041",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 1916,
+      "end_frame": 1924,
+      "review_window": [
+        1906,
+        1934
+      ],
+      "overlay_sheets": [
+        "frames_001904_001919.jpg",
+        "frames_001920_001935.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0042",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 1935,
+      "end_frame": 1940,
+      "review_window": [
+        1925,
+        1950
+      ],
+      "overlay_sheets": [
+        "frames_001920_001935.jpg",
+        "frames_001936_001951.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0043",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 2004,
+      "end_frame": 2008,
+      "review_window": [
+        1994,
+        2018
+      ],
+      "overlay_sheets": [
+        "frames_001984_001999.jpg",
+        "frames_002000_002015.jpg",
+        "frames_002016_002031.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0044",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 2009,
+      "end_frame": 2014,
+      "review_window": [
+        1999,
+        2024
+      ],
+      "overlay_sheets": [
+        "frames_001984_001999.jpg",
+        "frames_002000_002015.jpg",
+        "frames_002016_002031.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0045",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 2018,
+      "end_frame": 2023,
+      "review_window": [
+        2008,
+        2033
+      ],
+      "overlay_sheets": [
+        "frames_002000_002015.jpg",
+        "frames_002016_002031.jpg",
+        "frames_002032_002047.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0046",
+      "label": "other_strike",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 2028,
+      "end_frame": 2034,
+      "review_window": [
+        2018,
+        2044
+      ],
+      "overlay_sheets": [
+        "frames_002016_002031.jpg",
+        "frames_002032_002047.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0047",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 2108,
+      "end_frame": 2115,
+      "review_window": [
+        2098,
+        2125
+      ],
+      "overlay_sheets": [
+        "frames_002096_002111.jpg",
+        "frames_002112_002127.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0048",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 2159,
+      "end_frame": 2164,
+      "review_window": [
+        2149,
+        2174
+      ],
+      "overlay_sheets": [
+        "frames_002144_002159.jpg",
+        "frames_002160_002175.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0049",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 2165,
+      "end_frame": 2173,
+      "review_window": [
+        2155,
+        2183
+      ],
+      "overlay_sheets": [
+        "frames_002144_002159.jpg",
+        "frames_002160_002175.jpg",
+        "frames_002176_002191.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0050",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2176,
+      "end_frame": 2183,
+      "review_window": [
+        2166,
+        2193
+      ],
+      "overlay_sheets": [
+        "frames_002160_002175.jpg",
+        "frames_002176_002191.jpg",
+        "frames_002192_002207.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0051",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2204,
+      "end_frame": 2211,
+      "review_window": [
+        2194,
+        2221
+      ],
+      "overlay_sheets": [
+        "frames_002192_002207.jpg",
+        "frames_002208_002223.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0052",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2214,
+      "end_frame": 2220,
+      "review_window": [
+        2204,
+        2230
+      ],
+      "overlay_sheets": [
+        "frames_002192_002207.jpg",
+        "frames_002208_002223.jpg",
+        "frames_002224_002239.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0053",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2220,
+      "end_frame": 2226,
+      "review_window": [
+        2210,
+        2236
+      ],
+      "overlay_sheets": [
+        "frames_002208_002223.jpg",
+        "frames_002224_002239.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0054",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2228,
+      "end_frame": 2237,
+      "review_window": [
+        2218,
+        2247
+      ],
+      "overlay_sheets": [
+        "frames_002208_002223.jpg",
+        "frames_002224_002239.jpg",
+        "frames_002240_002255.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0055",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2243,
+      "end_frame": 2250,
+      "review_window": [
+        2233,
+        2260
+      ],
+      "overlay_sheets": [
+        "frames_002224_002239.jpg",
+        "frames_002240_002255.jpg",
+        "frames_002256_002271.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0056",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2260,
+      "end_frame": 2264,
+      "review_window": [
+        2250,
+        2274
+      ],
+      "overlay_sheets": [
+        "frames_002240_002255.jpg",
+        "frames_002256_002271.jpg",
+        "frames_002272_002287.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0057",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2265,
+      "end_frame": 2270,
+      "review_window": [
+        2255,
+        2280
+      ],
+      "overlay_sheets": [
+        "frames_002240_002255.jpg",
+        "frames_002256_002271.jpg",
+        "frames_002272_002287.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0058",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2278,
+      "end_frame": 2283,
+      "review_window": [
+        2268,
+        2293
+      ],
+      "overlay_sheets": [
+        "frames_002256_002271.jpg",
+        "frames_002272_002287.jpg",
+        "frames_002288_002303.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0059",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2289,
+      "end_frame": 2294,
+      "review_window": [
+        2279,
+        2304
+      ],
+      "overlay_sheets": [
+        "frames_002272_002287.jpg",
+        "frames_002288_002303.jpg",
+        "frames_002304_002319.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0060",
+      "label": "other_strike",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2309,
+      "end_frame": 2318,
+      "review_window": [
+        2299,
+        2328
+      ],
+      "overlay_sheets": [
+        "frames_002288_002303.jpg",
+        "frames_002304_002319.jpg",
+        "frames_002320_002335.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0061",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2319,
+      "end_frame": 2325,
+      "review_window": [
+        2309,
+        2335
+      ],
+      "overlay_sheets": [
+        "frames_002304_002319.jpg",
+        "frames_002320_002335.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0062",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2329,
+      "end_frame": 2335,
+      "review_window": [
+        2319,
+        2345
+      ],
+      "overlay_sheets": [
+        "frames_002304_002319.jpg",
+        "frames_002320_002335.jpg",
+        "frames_002336_002351.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0063",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 2336,
+      "end_frame": 2341,
+      "review_window": [
+        2326,
+        2351
+      ],
+      "overlay_sheets": [
+        "frames_002320_002335.jpg",
+        "frames_002336_002351.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0064",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2340,
+      "end_frame": 2347,
+      "review_window": [
+        2330,
+        2357
+      ],
+      "overlay_sheets": [
+        "frames_002320_002335.jpg",
+        "frames_002336_002351.jpg",
+        "frames_002352_002367.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0065",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 2347,
+      "end_frame": 2356,
+      "review_window": [
+        2337,
+        2366
+      ],
+      "overlay_sheets": [
+        "frames_002336_002351.jpg",
+        "frames_002352_002367.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0066",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2353,
+      "end_frame": 2359,
+      "review_window": [
+        2343,
+        2369
+      ],
+      "overlay_sheets": [
+        "frames_002336_002351.jpg",
+        "frames_002352_002367.jpg",
+        "frames_002368_002383.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0067",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2360,
+      "end_frame": 2367,
+      "review_window": [
+        2350,
+        2377
+      ],
+      "overlay_sheets": [
+        "frames_002336_002351.jpg",
+        "frames_002352_002367.jpg",
+        "frames_002368_002383.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0068",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2372,
+      "end_frame": 2378,
+      "review_window": [
+        2362,
+        2388
+      ],
+      "overlay_sheets": [
+        "frames_002352_002367.jpg",
+        "frames_002368_002383.jpg",
+        "frames_002384_002399.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0069",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 2375,
+      "end_frame": 2384,
+      "review_window": [
+        2365,
+        2394
+      ],
+      "overlay_sheets": [
+        "frames_002352_002367.jpg",
+        "frames_002368_002383.jpg",
+        "frames_002384_002399.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0070",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2381,
+      "end_frame": 2386,
+      "review_window": [
+        2371,
+        2396
+      ],
+      "overlay_sheets": [
+        "frames_002368_002383.jpg",
+        "frames_002384_002399.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0071",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2388,
+      "end_frame": 2397,
+      "review_window": [
+        2378,
+        2407
+      ],
+      "overlay_sheets": [
+        "frames_002368_002383.jpg",
+        "frames_002384_002399.jpg",
+        "frames_002400_002415.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0072",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2399,
+      "end_frame": 2404,
+      "review_window": [
+        2389,
+        2414
+      ],
+      "overlay_sheets": [
+        "frames_002384_002399.jpg",
+        "frames_002400_002415.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0073",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2412,
+      "end_frame": 2419,
+      "review_window": [
+        2402,
+        2429
+      ],
+      "overlay_sheets": [
+        "frames_002400_002415.jpg",
+        "frames_002416_002431.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0074",
+      "label": "kick_body",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 2419,
+      "end_frame": 2425,
+      "review_window": [
+        2409,
+        2435
+      ],
+      "overlay_sheets": [
+        "frames_002400_002415.jpg",
+        "frames_002416_002431.jpg",
+        "frames_002432_002447.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0075",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2426,
+      "end_frame": 2431,
+      "review_window": [
+        2416,
+        2441
+      ],
+      "overlay_sheets": [
+        "frames_002416_002431.jpg",
+        "frames_002432_002447.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0076",
+      "label": "kick_body",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 2498,
+      "end_frame": 2506,
+      "review_window": [
+        2488,
+        2516
+      ],
+      "overlay_sheets": [
+        "frames_002480_002495.jpg",
+        "frames_002496_002511.jpg",
+        "frames_002512_002527.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0077",
+      "label": "kick_body",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 2529,
+      "end_frame": 2538,
+      "review_window": [
+        2519,
+        2548
+      ],
+      "overlay_sheets": [
+        "frames_002512_002527.jpg",
+        "frames_002528_002543.jpg",
+        "frames_002544_002559.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0078",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2562,
+      "end_frame": 2569,
+      "review_window": [
+        2552,
+        2579
+      ],
+      "overlay_sheets": [
+        "frames_002544_002559.jpg",
+        "frames_002560_002575.jpg",
+        "frames_002576_002591.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0079",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 2580,
+      "end_frame": 2583,
+      "review_window": [
+        2570,
+        2593
+      ],
+      "overlay_sheets": [
+        "frames_002560_002575.jpg",
+        "frames_002576_002591.jpg",
+        "frames_002592_002607.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0080",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2584,
+      "end_frame": 2587,
+      "review_window": [
+        2574,
+        2597
+      ],
+      "overlay_sheets": [
+        "frames_002560_002575.jpg",
+        "frames_002576_002591.jpg",
+        "frames_002592_002607.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0081",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 2589,
+      "end_frame": 2594,
+      "review_window": [
+        2579,
+        2604
+      ],
+      "overlay_sheets": [
+        "frames_002576_002591.jpg",
+        "frames_002592_002607.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0082",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2622,
+      "end_frame": 2628,
+      "review_window": [
+        2612,
+        2638
+      ],
+      "overlay_sheets": [
+        "frames_002608_002623.jpg",
+        "frames_002624_002639.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0083",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2636,
+      "end_frame": 2639,
+      "review_window": [
+        2626,
+        2649
+      ],
+      "overlay_sheets": [
+        "frames_002624_002639.jpg",
+        "frames_002640_002655.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0084",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 2657,
+      "end_frame": 2661,
+      "review_window": [
+        2647,
+        2671
+      ],
+      "overlay_sheets": [
+        "frames_002640_002655.jpg",
+        "frames_002656_002671.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0085",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2663,
+      "end_frame": 2666,
+      "review_window": [
+        2653,
+        2676
+      ],
+      "overlay_sheets": [
+        "frames_002640_002655.jpg",
+        "frames_002656_002671.jpg",
+        "frames_002672_002687.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0086",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2698,
+      "end_frame": 2705,
+      "review_window": [
+        2688,
+        2715
+      ],
+      "overlay_sheets": [
+        "frames_002688_002703.jpg",
+        "frames_002704_002719.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0087",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2706,
+      "end_frame": 2711,
+      "review_window": [
+        2696,
+        2721
+      ],
+      "overlay_sheets": [
+        "frames_002688_002703.jpg",
+        "frames_002704_002719.jpg",
+        "frames_002720_002735.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0088",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2728,
+      "end_frame": 2735,
+      "review_window": [
+        2718,
+        2745
+      ],
+      "overlay_sheets": [
+        "frames_002704_002719.jpg",
+        "frames_002720_002735.jpg",
+        "frames_002736_002751.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0089",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2739,
+      "end_frame": 2743,
+      "review_window": [
+        2729,
+        2753
+      ],
+      "overlay_sheets": [
+        "frames_002720_002735.jpg",
+        "frames_002736_002751.jpg",
+        "frames_002752_002767.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0090",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 2744,
+      "end_frame": 2748,
+      "review_window": [
+        2734,
+        2758
+      ],
+      "overlay_sheets": [
+        "frames_002720_002735.jpg",
+        "frames_002736_002751.jpg",
+        "frames_002752_002767.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0091",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 2768,
+      "end_frame": 2772,
+      "review_window": [
+        2758,
+        2782
+      ],
+      "overlay_sheets": [
+        "frames_002752_002767.jpg",
+        "frames_002768_002783.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0092",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2777,
+      "end_frame": 2781,
+      "review_window": [
+        2767,
+        2791
+      ],
+      "overlay_sheets": [
+        "frames_002752_002767.jpg",
+        "frames_002768_002783.jpg",
+        "frames_002784_002799.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0093",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2791,
+      "end_frame": 2796,
+      "review_window": [
+        2781,
+        2806
+      ],
+      "overlay_sheets": [
+        "frames_002768_002783.jpg",
+        "frames_002784_002799.jpg",
+        "frames_002800_002815.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0094",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2839,
+      "end_frame": 2847,
+      "review_window": [
+        2829,
+        2857
+      ],
+      "overlay_sheets": [
+        "frames_002816_002831.jpg",
+        "frames_002832_002847.jpg",
+        "frames_002848_002863.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0095",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2849,
+      "end_frame": 2855,
+      "review_window": [
+        2839,
+        2865
+      ],
+      "overlay_sheets": [
+        "frames_002832_002847.jpg",
+        "frames_002848_002863.jpg",
+        "frames_002864_002879.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0096",
+      "label": "kick_body",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 2859,
+      "end_frame": 2866,
+      "review_window": [
+        2849,
+        2876
+      ],
+      "overlay_sheets": [
+        "frames_002848_002863.jpg",
+        "frames_002864_002879.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0097",
+      "label": "kick_body",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 2880,
+      "end_frame": 2895,
+      "review_window": [
+        2870,
+        2905
+      ],
+      "overlay_sheets": [
+        "frames_002864_002879.jpg",
+        "frames_002880_002895.jpg",
+        "frames_002896_002911.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0098",
+      "label": "kick_body",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 2910,
+      "end_frame": 2919,
+      "review_window": [
+        2900,
+        2929
+      ],
+      "overlay_sheets": [
+        "frames_002896_002911.jpg",
+        "frames_002912_002927.jpg",
+        "frames_002928_002943.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0099",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 2920,
+      "end_frame": 2925,
+      "review_window": [
+        2910,
+        2935
+      ],
+      "overlay_sheets": [
+        "frames_002896_002911.jpg",
+        "frames_002912_002927.jpg",
+        "frames_002928_002943.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0100",
+      "label": "kick_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 3945,
+      "end_frame": 3955,
+      "review_window": [
+        3935,
+        3965
+      ],
+      "overlay_sheets": [
+        "frames_003920_003935.jpg",
+        "frames_003936_003951.jpg",
+        "frames_003952_003967.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0101",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 3960,
+      "end_frame": 3966,
+      "review_window": [
+        3950,
+        3976
+      ],
+      "overlay_sheets": [
+        "frames_003936_003951.jpg",
+        "frames_003952_003967.jpg",
+        "frames_003968_003983.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0102",
+      "label": "kick_leg",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 4215,
+      "end_frame": 4225,
+      "review_window": [
+        4205,
+        4235
+      ],
+      "overlay_sheets": [
+        "frames_004192_004207.jpg",
+        "frames_004208_004223.jpg",
+        "frames_004224_004239.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0103",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 4328,
+      "end_frame": 4335,
+      "review_window": [
+        4318,
+        4345
+      ],
+      "overlay_sheets": [
+        "frames_004304_004319.jpg",
+        "frames_004320_004335.jpg",
+        "frames_004336_004351.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0104",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 4337,
+      "end_frame": 4347,
+      "review_window": [
+        4327,
+        4357
+      ],
+      "overlay_sheets": [
+        "frames_004320_004335.jpg",
+        "frames_004336_004351.jpg",
+        "frames_004352_004367.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0105",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 4359,
+      "end_frame": 4367,
+      "review_window": [
+        4349,
+        4377
+      ],
+      "overlay_sheets": [
+        "frames_004336_004351.jpg",
+        "frames_004352_004367.jpg",
+        "frames_004368_004383.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0106",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 4360,
+      "end_frame": 4366,
+      "review_window": [
+        4350,
+        4376
+      ],
+      "overlay_sheets": [
+        "frames_004336_004351.jpg",
+        "frames_004352_004367.jpg",
+        "frames_004368_004383.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0107",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 4367,
+      "end_frame": 4374,
+      "review_window": [
+        4357,
+        4384
+      ],
+      "overlay_sheets": [
+        "frames_004352_004367.jpg",
+        "frames_004368_004383.jpg",
+        "frames_004384_004399.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0108",
+      "label": "kick_body",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 4393,
+      "end_frame": 4403,
+      "review_window": [
+        4383,
+        4413
+      ],
+      "overlay_sheets": [
+        "frames_004368_004383.jpg",
+        "frames_004384_004399.jpg",
+        "frames_004400_004415.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0109",
+      "label": "kick_leg",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 5234,
+      "end_frame": 5240,
+      "review_window": [
+        5224,
+        5250
+      ],
+      "overlay_sheets": [
+        "frames_005216_005231.jpg",
+        "frames_005232_005247.jpg",
+        "frames_005248_005263.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0110",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 5243,
+      "end_frame": 5248,
+      "review_window": [
+        5233,
+        5258
+      ],
+      "overlay_sheets": [
+        "frames_005232_005247.jpg",
+        "frames_005248_005263.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0111",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 5248,
+      "end_frame": 5253,
+      "review_window": [
+        5238,
+        5263
+      ],
+      "overlay_sheets": [
+        "frames_005232_005247.jpg",
+        "frames_005248_005263.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0112",
+      "label": "kick_body",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 5284,
+      "end_frame": 5295,
+      "review_window": [
+        5274,
+        5305
+      ],
+      "overlay_sheets": [
+        "frames_005264_005279.jpg",
+        "frames_005280_005295.jpg",
+        "frames_005296_005311.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0113",
+      "label": "other_strike",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 5297,
+      "end_frame": 5322,
+      "review_window": [
+        5287,
+        5332
+      ],
+      "overlay_sheets": [
+        "frames_005280_005295.jpg",
+        "frames_005296_005311.jpg",
+        "frames_005312_005327.jpg",
+        "frames_005328_005343.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0114",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 5326,
+      "end_frame": 5333,
+      "review_window": [
+        5316,
+        5343
+      ],
+      "overlay_sheets": [
+        "frames_005312_005327.jpg",
+        "frames_005328_005343.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0115",
+      "label": "kick_leg",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 5499,
+      "end_frame": 5510,
+      "review_window": [
+        5489,
+        5520
+      ],
+      "overlay_sheets": [
+        "frames_005488_005503.jpg",
+        "frames_005504_005519.jpg",
+        "frames_005520_005535.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0116",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 5510,
+      "end_frame": 5516,
+      "review_window": [
+        5500,
+        5526
+      ],
+      "overlay_sheets": [
+        "frames_005488_005503.jpg",
+        "frames_005504_005519.jpg",
+        "frames_005520_005535.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0117",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 5514,
+      "end_frame": 5521,
+      "review_window": [
+        5504,
+        5531
+      ],
+      "overlay_sheets": [
+        "frames_005504_005519.jpg",
+        "frames_005520_005535.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0118",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 5553,
+      "end_frame": 5561,
+      "review_window": [
+        5543,
+        5571
+      ],
+      "overlay_sheets": [
+        "frames_005536_005551.jpg",
+        "frames_005552_005567.jpg",
+        "frames_005568_005583.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0119",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 5567,
+      "end_frame": 5575,
+      "review_window": [
+        5557,
+        5585
+      ],
+      "overlay_sheets": [
+        "frames_005552_005567.jpg",
+        "frames_005568_005583.jpg",
+        "frames_005584_005599.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0120",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 5583,
+      "end_frame": 5591,
+      "review_window": [
+        5573,
+        5601
+      ],
+      "overlay_sheets": [
+        "frames_005568_005583.jpg",
+        "frames_005584_005599.jpg",
+        "frames_005600_005615.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0121",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 5598,
+      "end_frame": 5606,
+      "review_window": [
+        5588,
+        5616
+      ],
+      "overlay_sheets": [
+        "frames_005584_005599.jpg",
+        "frames_005600_005615.jpg",
+        "frames_005616_005631.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0122",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 5611,
+      "end_frame": 5619,
+      "review_window": [
+        5601,
+        5629
+      ],
+      "overlay_sheets": [
+        "frames_005600_005615.jpg",
+        "frames_005616_005631.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0123",
+      "label": "kick_leg",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 5653,
+      "end_frame": 5662,
+      "review_window": [
+        5643,
+        5672
+      ],
+      "overlay_sheets": [
+        "frames_005632_005647.jpg",
+        "frames_005648_005663.jpg",
+        "frames_005664_005679.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0124",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 5722,
+      "end_frame": 5730,
+      "review_window": [
+        5712,
+        5740
+      ],
+      "overlay_sheets": [
+        "frames_005712_005727.jpg",
+        "frames_005728_005743.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0125",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 5742,
+      "end_frame": 5750,
+      "review_window": [
+        5732,
+        5760
+      ],
+      "overlay_sheets": [
+        "frames_005728_005743.jpg",
+        "frames_005744_005759.jpg",
+        "frames_005760_005775.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0126",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 5752,
+      "end_frame": 5758,
+      "review_window": [
+        5742,
+        5768
+      ],
+      "overlay_sheets": [
+        "frames_005728_005743.jpg",
+        "frames_005744_005759.jpg",
+        "frames_005760_005775.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0127",
+      "label": "kick_leg",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 5785,
+      "end_frame": 5795,
+      "review_window": [
+        5775,
+        5805
+      ],
+      "overlay_sheets": [
+        "frames_005760_005775.jpg",
+        "frames_005776_005791.jpg",
+        "frames_005792_005807.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0128",
+      "label": "kick_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 5855,
+      "end_frame": 5868,
+      "review_window": [
+        5845,
+        5878
+      ],
+      "overlay_sheets": [
+        "frames_005840_005855.jpg",
+        "frames_005856_005871.jpg",
+        "frames_005872_005887.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0129",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 5934,
+      "end_frame": 5940,
+      "review_window": [
+        5924,
+        5950
+      ],
+      "overlay_sheets": [
+        "frames_005920_005935.jpg",
+        "frames_005936_005951.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0130",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 5942,
+      "end_frame": 5949,
+      "review_window": [
+        5932,
+        5959
+      ],
+      "overlay_sheets": [
+        "frames_005920_005935.jpg",
+        "frames_005936_005951.jpg",
+        "frames_005952_005967.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0131",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 6002,
+      "end_frame": 6009,
+      "review_window": [
+        5992,
+        6019
+      ],
+      "overlay_sheets": [
+        "frames_005984_005999.jpg",
+        "frames_006000_006015.jpg",
+        "frames_006016_006031.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0132",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 6016,
+      "end_frame": 6021,
+      "review_window": [
+        6006,
+        6031
+      ],
+      "overlay_sheets": [
+        "frames_006000_006015.jpg",
+        "frames_006016_006031.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0133",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 6019,
+      "end_frame": 6024,
+      "review_window": [
+        6009,
+        6034
+      ],
+      "overlay_sheets": [
+        "frames_006000_006015.jpg",
+        "frames_006016_006031.jpg",
+        "frames_006032_006047.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0134",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 6027,
+      "end_frame": 6033,
+      "review_window": [
+        6017,
+        6043
+      ],
+      "overlay_sheets": [
+        "frames_006016_006031.jpg",
+        "frames_006032_006047.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0135",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 6072,
+      "end_frame": 6076,
+      "review_window": [
+        6062,
+        6086
+      ],
+      "overlay_sheets": [
+        "frames_006048_006063.jpg",
+        "frames_006064_006079.jpg",
+        "frames_006080_006095.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0136",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 6077,
+      "end_frame": 6084,
+      "review_window": [
+        6067,
+        6094
+      ],
+      "overlay_sheets": [
+        "frames_006064_006079.jpg",
+        "frames_006080_006095.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0137",
+      "label": "kick_body",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 6123,
+      "end_frame": 6133,
+      "review_window": [
+        6113,
+        6143
+      ],
+      "overlay_sheets": [
+        "frames_006112_006127.jpg",
+        "frames_006128_006143.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0138",
+      "label": "kick_body",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 6173,
+      "end_frame": 6183,
+      "review_window": [
+        6163,
+        6193
+      ],
+      "overlay_sheets": [
+        "frames_006160_006175.jpg",
+        "frames_006176_006191.jpg",
+        "frames_006192_006207.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0139",
+      "label": "kick_leg",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 6221,
+      "end_frame": 6229,
+      "review_window": [
+        6211,
+        6239
+      ],
+      "overlay_sheets": [
+        "frames_006208_006223.jpg",
+        "frames_006224_006239.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0140",
+      "label": "kick_leg",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 6255,
+      "end_frame": 6264,
+      "review_window": [
+        6245,
+        6274
+      ],
+      "overlay_sheets": [
+        "frames_006240_006255.jpg",
+        "frames_006256_006271.jpg",
+        "frames_006272_006287.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0141",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 6266,
+      "end_frame": 6273,
+      "review_window": [
+        6256,
+        6283
+      ],
+      "overlay_sheets": [
+        "frames_006256_006271.jpg",
+        "frames_006272_006287.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0142",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 6267,
+      "end_frame": 6275,
+      "review_window": [
+        6257,
+        6285
+      ],
+      "overlay_sheets": [
+        "frames_006256_006271.jpg",
+        "frames_006272_006287.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0143",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 6303,
+      "end_frame": 6310,
+      "review_window": [
+        6293,
+        6320
+      ],
+      "overlay_sheets": [
+        "frames_006288_006303.jpg",
+        "frames_006304_006319.jpg",
+        "frames_006320_006335.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0144",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 6308,
+      "end_frame": 6315,
+      "review_window": [
+        6298,
+        6325
+      ],
+      "overlay_sheets": [
+        "frames_006288_006303.jpg",
+        "frames_006304_006319.jpg",
+        "frames_006320_006335.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0145",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 6320,
+      "end_frame": 6327,
+      "review_window": [
+        6310,
+        6337
+      ],
+      "overlay_sheets": [
+        "frames_006304_006319.jpg",
+        "frames_006320_006335.jpg",
+        "frames_006336_006351.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0146",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 6326,
+      "end_frame": 6334,
+      "review_window": [
+        6316,
+        6344
+      ],
+      "overlay_sheets": [
+        "frames_006304_006319.jpg",
+        "frames_006320_006335.jpg",
+        "frames_006336_006351.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0147",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 6370,
+      "end_frame": 6378,
+      "review_window": [
+        6360,
+        6388
+      ],
+      "overlay_sheets": [
+        "frames_006352_006367.jpg",
+        "frames_006368_006383.jpg",
+        "frames_006384_006399.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0148",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 6421,
+      "end_frame": 6424,
+      "review_window": [
+        6411,
+        6434
+      ],
+      "overlay_sheets": [
+        "frames_006400_006415.jpg",
+        "frames_006416_006431.jpg",
+        "frames_006432_006447.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0149",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 6424,
+      "end_frame": 6427,
+      "review_window": [
+        6414,
+        6437
+      ],
+      "overlay_sheets": [
+        "frames_006400_006415.jpg",
+        "frames_006416_006431.jpg",
+        "frames_006432_006447.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0150",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 6424,
+      "end_frame": 6430,
+      "review_window": [
+        6414,
+        6440
+      ],
+      "overlay_sheets": [
+        "frames_006400_006415.jpg",
+        "frames_006416_006431.jpg",
+        "frames_006432_006447.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0151",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 6449,
+      "end_frame": 6452,
+      "review_window": [
+        6439,
+        6462
+      ],
+      "overlay_sheets": [
+        "frames_006432_006447.jpg",
+        "frames_006448_006463.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0152",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 6451,
+      "end_frame": 6458,
+      "review_window": [
+        6441,
+        6468
+      ],
+      "overlay_sheets": [
+        "frames_006432_006447.jpg",
+        "frames_006448_006463.jpg",
+        "frames_006464_006479.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0153",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 6453,
+      "end_frame": 6457,
+      "review_window": [
+        6443,
+        6467
+      ],
+      "overlay_sheets": [
+        "frames_006432_006447.jpg",
+        "frames_006448_006463.jpg",
+        "frames_006464_006479.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0154",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 6550,
+      "end_frame": 6557,
+      "review_window": [
+        6540,
+        6567
+      ],
+      "overlay_sheets": [
+        "frames_006528_006543.jpg",
+        "frames_006544_006559.jpg",
+        "frames_006560_006575.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0155",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 6616,
+      "end_frame": 6623,
+      "review_window": [
+        6606,
+        6633
+      ],
+      "overlay_sheets": [
+        "frames_006592_006607.jpg",
+        "frames_006608_006623.jpg",
+        "frames_006624_006639.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0156",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 6629,
+      "end_frame": 6634,
+      "review_window": [
+        6619,
+        6644
+      ],
+      "overlay_sheets": [
+        "frames_006608_006623.jpg",
+        "frames_006624_006639.jpg",
+        "frames_006640_006655.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0157",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 6632,
+      "end_frame": 6636,
+      "review_window": [
+        6622,
+        6646
+      ],
+      "overlay_sheets": [
+        "frames_006608_006623.jpg",
+        "frames_006624_006639.jpg",
+        "frames_006640_006655.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0158",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 6681,
+      "end_frame": 6686,
+      "review_window": [
+        6671,
+        6696
+      ],
+      "overlay_sheets": [
+        "frames_006656_006671.jpg",
+        "frames_006672_006687.jpg",
+        "frames_006688_006703.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0159",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 6692,
+      "end_frame": 6698,
+      "review_window": [
+        6682,
+        6708
+      ],
+      "overlay_sheets": [
+        "frames_006672_006687.jpg",
+        "frames_006688_006703.jpg",
+        "frames_006704_006719.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0160",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 6699,
+      "end_frame": 6706,
+      "review_window": [
+        6689,
+        6716
+      ],
+      "overlay_sheets": [
+        "frames_006688_006703.jpg",
+        "frames_006704_006719.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0161",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 6765,
+      "end_frame": 6771,
+      "review_window": [
+        6755,
+        6781
+      ],
+      "overlay_sheets": [
+        "frames_006752_006767.jpg",
+        "frames_006768_006783.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0162",
+      "label": "punch_head",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 6774,
+      "end_frame": 6779,
+      "review_window": [
+        6764,
+        6789
+      ],
+      "overlay_sheets": [
+        "frames_006752_006767.jpg",
+        "frames_006768_006783.jpg",
+        "frames_006784_006799.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0163",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 6777,
+      "end_frame": 6782,
+      "review_window": [
+        6767,
+        6792
+      ],
+      "overlay_sheets": [
+        "frames_006752_006767.jpg",
+        "frames_006768_006783.jpg",
+        "frames_006784_006799.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0164",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 6787,
+      "end_frame": 6793,
+      "review_window": [
+        6777,
+        6803
+      ],
+      "overlay_sheets": [
+        "frames_006768_006783.jpg",
+        "frames_006784_006799.jpg",
+        "frames_006800_006815.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0165",
+      "label": "kick_body",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 6824,
+      "end_frame": 6835,
+      "review_window": [
+        6814,
+        6845
+      ],
+      "overlay_sheets": [
+        "frames_006800_006815.jpg",
+        "frames_006816_006831.jpg",
+        "frames_006832_006847.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0166",
+      "label": "other_strike",
+      "fighter": "karolina_kowalkiewicz",
+      "start_frame": 6867,
+      "end_frame": 6876,
+      "review_window": [
+        6857,
+        6886
+      ],
+      "overlay_sheets": [
+        "frames_006848_006863.jpg",
+        "frames_006864_006879.jpg",
+        "frames_006880_006895.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0167",
+      "label": "other_strike",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 6881,
+      "end_frame": 6886,
+      "review_window": [
+        6871,
+        6896
+      ],
+      "overlay_sheets": [
+        "frames_006864_006879.jpg",
+        "frames_006880_006895.jpg",
+        "frames_006896_006911.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0168",
+      "label": "other_strike",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 6928,
+      "end_frame": 6935,
+      "review_window": [
+        6918,
+        6945
+      ],
+      "overlay_sheets": [
+        "frames_006912_006927.jpg",
+        "frames_006928_006943.jpg",
+        "frames_006944_006959.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0169",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 6997,
+      "end_frame": 7003,
+      "review_window": [
+        6987,
+        7013
+      ],
+      "overlay_sheets": [
+        "frames_006976_006991.jpg",
+        "frames_006992_007007.jpg",
+        "frames_007008_007023.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "r4_a0170",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "start_frame": 7005,
+      "end_frame": 7012,
+      "review_window": [
+        6995,
+        7022
+      ],
+      "overlay_sheets": [
+        "frames_006992_007007.jpg",
+        "frames_007008_007023.jpg"
+      ],
+      "identity_review": "pending"
+    }
+  ],
+  "pose_sha256": "4a634862f5cc8d4e60fe4829fc9a7213db2a847f783f657427954cf4daa15400",
+  "tracking_sha256": "53fe28601c0f3477aa57d70f27d6b28558b907d29426c6beeac2658323b6deb0",
+  "overlay_sheets_generated": 211
+}

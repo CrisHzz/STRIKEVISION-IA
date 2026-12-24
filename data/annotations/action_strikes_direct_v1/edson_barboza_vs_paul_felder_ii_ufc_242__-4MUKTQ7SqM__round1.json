@@ -1,0 +1,2591 @@
+{
+  "schema_version": "direct_strike_actions_v1",
+  "source_type": "frame_review_manifest",
+  "source_sha256": "c3ae7eb4ae83ff8b5f62047f0b87537c1632f0cdd5370b057e0aba9e0e77dc55",
+  "video": "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\data\\splits\\fights_remaining_mixed\\edson_barboza_vs_paul_felder_ii_ufc_242__-4MUKTQ7SqM__round1.mp4",
+  "fps": 29.97002997002997,
+  "frame_count": 9200,
+  "revision": 153,
+  "actions": [
+    {
+      "start_frame": 82,
+      "end_frame": 85,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000080_000095.jpg"
+      ],
+      "note": "Lunging left jab toward Felder's head, parried/checked as Felder steps back.",
+      "annotated_at": "2026-11-29T21:38:53.503886+00:00",
+      "action_id": "3c6562259889484f8f7517a22361fb23",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 98,
+      "end_frame": 100,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000096_000111.jpg"
+      ],
+      "note": "Right overhand/hook toward Barboza's head while stepping in, transitioning into the clinch.",
+      "annotated_at": "2026-11-29T21:38:53.514292+00:00",
+      "action_id": "bdd241cf77aa48db98740b627702c0de",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 179,
+      "end_frame": 181,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000176_000191.jpg"
+      ],
+      "note": "Left hook to Barboza's head/high guard.",
+      "annotated_at": "2026-11-29T21:38:53.528558+00:00",
+      "action_id": "e43924ee54f640048814c963c8d7b987",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 182,
+      "end_frame": 185,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000176_000191.jpg"
+      ],
+      "note": "Right hook to Barboza's left ribs/body following the left hook, before tying up in the clinch.",
+      "annotated_at": "2026-11-29T21:38:53.538384+00:00",
+      "action_id": "f0db136fe0f24962a14bba6c8032d577",
+      "label": "punch_body",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 410,
+      "end_frame": 412,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000400_000415.jpg"
+      ],
+      "note": "Edson Barboza (yellow shorts) steps forward and extends a lead left jab toward Paul Felder's head/guard.",
+      "annotated_at": "2026-11-29T21:38:53.549179+00:00",
+      "action_id": "17d867995f314dfa9565253ead893a5e",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 413,
+      "end_frame": 416,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000400_000415.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000416_000431.jpg"
+      ],
+      "note": "Edson Barboza lunges forward and throws a stepping left punch/hook at Paul Felder's head into Felder's high guard.",
+      "annotated_at": "2026-11-29T21:38:53.560101+00:00",
+      "action_id": "35dc0f8f0cfb44ffb4707fc7baa12f55",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 418,
+      "end_frame": 421,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000416_000431.jpg"
+      ],
+      "note": "Edson Barboza cocks his right arm back (f418) and throws a right hook/overhand toward Paul Felder's head/chin (f419-420) as Felder leans back.",
+      "annotated_at": "2026-11-29T21:38:53.568463+00:00",
+      "action_id": "5ca4cc2bc7394004b7c4c9b14aa0b48f",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 436,
+      "end_frame": 437,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000432_000447.jpg"
+      ],
+      "note": "Paul Felder (blue shorts) steps in and throws a quick lead left jab/hook toward Edson Barboza's head/guard to set up his right hand.",
+      "annotated_at": "2026-11-29T21:38:53.580684+00:00",
+      "action_id": "e86fb3bd515f49c69b1af884497f4149",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 437,
+      "end_frame": 443,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000432_000447.jpg"
+      ],
+      "note": "Paul Felder throws a wide looping right hook/overhand toward Edson Barboza's head, missing over Barboza's ducking head (f438-441) and retracting through f443.",
+      "annotated_at": "2026-11-29T21:38:53.589575+00:00",
+      "action_id": "99fe77e6ffd948a6993b5eda4f0ac2ba",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 448,
+      "end_frame": 450,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000448_000463.jpg"
+      ],
+      "note": "Edson Barboza cocks his right hand back (f448) and swings a right hook/overhand across Paul Felder's head (f449-450) as Felder ducks underneath.",
+      "annotated_at": "2026-11-29T21:38:53.601749+00:00",
+      "action_id": "e884d5dc6788433b8beed525753fb135",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 494,
+      "end_frame": 499,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000480_000495.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000496_000511.jpg"
+      ],
+      "note": "Left hook to head/high guard as Felder steps forward into clinch",
+      "annotated_at": "2026-11-29T21:38:53.634779+00:00",
+      "action_id": "70ce3be31c5c4908be0b5b82d48f6729",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 692,
+      "end_frame": 699,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000688_000703.jpg"
+      ],
+      "note": "Right outside leg kick to Felder's lead left leg (partially checked/lifted at f696)",
+      "annotated_at": "2026-11-29T21:38:53.646969+00:00",
+      "action_id": "651705699ed2464f9a21c34e4cfd1928",
+      "label": "kick_leg",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 701,
+      "end_frame": 705,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000688_000703.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000704_000719.jpg"
+      ],
+      "note": "Left jab to head/guard as Felder steps forward, held briefly to frame while retreating",
+      "annotated_at": "2026-11-29T21:38:53.659795+00:00",
+      "action_id": "8bb14c0571a54d4593cd3a291ed432c5",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 708,
+      "end_frame": 711,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000704_000719.jpg"
+      ],
+      "note": "Left jab to head/high guard stepping forward",
+      "annotated_at": "2026-11-29T21:38:53.672743+00:00",
+      "action_id": "25b518e5e0734653b42f02bfdd5c3312",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 711,
+      "end_frame": 714,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000704_000719.jpg"
+      ],
+      "note": "Right cross to head/high guard",
+      "annotated_at": "2026-11-29T21:38:53.684705+00:00",
+      "action_id": "7740705a3dbc4be5a3cd26d04d19ccdb",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 714,
+      "end_frame": 717,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000704_000719.jpg"
+      ],
+      "note": "Follow-up left jab/hook to head/high guard",
+      "annotated_at": "2026-11-29T21:38:53.695834+00:00",
+      "action_id": "79e2654dbc4b4276952822911651dca9",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 722,
+      "end_frame": 726,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000720_000735.jpg"
+      ],
+      "note": "Felder steps forward and lands/extends a lead left jab to Barboza's head/guard before entering the clinch.",
+      "annotated_at": "2026-11-29T21:38:53.706729+00:00",
+      "action_id": "5e5c588141e34091a6bd36cceb2692d3",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 741,
+      "end_frame": 745,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000736_000751.jpg"
+      ],
+      "note": "After the clinch break, Felder throws a lead left jab to Barboza's head/guard (full extension f742-f743).",
+      "annotated_at": "2026-11-29T21:38:53.722937+00:00",
+      "action_id": "5d0b82cd76304cd28656ef5597e33917",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 754,
+      "end_frame": 758,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000752_000767.jpg"
+      ],
+      "note": "Barboza steps in and throws a lead left jab toward Felder's head; Felder leans back to evade.",
+      "annotated_at": "2026-11-29T21:38:53.733390+00:00",
+      "action_id": "155abe45ba4d4d32a903fb96372ce7ee",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 830,
+      "end_frame": 834,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000816_000831.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000832_000847.jpg"
+      ],
+      "note": "Barboza steps in with a lead left jab toward Felder's head/guard to open an exchange.",
+      "annotated_at": "2026-11-29T21:38:53.743139+00:00",
+      "action_id": "8fe4fc3e74a748e9b37f5790cce88ca7",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 832,
+      "end_frame": 834,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000832_000847.jpg"
+      ],
+      "note": "Felder fires a simultaneous counter lead left jab toward Barboza's head/guard.",
+      "annotated_at": "2026-11-29T21:38:53.755745+00:00",
+      "action_id": "09d35c941f3e41949328d37581644626",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 834,
+      "end_frame": 837,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000832_000847.jpg"
+      ],
+      "note": "Barboza follows his left jab with a right cross aimed at Felder's head/guard (full extension f835-f836).",
+      "annotated_at": "2026-11-29T21:38:53.764598+00:00",
+      "action_id": "cb54b2f6964b4236aaad4b338551e7ed",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 837,
+      "end_frame": 842,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000832_000847.jpg"
+      ],
+      "note": "Barboza follows the right cross with a right roundhouse kick to Felder's torso/ribs (impact f839-f840), leading into the clinch.",
+      "annotated_at": "2026-11-29T21:38:53.778353+00:00",
+      "action_id": "9751602ff280415599d2a800294142e3",
+      "label": "kick_body",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1069,
+      "end_frame": 1072,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001056_001071.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001072_001087.jpg"
+      ],
+      "note": "Felder steps in and throws a lead left jab toward Barboza's head, hitting Barboza's high guard (f1070-1071).",
+      "annotated_at": "2026-11-29T21:38:53.791464+00:00",
+      "action_id": "cca2a8a0e7a04ecdbea43f2e9be1acee",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1072,
+      "end_frame": 1077,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001072_001087.jpg"
+      ],
+      "note": "Felder follows immediately with a rear right cross to Barboza's high guard (f1074-1075), then retracts while leaving his left arm out as a frame.",
+      "annotated_at": "2026-11-29T21:38:53.802923+00:00",
+      "action_id": "cbf85915e9164e0bb862fc41ba805bff",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1077,
+      "end_frame": 1080,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001072_001087.jpg"
+      ],
+      "note": "Barboza dips his level under Felder's follow-up frame and throws a quick counter left punch to Felder's chest/upper torso (f1078) while pivoting out.",
+      "annotated_at": "2026-11-29T21:38:53.813946+00:00",
+      "action_id": "1535a201dba848c1a6a93859077ffcec",
+      "label": "punch_body",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1211,
+      "end_frame": 1215,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001200_001215.jpg"
+      ],
+      "note": "Left jab toward Barboza's head; misses short.",
+      "annotated_at": "2026-11-29T21:38:53.825565+00:00",
+      "action_id": "6767535ed12345229b93807e4bd9ba72",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1240,
+      "end_frame": 1245,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001232_001247.jpg"
+      ],
+      "note": "Left jab toward Felder's head; blocked/misses as Felder leans back with high guard.",
+      "annotated_at": "2026-11-29T21:38:53.838034+00:00",
+      "action_id": "4681db84d0644049aa931e7a80cfc8aa",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1258,
+      "end_frame": 1261,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001248_001263.jpg"
+      ],
+      "note": "Stepping left jab to Barboza's head/guard.",
+      "annotated_at": "2026-11-29T21:38:53.851642+00:00",
+      "action_id": "86a940ac4cf84ca7a9a21152895b61b9",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1261,
+      "end_frame": 1263,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001248_001263.jpg"
+      ],
+      "note": "Counter left jab/check hook to Felder's head as Felder steps in, transitioning to collar tie in f1264.",
+      "annotated_at": "2026-11-29T21:38:53.864308+00:00",
+      "action_id": "629117ba9c7140b69e690047887b200d",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1262,
+      "end_frame": 1265,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001248_001263.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001264_001279.jpg"
+      ],
+      "note": "Overhand right / right hook toward Barboza's head over Barboza's left shoulder; blocked/clinched.",
+      "annotated_at": "2026-11-29T21:38:53.878461+00:00",
+      "action_id": "f018e6405a4d497aa45c3ed219b1097c",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1266,
+      "end_frame": 1270,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001264_001279.jpg"
+      ],
+      "note": "Left hook to Barboza's head; blocked on high guard.",
+      "annotated_at": "2026-11-29T21:38:53.888381+00:00",
+      "action_id": "8a970dfb3da14e5a96a1abe9a1bbb52d",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1274,
+      "end_frame": 1275,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001264_001279.jpg"
+      ],
+      "note": "Short left jab/hook in close to Barboza's forehead/guard.",
+      "annotated_at": "2026-11-29T21:38:53.899397+00:00",
+      "action_id": "d39415e585174e288e3e89f7975c8a87",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1275,
+      "end_frame": 1277,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001264_001279.jpg"
+      ],
+      "note": "Right cross/overhand toward Barboza's head; misses high as Barboza ducks.",
+      "annotated_at": "2026-11-29T21:38:53.914045+00:00",
+      "action_id": "a36d8b9a2fbd4ce3b912980179330829",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1278,
+      "end_frame": 1279,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001264_001279.jpg"
+      ],
+      "note": "Left hook to head as Barboza leans/steps back.",
+      "annotated_at": "2026-11-29T21:38:53.927258+00:00",
+      "action_id": "725a9abca71a47b6a21723f30ece4d60",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1417,
+      "end_frame": 1424,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001408_001423.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001424_001439.jpg"
+      ],
+      "note": "Right low leg kick to Felder's lead left leg; Felder lifts left leg to check/absorb.",
+      "annotated_at": "2026-11-29T21:38:53.943198+00:00",
+      "action_id": "447a7da633c34f7b882dd195b0633820",
+      "label": "kick_leg",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1457,
+      "end_frame": 1460,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001456_001471.jpg"
+      ],
+      "note": "Felder loads and swings a wide right hook/overhand toward Barboza's head before closing into a collar tie/clinch.",
+      "annotated_at": "2026-11-29T21:38:53.954398+00:00",
+      "action_id": "03a5dedbaeeb4147b24b6d5ddce3bd43",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1469,
+      "end_frame": 1471,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001456_001471.jpg"
+      ],
+      "note": "Felder swings a wide left hook toward Barboza's head as they separate/re-engage, ending in a collar tie.",
+      "annotated_at": "2026-11-29T21:38:53.968036+00:00",
+      "action_id": "a846bd5f2d2b489caa99711a3145e6f3",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1485,
+      "end_frame": 1489,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001472_001487.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001488_001503.jpg"
+      ],
+      "note": "After posting with his left hand, Felder loads and throws a big right overhand/hook toward Barboza's head; Barboza leans back/defends.",
+      "annotated_at": "2026-11-29T21:38:53.981371+00:00",
+      "action_id": "bec2598d996247fd9dde965a816839cb",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1569,
+      "end_frame": 1574,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001568_001583.jpg"
+      ],
+      "note": "Barboza cocks his right arm back and whips a wide right overhand/hook that lands/grazes near Felder's head/guard.",
+      "annotated_at": "2026-11-29T21:38:53.995798+00:00",
+      "action_id": "9db75521564b46f1afd68edba04ca08c",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1578,
+      "end_frame": 1581,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001568_001583.jpg"
+      ],
+      "note": "Felder swings a high, wide right overhand/hook that misses over Barboza's ducking head.",
+      "annotated_at": "2026-11-29T21:38:54.007129+00:00",
+      "action_id": "a06c32125a4d4c6abf4d0375d2505e04",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1909,
+      "end_frame": 1918,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001904_001919.jpg"
+      ],
+      "note": "Clinch knee strike (right knee) by Paul Felder to Edson Barboza's thigh/lower body.",
+      "annotated_at": "2026-11-29T21:38:54.033918+00:00",
+      "action_id": "34c9aff436414455bdf675ba05d0ad4c",
+      "label": "other_strike",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2733,
+      "end_frame": 2736,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002720_002735.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002736_002751.jpg"
+      ],
+      "note": "Clinch knee (right knee) to Barboza's thigh/lower body against the fence",
+      "annotated_at": "2026-11-29T21:38:54.044924+00:00",
+      "action_id": "ba567667490449bc9ad827d77368090e",
+      "label": "other_strike",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2738,
+      "end_frame": 2744,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002736_002751.jpg"
+      ],
+      "note": "Clinch knee (second consecutive right knee) to Barboza's thigh/lower body against the fence",
+      "annotated_at": "2026-11-29T21:38:54.058341+00:00",
+      "action_id": "2a63329c99ef467cb72862341b449ed2",
+      "label": "other_strike",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2958,
+      "end_frame": 2962,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002944_002959.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002960_002975.jpg"
+      ],
+      "note": "Felder steps forward and throws a lead left jab toward Barboza's head/high guard before entering the clinch.",
+      "annotated_at": "2026-11-29T21:38:54.070730+00:00",
+      "action_id": "cbecf2973d6e41e8a506bb6ee3ef1cb8",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2973,
+      "end_frame": 2977,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002960_002975.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002976_002991.jpg"
+      ],
+      "note": "Felder breaks from the clinch and swings a looping overhand right into Barboza's high guard.",
+      "annotated_at": "2026-11-29T21:38:54.081886+00:00",
+      "action_id": "94aa059ce8ce4e91b6755afb9b435d0f",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2976,
+      "end_frame": 2979,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002976_002991.jpg"
+      ],
+      "note": "Felder follows the overhand right immediately with a left hook/cross toward Barboza's head/guard.",
+      "annotated_at": "2026-11-29T21:38:54.093939+00:00",
+      "action_id": "ced9653c8a494916a4cea055ce819ddc",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2980,
+      "end_frame": 2985,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002976_002991.jpg"
+      ],
+      "note": "Barboza counters with a heavy looping right hook/overhand toward Felder's head, missing as Felder ducks away.",
+      "annotated_at": "2026-11-29T21:38:54.108345+00:00",
+      "action_id": "df9febf82e5f407abaf8cb0000abde96",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2985,
+      "end_frame": 2987,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002976_002991.jpg"
+      ],
+      "note": "Felder fires a quick counter left hook toward Barboza's head/guard while pivoting out of range.",
+      "annotated_at": "2026-11-29T21:38:54.119561+00:00",
+      "action_id": "0c2c22700512481bbb356611fad9483c",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3076,
+      "end_frame": 3090,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003072_003087.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003088_003103.jpg"
+      ],
+      "note": "Barboza throws a spinning low wheel/hook kick with his right leg targeting Felder's lead (left) leg; Felder lifts his leg to check/evade.",
+      "annotated_at": "2026-11-29T21:38:54.132485+00:00",
+      "action_id": "3e5bafca0d3244d291e9b9de42085131",
+      "label": "kick_leg",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3116,
+      "end_frame": 3130,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003104_003119.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003120_003135.jpg"
+      ],
+      "note": "Barboza initiates a second spinning low wheel/hook kick with his right leg targeting Felder's lead (left) leg (starts before f3119, finishes in lookahead sheet); Felder raises his lead leg to check/evade.",
+      "annotated_at": "2026-11-29T21:38:54.143845+00:00",
+      "action_id": "9d4386082509498ba447f7440754534c",
+      "label": "kick_leg",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3230,
+      "end_frame": 3235,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003216_003231.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003232_003247.jpg"
+      ],
+      "note": "Lead left jab aimed at Felder's head/guard; reaches full extension at f3232 and retracts by f3235.",
+      "annotated_at": "2026-11-29T21:38:54.157433+00:00",
+      "action_id": "d5d4a19301ef42a9a7f90fe8e3a6156d",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3238,
+      "end_frame": 3242,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003232_003247.jpg"
+      ],
+      "note": "Right overhand/hook to Barboza's head/guard during forward blitz.",
+      "annotated_at": "2026-11-29T21:38:54.170420+00:00",
+      "action_id": "cddabaf249af4cb7b60c487ca101725b",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3242,
+      "end_frame": 3245,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003232_003247.jpg"
+      ],
+      "note": "Left hook aimed at Barboza's head; sweeps high past Barboza's head as Barboza ducks right.",
+      "annotated_at": "2026-11-29T21:38:54.182964+00:00",
+      "action_id": "5077737f8424466daa87afd0cc9e6abd",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3245,
+      "end_frame": 3248,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003232_003247.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003248_003263.jpg"
+      ],
+      "note": "Right hook/overhand toward Barboza's head that wraps around into a collar-tie clinch.",
+      "annotated_at": "2026-11-29T21:38:54.193218+00:00",
+      "action_id": "43b3bc60b0714fbeb3cc45702c88a271",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3266,
+      "end_frame": 3270,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003264_003279.jpg"
+      ],
+      "note": "Left hook aimed at Barboza's head on the clinch break; misses/passes high over Barboza's head.",
+      "annotated_at": "2026-11-29T21:38:54.206377+00:00",
+      "action_id": "37b97326acc14d78aa6d815c610c655c",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3278,
+      "end_frame": 3282,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003264_003279.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003280_003295.jpg"
+      ],
+      "note": "Lead left body jab blocked/deflected off Barboza's left elbow/ribs at f3279 before sliding up to Barboza's shoulder.",
+      "annotated_at": "2026-11-29T21:38:54.217799+00:00",
+      "action_id": "6bb93f629505406c9f32afe88fd6116b",
+      "label": "punch_body",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3402,
+      "end_frame": 3407,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003392_003407.jpg"
+      ],
+      "note": "Barboza steps in and throws a lead left jab toward Felder's head/guard (peak extension f3405-f3406, transitions/retracts at f3407).",
+      "annotated_at": "2026-11-29T21:38:54.234051+00:00",
+      "action_id": "208f3830ae0e4f8682ec5ebf9fd710d3",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3407,
+      "end_frame": 3410,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003392_003407.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003408_003423.jpg"
+      ],
+      "note": "Barboza follows the jab with a right cross toward Felder's head, blocked/parried by Felder's high guard/left hand before retracting at f3410.",
+      "annotated_at": "2026-11-29T21:38:54.244604+00:00",
+      "action_id": "b4e68f47fa614a6da848e155304c0e21",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3451,
+      "end_frame": 3459,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003440_003455.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003456_003471.jpg"
+      ],
+      "note": "Felder steps forward and throws a lead left jab toward Barboza's head/high guard, briefly holding extension before retracting at f3458-f3459.",
+      "annotated_at": "2026-11-29T21:38:54.257340+00:00",
+      "action_id": "eecdd7448bbb40fca6f00e4f7d3b4c68",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3538,
+      "end_frame": 3540,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003536_003551.jpg"
+      ],
+      "note": "Felder steps in and throws a lead left jab toward Barboza's head (peak extension f3539, retracts f3540 as right cross fires).",
+      "annotated_at": "2026-11-29T21:38:54.270765+00:00",
+      "action_id": "1e30bd690da145adb9b5256df115d14b",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3540,
+      "end_frame": 3543,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003536_003551.jpg"
+      ],
+      "note": "Felder follows the jab with a stepping right cross toward Barboza's head/guard, finishing at f3542 and retracting at f3543.",
+      "annotated_at": "2026-11-29T21:38:54.281789+00:00",
+      "action_id": "6d18b573f7d048e08438b8c4db79b90e",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3547,
+      "end_frame": 3550,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003536_003551.jpg"
+      ],
+      "note": "After lifting his right knee in a defensive check (f3544-f3546), Felder extends his right foot forward in a push/oblique kick toward Barboza's lead thigh/knee (f3548-f3549), dropping his foot back down by f3550.",
+      "annotated_at": "2026-11-29T21:38:54.293044+00:00",
+      "action_id": "a328a655f25e42bda3bd5f3f2ae71a38",
+      "label": "kick_leg",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3694,
+      "end_frame": 3698,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003680_003695.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003696_003711.jpg"
+      ],
+      "note": "Left jab stepping forward toward Felder's head/guard; reaches Felder's guard around f3696 and retracts by f3698.",
+      "annotated_at": "2026-11-29T21:38:54.304504+00:00",
+      "action_id": "38f86f634b714f079e20c03174998399",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3818,
+      "end_frame": 3821,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003808_003823.jpg"
+      ],
+      "note": "Stepping-in left jab aimed at Felder's head, reaching full extension around f3820.",
+      "annotated_at": "2026-11-29T21:38:54.316870+00:00",
+      "action_id": "503bdc1e7f2746428c1b36ee912de85f",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3820,
+      "end_frame": 3825,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003808_003823.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003824_003839.jpg"
+      ],
+      "note": "Counter wide right hook thrown at Barboza's head simultaneously with Barboza's jab; blocked/deflected off Barboza's left shoulder/arm around f3824.",
+      "annotated_at": "2026-11-29T21:38:54.327912+00:00",
+      "action_id": "b59f939931314584b8d6378743b74117",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3827,
+      "end_frame": 3831,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003824_003839.jpg"
+      ],
+      "note": "Wide left hook swung horizontally toward Felder's head, missing/grazing past the right side of Felder's head around f3830.",
+      "annotated_at": "2026-11-29T21:38:54.341191+00:00",
+      "action_id": "86edbf8d3d554ba9baa85f39d0539a4a",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3831,
+      "end_frame": 3835,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003824_003839.jpg"
+      ],
+      "note": "Right overhand/hook thrown in combination immediately after the left hook; clips/lands near Felder's head/neck around f3833 before wrapping into an upper-body clinch.",
+      "annotated_at": "2026-11-29T21:38:54.354201+00:00",
+      "action_id": "b6bd47e36a684ea489b8d53bff41935a",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4069,
+      "end_frame": 4076,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004064_004079.jpg"
+      ],
+      "note": "Barboza throws a left punch/check hook at Felder's head while breaking off the fence clinch; extends across Felder's face at f4072-f4073 as Felder leans back and retracts by f4076.",
+      "annotated_at": "2026-11-29T21:38:54.364148+00:00",
+      "action_id": "16713f6f766146629de20d79437e9d8e",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4202,
+      "end_frame": 4206,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004192_004207.jpg"
+      ],
+      "note": "Stepping lead left jab toward Felder's head/guard to close distance (short/blocked).",
+      "annotated_at": "2026-11-29T21:38:54.375898+00:00",
+      "action_id": "7e3464a331fe4b85a231169bdbe59693",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4207,
+      "end_frame": 4221,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004192_004207.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004208_004223.jpg"
+      ],
+      "note": "Right roundhouse body kick by Barboza, blocked/partially trapped against Felder's arms and torso (f4213-f4216) before retracting.",
+      "annotated_at": "2026-11-29T21:38:54.387703+00:00",
+      "action_id": "a99624cb13c8453fb78dd60fd8692891",
+      "label": "kick_body",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4225,
+      "end_frame": 4230,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004224_004239.jpg"
+      ],
+      "note": "Stepping lead left jab/pump toward Barboza's head/high guard.",
+      "annotated_at": "2026-11-29T21:38:54.400127+00:00",
+      "action_id": "b52683e9cba2424ca6a13f0ccbb9b466",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4254,
+      "end_frame": 4271,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004240_004255.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004256_004271.jpg"
+      ],
+      "note": "Right high/head roundhouse kick by Barboza, blocked on Felder's raised forearms/high guard at head/neck level (f4262-f4265).",
+      "annotated_at": "2026-11-29T21:38:54.412015+00:00",
+      "action_id": "a7ae31b3fa534b2c96a8d67f772d1ee0",
+      "label": "kick_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4529,
+      "end_frame": 4532,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004528_004543.jpg"
+      ],
+      "note": "Felder steps in and throws a lead left jab toward Barboza's head/guard.",
+      "annotated_at": "2026-11-29T21:38:54.424400+00:00",
+      "action_id": "286d7fc0defd44f28c4c1d11ca751f52",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4532,
+      "end_frame": 4536,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004528_004543.jpg"
+      ],
+      "note": "Felder follows the jab with a right cross toward Barboza's head, deflected/missing over Barboza's left shoulder.",
+      "annotated_at": "2026-11-29T21:38:54.438141+00:00",
+      "action_id": "c36c612a780d48eca4ffa3962e6e6572",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4534,
+      "end_frame": 4538,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004528_004543.jpg"
+      ],
+      "note": "Barboza counters Felder's right cross with a left straight/jab to Felder's head/guard.",
+      "annotated_at": "2026-11-29T21:38:54.448019+00:00",
+      "action_id": "6320ab63896a4dd78999aa4bb652f0bd",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4538,
+      "end_frame": 4540,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004528_004543.jpg"
+      ],
+      "note": "Barboza throws a quick right hook/cross toward Felder's head.",
+      "annotated_at": "2026-11-29T21:38:54.461441+00:00",
+      "action_id": "25ad6f3e6c41418c9be9add7be1608a7",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4540,
+      "end_frame": 4544,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004528_004543.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004544_004559.jpg"
+      ],
+      "note": "Barboza follows immediately with a long left straight/hook to Felder's head/guard before retracting at f4544.",
+      "annotated_at": "2026-11-29T21:38:54.473328+00:00",
+      "action_id": "5150ffa24e97402d9eb2dcba3da341b7",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4545,
+      "end_frame": 4550,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004544_004559.jpg"
+      ],
+      "note": "Barboza dips and throws a low right hook to Felder's body/ribs as Felder backs out.",
+      "annotated_at": "2026-11-29T21:38:54.483751+00:00",
+      "action_id": "ed0d1e5d0b3b4b468e400ea755487b50",
+      "label": "punch_body",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4584,
+      "end_frame": 4588,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004576_004591.jpg"
+      ],
+      "note": "Left jab to the head; starts extending from f4584-f4585, peaks at Barboza's head in f4586-f4587, retracts by f4588.",
+      "annotated_at": "2026-11-29T21:38:54.496173+00:00",
+      "action_id": "93eaf43467244c4385d6f99da99bcfe3",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4817,
+      "end_frame": 4821,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004816_004831.jpg"
+      ],
+      "note": "Stepping lead left jab aimed at Barboza's head/guard; initiates at f4817, extends through f4819-f4820, retracts by f4821.",
+      "annotated_at": "2026-11-29T21:38:54.740719+00:00",
+      "action_id": "96d4869216a7472c9143bc95e5b96e54",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4820,
+      "end_frame": 4825,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004816_004831.jpg"
+      ],
+      "note": "Rear right cross to Barboza's head/high guard following the jab; initiates at f4820, lands on guard at f4823, retracts through f4825.",
+      "annotated_at": "2026-11-29T21:38:54.753993+00:00",
+      "action_id": "2d7ecf52f31042eea0871f9a03da79af",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4824,
+      "end_frame": 4828,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004816_004831.jpg"
+      ],
+      "note": "Follow-up lead left hook/jab to Barboza's head to complete 1-2-3 combo; fires at f4824-f4826 and retracts by f4828.",
+      "annotated_at": "2026-11-29T21:38:54.766011+00:00",
+      "action_id": "b9dc949faa204e4eb463ff104fcc9b65",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4825,
+      "end_frame": 4830,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004816_004831.jpg"
+      ],
+      "note": "Counter lead left hook toward Felder's jaw/neck while tucking head behind right shell guard; extends across f4826-f4828, retracts through f4830.",
+      "annotated_at": "2026-11-29T21:38:54.775806+00:00",
+      "action_id": "98577bb21dbe4daf897817e536fd20a0",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4831,
+      "end_frame": 4835,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004816_004831.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004832_004847.jpg"
+      ],
+      "note": "Parting lead left jab aimed at Felder's torso/chest as Felder steps back; extends at f4832-f4833 (misses short) and snaps back to guard by f4835.",
+      "annotated_at": "2026-11-29T21:38:54.789342+00:00",
+      "action_id": "3545244996794dc8ac564ce10b51f260",
+      "label": "punch_body",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4916,
+      "end_frame": 4920,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004912_004927.jpg"
+      ],
+      "note": "Felder steps forward and throws a left jab to Barboza's high guard/head (starts extending f4916, reaches guard f4918, retracts by f4920).",
+      "annotated_at": "2026-11-29T21:38:54.801721+00:00",
+      "action_id": "90e77844ce034127bb2ac6bb626b3994",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4930,
+      "end_frame": 4934,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004928_004943.jpg"
+      ],
+      "note": "In the clinch, Felder winds up his right arm wide (f4930-f4931) and throws a heavy overhand right / right hook onto Barboza's high guard and side of head (f4932-f4934).",
+      "annotated_at": "2026-11-29T21:38:54.811895+00:00",
+      "action_id": "b89462b446bb48459ed2a9513b3a130a",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4940,
+      "end_frame": 4943,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004928_004943.jpg"
+      ],
+      "note": "As Barboza backs out of the clinch, Felder swings a wide left hook/punch toward Barboza's head (f4940-f4943), missing short at full extension (f4942).",
+      "annotated_at": "2026-11-29T21:38:54.824185+00:00",
+      "action_id": "c73c6f9652c74737819d985d7f79b11a",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 4943,
+      "end_frame": 4945,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004928_004943.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004944_004959.jpg"
+      ],
+      "note": "Immediate follow-up left hook/slap whipped upward across Barboza's face as Barboza leans back (f4943-f4944), retracting at f4945.",
+      "annotated_at": "2026-11-29T21:38:54.834886+00:00",
+      "action_id": "09a7d7e99ceb43c098068e5bb4d8f4ee",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5026,
+      "end_frame": 5030,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005024_005039.jpg"
+      ],
+      "note": "Barboza steps in and snaps a left jab toward Felder's head/guard (f5026-f5028), retracting to guard by f5030.",
+      "annotated_at": "2026-11-29T21:38:54.847467+00:00",
+      "action_id": "8ffc50eac596429cb61c54a530630e1e",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5028,
+      "end_frame": 5034,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005024_005039.jpg"
+      ],
+      "note": "Simultaneous counter left jab by Felder stepping forward into Barboza's high guard/head (extends f5028-f5031, retracts f5032-f5034).",
+      "annotated_at": "2026-11-29T21:38:54.860923+00:00",
+      "action_id": "12916e68a33248118309d2676cb1da9d",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6387,
+      "end_frame": 6390,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006384_006399.jpg"
+      ],
+      "note": "Lead left jab toward Barboza's head/guard; extends f6388-f6389 and retracts f6390.",
+      "annotated_at": "2026-11-29T21:38:54.873087+00:00",
+      "action_id": "19bc66daf0644bbeafa4b6a3495e6c97",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6391,
+      "end_frame": 6396,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006384_006399.jpg"
+      ],
+      "note": "Lead left inside leg kick to Felder's lead (left) leg; peaks f6393-f6394.",
+      "annotated_at": "2026-11-29T21:38:54.884001+00:00",
+      "action_id": "93a1d63bcb1d4e238aa67c21c8e3332b",
+      "label": "kick_leg",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6396,
+      "end_frame": 6400,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006384_006399.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006400_006415.jpg"
+      ],
+      "note": "Lead left inside leg kick counter to Barboza's lead (left) leg after lifting/checking; strikes f6398-f6399 and plants f6400.",
+      "annotated_at": "2026-11-29T21:38:54.895782+00:00",
+      "action_id": "fcbe060385a343febc1afc4059869555",
+      "label": "kick_leg",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6453,
+      "end_frame": 6456,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006448_006463.jpg"
+      ],
+      "note": "First lead left jab of a double-jab sequence to Felder's head/guard; extends f6454-f6455.",
+      "annotated_at": "2026-11-29T21:38:54.907032+00:00",
+      "action_id": "dfdea14374e940de8d416312af0fcaf4",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6456,
+      "end_frame": 6458,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006448_006463.jpg"
+      ],
+      "note": "Second lead left jab stepping forward toward Felder's head/guard; peaks f6457 and retracts f6458.",
+      "annotated_at": "2026-11-29T21:38:54.919931+00:00",
+      "action_id": "65d17211ce6547f3815f2b8b3cce2965",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6458,
+      "end_frame": 6460,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006448_006463.jpg"
+      ],
+      "note": "Counter left jab/hook toward Barboza's head as Barboza slips/steps forward; extends f6459.",
+      "annotated_at": "2026-11-29T21:38:54.933487+00:00",
+      "action_id": "da93af10398f4c1b99813521182663e9",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6577,
+      "end_frame": 6579,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006576_006591.jpg"
+      ],
+      "note": "Left jab toward Barboza's head/high guard before stepping into kick (preceded by a short out-of-range paw at f6575).",
+      "annotated_at": "2026-11-29T21:38:54.959942+00:00",
+      "action_id": "9715041b9f1d4bcd9a9e30eb512bc37d",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6580,
+      "end_frame": 6586,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006576_006591.jpg"
+      ],
+      "note": "Lead left high kick aimed at Barboza's head/high guard; Barboza leans back with high guard and steps away.",
+      "annotated_at": "2026-11-29T21:38:54.972328+00:00",
+      "action_id": "cdaee247cc3d4c65bce9b1045d8be234",
+      "label": "kick_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6587,
+      "end_frame": 6594,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006576_006591.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006592_006607.jpg"
+      ],
+      "note": "Second-phase left push/side kick to Barboza's chest/body after re-chambering the left knee at f6587 without setting the foot down.",
+      "annotated_at": "2026-11-29T21:38:54.984241+00:00",
+      "action_id": "4cf6a66e25ae411d9683e222e1b3494d",
+      "label": "kick_body",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6718,
+      "end_frame": 6721,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006704_006719.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006720_006735.jpg"
+      ],
+      "note": "Left jab toward Barboza's head; parried/framed by Barboza's open left hand.",
+      "annotated_at": "2026-11-29T21:38:54.997562+00:00",
+      "action_id": "427c91edb8ef4a9d8cf3f6ec519dde74",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6724,
+      "end_frame": 6730,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006720_006735.jpg"
+      ],
+      "note": "Overhand right aimed at Barboza's head as Barboza ducks; wraps over Barboza's neck/head before Barboza pulls back out at f6730.",
+      "annotated_at": "2026-11-29T21:38:55.010052+00:00",
+      "action_id": "bb4ea8bbe8f546deb551fc93eb2bedbe",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6731,
+      "end_frame": 6736,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006720_006735.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006736_006751.jpg"
+      ],
+      "note": "Left hook toward Felder's head/high guard on exit, turning into a brief stiff-arm frame at f6734-f6735 before retracting at f6736.",
+      "annotated_at": "2026-11-29T21:38:55.023923+00:00",
+      "action_id": "caff8ba0e63e4c5082d74a80a98273c3",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6737,
+      "end_frame": 6742,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006736_006751.jpg"
+      ],
+      "note": "Wide left hook aimed at Barboza's head; misses wide as Barboza leans back out of range.",
+      "annotated_at": "2026-11-29T21:38:55.037153+00:00",
+      "action_id": "3b17650c868b4ed8b4f6241715a3a9f6",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6862,
+      "end_frame": 6866,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006848_006863.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006864_006879.jpg"
+      ],
+      "note": "Left knee to Paul Felder's body inside the clinch (knee raises in f6862, drives into Felder's midsection/chest in f6863-f6865, clinch separates in f6866).",
+      "annotated_at": "2026-11-29T21:38:55.049992+00:00",
+      "action_id": "f9801421c0d74e6dbfaecee307a14d8a",
+      "label": "other_strike",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6930,
+      "end_frame": 6933,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006928_006943.jpg"
+      ],
+      "note": "Lead left jab toward Edson Barboza's head/guard, followed by retracting into a right cross.",
+      "annotated_at": "2026-11-29T21:38:55.059087+00:00",
+      "action_id": "c35c9939eae64b9aa0d3e0c227308cda",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6933,
+      "end_frame": 6935,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006928_006943.jpg"
+      ],
+      "note": "Right cross thrown behind the left jab toward Barboza's head/guard before level-changing into a takedown attempt.",
+      "annotated_at": "2026-11-29T21:38:55.074149+00:00",
+      "action_id": "a9a8e8494e8642fda9b6d80938f67615",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6935,
+      "end_frame": 6937,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006928_006943.jpg"
+      ],
+      "note": "Counter left hook/punch toward Felder's head as Felder ducks into a takedown attempt.",
+      "annotated_at": "2026-11-29T21:38:55.084615+00:00",
+      "action_id": "d6bf5724cca4410eabb15d0eec1b2888",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7300,
+      "end_frame": 7307,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007296_007311.jpg"
+      ],
+      "note": "Stepping lead right jab (southpaw stance) into Barboza's high guard; peaks at f7304-f7305 and retracts by f7307.",
+      "annotated_at": "2026-11-29T21:38:55.111973+00:00",
+      "action_id": "9849237e385f4ab18da25dee72c663ac",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7308,
+      "end_frame": 7312,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007296_007311.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007312_007327.jpg"
+      ],
+      "note": "Counter left jab/straight toward Felder's head/chin as Felder retreats; extends f7308-f7310 and retracts f7311-f7312.",
+      "annotated_at": "2026-11-29T21:38:55.126394+00:00",
+      "action_id": "8b0e5d8664d841b4b0fb2359ccd633a6",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7382,
+      "end_frame": 7398,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007376_007391.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007392_007407.jpg"
+      ],
+      "note": "Lead-leg (right) side/push kick toward Barboza's midsection; misses short as Barboza steps back, peaking at f7391-f7392 and planting back down at f7398.",
+      "annotated_at": "2026-11-29T21:38:55.137475+00:00",
+      "action_id": "79fa5a97a9684d0ba0baf16d8af4ede4",
+      "label": "kick_body",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7493,
+      "end_frame": 7497,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007488_007503.jpg"
+      ],
+      "note": "Lead left jab toward Barboza's head, parried/blocked by Barboza's right hand.",
+      "annotated_at": "2026-11-29T21:38:55.151885+00:00",
+      "action_id": "00c0ad7c780f447582cc49e26a6f5835",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7497,
+      "end_frame": 7502,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007488_007503.jpg"
+      ],
+      "note": "Right cross following the jab toward Barboza's head/guard.",
+      "annotated_at": "2026-11-29T21:38:55.165801+00:00",
+      "action_id": "83653eddfc854d93ba49b66eb7267e2b",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7508,
+      "end_frame": 7512,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007504_007519.jpg"
+      ],
+      "note": "Left hook/jab toward Barboza's head after breaking from clinch, blocked/grazed.",
+      "annotated_at": "2026-11-29T21:38:55.177968+00:00",
+      "action_id": "d60444fb08454a4e8b515c5c4e94f4ed",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7513,
+      "end_frame": 7518,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007504_007519.jpg"
+      ],
+      "note": "Right overhand/cross toward Barboza's head, blocked/evaded as Barboza leans back.",
+      "annotated_at": "2026-11-29T21:38:55.190433+00:00",
+      "action_id": "2d9c3ad223454c438a30e0b09e039e85",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7519,
+      "end_frame": 7522,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007504_007519.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007520_007535.jpg"
+      ],
+      "note": "Left hook attempt toward Barboza's head as Barboza circles out, misses short.",
+      "annotated_at": "2026-11-29T21:38:55.204241+00:00",
+      "action_id": "53a5a81b811e41ce9e29a7d7ed2065aa",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7605,
+      "end_frame": 7608,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007600_007615.jpg"
+      ],
+      "note": "Lead left jab toward Barboza's head, parried by Barboza.",
+      "annotated_at": "2026-11-29T21:38:55.217927+00:00",
+      "action_id": "4ef9556b1c7c486b8ef48ad0f85d4404",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7608,
+      "end_frame": 7611,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007600_007615.jpg"
+      ],
+      "note": "Counter left jab/hook toward Felder's head as Felder ducks into a takedown/clinch attempt.",
+      "annotated_at": "2026-11-29T21:38:55.232303+00:00",
+      "action_id": "a3d9ee566af7465fba7f672a2c1c3816",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7624,
+      "end_frame": 7630,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007616_007631.jpg"
+      ],
+      "note": "Left inside leg kick after separating from the clinch, misses short as Felder hops back.",
+      "annotated_at": "2026-11-29T21:38:55.246400+00:00",
+      "action_id": "7a9b63f9584e405c883e410b63f3c494",
+      "label": "kick_leg",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7669,
+      "end_frame": 7673,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007664_007679.jpg"
+      ],
+      "note": "Step-in lead left jab toward Felder's head/guard.",
+      "annotated_at": "2026-11-29T21:38:55.257318+00:00",
+      "action_id": "b703b02799ad4a6fa872443ee4a2c896",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7673,
+      "end_frame": 7678,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007664_007679.jpg"
+      ],
+      "note": "Right cross following the jab toward Felder's head/guard.",
+      "annotated_at": "2026-11-29T21:38:55.271881+00:00",
+      "action_id": "8eea78c4bee64a6d9eb923eac4a3cc39",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7675,
+      "end_frame": 7678,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007664_007679.jpg"
+      ],
+      "note": "Counter left jab/hook toward Barboza's head while Barboza finishes his right cross.",
+      "annotated_at": "2026-11-29T21:38:55.285970+00:00",
+      "action_id": "f3a19624014441cf95699e40aab552d6",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7780,
+      "end_frame": 7794,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007776_007791.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007792_007807.jpg"
+      ],
+      "note": "Spinning back kick to Felder's body (spin starts f7780, connects on Felder's left ribs/arm around f7788, leg retracts through f7794).",
+      "annotated_at": "2026-11-29T21:38:55.299833+00:00",
+      "action_id": "2bf53bbb0a0d40ae9734600bc17b3095",
+      "label": "kick_body",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7781,
+      "end_frame": 7785,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007776_007791.jpg"
+      ],
+      "note": "Left jab/straight aimed at Barboza's head as Barboza begins spinning (extends f7781-f7783, retracts f7784-f7785).",
+      "annotated_at": "2026-11-29T21:38:55.313805+00:00",
+      "action_id": "d220732669e142cbbed0da21d661b774",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7841,
+      "end_frame": 7845,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007840_007855.jpg"
+      ],
+      "note": "Left hook to Barboza's head/high guard (cocks f7841, connects on raised guard f7844, transitions into clinch f7845).",
+      "annotated_at": "2026-11-29T21:38:55.326055+00:00",
+      "action_id": "7c73caaa8c464dbea56e2b461e1558d9",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7862,
+      "end_frame": 7866,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007856_007871.jpg"
+      ],
+      "note": "Wide looping right hook toward Felder's head (loads f7862, swings across f7863-f7864, follows through/retracts f7865-f7866).",
+      "annotated_at": "2026-11-29T21:38:55.339520+00:00",
+      "action_id": "313e0016a47e49b8ad1bfe00ea4602b4",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7880,
+      "end_frame": 7883,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007872_007887.jpg"
+      ],
+      "note": "Wide right hook swung across at head height while pivoting out of the clinch (initiates f7880, arm with red tape fully extended f7881-f7882, retracts f7883 before camera cut at f7884).",
+      "annotated_at": "2026-11-29T21:38:55.353870+00:00",
+      "action_id": "fe4aa54940ee4994b0e6906806a3d8bd",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7992,
+      "end_frame": 7994,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007984_007999.jpg"
+      ],
+      "note": "Right cross/overhand thrown after left-hand frame/probe, landing on Barboza's left temple/high guard before transitioning into a collar-tie clinch.",
+      "annotated_at": "2026-11-29T21:38:55.367645+00:00",
+      "action_id": "30f6eb5c992c465aad0eb566e5c48887",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8294,
+      "end_frame": 8298,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008288_008303.jpg"
+      ],
+      "note": "Felder steps forward and throws a fast left jab toward Barboza's head/high guard.",
+      "annotated_at": "2026-11-29T21:38:55.382900+00:00",
+      "action_id": "8d160c2050f749e8809283962b550da3",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8298,
+      "end_frame": 8301,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008288_008303.jpg"
+      ],
+      "note": "Felder follows immediately with a second stepping left jab into Barboza's high guard/head.",
+      "annotated_at": "2026-11-29T21:38:55.394216+00:00",
+      "action_id": "81e0905f5acf41e1a2aa4e3627b1bf64",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8301,
+      "end_frame": 8304,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008288_008303.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008304_008319.jpg"
+      ],
+      "note": "Felder throws a straight right punch to Barboza's chest/solar plexus, met by Barboza's left arm guard.",
+      "annotated_at": "2026-11-29T21:38:55.406466+00:00",
+      "action_id": "1d08bea61a194e5cbc46583bf0246be7",
+      "label": "punch_body",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8306,
+      "end_frame": 8309,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008304_008319.jpg"
+      ],
+      "note": "Felder throws a close-range right hook toward Barboza's head/guard as Barboza leans back and raises his guard.",
+      "annotated_at": "2026-11-29T21:38:55.419786+00:00",
+      "action_id": "e596ca4f37194d128fbb02d24815b652",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8311,
+      "end_frame": 8314,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008304_008319.jpg"
+      ],
+      "note": "Felder throws a left hook/punch to Barboza's ribs/body underneath Barboza's framing left arm.",
+      "annotated_at": "2026-11-29T21:38:55.432393+00:00",
+      "action_id": "7e28d7949786492aa1dadef8e9961588",
+      "label": "punch_body",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8613,
+      "end_frame": 8616,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008608_008623.jpg"
+      ],
+      "note": "Barboza throws a lead left punch (jab/hook) toward Felder's head/guard, reaching full extension at f8615 and retracting at f8616.",
+      "annotated_at": "2026-11-29T21:38:55.445908+00:00",
+      "action_id": "bb200dcbb5cf4b3a9d83a5b1b3d6cb92",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8616,
+      "end_frame": 8619,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008608_008623.jpg"
+      ],
+      "note": "Barboza follows immediately with a right cross/overhand toward Felder's head, extending through f8617-f8618 and retracting at f8619.",
+      "annotated_at": "2026-11-29T21:38:55.460665+00:00",
+      "action_id": "bd1e8ed406f54982a381086cbdb55334",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8619,
+      "end_frame": 8622,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008608_008623.jpg"
+      ],
+      "note": "Barboza swings a left hook toward Felder's head/temple (blocked by Felder's guard at f8621), transitioning into a clinch collar-tie at f8622.",
+      "annotated_at": "2026-11-29T21:38:55.474002+00:00",
+      "action_id": "091df7d0d0a742748fa3686bfac89ba7",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8622,
+      "end_frame": 8627,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008608_008623.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008624_008639.jpg"
+      ],
+      "note": "Flying/jumping left knee to the body: Barboza leaps from the clinch at f8622-f8623, drives his left knee up into Felder's chest/midsection at f8624-f8625, and lands back on his right foot at f8627 while Felder frames on the knee.",
+      "annotated_at": "2026-11-29T21:38:55.485929+00:00",
+      "action_id": "dbb9c42b562749f9be6c531d13f34c90",
+      "label": "other_strike",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8631,
+      "end_frame": 8634,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008624_008639.jpg"
+      ],
+      "note": "Clinch left knee to the body: Barboza lowers his left leg slightly at f8631, drives his left knee sharply up into Felder's ribs/midsection at f8632, and returns his foot to the mat by f8634.",
+      "annotated_at": "2026-11-29T21:38:55.499648+00:00",
+      "action_id": "ad9071fda0e04cafa5c5c768ec52c5eb",
+      "label": "other_strike",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8638,
+      "end_frame": 8642,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008624_008639.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008640_008655.jpg"
+      ],
+      "note": "Barboza whips a big overhand right / right hook toward Felder's head (blurring forward at f8639-f8640, blocked by Felder's high left guard at f8640-f8641) and ducks through at f8642.",
+      "annotated_at": "2026-11-29T21:38:55.513323+00:00",
+      "action_id": "3667d4f874724e1e8bdd3691cc5695df",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8835,
+      "end_frame": 8840,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008832_008847.jpg"
+      ],
+      "note": "Lead left jab thrown as Felder steps forward; reaches/blocked at Barboza's high guard around f8838-f8839 and retracts at f8840.",
+      "annotated_at": "2026-11-29T21:38:55.540148+00:00",
+      "action_id": "41c2f10484b3445891242045173055b2",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8841,
+      "end_frame": 8846,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008832_008847.jpg"
+      ],
+      "note": "Follow-up right cross/overhand thrown as Felder steps in; lands on/blocked by Barboza's high guard around f8844-f8845 before transitioning into a collar tie/frame.",
+      "annotated_at": "2026-11-29T21:38:55.554415+00:00",
+      "action_id": "fdcd98deb6a5437e83f7b2916f7a3fdf",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8855,
+      "end_frame": 8861,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008848_008863.jpg"
+      ],
+      "note": "Left jab/straight aimed at Barboza's head as Barboza ducks low and moves right along the fence; misses high/grazes around f8857-f8860 and retracts at f8861.",
+      "annotated_at": "2026-11-29T21:38:55.567977+00:00",
+      "action_id": "faf1707ffca240939d82c542add621e0",
+      "label": "punch_head",
+      "fighter": "paul_felder",
+      "track_slot": null
+    },
+    {
+      "start_frame": 9029,
+      "end_frame": 9035,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_009024_009039.jpg"
+      ],
+      "note": "Barboza throws a wide right hook/overhand to the head that misses over Felder as Felder ducks underneath.",
+      "annotated_at": "2026-11-29T21:38:55.584144+00:00",
+      "action_id": "3d606b4a23ad4adfbec5aef0170d2a80",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 9122,
+      "end_frame": 9126,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_009120_009135.jpg"
+      ],
+      "note": "Barboza throws a straight right punch toward Felder's head that falls short as a setup for his spinning kick.",
+      "annotated_at": "2026-11-29T21:38:55.597173+00:00",
+      "action_id": "6c24a23e85f74e728f873acfd3f904fb",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    },
+    {
+      "start_frame": 9127,
+      "end_frame": 9140,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_009120_009135.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_009136_009151.jpg"
+      ],
+      "note": "Barboza spins clockwise and throws a right spinning back/heel kick aimed at waist/midsection height; Felder lifts his left leg to check/block it around f9136 before Barboza plants his right foot back down at f9140.",
+      "annotated_at": "2026-11-29T21:38:55.610697+00:00",
+      "action_id": "83d8d092fc194007b9c55a75a46f3d4b",
+      "label": "kick_body",
+      "fighter": "edson_barboza",
+      "track_slot": null
+    }
+  ],
+  "reviewed_ranges": [
+    {
+      "start_frame": 346,
+      "end_frame": 353,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000336_000351.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000352_000367.jpg"
+      ],
+      "note": "Paul Felder's back is directly to the camera occluding Edson Barboza as Felder's right arm extends out (f346-347) and left hand rises high (f348-349) into a brief clinch (f351-357); unclear if strikes or just framing/collar-tie entry occurred.",
+      "annotated_at": "2026-11-29T21:38:53.610223+00:00",
+      "status": "ambiguous"
+    },
+    {
+      "start_frame": 451,
+      "end_frame": 455,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000448_000463.jpg"
+      ],
+      "note": "After ducking Barboza's right hand, Paul Felder pivots and swings his left arm out to the left away from Barboza (f452-453, unclear if blind hook/backfist or balance), and in f454 an occluded arm/glove shoots past the left side of Felder's head while Barboza's torso is behind Felder.",
+      "annotated_at": "2026-11-29T21:38:53.624006+00:00",
+      "status": "ambiguous"
+    },
+    {
+      "start_frame": 1468,
+      "end_frame": 1470,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001456_001471.jpg"
+      ],
+      "note": "Barboza's torso and head are occluded behind Felder; a tan arm swings out/forward on the right side (f1468-f1469), making it unclear whether it is a left hook attempt or framing during separation.",
+      "annotated_at": "2026-11-29T21:38:54.020614+00:00",
+      "status": "ambiguous"
+    },
+    {
+      "start_frame": 0,
+      "end_frame": 4607,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000000_000015.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000016_000031.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000032_000047.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000048_000063.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000064_000079.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000080_000095.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000096_000111.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000112_000127.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000128_000143.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000144_000159.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000160_000175.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000176_000191.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000192_000207.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000208_000223.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000224_000239.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000240_000255.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000256_000271.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000272_000287.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000288_000303.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000304_000319.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000320_000335.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000336_000351.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000352_000367.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000368_000383.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000384_000399.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000400_000415.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000416_000431.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000432_000447.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000448_000463.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000464_000479.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000480_000495.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000496_000511.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000512_000527.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000528_000543.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000544_000559.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000560_000575.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000576_000591.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000592_000607.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000608_000623.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000624_000639.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000640_000655.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000656_000671.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000672_000687.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000688_000703.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000704_000719.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000720_000735.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000736_000751.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000752_000767.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000768_000783.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000784_000799.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000800_000815.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000816_000831.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000832_000847.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000848_000863.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000864_000879.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000880_000895.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000896_000911.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000912_000927.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000928_000943.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000944_000959.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000960_000975.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000976_000991.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_000992_001007.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001008_001023.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001024_001039.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001040_001055.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001056_001071.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001072_001087.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001088_001103.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001104_001119.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001120_001135.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001136_001151.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001152_001167.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001168_001183.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001184_001199.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001200_001215.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001216_001231.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001232_001247.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001248_001263.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001264_001279.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001280_001295.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001296_001311.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001312_001327.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001328_001343.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001344_001359.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001360_001375.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001376_001391.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001392_001407.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001408_001423.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001424_001439.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001440_001455.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001456_001471.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001472_001487.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001488_001503.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001504_001519.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001520_001535.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001536_001551.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001552_001567.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001568_001583.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001584_001599.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001600_001615.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001616_001631.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001632_001647.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001648_001663.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001664_001679.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001680_001695.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001696_001711.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001712_001727.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001728_001743.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001744_001759.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001760_001775.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001776_001791.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001792_001807.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001808_001823.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001824_001839.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001840_001855.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001856_001871.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001872_001887.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001888_001903.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001904_001919.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001920_001935.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001936_001951.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001952_001967.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001968_001983.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_001984_001999.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002000_002015.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002016_002031.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002032_002047.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002048_002063.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002064_002079.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002080_002095.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002096_002111.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002112_002127.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002128_002143.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002144_002159.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002160_002175.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002176_002191.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002192_002207.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002208_002223.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002224_002239.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002240_002255.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002256_002271.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002272_002287.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002288_002303.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002304_002319.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002320_002335.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002336_002351.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002352_002367.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002368_002383.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002384_002399.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002400_002415.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002416_002431.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002432_002447.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002448_002463.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002464_002479.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002480_002495.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002496_002511.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002512_002527.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002528_002543.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002544_002559.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002560_002575.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002576_002591.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002592_002607.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002608_002623.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002624_002639.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002640_002655.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002656_002671.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002672_002687.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002688_002703.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002704_002719.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002720_002735.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002736_002751.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002752_002767.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002768_002783.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002784_002799.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002800_002815.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002816_002831.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002832_002847.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002848_002863.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002864_002879.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002880_002895.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002896_002911.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002912_002927.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002928_002943.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002944_002959.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002960_002975.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002976_002991.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_002992_003007.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003008_003023.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003024_003039.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003040_003055.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003056_003071.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003072_003087.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003088_003103.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003104_003119.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003120_003135.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003136_003151.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003152_003167.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003168_003183.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003184_003199.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003200_003215.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003216_003231.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003232_003247.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003248_003263.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003264_003279.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003280_003295.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003296_003311.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003312_003327.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003328_003343.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003344_003359.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003360_003375.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003376_003391.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003392_003407.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003408_003423.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003424_003439.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003440_003455.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003456_003471.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003472_003487.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003488_003503.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003504_003519.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003520_003535.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003536_003551.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003552_003567.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003568_003583.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003584_003599.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003600_003615.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003616_003631.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003632_003647.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003648_003663.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003664_003679.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003680_003695.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003696_003711.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003712_003727.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003728_003743.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003744_003759.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003760_003775.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003776_003791.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003792_003807.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003808_003823.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003824_003839.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003840_003855.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003856_003871.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003872_003887.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003888_003903.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003904_003919.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003920_003935.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003936_003951.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003952_003967.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003968_003983.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_003984_003999.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004000_004015.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004016_004031.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004032_004047.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004048_004063.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004064_004079.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004080_004095.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004096_004111.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004112_004127.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004128_004143.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004144_004159.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004160_004175.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004176_004191.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004192_004207.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004208_004223.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004224_004239.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004240_004255.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004256_004271.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004272_004287.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004288_004303.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004304_004319.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004320_004335.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004336_004351.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004352_004367.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004368_004383.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004384_004399.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004400_004415.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004416_004431.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004432_004447.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004448_004463.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004464_004479.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004480_004495.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004496_004511.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004512_004527.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004528_004543.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004544_004559.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004560_004575.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004576_004591.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004592_004607.jpg"
+      ],
+      "note": "RGB batch reviewed frames 0..4607",
+      "annotated_at": "2026-11-29T21:38:54.509289+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 6466,
+      "end_frame": 6469,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006464_006479.jpg"
+      ],
+      "note": "Barboza ducks low into Felder and swings his right arm forward into Felder's left ribs/waist (f6466-f6469) before wrapping into a body-lock clinch (f6470); unclear whether it is an attempted right body hook (punch_body) or purely a clinch/body-lock entry.",
+      "annotated_at": "2026-11-29T21:38:54.944715+00:00",
+      "status": "ambiguous"
+    },
+    {
+      "start_frame": 6867,
+      "end_frame": 6871,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006864_006879.jpg"
+      ],
+      "note": "Immediately after Barboza's clinch knee, his left leg remains elevated/chambered in f6867-f6869 and, across a camera cut at f6870, is extended forward at knee/low-thigh height toward Felder before retracting in f6871-f6872; unclear due to the camera cut whether this is a deliberate low push/leg kick attempt on the break or leg recovery after the knee.",
+      "annotated_at": "2026-11-29T21:38:55.098440+00:00",
+      "status": "ambiguous"
+    },
+    {
+      "start_frame": 8632,
+      "end_frame": 8635,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008624_008639.jpg"
+      ],
+      "note": "As Felder breaks out of the clinch, Barboza lifts his right arm high above his head (f8632-f8633) and moves his right hand forward slightly toward Felder's head/shoulder (f8634) before pulling it back to load the overhand right (f8635). Unclear whether this is an aborted short right hook/elbow strike or simply releasing the clinch and winding up for the f8638 overhand right.",
+      "annotated_at": "2026-11-29T21:38:55.525738+00:00",
+      "status": "ambiguous"
+    },
+    {
+      "start_frame": 4608,
+      "end_frame": 9199,
+      "evidence": [
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004608_004623.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004624_004639.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004640_004655.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004656_004671.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004672_004687.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004688_004703.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004704_004719.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004720_004735.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004736_004751.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004752_004767.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004768_004783.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004784_004799.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004800_004815.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004816_004831.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004832_004847.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004848_004863.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004864_004879.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004880_004895.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004896_004911.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004912_004927.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004928_004943.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004944_004959.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004960_004975.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004976_004991.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_004992_005007.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005008_005023.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005024_005039.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005040_005055.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005056_005071.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005072_005087.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005088_005103.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005104_005119.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005120_005135.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005136_005151.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005152_005167.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005168_005183.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005184_005199.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005200_005215.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005216_005231.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005232_005247.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005248_005263.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005264_005279.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005280_005295.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005296_005311.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005312_005327.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005328_005343.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005344_005359.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005360_005375.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005376_005391.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005392_005407.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005408_005423.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005424_005439.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005440_005455.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005456_005471.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005472_005487.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005488_005503.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005504_005519.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005520_005535.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005536_005551.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005552_005567.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005568_005583.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005584_005599.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005600_005615.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005616_005631.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005632_005647.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005648_005663.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005664_005679.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005680_005695.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005696_005711.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005712_005727.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005728_005743.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005744_005759.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005760_005775.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005776_005791.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005792_005807.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005808_005823.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005824_005839.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005840_005855.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005856_005871.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005872_005887.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005888_005903.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005904_005919.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005920_005935.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005936_005951.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005952_005967.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005968_005983.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_005984_005999.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006000_006015.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006016_006031.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006032_006047.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006048_006063.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006064_006079.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006080_006095.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006096_006111.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006112_006127.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006128_006143.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006144_006159.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006160_006175.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006176_006191.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006192_006207.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006208_006223.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006224_006239.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006240_006255.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006256_006271.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006272_006287.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006288_006303.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006304_006319.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006320_006335.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006336_006351.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006352_006367.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006368_006383.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006384_006399.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006400_006415.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006416_006431.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006432_006447.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006448_006463.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006464_006479.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006480_006495.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006496_006511.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006512_006527.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006528_006543.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006544_006559.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006560_006575.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006576_006591.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006592_006607.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006608_006623.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006624_006639.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006640_006655.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006656_006671.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006672_006687.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006688_006703.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006704_006719.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006720_006735.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006736_006751.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006752_006767.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006768_006783.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006784_006799.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006800_006815.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006816_006831.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006832_006847.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006848_006863.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006864_006879.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006880_006895.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006896_006911.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006912_006927.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006928_006943.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006944_006959.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006960_006975.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006976_006991.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_006992_007007.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007008_007023.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007024_007039.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007040_007055.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007056_007071.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007072_007087.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007088_007103.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007104_007119.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007120_007135.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007136_007151.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007152_007167.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007168_007183.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007184_007199.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007200_007215.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007216_007231.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007232_007247.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007248_007263.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007264_007279.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007280_007295.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007296_007311.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007312_007327.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007328_007343.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007344_007359.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007360_007375.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007376_007391.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007392_007407.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007408_007423.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007424_007439.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007440_007455.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007456_007471.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007472_007487.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007488_007503.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007504_007519.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007520_007535.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007536_007551.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007552_007567.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007568_007583.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007584_007599.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007600_007615.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007616_007631.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007632_007647.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007648_007663.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007664_007679.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007680_007695.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007696_007711.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007712_007727.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007728_007743.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007744_007759.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007760_007775.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007776_007791.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007792_007807.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007808_007823.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007824_007839.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007840_007855.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007856_007871.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007872_007887.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007888_007903.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007904_007919.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007920_007935.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007936_007951.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007952_007967.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007968_007983.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_007984_007999.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008000_008015.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008016_008031.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008032_008047.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008048_008063.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008064_008079.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008080_008095.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008096_008111.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008112_008127.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008128_008143.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008144_008159.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008160_008175.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008176_008191.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008192_008207.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008208_008223.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008224_008239.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008240_008255.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008256_008271.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008272_008287.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008288_008303.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008304_008319.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008320_008335.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008336_008351.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008352_008367.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008368_008383.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008384_008399.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008400_008415.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008416_008431.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008432_008447.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008448_008463.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008464_008479.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008480_008495.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008496_008511.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008512_008527.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008528_008543.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008544_008559.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008560_008575.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008576_008591.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008592_008607.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008608_008623.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008624_008639.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008640_008655.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008656_008671.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008672_008687.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008688_008703.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008704_008719.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008720_008735.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008736_008751.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008752_008767.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008768_008783.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008784_008799.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008800_008815.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008816_008831.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008832_008847.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008848_008863.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008864_008879.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008880_008895.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008896_008911.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008912_008927.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008928_008943.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008944_008959.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008960_008975.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008976_008991.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_008992_009007.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_009008_009023.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_009024_009039.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_009040_009055.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_009056_009071.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_009072_009087.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_009088_009103.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_009104_009119.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_009120_009135.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_009136_009151.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_009152_009167.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_009168_009183.jpg",
+        "output/annotation_audits/barboza_felder_ii/round1_all_frames/frames_009184_009199.jpg"
+      ],
+      "note": "RGB batch reviewed frames 4608..9199",
+      "annotated_at": "2026-11-29T21:38:55.623189+00:00",
+      "status": "reviewed"
+    }
+  ],
+  "tracking_notes": []
+}

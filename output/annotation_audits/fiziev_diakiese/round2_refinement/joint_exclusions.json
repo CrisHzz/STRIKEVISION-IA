@@ -1,0 +1,2778 @@
+{
+  "schema_version": 1,
+  "identity_decisions_sha256": "bfeff3514265ec2a69cf3562fbf6962ef4cfad149970a9e4cc68820f10b3e10e",
+  "exclusions": [
+    {
+      "frames": [
+        169,
+        169
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_ankle",
+      "reason": "left_knee and left_ankle floating on Diakiese"
+    },
+    {
+      "frames": [
+        169,
+        169
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_knee",
+      "reason": "left_knee and left_ankle floating on Diakiese"
+    },
+    {
+      "frames": [
+        1618,
+        1618
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_elbow",
+      "reason": "right_shoulder and right_elbow stolen from Fiziev's chest/arm"
+    },
+    {
+      "frames": [
+        1618,
+        1618
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_shoulder",
+      "reason": "right_shoulder and right_elbow stolen from Fiziev's chest/arm"
+    },
+    {
+      "frames": [
+        1619,
+        1619
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_elbow",
+      "reason": "right_shoulder and right_elbow stolen from Fiziev's chest/arm"
+    },
+    {
+      "frames": [
+        1619,
+        1619
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_shoulder",
+      "reason": "right_shoulder and right_elbow stolen from Fiziev's chest/arm"
+    },
+    {
+      "frames": [
+        1620,
+        1620
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_elbow",
+      "reason": "right_shoulder and right_elbow stolen from Fiziev's torso/arm"
+    },
+    {
+      "frames": [
+        1620,
+        1620
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_shoulder",
+      "reason": "right_shoulder and right_elbow stolen from Fiziev's torso/arm"
+    },
+    {
+      "frames": [
+        1726,
+        1726
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_hip",
+      "reason": "right arm and hip keypoints scattered onto Diakiese"
+    },
+    {
+      "frames": [
+        1726,
+        1726
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_elbow",
+      "reason": "right arm and hip keypoints scattered onto Diakiese"
+    },
+    {
+      "frames": [
+        1726,
+        1726
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_hip",
+      "reason": "right arm and hip keypoints scattered onto Diakiese"
+    },
+    {
+      "frames": [
+        1726,
+        1726
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_shoulder",
+      "reason": "right arm and hip keypoints scattered onto Diakiese"
+    },
+    {
+      "frames": [
+        1726,
+        1726
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_wrist",
+      "reason": "right arm and hip keypoints scattered onto Diakiese"
+    },
+    {
+      "frames": [
+        3500,
+        3500
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_ear",
+      "reason": "head and left_shoulder stolen from Diakiese"
+    },
+    {
+      "frames": [
+        3500,
+        3500
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_eye",
+      "reason": "head and left_shoulder stolen from Diakiese"
+    },
+    {
+      "frames": [
+        3500,
+        3500
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_shoulder",
+      "reason": "head and left_shoulder stolen from Diakiese"
+    },
+    {
+      "frames": [
+        3500,
+        3500
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "nose",
+      "reason": "head and left_shoulder stolen from Diakiese"
+    },
+    {
+      "frames": [
+        3500,
+        3500
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_eye",
+      "reason": "head and left_shoulder stolen from Diakiese"
+    },
+    {
+      "frames": [
+        3970,
+        3970
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_ankle",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3970,
+        3970
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_ear",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3970,
+        3970
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_elbow",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3970,
+        3970
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_hip",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3970,
+        3970
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_knee",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3970,
+        3970
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_shoulder",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3970,
+        3970
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_wrist",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3971,
+        3971
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_ankle",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3971,
+        3971
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_ear",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3971,
+        3971
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_elbow",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3971,
+        3971
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_hip",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3971,
+        3971
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_knee",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3971,
+        3971
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_shoulder",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3971,
+        3971
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_wrist",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3972,
+        3972
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_ankle",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3972,
+        3972
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_ear",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3972,
+        3972
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_elbow",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3972,
+        3972
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_hip",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3972,
+        3972
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_knee",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3972,
+        3972
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_shoulder",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3972,
+        3972
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_wrist",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3973,
+        3973
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_ankle",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3973,
+        3973
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_ear",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3973,
+        3973
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_elbow",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3973,
+        3973
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_hip",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3973,
+        3973
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_knee",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3973,
+        3973
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_shoulder",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3973,
+        3973
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_wrist",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3974,
+        3974
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_ankle",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3974,
+        3974
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_ear",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3974,
+        3974
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_elbow",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3974,
+        3974
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_hip",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3974,
+        3974
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_knee",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        3974,
+        3974
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_shoulder",
+      "reason": "left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        4707,
+        4707
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_elbow",
+      "reason": "right_elbow and right_wrist on Fiziev's left arm"
+    },
+    {
+      "frames": [
+        4707,
+        4707
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_wrist",
+      "reason": "right_elbow and right_wrist on Fiziev's left arm"
+    },
+    {
+      "frames": [
+        4708,
+        4708
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_elbow",
+      "reason": "right_elbow and right_wrist on Fiziev's left arm"
+    },
+    {
+      "frames": [
+        4708,
+        4708
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_wrist",
+      "reason": "right_elbow and right_wrist on Fiziev's left arm"
+    },
+    {
+      "frames": [
+        4709,
+        4709
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_elbow",
+      "reason": "right_elbow and right_wrist on Fiziev's left arm"
+    },
+    {
+      "frames": [
+        4709,
+        4709
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_wrist",
+      "reason": "right_elbow and right_wrist on Fiziev's left arm"
+    },
+    {
+      "frames": [
+        5081,
+        5081
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_ear",
+      "reason": "head and shoulder keypoints floating in bottom-left background"
+    },
+    {
+      "frames": [
+        5081,
+        5081
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_eye",
+      "reason": "head and shoulder keypoints floating in bottom-left background"
+    },
+    {
+      "frames": [
+        5081,
+        5081
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_shoulder",
+      "reason": "head and shoulder keypoints floating in bottom-left background"
+    },
+    {
+      "frames": [
+        5081,
+        5081
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "nose",
+      "reason": "head and shoulder keypoints floating in bottom-left background"
+    },
+    {
+      "frames": [
+        5081,
+        5081
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_ear",
+      "reason": "head and shoulder keypoints floating in bottom-left background"
+    },
+    {
+      "frames": [
+        5081,
+        5081
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_eye",
+      "reason": "head and shoulder keypoints floating in bottom-left background"
+    },
+    {
+      "frames": [
+        5081,
+        5081
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_shoulder",
+      "reason": "head and shoulder keypoints floating in bottom-left background"
+    },
+    {
+      "frames": [
+        5085,
+        5085
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5085,
+        5085
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5085,
+        5085
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5085,
+        5085
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "nose",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5085,
+        5085
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5085,
+        5085
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5085,
+        5085
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5086,
+        5086
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5086,
+        5086
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5086,
+        5086
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5086,
+        5086
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "nose",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5086,
+        5086
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5086,
+        5086
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5086,
+        5086
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5087,
+        5087
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5087,
+        5087
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5087,
+        5087
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5087,
+        5087
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "nose",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5087,
+        5087
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5087,
+        5087
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5087,
+        5087
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5088,
+        5088
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5088,
+        5088
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5088,
+        5088
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5088,
+        5088
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "nose",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5088,
+        5088
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5088,
+        5088
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5088,
+        5088
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5089,
+        5089
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5089,
+        5089
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5089,
+        5089
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5089,
+        5089
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "nose",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5089,
+        5089
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5089,
+        5089
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5089,
+        5089
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5090,
+        5090
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5090,
+        5090
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5090,
+        5090
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5090,
+        5090
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "nose",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5090,
+        5090
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5090,
+        5090
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5090,
+        5090
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5091,
+        5091
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5091,
+        5091
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5091,
+        5091
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5091,
+        5091
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "nose",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5091,
+        5091
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5091,
+        5091
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5091,
+        5091
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5092,
+        5092
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5092,
+        5092
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5092,
+        5092
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5092,
+        5092
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "nose",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5092,
+        5092
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5092,
+        5092
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5092,
+        5092
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5093,
+        5093
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5093,
+        5093
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5093,
+        5093
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5093,
+        5093
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "nose",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5093,
+        5093
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5093,
+        5093
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5093,
+        5093
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5094,
+        5094
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso/hip"
+    },
+    {
+      "frames": [
+        5094,
+        5094
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso/hip"
+    },
+    {
+      "frames": [
+        5094,
+        5094
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso/hip"
+    },
+    {
+      "frames": [
+        5094,
+        5094
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "nose",
+      "reason": "head and shoulder keypoints collapsed onto torso/hip"
+    },
+    {
+      "frames": [
+        5094,
+        5094
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso/hip"
+    },
+    {
+      "frames": [
+        5094,
+        5094
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso/hip"
+    },
+    {
+      "frames": [
+        5094,
+        5094
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso/hip"
+    },
+    {
+      "frames": [
+        5095,
+        5095
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso/hip"
+    },
+    {
+      "frames": [
+        5095,
+        5095
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso/hip"
+    },
+    {
+      "frames": [
+        5095,
+        5095
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso/hip"
+    },
+    {
+      "frames": [
+        5095,
+        5095
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "nose",
+      "reason": "head and shoulder keypoints collapsed onto torso/hip"
+    },
+    {
+      "frames": [
+        5095,
+        5095
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso/hip"
+    },
+    {
+      "frames": [
+        5095,
+        5095
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso/hip"
+    },
+    {
+      "frames": [
+        5095,
+        5095
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso/hip"
+    },
+    {
+      "frames": [
+        5098,
+        5098
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5098,
+        5098
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5098,
+        5098
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5098,
+        5098
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "nose",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5098,
+        5098
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5098,
+        5098
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5098,
+        5098
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5099,
+        5099
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5099,
+        5099
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5099,
+        5099
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5099,
+        5099
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "nose",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5099,
+        5099
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5099,
+        5099
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5099,
+        5099
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5100,
+        5100
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5100,
+        5100
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5100,
+        5100
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5100,
+        5100
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "nose",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5100,
+        5100
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5100,
+        5100
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5100,
+        5100
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5101,
+        5101
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5101,
+        5101
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5101,
+        5101
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5101,
+        5101
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "nose",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5101,
+        5101
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5101,
+        5101
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5101,
+        5101
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5102,
+        5102
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5102,
+        5102
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5102,
+        5102
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5102,
+        5102
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "nose",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5102,
+        5102
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5102,
+        5102
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5102,
+        5102
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5103,
+        5103
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5103,
+        5103
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5103,
+        5103
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5103,
+        5103
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "nose",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5103,
+        5103
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_ear",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5103,
+        5103
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_eye",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        5103,
+        5103
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_shoulder",
+      "reason": "head and shoulder keypoints collapsed onto torso"
+    },
+    {
+      "frames": [
+        6686,
+        6686
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_elbow",
+      "reason": "torso and hip keypoints stolen from Fiziev's back"
+    },
+    {
+      "frames": [
+        6686,
+        6686
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_hip",
+      "reason": "torso and hip keypoints stolen from Fiziev's back"
+    },
+    {
+      "frames": [
+        6686,
+        6686
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_knee",
+      "reason": "torso and hip keypoints stolen from Fiziev's back"
+    },
+    {
+      "frames": [
+        6686,
+        6686
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_shoulder",
+      "reason": "torso and hip keypoints stolen from Fiziev's back"
+    },
+    {
+      "frames": [
+        6686,
+        6686
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_hip",
+      "reason": "torso and hip keypoints stolen from Fiziev's back"
+    },
+    {
+      "frames": [
+        6687,
+        6687
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_elbow",
+      "reason": "torso and hip keypoints stolen from Fiziev's back"
+    },
+    {
+      "frames": [
+        6687,
+        6687
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_hip",
+      "reason": "torso and hip keypoints stolen from Fiziev's back"
+    },
+    {
+      "frames": [
+        6687,
+        6687
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_knee",
+      "reason": "torso and hip keypoints stolen from Fiziev's back"
+    },
+    {
+      "frames": [
+        6687,
+        6687
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_shoulder",
+      "reason": "torso and hip keypoints stolen from Fiziev's back"
+    },
+    {
+      "frames": [
+        6687,
+        6687
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_hip",
+      "reason": "torso and hip keypoints stolen from Fiziev's back"
+    },
+    {
+      "frames": [
+        6687,
+        6687
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_knee",
+      "reason": "torso and hip keypoints stolen from Fiziev's back"
+    },
+    {
+      "frames": [
+        6688,
+        6688
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_elbow",
+      "reason": "torso and hip keypoints stolen from Fiziev's back"
+    },
+    {
+      "frames": [
+        6688,
+        6688
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_hip",
+      "reason": "torso and hip keypoints stolen from Fiziev's back"
+    },
+    {
+      "frames": [
+        6688,
+        6688
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_knee",
+      "reason": "torso and hip keypoints stolen from Fiziev's back"
+    },
+    {
+      "frames": [
+        6688,
+        6688
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_shoulder",
+      "reason": "torso and hip keypoints stolen from Fiziev's back"
+    },
+    {
+      "frames": [
+        6688,
+        6688
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_hip",
+      "reason": "torso and hip keypoints stolen from Fiziev's back"
+    },
+    {
+      "frames": [
+        6976,
+        6976
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_elbow",
+      "reason": "left_shoulder and left_elbow floating in background"
+    },
+    {
+      "frames": [
+        6976,
+        6976
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "left_shoulder",
+      "reason": "left_shoulder and left_elbow floating in background"
+    },
+    {
+      "frames": [
+        7289,
+        7289
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_elbow",
+      "reason": "right side keypoints stolen from Fiziev's back/hips"
+    },
+    {
+      "frames": [
+        7289,
+        7289
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_hip",
+      "reason": "right side keypoints stolen from Fiziev's back/hips"
+    },
+    {
+      "frames": [
+        7289,
+        7289
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_knee",
+      "reason": "right side keypoints stolen from Fiziev's back/hips"
+    },
+    {
+      "frames": [
+        7289,
+        7289
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_wrist",
+      "reason": "right side keypoints stolen from Fiziev's back/hips"
+    },
+    {
+      "frames": [
+        7290,
+        7290
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_elbow",
+      "reason": "right side keypoints stolen from Fiziev's back/hips"
+    },
+    {
+      "frames": [
+        7290,
+        7290
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_hip",
+      "reason": "right side keypoints stolen from Fiziev's back/hips"
+    },
+    {
+      "frames": [
+        7290,
+        7290
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_knee",
+      "reason": "right side keypoints stolen from Fiziev's back/hips"
+    },
+    {
+      "frames": [
+        7290,
+        7290
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_wrist",
+      "reason": "right side keypoints stolen from Fiziev's back/hips"
+    },
+    {
+      "frames": [
+        7291,
+        7291
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_elbow",
+      "reason": "right side keypoints stolen from Fiziev's back/hips"
+    },
+    {
+      "frames": [
+        7291,
+        7291
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_hip",
+      "reason": "right side keypoints stolen from Fiziev's back/hips"
+    },
+    {
+      "frames": [
+        7291,
+        7291
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_knee",
+      "reason": "right side keypoints stolen from Fiziev's back/hips"
+    },
+    {
+      "frames": [
+        7291,
+        7291
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_shoulder",
+      "reason": "right side keypoints stolen from Fiziev's back/hips"
+    },
+    {
+      "frames": [
+        7291,
+        7291
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_wrist",
+      "reason": "right side keypoints stolen from Fiziev's back/hips"
+    },
+    {
+      "frames": [
+        8000,
+        8000
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_elbow",
+      "reason": "right_shoulder and right_elbow on Fiziev's chest/torso"
+    },
+    {
+      "frames": [
+        8000,
+        8000
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_shoulder",
+      "reason": "right_shoulder and right_elbow on Fiziev's chest/torso"
+    },
+    {
+      "frames": [
+        8000,
+        8000
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_ankle",
+      "reason": "right side keypoints stolen from Diakiese's back/shorts"
+    },
+    {
+      "frames": [
+        8000,
+        8000
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_elbow",
+      "reason": "right side keypoints stolen from Diakiese's back/shorts"
+    },
+    {
+      "frames": [
+        8000,
+        8000
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_hip",
+      "reason": "right side keypoints stolen from Diakiese's back/shorts"
+    },
+    {
+      "frames": [
+        8000,
+        8000
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_knee",
+      "reason": "right side keypoints stolen from Diakiese's back/shorts"
+    },
+    {
+      "frames": [
+        8000,
+        8000
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_wrist",
+      "reason": "right side keypoints stolen from Diakiese's back/shorts"
+    },
+    {
+      "frames": [
+        8001,
+        8001
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_elbow",
+      "reason": "right_shoulder and right_elbow on Fiziev's chest/torso"
+    },
+    {
+      "frames": [
+        8001,
+        8001
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_shoulder",
+      "reason": "right_shoulder and right_elbow on Fiziev's chest/torso"
+    },
+    {
+      "frames": [
+        8001,
+        8001
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_ankle",
+      "reason": "right side keypoints stolen from Diakiese's back/shorts"
+    },
+    {
+      "frames": [
+        8001,
+        8001
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_elbow",
+      "reason": "right side keypoints stolen from Diakiese's back/shorts"
+    },
+    {
+      "frames": [
+        8001,
+        8001
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_hip",
+      "reason": "right side keypoints stolen from Diakiese's back/shorts"
+    },
+    {
+      "frames": [
+        8001,
+        8001
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_knee",
+      "reason": "right side keypoints stolen from Diakiese's back/shorts"
+    },
+    {
+      "frames": [
+        8001,
+        8001
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_wrist",
+      "reason": "right side keypoints stolen from Diakiese's back/shorts"
+    },
+    {
+      "frames": [
+        8002,
+        8002
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_elbow",
+      "reason": "right_shoulder and right_elbow on Fiziev's chest/torso"
+    },
+    {
+      "frames": [
+        8002,
+        8002
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_shoulder",
+      "reason": "right_shoulder and right_elbow on Fiziev's chest/torso"
+    },
+    {
+      "frames": [
+        8002,
+        8002
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_ankle",
+      "reason": "right side keypoints stolen from Diakiese's back/shorts"
+    },
+    {
+      "frames": [
+        8002,
+        8002
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_elbow",
+      "reason": "right side keypoints stolen from Diakiese's back/shorts"
+    },
+    {
+      "frames": [
+        8002,
+        8002
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_hip",
+      "reason": "right side keypoints stolen from Diakiese's back/shorts"
+    },
+    {
+      "frames": [
+        8002,
+        8002
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_knee",
+      "reason": "right side keypoints stolen from Diakiese's back/shorts"
+    },
+    {
+      "frames": [
+        8002,
+        8002
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_wrist",
+      "reason": "right side keypoints stolen from Diakiese's back/shorts"
+    },
+    {
+      "frames": [
+        8018,
+        8018
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_ear",
+      "reason": "head keypoints on Fiziev's chest"
+    },
+    {
+      "frames": [
+        8018,
+        8018
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_eye",
+      "reason": "head keypoints on Fiziev's chest"
+    },
+    {
+      "frames": [
+        8018,
+        8018
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "nose",
+      "reason": "head keypoints on Fiziev's chest"
+    },
+    {
+      "frames": [
+        8018,
+        8018
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_ear",
+      "reason": "head keypoints on Fiziev's chest"
+    },
+    {
+      "frames": [
+        8018,
+        8018
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_eye",
+      "reason": "head keypoints on Fiziev's chest"
+    },
+    {
+      "frames": [
+        8018,
+        8018
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_ankle",
+      "reason": "right side keypoints stolen from Diakiese's back/arm"
+    },
+    {
+      "frames": [
+        8018,
+        8018
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_elbow",
+      "reason": "right side keypoints stolen from Diakiese's back/arm"
+    },
+    {
+      "frames": [
+        8018,
+        8018
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_hip",
+      "reason": "right side keypoints stolen from Diakiese's back/arm"
+    },
+    {
+      "frames": [
+        8018,
+        8018
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_knee",
+      "reason": "right side keypoints stolen from Diakiese's back/arm"
+    },
+    {
+      "frames": [
+        8018,
+        8018
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_wrist",
+      "reason": "right side keypoints stolen from Diakiese's back/arm"
+    },
+    {
+      "frames": [
+        8019,
+        8019
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_ear",
+      "reason": "head keypoints on Fiziev's chest"
+    },
+    {
+      "frames": [
+        8019,
+        8019
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_eye",
+      "reason": "head keypoints on Fiziev's chest"
+    },
+    {
+      "frames": [
+        8019,
+        8019
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "nose",
+      "reason": "head keypoints on Fiziev's chest"
+    },
+    {
+      "frames": [
+        8019,
+        8019
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_ear",
+      "reason": "head keypoints on Fiziev's chest"
+    },
+    {
+      "frames": [
+        8019,
+        8019
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_eye",
+      "reason": "head keypoints on Fiziev's chest"
+    },
+    {
+      "frames": [
+        8019,
+        8019
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_ankle",
+      "reason": "right side keypoints stolen from Diakiese's back/arm"
+    },
+    {
+      "frames": [
+        8019,
+        8019
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_elbow",
+      "reason": "right side keypoints stolen from Diakiese's back/arm"
+    },
+    {
+      "frames": [
+        8019,
+        8019
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_hip",
+      "reason": "right side keypoints stolen from Diakiese's back/arm"
+    },
+    {
+      "frames": [
+        8019,
+        8019
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_knee",
+      "reason": "right side keypoints stolen from Diakiese's back/arm"
+    },
+    {
+      "frames": [
+        8019,
+        8019
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_wrist",
+      "reason": "right side keypoints stolen from Diakiese's back/arm"
+    },
+    {
+      "frames": [
+        8020,
+        8020
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_ear",
+      "reason": "head keypoints on Fiziev's chest"
+    },
+    {
+      "frames": [
+        8020,
+        8020
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_eye",
+      "reason": "head keypoints on Fiziev's chest"
+    },
+    {
+      "frames": [
+        8020,
+        8020
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "nose",
+      "reason": "head keypoints on Fiziev's chest"
+    },
+    {
+      "frames": [
+        8020,
+        8020
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_ear",
+      "reason": "head keypoints on Fiziev's chest"
+    },
+    {
+      "frames": [
+        8020,
+        8020
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_eye",
+      "reason": "head keypoints on Fiziev's chest"
+    },
+    {
+      "frames": [
+        8020,
+        8020
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_ankle",
+      "reason": "right side keypoints stolen from Diakiese's back/arm"
+    },
+    {
+      "frames": [
+        8020,
+        8020
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_elbow",
+      "reason": "right side keypoints stolen from Diakiese's back/arm"
+    },
+    {
+      "frames": [
+        8020,
+        8020
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_hip",
+      "reason": "right side keypoints stolen from Diakiese's back/arm"
+    },
+    {
+      "frames": [
+        8020,
+        8020
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_knee",
+      "reason": "right side keypoints stolen from Diakiese's back/arm"
+    },
+    {
+      "frames": [
+        8020,
+        8020
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_wrist",
+      "reason": "right side keypoints stolen from Diakiese's back/arm"
+    },
+    {
+      "frames": [
+        8021,
+        8021
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_ear",
+      "reason": "head keypoints on Fiziev's chest"
+    },
+    {
+      "frames": [
+        8021,
+        8021
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_eye",
+      "reason": "head keypoints on Fiziev's chest"
+    },
+    {
+      "frames": [
+        8021,
+        8021
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "nose",
+      "reason": "head keypoints on Fiziev's chest"
+    },
+    {
+      "frames": [
+        8021,
+        8021
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_ear",
+      "reason": "head keypoints on Fiziev's chest"
+    },
+    {
+      "frames": [
+        8021,
+        8021
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_eye",
+      "reason": "head keypoints on Fiziev's chest"
+    },
+    {
+      "frames": [
+        8021,
+        8021
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_ankle",
+      "reason": "right side keypoints stolen from Diakiese's back/arm"
+    },
+    {
+      "frames": [
+        8021,
+        8021
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_elbow",
+      "reason": "right side keypoints stolen from Diakiese's back/arm"
+    },
+    {
+      "frames": [
+        8021,
+        8021
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_hip",
+      "reason": "right side keypoints stolen from Diakiese's back/arm"
+    },
+    {
+      "frames": [
+        8021,
+        8021
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_knee",
+      "reason": "right side keypoints stolen from Diakiese's back/arm"
+    },
+    {
+      "frames": [
+        8021,
+        8021
+      ],
+      "fighter": "rafael_fiziev",
+      "joint": "right_wrist",
+      "reason": "right side keypoints stolen from Diakiese's back/arm"
+    },
+    {
+      "frames": [
+        8081,
+        8081
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_ear",
+      "reason": "head and shoulder keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8081,
+        8081
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_eye",
+      "reason": "head and shoulder keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8081,
+        8081
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_shoulder",
+      "reason": "head and shoulder keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8081,
+        8081
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "nose",
+      "reason": "head and shoulder keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8081,
+        8081
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_ear",
+      "reason": "head and shoulder keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8081,
+        8081
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_eye",
+      "reason": "head and shoulder keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8081,
+        8081
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_shoulder",
+      "reason": "head and shoulder keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8082,
+        8082
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_ear",
+      "reason": "head and shoulder keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8082,
+        8082
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_eye",
+      "reason": "head and shoulder keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8082,
+        8082
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_shoulder",
+      "reason": "head and shoulder keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8082,
+        8082
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "nose",
+      "reason": "head and shoulder keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8082,
+        8082
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_ear",
+      "reason": "head and shoulder keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8082,
+        8082
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_eye",
+      "reason": "head and shoulder keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8082,
+        8082
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_shoulder",
+      "reason": "head and shoulder keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8533,
+        8533
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_ear",
+      "reason": "head and left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8533,
+        8533
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_elbow",
+      "reason": "head and left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8533,
+        8533
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_eye",
+      "reason": "head and left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8533,
+        8533
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_hip",
+      "reason": "head and left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8533,
+        8533
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_shoulder",
+      "reason": "head and left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8533,
+        8533
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_wrist",
+      "reason": "head and left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8533,
+        8533
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "nose",
+      "reason": "head and left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8533,
+        8533
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_ear",
+      "reason": "head and left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8533,
+        8533
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_eye",
+      "reason": "head and left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8535,
+        8535
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_ear",
+      "reason": "head and left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8535,
+        8535
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_elbow",
+      "reason": "head and left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8535,
+        8535
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_eye",
+      "reason": "head and left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8535,
+        8535
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_hip",
+      "reason": "head and left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8535,
+        8535
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_shoulder",
+      "reason": "head and left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8535,
+        8535
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "left_wrist",
+      "reason": "head and left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8535,
+        8535
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "nose",
+      "reason": "head and left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8535,
+        8535
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_ear",
+      "reason": "head and left side keypoints stolen from Fiziev"
+    },
+    {
+      "frames": [
+        8535,
+        8535
+      ],
+      "fighter": "marc_diakiese",
+      "joint": "right_eye",
+      "reason": "head and left side keypoints stolen from Fiziev"
+    }
+  ]
+}

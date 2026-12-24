@@ -1,0 +1,2884 @@
+{
+  "source_revision": 1,
+  "pose_path": "data/processed/poses_direct_actions/tj_dillashaw_vs_renan_barao_ii_ufc_on_fox_16__Z1EQ3DkkswE__round3/pose.jsonl",
+  "pose_sha256": "1192544cf900cc2a43787ba2c673955e490d76a246f504a8cf8c3e6c28e51571",
+  "identity_decisions_sha256": "a507e58a21a9e84ba86812fd2df7c910537fab74c6dbc258b05a4be5f136e6c9",
+  "joint_exclusions_sha256": null,
+  "actions": 166,
+  "audited_context_frames": 2758,
+  "decision_record_frames": 2758,
+  "required_context_frames": 2758,
+  "unreviewed_context_frames": 0,
+  "unreviewed_identity_decisions": 0,
+  "identity_audit_complete": true,
+  "training_ready": false,
+  "identity_decisions_complete": true,
+  "identity_visual_review_complete": true,
+  "verified_anchor_frames_by_fighter": {
+    "renan_barao": 0,
+    "tj_dillashaw": 0
+  },
+  "identity_status_counts_by_fighter": {
+    "renan_barao": {
+      "absent": 2758
+    },
+    "tj_dillashaw": {
+      "absent": 2758
+    }
+  },
+  "valid_action_context_identity_slots": 9486,
+  "identity_verified_action_context_pairs": 0,
+  "identity_unverified_action_context_pairs": 9486,
+  "unresolved_identity_decisions": 0,
+  "fully_linked_action_windows": 0,
+  "joint_names": [
+    "nose",
+    "left_eye",
+    "right_eye",
+    "left_ear",
+    "right_ear",
+    "left_shoulder",
+    "right_shoulder",
+    "left_elbow",
+    "right_elbow",
+    "left_wrist",
+    "right_wrist",
+    "left_hip",
+    "right_hip",
+    "left_knee",
+    "right_knee",
+    "left_ankle",
+    "right_ankle"
+  ],
+  "axes": [
+    "action",
+    "context_frame",
+    "actor_then_opponent",
+    "joint"
+  ],
+  "coordinate_units": "original_video_pixels",
+  "results": [
+    {
+      "action_id": "r3_a0001",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 4,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 4,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 48
+      }
+    },
+    {
+      "action_id": "r3_a0002",
+      "label": "kick_body",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 6,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 6,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 52
+      }
+    },
+    {
+      "action_id": "r3_a0003",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0004",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 58
+      }
+    },
+    {
+      "action_id": "r3_a0005",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 4,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 4,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 48
+      }
+    },
+    {
+      "action_id": "r3_a0006",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 58
+      }
+    },
+    {
+      "action_id": "r3_a0007",
+      "label": "kick_leg",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 56
+      }
+    },
+    {
+      "action_id": "r3_a0008",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0009",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 58
+      }
+    },
+    {
+      "action_id": "r3_a0010",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 56
+      }
+    },
+    {
+      "action_id": "r3_a0011",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 56
+      }
+    },
+    {
+      "action_id": "r3_a0012",
+      "label": "kick_leg",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 60
+      }
+    },
+    {
+      "action_id": "r3_a0013",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 58
+      }
+    },
+    {
+      "action_id": "r3_a0014",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 4,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 4,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 48
+      }
+    },
+    {
+      "action_id": "r3_a0015",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 56
+      }
+    },
+    {
+      "action_id": "r3_a0016",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0017",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 58
+      }
+    },
+    {
+      "action_id": "r3_a0018",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 6,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 6,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 52
+      }
+    },
+    {
+      "action_id": "r3_a0019",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 11,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 11,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 62
+      }
+    },
+    {
+      "action_id": "r3_a0020",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 60
+      }
+    },
+    {
+      "action_id": "r3_a0021",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 56
+      }
+    },
+    {
+      "action_id": "r3_a0022",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0023",
+      "label": "kick_body",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 11,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 11,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 62
+      }
+    },
+    {
+      "action_id": "r3_a0024",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 11,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 11,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 62
+      }
+    },
+    {
+      "action_id": "r3_a0025",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 60
+      }
+    },
+    {
+      "action_id": "r3_a0026",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 56
+      }
+    },
+    {
+      "action_id": "r3_a0027",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 13,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 13,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 66
+      }
+    },
+    {
+      "action_id": "r3_a0028",
+      "label": "punch_body",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 11,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 11,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 62
+      }
+    },
+    {
+      "action_id": "r3_a0029",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 56
+      }
+    },
+    {
+      "action_id": "r3_a0030",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 60
+      }
+    },
+    {
+      "action_id": "r3_a0031",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 56
+      }
+    },
+    {
+      "action_id": "r3_a0032",
+      "label": "kick_leg",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 58
+      }
+    },
+    {
+      "action_id": "r3_a0033",
+      "label": "kick_leg",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 56
+      }
+    },
+    {
+      "action_id": "r3_a0034",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 58
+      }
+    },
+    {
+      "action_id": "r3_a0035",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 5,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 5,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 50
+      }
+    },
+    {
+      "action_id": "r3_a0036",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0037",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 58
+      }
+    },
+    {
+      "action_id": "r3_a0038",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 60
+      }
+    },
+    {
+      "action_id": "r3_a0039",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 58
+      }
+    },
+    {
+      "action_id": "r3_a0040",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0041",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 12,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 12,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 64
+      }
+    },
+    {
+      "action_id": "r3_a0042",
+      "label": "kick_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 16,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 16,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 72
+      }
+    },
+    {
+      "action_id": "r3_a0043",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 13,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 13,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 66
+      }
+    },
+    {
+      "action_id": "r3_a0044",
+      "label": "punch_body",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 4,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 4,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 48
+      }
+    },
+    {
+      "action_id": "r3_a0045",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 6,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 6,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 52
+      }
+    },
+    {
+      "action_id": "r3_a0046",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 56
+      }
+    },
+    {
+      "action_id": "r3_a0047",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0048",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 56
+      }
+    },
+    {
+      "action_id": "r3_a0049",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0050",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 56
+      }
+    },
+    {
+      "action_id": "r3_a0051",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 6,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 6,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 52
+      }
+    },
+    {
+      "action_id": "r3_a0052",
+      "label": "kick_body",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 60
+      }
+    },
+    {
+      "action_id": "r3_a0053",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 11,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 11,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 62
+      }
+    },
+    {
+      "action_id": "r3_a0054",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 6,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 6,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 52
+      }
+    },
+    {
+      "action_id": "r3_a0055",
+      "label": "kick_body",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 12,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 12,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 64
+      }
+    },
+    {
+      "action_id": "r3_a0056",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 58
+      }
+    },
+    {
+      "action_id": "r3_a0057",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 58
+      }
+    },
+    {
+      "action_id": "r3_a0058",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 58
+      }
+    },
+    {
+      "action_id": "r3_a0059",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 60
+      }
+    },
+    {
+      "action_id": "r3_a0060",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 58
+      }
+    },
+    {
+      "action_id": "r3_a0061",
+      "label": "kick_body",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0062",
+      "label": "kick_leg",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0063",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0064",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 56
+      }
+    },
+    {
+      "action_id": "r3_a0065",
+      "label": "kick_leg",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 60
+      }
+    },
+    {
+      "action_id": "r3_a0066",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 56
+      }
+    },
+    {
+      "action_id": "r3_a0067",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0068",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0069",
+      "label": "kick_body",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 5,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 5,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 50
+      }
+    },
+    {
+      "action_id": "r3_a0070",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0071",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0072",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 56
+      }
+    },
+    {
+      "action_id": "r3_a0073",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 56
+      }
+    },
+    {
+      "action_id": "r3_a0074",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 16,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 16,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 72
+      }
+    },
+    {
+      "action_id": "r3_a0075",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 60
+      }
+    },
+    {
+      "action_id": "r3_a0076",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 60
+      }
+    },
+    {
+      "action_id": "r3_a0077",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 11,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 11,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 62
+      }
+    },
+    {
+      "action_id": "r3_a0078",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 60
+      }
+    },
+    {
+      "action_id": "r3_a0079",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 11,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 11,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 62
+      }
+    },
+    {
+      "action_id": "r3_a0080",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 13,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 13,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 66
+      }
+    },
+    {
+      "action_id": "r3_a0081",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 60
+      }
+    },
+    {
+      "action_id": "r3_a0082",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 58
+      }
+    },
+    {
+      "action_id": "r3_a0083",
+      "label": "kick_body",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 11,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 11,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 62
+      }
+    },
+    {
+      "action_id": "r3_a0084",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 58
+      }
+    },
+    {
+      "action_id": "r3_a0085",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 60
+      }
+    },
+    {
+      "action_id": "r3_a0086",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 56
+      }
+    },
+    {
+      "action_id": "r3_a0087",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 15,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 15,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 70
+      }
+    },
+    {
+      "action_id": "r3_a0088",
+      "label": "kick_leg",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0089",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 11,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 11,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 62
+      }
+    },
+    {
+      "action_id": "r3_a0090",
+      "label": "other_strike",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 58
+      }
+    },
+    {
+      "action_id": "r3_a0091",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 58
+      }
+    },
+    {
+      "action_id": "r3_a0092",
+      "label": "kick_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 14,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 14,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 68
+      }
+    },
+    {
+      "action_id": "r3_a0093",
+      "label": "other_strike",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0094",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 56
+      }
+    },
+    {
+      "action_id": "r3_a0095",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0096",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 56
+      }
+    },
+    {
+      "action_id": "r3_a0097",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 58
+      }
+    },
+    {
+      "action_id": "r3_a0098",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 58
+      }
+    },
+    {
+      "action_id": "r3_a0099",
+      "label": "kick_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 17,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 17,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 74
+      }
+    },
+    {
+      "action_id": "r3_a0100",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 58
+      }
+    },
+    {
+      "action_id": "r3_a0101",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 56
+      }
+    },
+    {
+      "action_id": "r3_a0102",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 6,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 6,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 52
+      }
+    },
+    {
+      "action_id": "r3_a0103",
+      "label": "kick_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 13,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 13,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 66
+      }
+    },
+    {
+      "action_id": "r3_a0104",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 6,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 6,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 52
+      }
+    },
+    {
+      "action_id": "r3_a0105",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 6,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 6,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 52
+      }
+    },
+    {
+      "action_id": "r3_a0106",
+      "label": "kick_body",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 6,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 6,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 52
+      }
+    },
+    {
+      "action_id": "r3_a0107",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0108",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0109",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0110",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 6,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 6,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 52
+      }
+    },
+    {
+      "action_id": "r3_a0111",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0112",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 6,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 6,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 52
+      }
+    },
+    {
+      "action_id": "r3_a0113",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 56
+      }
+    },
+    {
+      "action_id": "r3_a0114",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 6,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 6,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 52
+      }
+    },
+    {
+      "action_id": "r3_a0115",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0116",
+      "label": "kick_body",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 15,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 15,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 70
+      }
+    },
+    {
+      "action_id": "r3_a0117",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 13,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 13,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 66
+      }
+    },
+    {
+      "action_id": "r3_a0118",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0119",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 56
+      }
+    },
+    {
+      "action_id": "r3_a0120",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0121",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0122",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 60
+      }
+    },
+    {
+      "action_id": "r3_a0123",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 6,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 6,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 52
+      }
+    },
+    {
+      "action_id": "r3_a0124",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 60
+      }
+    },
+    {
+      "action_id": "r3_a0125",
+      "label": "kick_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 14,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 14,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 68
+      }
+    },
+    {
+      "action_id": "r3_a0126",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 58
+      }
+    },
+    {
+      "action_id": "r3_a0127",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 12,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 12,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 64
+      }
+    },
+    {
+      "action_id": "r3_a0128",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 11,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 11,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 62
+      }
+    },
+    {
+      "action_id": "r3_a0129",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 12,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 12,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 64
+      }
+    },
+    {
+      "action_id": "r3_a0130",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 58
+      }
+    },
+    {
+      "action_id": "r3_a0131",
+      "label": "kick_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 12,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 12,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 64
+      }
+    },
+    {
+      "action_id": "r3_a0132",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 14,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 14,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 68
+      }
+    },
+    {
+      "action_id": "r3_a0133",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 60
+      }
+    },
+    {
+      "action_id": "r3_a0134",
+      "label": "other_strike",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 60
+      }
+    },
+    {
+      "action_id": "r3_a0135",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 60
+      }
+    },
+    {
+      "action_id": "r3_a0136",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0137",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 56
+      }
+    },
+    {
+      "action_id": "r3_a0138",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0139",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0140",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0141",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0142",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 11,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 11,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 62
+      }
+    },
+    {
+      "action_id": "r3_a0143",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 58
+      }
+    },
+    {
+      "action_id": "r3_a0144",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0145",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 60
+      }
+    },
+    {
+      "action_id": "r3_a0146",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 6,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 6,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 52
+      }
+    },
+    {
+      "action_id": "r3_a0147",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 6,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 6,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 52
+      }
+    },
+    {
+      "action_id": "r3_a0148",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 6,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 6,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 52
+      }
+    },
+    {
+      "action_id": "r3_a0149",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0150",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 56
+      }
+    },
+    {
+      "action_id": "r3_a0151",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0152",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 6,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 6,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 52
+      }
+    },
+    {
+      "action_id": "r3_a0153",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 6,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 6,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 52
+      }
+    },
+    {
+      "action_id": "r3_a0154",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0155",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0156",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0157",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 56
+      }
+    },
+    {
+      "action_id": "r3_a0158",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 6,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 6,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 52
+      }
+    },
+    {
+      "action_id": "r3_a0159",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 58
+      }
+    },
+    {
+      "action_id": "r3_a0160",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 56
+      }
+    },
+    {
+      "action_id": "r3_a0161",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 6,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 6,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 52
+      }
+    },
+    {
+      "action_id": "r3_a0162",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 56
+      }
+    },
+    {
+      "action_id": "r3_a0163",
+      "label": "punch_head",
+      "fighter": "renan_barao",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0164",
+      "label": "punch_head",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0165",
+      "label": "other_strike",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 54
+      }
+    },
+    {
+      "action_id": "r3_a0166",
+      "label": "other_strike",
+      "fighter": "tj_dillashaw",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 56
+      }
+    }
+  ]
+}

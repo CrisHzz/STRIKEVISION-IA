@@ -1,0 +1,2350 @@
+{
+  "schema_version": "direct_strike_actions_v1",
+  "source_type": "frame_review_manifest",
+  "source_sha256": "3482e86636b6bd8f9d804a3ddad0c2bf3c4db0f94f1ed3774425ae13ffd239ea",
+  "video": "C:\\Users\\Cristian\\Documents\\UFC TRACKER\\data\\splits\\fights_remaining_mixed\\max_holloway_vs_yair_rodriguez_ufc_vegas_42__PHzT9Wl8HYQ__round5.mp4",
+  "fps": 29.97002997002997,
+  "frame_count": 8692,
+  "revision": 135,
+  "actions": [
+    {
+      "start_frame": 6,
+      "end_frame": 13,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000000_000015.jpg"
+      ],
+      "note": "Yair Rodriguez steps in and throws a left hook to Max Holloway's head before the camera cut.",
+      "annotated_at": "2026-12-15T03:04:02.111608+00:00",
+      "action_id": "fd360f4f31814c359de5ed2aecf45960",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 14,
+      "end_frame": 20,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000000_000015.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000016_000031.jpg"
+      ],
+      "note": "Yair Rodriguez lands a right punch to Max Holloway's head (visible from f14 after camera cut, retracting through f20).",
+      "annotated_at": "2026-12-15T03:04:02.126223+00:00",
+      "action_id": "81bba05053244b8b91a8d9370d315a89",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 65,
+      "end_frame": 73,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000064_000079.jpg"
+      ],
+      "note": "Max Holloway throws a left jab to Yair Rodriguez's head.",
+      "annotated_at": "2026-12-15T03:04:02.140543+00:00",
+      "action_id": "34cf5d456b154c80b0e739b2c335b936",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 75,
+      "end_frame": 89,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000064_000079.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000080_000095.jpg"
+      ],
+      "note": "Yair Rodriguez throws a right kick to Max Holloway's body.",
+      "annotated_at": "2026-12-15T03:04:02.150670+00:00",
+      "action_id": "cff149f65e5749dcb3fa5158226537ea",
+      "label": "kick_body",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 167,
+      "end_frame": 174,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000160_000175.jpg"
+      ],
+      "note": "Yair Rodriguez throws an overhand right / right hook toward Max Holloway's head.",
+      "annotated_at": "2026-12-15T03:04:02.161734+00:00",
+      "action_id": "083db33a75884415852bf2818ebc716e",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 260,
+      "end_frame": 263,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000256_000271.jpg"
+      ],
+      "note": "Max Holloway throws a lead right jab/punch toward Yair's head, blocked/parried.",
+      "annotated_at": "2026-12-15T03:04:02.175867+00:00",
+      "action_id": "e2fde0521e5047b8b7220d6ad37ffd24",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 263,
+      "end_frame": 267,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000256_000271.jpg"
+      ],
+      "note": "Yair Rodriguez throws a left straight/jab toward Max's head.",
+      "annotated_at": "2026-12-15T03:04:02.187971+00:00",
+      "action_id": "584155af918c46ea8a1e427743084e75",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 268,
+      "end_frame": 275,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000256_000271.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000272_000287.jpg"
+      ],
+      "note": "Max Holloway steps in with a left punch to Yair's head.",
+      "annotated_at": "2026-12-15T03:04:02.199821+00:00",
+      "action_id": "f2410167fcf54d1b90df79be27d3b17b",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 277,
+      "end_frame": 282,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000272_000287.jpg"
+      ],
+      "note": "Max Holloway throws a right hook/cross to Yair's head.",
+      "annotated_at": "2026-12-15T03:04:02.214231+00:00",
+      "action_id": "256089836e464b65a9a21e9c00b61b1e",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 282,
+      "end_frame": 285,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000272_000287.jpg"
+      ],
+      "note": "Max Holloway follows up with a left punch to Yair's body.",
+      "annotated_at": "2026-12-15T03:04:02.229609+00:00",
+      "action_id": "a740be2d0abe4ce091f354c4d54166c4",
+      "label": "punch_body",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 329,
+      "end_frame": 332,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000320_000335.jpg"
+      ],
+      "note": "Max Holloway steps in and throws a left punch to Yair's head/guard.",
+      "annotated_at": "2026-12-15T03:04:02.242277+00:00",
+      "action_id": "5cb2b3f3e4a548f4bbed064e26afc82d",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 344,
+      "end_frame": 347,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000336_000351.jpg"
+      ],
+      "note": "Max Holloway throws a right punch to Yair's head across the camera cut.",
+      "annotated_at": "2026-12-15T03:04:02.257856+00:00",
+      "action_id": "1fe27b0ab0344f16aea0188c5f9baccc",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 347,
+      "end_frame": 352,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000336_000351.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000352_000367.jpg"
+      ],
+      "note": "Yair Rodriguez throws a left hook/overhand toward Max's head.",
+      "annotated_at": "2026-12-15T03:04:02.270030+00:00",
+      "action_id": "56ae6e781d334f91a633a820c070416e",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 356,
+      "end_frame": 359,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000352_000367.jpg"
+      ],
+      "note": "Max Holloway swings a right hook as Yair backs away.",
+      "annotated_at": "2026-12-15T03:04:02.285779+00:00",
+      "action_id": "f3fc0bd440bd4a5a8074037023c60ba9",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 423,
+      "end_frame": 427,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000416_000431.jpg"
+      ],
+      "note": "Yair Rodriguez steps in with a left jab/cross to Max's head.",
+      "annotated_at": "2026-12-15T03:04:02.297286+00:00",
+      "action_id": "0d79d874373c462eaf86275e29b492a4",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 427,
+      "end_frame": 430,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000416_000431.jpg"
+      ],
+      "note": "Yair Rodriguez follows up with a right hook/cross to Max's head.",
+      "annotated_at": "2026-12-15T03:04:02.308005+00:00",
+      "action_id": "a11d154fc900470a9863a58870f411ae",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 429,
+      "end_frame": 433,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000416_000431.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000432_000447.jpg"
+      ],
+      "note": "Max Holloway counters with a right cross/hook to Yair's head.",
+      "annotated_at": "2026-12-15T03:04:02.321980+00:00",
+      "action_id": "e192941cc6c14103b068830d7a0a9600",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 435,
+      "end_frame": 439,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000432_000447.jpg"
+      ],
+      "note": "Yair Rodriguez throws a left hook/overhand that Max ducks under.",
+      "annotated_at": "2026-12-15T03:04:02.335441+00:00",
+      "action_id": "00f03ac61ded4ae9a227160714dd6085",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 456,
+      "end_frame": 461,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000448_000463.jpg"
+      ],
+      "note": "Max Holloway throws a right jab/cross to Yair's head.",
+      "annotated_at": "2026-12-15T03:04:02.348613+00:00",
+      "action_id": "6a94a35dc350443495e1c20a4ed5c69f",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 464,
+      "end_frame": 470,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000464_000479.jpg"
+      ],
+      "note": "Max Holloway lands a right cross to Yair's head before clinching.",
+      "annotated_at": "2026-12-15T03:04:02.361742+00:00",
+      "action_id": "1eb7277e0c91408bb09d0a2884b661c3",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 496,
+      "end_frame": 503,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000496_000511.jpg"
+      ],
+      "note": "Knee to Yair Rodriguez's body in the clinch against the cage",
+      "annotated_at": "2026-12-15T03:04:02.373056+00:00",
+      "action_id": "ab051c7168ec43abb50d5769f36f1d78",
+      "label": "other_strike",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 508,
+      "end_frame": 514,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000496_000511.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000512_000527.jpg"
+      ],
+      "note": "Right hook/cross to the head from the clinch",
+      "annotated_at": "2026-12-15T03:04:02.386502+00:00",
+      "action_id": "c33874fa0dfa42a29f90bb902e4afdaf",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 576,
+      "end_frame": 586,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000576_000591.jpg"
+      ],
+      "note": "Push kick to the body as they separate from the clinch",
+      "annotated_at": "2026-12-15T03:04:02.396590+00:00",
+      "action_id": "1054a9ceb86d46a2a133fb29914f6dd8",
+      "label": "kick_body",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 704,
+      "end_frame": 708,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000704_000719.jpg"
+      ],
+      "note": "Left jab to the head",
+      "annotated_at": "2026-12-15T03:04:02.412155+00:00",
+      "action_id": "7f6adcba057b4745bc48bb3f6b5ba7f1",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 726,
+      "end_frame": 732,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000720_000735.jpg"
+      ],
+      "note": "Left jab/hook to the head as he circles",
+      "annotated_at": "2026-12-15T03:04:02.428300+00:00",
+      "action_id": "62e9c9008f564ee889712310b497c37f",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 761,
+      "end_frame": 765,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000752_000767.jpg"
+      ],
+      "note": "Steps in with a left jab/hook to the head",
+      "annotated_at": "2026-12-15T03:04:02.441586+00:00",
+      "action_id": "1a65c2cbc6fe4c57bdba368a9498c5fb",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 763,
+      "end_frame": 770,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000752_000767.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000768_000783.jpg"
+      ],
+      "note": "Wide left hook to the head",
+      "annotated_at": "2026-12-15T03:04:02.455532+00:00",
+      "action_id": "1e708ac6795d437d80d3104df0ae1692",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 778,
+      "end_frame": 786,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000768_000783.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000784_000799.jpg"
+      ],
+      "note": "Right hook to the head",
+      "annotated_at": "2026-12-15T03:04:02.470185+00:00",
+      "action_id": "bf8168c2ef70490cbb2d2375a398948b",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 788,
+      "end_frame": 793,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000784_000799.jpg"
+      ],
+      "note": "Right hook to the head",
+      "annotated_at": "2026-12-15T03:04:02.484220+00:00",
+      "action_id": "440c6b0419f347b6a0130ac8006119e6",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 805,
+      "end_frame": 811,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000800_000815.jpg"
+      ],
+      "note": "Left jab to the head",
+      "annotated_at": "2026-12-15T03:04:02.498278+00:00",
+      "action_id": "84b9434bc8994ce08e8c9ce19a0bd2e0",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 816,
+      "end_frame": 821,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000816_000831.jpg"
+      ],
+      "note": "Left jab/hook to the head",
+      "annotated_at": "2026-12-15T03:04:02.511783+00:00",
+      "action_id": "eec79a1deb614225826d59e963e1fca1",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 820,
+      "end_frame": 825,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000816_000831.jpg"
+      ],
+      "note": "Left hook to the head in close exchange",
+      "annotated_at": "2026-12-15T03:04:02.525628+00:00",
+      "action_id": "30917ccc63da4b08aea1f8e4499d4510",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 827,
+      "end_frame": 831,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000816_000831.jpg"
+      ],
+      "note": "Right hook to the head",
+      "annotated_at": "2026-12-15T03:04:02.540052+00:00",
+      "action_id": "c70ae76733f0445fbec75e14a8d9a582",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 833,
+      "end_frame": 836,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000832_000847.jpg"
+      ],
+      "note": "Right hook to the head in close exchange",
+      "annotated_at": "2026-12-15T03:04:02.549474+00:00",
+      "action_id": "882ecfcec3f9451eae4dd6fdee53fc4f",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 838,
+      "end_frame": 851,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000832_000847.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000848_000863.jpg"
+      ],
+      "note": "Wide right hook to the head",
+      "annotated_at": "2026-12-15T03:04:02.567223+00:00",
+      "action_id": "83af7db5846b47d8bfbe1207293907c4",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 923,
+      "end_frame": 931,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000912_000927.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000928_000943.jpg"
+      ],
+      "note": "Right cross/hook to the head while stepping in",
+      "annotated_at": "2026-12-15T03:04:02.580412+00:00",
+      "action_id": "22d922097cdb46d6bc265ad8a8770945",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 952,
+      "end_frame": 956,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000944_000959.jpg"
+      ],
+      "note": "Right hook to the head",
+      "annotated_at": "2026-12-15T03:04:02.601194+00:00",
+      "action_id": "31eae318fc6a4f1e823ad960db2dd11b",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 954,
+      "end_frame": 957,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000944_000959.jpg"
+      ],
+      "note": "Left punch to the head",
+      "annotated_at": "2026-12-15T03:04:02.618154+00:00",
+      "action_id": "eca8b3b3aa5e4f43a6f783b48f4cb768",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 958,
+      "end_frame": 964,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000944_000959.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000960_000975.jpg"
+      ],
+      "note": "Left cross/hook to the head",
+      "annotated_at": "2026-12-15T03:04:02.633674+00:00",
+      "action_id": "c67c8c4884464c6bac65aaaf6a385fa4",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 958,
+      "end_frame": 963,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000944_000959.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000960_000975.jpg"
+      ],
+      "note": "Right hook to the head",
+      "annotated_at": "2026-12-15T03:04:02.647281+00:00",
+      "action_id": "aeb59597fbe34cfc9988da18a3af6f23",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1140,
+      "end_frame": 1155,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001136_001151.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001152_001167.jpg"
+      ],
+      "note": "Max Holloway throws a lead left leg kick to Yair Rodriguez's lead leg, retracting by f1155.",
+      "annotated_at": "2026-12-15T03:04:02.661349+00:00",
+      "action_id": "dd3c2d06737646198754eca21a76d96e",
+      "label": "kick_leg",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1188,
+      "end_frame": 1198,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001184_001199.jpg"
+      ],
+      "note": "Yair Rodriguez throws a right cross/punch to Max Holloway's head/guard.",
+      "annotated_at": "2026-12-15T03:04:02.673710+00:00",
+      "action_id": "6f18fe314ee74789af200d7123d49967",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1230,
+      "end_frame": 1239,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001216_001231.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001232_001247.jpg"
+      ],
+      "note": "Max Holloway steps in and throws a lead left jab/hook to Yair Rodriguez's head/guard.",
+      "annotated_at": "2026-12-15T03:04:02.691230+00:00",
+      "action_id": "e3188fd698c64cea8d6fbfd232c8e01d",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1242,
+      "end_frame": 1250,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001232_001247.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001248_001263.jpg"
+      ],
+      "note": "Max Holloway follows up with a right hand to Yair Rodriguez's head/guard.",
+      "annotated_at": "2026-12-15T03:04:02.704021+00:00",
+      "action_id": "9460c0d64b0b46c690ac0d18e22804af",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1332,
+      "end_frame": 1338,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001328_001343.jpg"
+      ],
+      "note": "Yair Rodriguez throws a left hook toward Max Holloway's head.",
+      "annotated_at": "2026-12-15T03:04:02.715775+00:00",
+      "action_id": "bac9e1f79b244c63bbca237f637cff7d",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1336,
+      "end_frame": 1341,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001328_001343.jpg"
+      ],
+      "note": "Max Holloway counters with a right hand toward Yair Rodriguez's head.",
+      "annotated_at": "2026-12-15T03:04:02.729301+00:00",
+      "action_id": "7ad97d7c62ab4d49a4c2011e565f07a4",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1340,
+      "end_frame": 1346,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001328_001343.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001344_001359.jpg"
+      ],
+      "note": "Yair Rodriguez throws a right hand toward Max Holloway's head as Max backs away.",
+      "annotated_at": "2026-12-15T03:04:02.741224+00:00",
+      "action_id": "f6e84ceb04df46c9b5ae1d47ad49fc22",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1388,
+      "end_frame": 1392,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001376_001391.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001392_001407.jpg"
+      ],
+      "note": "Max Holloway throws a lead left punch to Yair Rodriguez's head.",
+      "annotated_at": "2026-12-15T03:04:02.755758+00:00",
+      "action_id": "044095b57bd048178eb84db0403d3462",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1392,
+      "end_frame": 1400,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001392_001407.jpg"
+      ],
+      "note": "Max Holloway follows up with a right cross to Yair Rodriguez's head as Yair leans back.",
+      "annotated_at": "2026-12-15T03:04:02.771122+00:00",
+      "action_id": "70a7db38c5a8472083994bdae838783b",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1444,
+      "end_frame": 1447,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001440_001455.jpg"
+      ],
+      "note": "Left jab/straight to head while stepping in",
+      "annotated_at": "2026-12-15T03:04:02.784047+00:00",
+      "action_id": "222a077f584540c79455ad50ca772898",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1447,
+      "end_frame": 1451,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001440_001455.jpg"
+      ],
+      "note": "Right cross/hook to head",
+      "annotated_at": "2026-12-15T03:04:02.801212+00:00",
+      "action_id": "d8aa17493dc240fda8c0477e06ddfc25",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1491,
+      "end_frame": 1495,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001488_001503.jpg"
+      ],
+      "note": "Clinch left knee to body/thigh",
+      "annotated_at": "2026-12-15T03:04:02.812630+00:00",
+      "action_id": "2a6e5440928642389b714c8541f4d582",
+      "label": "other_strike",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1517,
+      "end_frame": 1521,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001504_001519.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001520_001535.jpg"
+      ],
+      "note": "Left jab/straight to head after clinch break",
+      "annotated_at": "2026-12-15T03:04:02.825882+00:00",
+      "action_id": "26abdeaf31c94f97a182d04d6385eb34",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1530,
+      "end_frame": 1533,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001520_001535.jpg"
+      ],
+      "note": "Clinch left knee to body/thigh",
+      "annotated_at": "2026-12-15T03:04:02.840849+00:00",
+      "action_id": "1475da1a0e3e4486a914decaa1151750",
+      "label": "other_strike",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1576,
+      "end_frame": 1582,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001568_001583.jpg"
+      ],
+      "note": "Right hook/punch to head against the fence",
+      "annotated_at": "2026-12-15T03:04:02.854626+00:00",
+      "action_id": "63befc5eb35b4a90a0cd8c0baf78482e",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1606,
+      "end_frame": 1610,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001600_001615.jpg"
+      ],
+      "note": "Short right hook/punch to head in clinch",
+      "annotated_at": "2026-12-15T03:04:02.868167+00:00",
+      "action_id": "15d941868b17430190aed91a90237a4a",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1694,
+      "end_frame": 1699,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001680_001695.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001696_001711.jpg"
+      ],
+      "note": "Right punch to head as fighters break from the fence clinch",
+      "annotated_at": "2026-12-15T03:04:02.882738+00:00",
+      "action_id": "79e879b11681454b8fb3ed014fe50b83",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1699,
+      "end_frame": 1703,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001696_001711.jpg"
+      ],
+      "note": "Left counter punch to head while circling out",
+      "annotated_at": "2026-12-15T03:04:02.896627+00:00",
+      "action_id": "cf85251d79e34ee8a6e6b124afe01265",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1748,
+      "end_frame": 1752,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001744_001759.jpg"
+      ],
+      "note": "Lead left jab/hook to head",
+      "annotated_at": "2026-12-15T03:04:02.911425+00:00",
+      "action_id": "fc5cf5bc8ef54319a39a486a602d7db3",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1752,
+      "end_frame": 1758,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001744_001759.jpg"
+      ],
+      "note": "Right cross to head following the left jab",
+      "annotated_at": "2026-12-15T03:04:02.925218+00:00",
+      "action_id": "4b511d0242244e709641612cee853c5d",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1757,
+      "end_frame": 1763,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001744_001759.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001760_001775.jpg"
+      ],
+      "note": "Left counter punch to head while backing up",
+      "annotated_at": "2026-12-15T03:04:02.936708+00:00",
+      "action_id": "8f4f4d9bd9a34d99966bb3184257a116",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1815,
+      "end_frame": 1826,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001808_001823.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001824_001839.jpg"
+      ],
+      "note": "Stepping right punch to head",
+      "annotated_at": "2026-12-15T03:04:02.951882+00:00",
+      "action_id": "083de1786768428ba267974b45b8ef6e",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1874,
+      "end_frame": 1881,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001872_001887.jpg"
+      ],
+      "note": "Lead left leg kick to Holloway's lead leg",
+      "annotated_at": "2026-12-15T03:04:02.966081+00:00",
+      "action_id": "0ccd8da00da249698896f11943eddc09",
+      "label": "kick_leg",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1884,
+      "end_frame": 1894,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001872_001887.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001888_001903.jpg"
+      ],
+      "note": "Stepping left jab to head",
+      "annotated_at": "2026-12-15T03:04:02.979079+00:00",
+      "action_id": "478a9497989c447a991adfcc3bc3c7ee",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1960,
+      "end_frame": 1968,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001952_001967.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001968_001983.jpg"
+      ],
+      "note": "Yair Rodriguez throws a right-hand punch to the head.",
+      "annotated_at": "2026-12-15T03:04:02.994291+00:00",
+      "action_id": "aca8cf1e9eae4677a6a8e78395b5b293",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1968,
+      "end_frame": 1971,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001968_001983.jpg"
+      ],
+      "note": "Max Holloway counters with a left-hand punch to the head.",
+      "annotated_at": "2026-12-15T03:04:03.010410+00:00",
+      "action_id": "6d45003ee8894530a07db899b4814bb4",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1971,
+      "end_frame": 1978,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001968_001983.jpg"
+      ],
+      "note": "Max Holloway follows with a right-hand punch to the head.",
+      "annotated_at": "2026-12-15T03:04:03.024730+00:00",
+      "action_id": "2567011a49b4474c9436c48debb2b39e",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 1991,
+      "end_frame": 1998,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001984_001999.jpg"
+      ],
+      "note": "Max Holloway throws a left-hand punch to the head as Yair ducks.",
+      "annotated_at": "2026-12-15T03:04:03.040391+00:00",
+      "action_id": "0a0b3f000e1d49dd9f121df29afe8974",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2168,
+      "end_frame": 2175,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002160_002175.jpg"
+      ],
+      "note": "Max Holloway steps forward and throws a left jab to Yair Rodriguez's head, reaching full extension around f2171-f2172 and retracting by f2175.",
+      "annotated_at": "2026-12-15T03:04:03.054681+00:00",
+      "action_id": "f67c8e837c314ef4ad4c11dda4da815c",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2182,
+      "end_frame": 2187,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002176_002191.jpg"
+      ],
+      "note": "Yair Rodriguez steps in and throws a lead left jab/straight to Max Holloway's head.",
+      "annotated_at": "2026-12-15T03:04:03.388536+00:00",
+      "action_id": "91774eea8431465785c43058053a0625",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2188,
+      "end_frame": 2192,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002176_002191.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002192_002207.jpg"
+      ],
+      "note": "Yair Rodriguez follows up with a right cross to Max Holloway's head.",
+      "annotated_at": "2026-12-15T03:04:03.399836+00:00",
+      "action_id": "02e4af35149b45b9bfeba4ebfa26c8e3",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2194,
+      "end_frame": 2199,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002192_002207.jpg"
+      ],
+      "note": "Max Holloway throws a left hook/overhand over Yair Rodriguez's ducking head.",
+      "annotated_at": "2026-12-15T03:04:03.412511+00:00",
+      "action_id": "e8211a0ba3f24c6b828c4ec073d3d74b",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2208,
+      "end_frame": 2213,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002208_002223.jpg"
+      ],
+      "note": "Yair Rodriguez rises from the duck and throws a left hook to Max Holloway's head.",
+      "annotated_at": "2026-12-15T03:04:03.425448+00:00",
+      "action_id": "d7b9c75fc78a430fb16c810df3999794",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2285,
+      "end_frame": 2291,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002272_002287.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002288_002303.jpg"
+      ],
+      "note": "Yair Rodriguez steps in with a lead left jab/straight to Max Holloway's head.",
+      "annotated_at": "2026-12-15T03:04:03.436644+00:00",
+      "action_id": "055972986d4e4d249c70461d3b924bc6",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2290,
+      "end_frame": 2295,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002288_002303.jpg"
+      ],
+      "note": "Max Holloway counters with a left straight/jab toward Yair Rodriguez's head.",
+      "annotated_at": "2026-12-15T03:04:03.449847+00:00",
+      "action_id": "52a7d5879b13443084cb4a0ed424611b",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2392,
+      "end_frame": 2403,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002384_002399.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002400_002415.jpg"
+      ],
+      "note": "Yair Rodriguez throws an inside left leg kick to Max Holloway's lead leg.",
+      "annotated_at": "2026-12-15T03:04:03.465281+00:00",
+      "action_id": "24002e5a241c4cb79b7f00008bb720c3",
+      "label": "kick_leg",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2492,
+      "end_frame": 2505,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002480_002495.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002496_002511.jpg"
+      ],
+      "note": "Max Holloway throws a lead (right) leg kick to Yair Rodriguez's lead (left) leg.",
+      "annotated_at": "2026-12-15T03:04:03.477967+00:00",
+      "action_id": "b740bd3f1dce41e4af3795b24b671a70",
+      "label": "kick_leg",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2506,
+      "end_frame": 2515,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002496_002511.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002512_002527.jpg"
+      ],
+      "note": "Yair Rodriguez steps in with a left punch to Max Holloway's head.",
+      "annotated_at": "2026-12-15T03:04:03.493026+00:00",
+      "action_id": "8e5df9cf8ab0497085e28e235fe428a5",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2518,
+      "end_frame": 2528,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002512_002527.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002528_002543.jpg"
+      ],
+      "note": "Max Holloway throws a left punch to Yair Rodriguez's head as Yair backs up.",
+      "annotated_at": "2026-12-15T03:04:03.505574+00:00",
+      "action_id": "26efe7bcb2d24b4d984b6aa6a4667cd2",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2608,
+      "end_frame": 2617,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002608_002623.jpg"
+      ],
+      "note": "Max Holloway steps in with a left jab/straight to Yair Rodriguez's head/guard.",
+      "annotated_at": "2026-12-15T03:04:03.517396+00:00",
+      "action_id": "3a76b504e5844effa8064970fd6ef2d2",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2679,
+      "end_frame": 2685,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002672_002687.jpg"
+      ],
+      "note": "Yair steps in and throws a left punch to Holloway's head",
+      "annotated_at": "2026-12-15T03:04:03.531280+00:00",
+      "action_id": "db9c756c938246c1896e5e003997a9c0",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2685,
+      "end_frame": 2690,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002672_002687.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002688_002703.jpg"
+      ],
+      "note": "Holloway counters with a left punch to Yair's head",
+      "annotated_at": "2026-12-15T03:04:03.545529+00:00",
+      "action_id": "d9f6abe0248b471390bd020b24882130",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2714,
+      "end_frame": 2721,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002704_002719.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002720_002735.jpg"
+      ],
+      "note": "Holloway steps in and throws a left punch to Yair's head",
+      "annotated_at": "2026-12-15T03:04:03.559074+00:00",
+      "action_id": "244a469638f544158f144c43e6805453",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2831,
+      "end_frame": 2839,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002816_002831.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002832_002847.jpg"
+      ],
+      "note": "Yair throws a left jab/straight to Holloway's head",
+      "annotated_at": "2026-12-15T03:04:03.571057+00:00",
+      "action_id": "d20481db026e4a3abacce57d9d8a7828",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 2850,
+      "end_frame": 2854,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002848_002863.jpg"
+      ],
+      "note": "Holloway steps in and throws a left punch to Yair's head/guard before clinching",
+      "annotated_at": "2026-12-15T03:04:03.585393+00:00",
+      "action_id": "72d9048822cf481ebd22484c4faffd93",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3051,
+      "end_frame": 3058,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003040_003055.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003056_003071.jpg"
+      ],
+      "note": "Yair Rodriguez steps in and throws a lead left jab/hook to Max Holloway's head.",
+      "annotated_at": "2026-12-15T03:04:03.598232+00:00",
+      "action_id": "509be1b0e555493ab9775769a02a8d30",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3058,
+      "end_frame": 3063,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003056_003071.jpg"
+      ],
+      "note": "Yair Rodriguez follows with a rear right straight punch to Max Holloway's upper body/chest.",
+      "annotated_at": "2026-12-15T03:04:03.612154+00:00",
+      "action_id": "5aee6ddc3afe48d9a7626f4b7a7f8bb6",
+      "label": "punch_body",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3057,
+      "end_frame": 3062,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003056_003071.jpg"
+      ],
+      "note": "Max Holloway counters with a right hook to Yair Rodriguez's head.",
+      "annotated_at": "2026-12-15T03:04:03.624672+00:00",
+      "action_id": "a78d0c5606cc4dcd8d72a667d4f1ea1f",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3063,
+      "end_frame": 3066,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003056_003071.jpg"
+      ],
+      "note": "Max Holloway follows with a left punch toward Yair Rodriguez's head.",
+      "annotated_at": "2026-12-15T03:04:03.639494+00:00",
+      "action_id": "06e697808fff4dfa884bd94d1d640b11",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3074,
+      "end_frame": 3082,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003072_003087.jpg"
+      ],
+      "note": "Max Holloway steps forward and throws a right hook/cross to Yair Rodriguez's head.",
+      "annotated_at": "2026-12-15T03:04:03.651477+00:00",
+      "action_id": "43cfd3e7e60244c0b076ec7fc4d6f17d",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3089,
+      "end_frame": 3095,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003088_003103.jpg"
+      ],
+      "note": "Max Holloway throws a right straight/jab to Yair Rodriguez's head as Yair ducks underneath.",
+      "annotated_at": "2026-12-15T03:04:03.664760+00:00",
+      "action_id": "7f1c73eec129442e9f4044dfab46d7c9",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3214,
+      "end_frame": 3227,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003200_003215.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003216_003231.jpg"
+      ],
+      "note": "cartwheel kick attempt toward head, misses",
+      "annotated_at": "2026-12-15T03:04:03.676373+00:00",
+      "action_id": "5c77d68d0f514905ac00038e212cd8f1",
+      "label": "kick_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3259,
+      "end_frame": 3265,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003248_003263.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003264_003279.jpg"
+      ],
+      "note": "left punch to head as Rodriguez rises",
+      "annotated_at": "2026-12-15T03:04:03.690245+00:00",
+      "action_id": "508ff45e392b4cde8896066ca3c5548b",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3261,
+      "end_frame": 3265,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003248_003263.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003264_003279.jpg"
+      ],
+      "note": "right punch to head while falling back",
+      "annotated_at": "2026-12-15T03:04:03.704631+00:00",
+      "action_id": "717896160a4143bc987d5d61a2245ef0",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3363,
+      "end_frame": 3367,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003360_003375.jpg"
+      ],
+      "note": "ground-and-pound right elbow to head",
+      "annotated_at": "2026-12-15T03:04:03.719883+00:00",
+      "action_id": "6d7661f20f854f089d6fea8d60f22925",
+      "label": "other_strike",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3385,
+      "end_frame": 3392,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003376_003391.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003392_003407.jpg"
+      ],
+      "note": "Max Holloway lands a left ground-and-pound punch/hammerfist to Yair Rodriguez's head from top position.",
+      "annotated_at": "2026-12-15T03:04:03.733099+00:00",
+      "action_id": "5f06f03b0bee4cb9a71a521c54aab855",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3401,
+      "end_frame": 3410,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003392_003407.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003408_003423.jpg"
+      ],
+      "note": "Max Holloway lands a left ground-and-pound punch/hammerfist to Yair Rodriguez's head from top position.",
+      "annotated_at": "2026-12-15T03:04:03.746180+00:00",
+      "action_id": "cca86dd32ea44c668d863bf50125a6b5",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3531,
+      "end_frame": 3539,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003520_003535.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003536_003551.jpg"
+      ],
+      "note": "Yair Rodriguez throws a left punch to Max Holloway's head from bottom position.",
+      "annotated_at": "2026-12-15T03:04:03.761797+00:00",
+      "action_id": "9faf143564b54d98be386a26da649981",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3544,
+      "end_frame": 3551,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003536_003551.jpg"
+      ],
+      "note": "Yair Rodriguez throws a left punch to Max Holloway's head from bottom position.",
+      "annotated_at": "2026-12-15T03:04:03.774371+00:00",
+      "action_id": "692c884bd4604d369ddfe5a14b0768f1",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3556,
+      "end_frame": 3564,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003552_003567.jpg"
+      ],
+      "note": "Yair Rodriguez throws a left punch to Max Holloway's head from bottom position.",
+      "annotated_at": "2026-12-15T03:04:03.787785+00:00",
+      "action_id": "55aca08eabe54ba1ba3488a6d28b7fa4",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3569,
+      "end_frame": 3576,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003568_003583.jpg"
+      ],
+      "note": "Yair Rodriguez throws a left punch to Max Holloway's head from bottom position.",
+      "annotated_at": "2026-12-15T03:04:03.801028+00:00",
+      "action_id": "d43fa213ea1f4e0888ef21a66c4cb7e2",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3581,
+      "end_frame": 3589,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003568_003583.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003584_003599.jpg"
+      ],
+      "note": "Yair Rodriguez throws a left punch to Max Holloway's head from bottom position.",
+      "annotated_at": "2026-12-15T03:04:03.818381+00:00",
+      "action_id": "f220a1aaa287474e8d1cd35287e72ca7",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 3593,
+      "end_frame": 3603,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003584_003599.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003600_003615.jpg"
+      ],
+      "note": "Yair Rodriguez throws a left punch to Max Holloway's head from bottom position.",
+      "annotated_at": "2026-12-15T03:04:03.834183+00:00",
+      "action_id": "51c26493b4644cd092ecb283a4552497",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5066,
+      "end_frame": 5071,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005056_005071.jpg"
+      ],
+      "note": "Holloway throws a right hook to Rodriguez's head exiting the clinch against the cage.",
+      "annotated_at": "2026-12-15T03:04:04.097516+00:00",
+      "action_id": "cea284a7ccd746a9bf3b5bf2d0ef36aa",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5092,
+      "end_frame": 5098,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005088_005103.jpg"
+      ],
+      "note": "Holloway throws a right hook/cross to Yair's head while pressing him toward the cage.",
+      "annotated_at": "2026-12-15T03:04:04.111974+00:00",
+      "action_id": "3e95ef2549c0444ca802fb2c2a4e1701",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5758,
+      "end_frame": 5768,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005744_005759.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005760_005775.jpg"
+      ],
+      "note": "Yair Rodriguez throws a left body kick toward Holloway's midsection/guard, blocked/deflected by Holloway before retracting.",
+      "annotated_at": "2026-12-15T03:04:04.126286+00:00",
+      "action_id": "b271afbd659a45de991bdd824a77f828",
+      "label": "kick_body",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 5912,
+      "end_frame": 5915,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005904_005919.jpg"
+      ],
+      "note": "Max Holloway steps in and throws a left jab to Yair Rodriguez's head/guard.",
+      "annotated_at": "2026-12-15T03:04:04.140677+00:00",
+      "action_id": "d7038445c1f04e429f70238dfeccbc10",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6012,
+      "end_frame": 6015,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006000_006015.jpg"
+      ],
+      "note": "Max Holloway steps in and throws a lead punch to Yair Rodriguez's head while closing distance into the clinch.",
+      "annotated_at": "2026-12-15T03:04:04.155913+00:00",
+      "action_id": "b7edc97a373446a1a8a1ff22cd96bc31",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6113,
+      "end_frame": 6124,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006112_006127.jpg"
+      ],
+      "note": "Yair Rodriguez throws a left high head kick toward Max Holloway, blocked/partially blocked by Holloway's guard.",
+      "annotated_at": "2026-12-15T03:04:04.169878+00:00",
+      "action_id": "fb6becbccc084de081de848ffa92c8de",
+      "label": "kick_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6348,
+      "end_frame": 6354,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006336_006351.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006352_006367.jpg"
+      ],
+      "note": "Max Holloway steps in and throws a left-hand punch to Yair Rodriguez's head/guard.",
+      "annotated_at": "2026-12-15T03:04:04.184215+00:00",
+      "action_id": "9e6c9a8b4b1d4b08bbacbfb386d799af",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 6362,
+      "end_frame": 6368,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006352_006367.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006368_006383.jpg"
+      ],
+      "note": "Max Holloway extends a left-hand punch to Yair Rodriguez's head as Yair backs up.",
+      "annotated_at": "2026-12-15T03:04:04.200390+00:00",
+      "action_id": "2d2f3da7c6a24fb5b2e3d94622030498",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7220,
+      "end_frame": 7226,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007216_007231.jpg"
+      ],
+      "note": "Max Holloway throws a left punch to Yair Rodriguez's head.",
+      "annotated_at": "2026-12-15T03:04:04.520749+00:00",
+      "action_id": "07ae4b2baaf04d1b8e7c05bd667e11b4",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7228,
+      "end_frame": 7236,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007216_007231.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007232_007247.jpg"
+      ],
+      "note": "Yair Rodriguez throws a left hook to Max Holloway's head/guard.",
+      "annotated_at": "2026-12-15T03:04:04.535569+00:00",
+      "action_id": "0a72678feec6496cb5b93ffa51733cb5",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7255,
+      "end_frame": 7258,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007248_007263.jpg"
+      ],
+      "note": "Left jab/hook to Rodriguez's head",
+      "annotated_at": "2026-12-15T03:04:04.549409+00:00",
+      "action_id": "28a1561c9a3c4375bb498b3d57fc0d28",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7257,
+      "end_frame": 7260,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007248_007263.jpg"
+      ],
+      "note": "Right cross to Rodriguez's head",
+      "annotated_at": "2026-12-15T03:04:04.564355+00:00",
+      "action_id": "440611f49720496a93dcfbed48f0248b",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7258,
+      "end_frame": 7265,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007248_007263.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007264_007279.jpg"
+      ],
+      "note": "Counter left straight to Holloway's head",
+      "annotated_at": "2026-12-15T03:04:04.578378+00:00",
+      "action_id": "6b70a07cfa67428aa78d6a7f21b6bb78",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7306,
+      "end_frame": 7313,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007296_007311.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007312_007327.jpg"
+      ],
+      "note": "Left jab/straight to Holloway's head",
+      "annotated_at": "2026-12-15T03:04:04.591958+00:00",
+      "action_id": "93c4eabbead147dcacce5d0a7d99ba90",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7308,
+      "end_frame": 7317,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007296_007311.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007312_007327.jpg"
+      ],
+      "note": "Left body kick to Rodriguez's midsection",
+      "annotated_at": "2026-12-15T03:04:04.607660+00:00",
+      "action_id": "775bf51ef47b48609ccd087969cca72a",
+      "label": "kick_body",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7315,
+      "end_frame": 7319,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007312_007327.jpg"
+      ],
+      "note": "Right cross to Rodriguez's head",
+      "annotated_at": "2026-12-15T03:04:04.623042+00:00",
+      "action_id": "7f1ff077daae456fbf97beed8d074dd1",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7319,
+      "end_frame": 7323,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007312_007327.jpg"
+      ],
+      "note": "Counter left straight to Holloway's head",
+      "annotated_at": "2026-12-15T03:04:04.638147+00:00",
+      "action_id": "eb420752ddd54c4e9eef99f850820e65",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7380,
+      "end_frame": 7396,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007376_007391.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007392_007407.jpg"
+      ],
+      "note": "Left high kick to Holloway's head/guard",
+      "annotated_at": "2026-12-15T03:04:04.652330+00:00",
+      "action_id": "13f88ff69ea649508b3a9db8a8c3dc9b",
+      "label": "kick_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7419,
+      "end_frame": 7440,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007408_007423.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007424_007439.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007440_007455.jpg"
+      ],
+      "note": "Left body kick to Holloway's midsection",
+      "annotated_at": "2026-12-15T03:04:04.667243+00:00",
+      "action_id": "b469b6a30eab4e8fad9f484636c9e91e",
+      "label": "kick_body",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7458,
+      "end_frame": 7465,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007456_007471.jpg"
+      ],
+      "note": "Right knee attempt to Rodriguez's body entering clinch",
+      "annotated_at": "2026-12-15T03:04:04.681705+00:00",
+      "action_id": "684abb40036c43078daa6d88e21fe558",
+      "label": "other_strike",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7552,
+      "end_frame": 7562,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007552_007567.jpg"
+      ],
+      "note": "clinch knee to body/thigh",
+      "annotated_at": "2026-12-15T03:04:04.697735+00:00",
+      "action_id": "1ad11a4ef5014307b3c3a7c5f3b29a1f",
+      "label": "other_strike",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7668,
+      "end_frame": 7674,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007664_007679.jpg"
+      ],
+      "note": "left body kick",
+      "annotated_at": "2026-12-15T03:04:04.711610+00:00",
+      "action_id": "3bff0c010abe4b099bc1ffc267c3c912",
+      "label": "kick_body",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7672,
+      "end_frame": 7679,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007664_007679.jpg"
+      ],
+      "note": "right cross to head following kick",
+      "annotated_at": "2026-12-15T03:04:04.727265+00:00",
+      "action_id": "6338802de428411da383df03addfc5c2",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7746,
+      "end_frame": 7752,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007744_007759.jpg"
+      ],
+      "note": "Left hook to head, swings wide",
+      "annotated_at": "2026-12-15T03:04:04.740121+00:00",
+      "action_id": "f9ee1ea242d74b678755033a6bd74aaa",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7757,
+      "end_frame": 7764,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007744_007759.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007760_007775.jpg"
+      ],
+      "note": "Right cross/hook to head",
+      "annotated_at": "2026-12-15T03:04:04.753693+00:00",
+      "action_id": "18a708af303140928d2e19eb99398067",
+      "label": "punch_head",
+      "fighter": "max_holloway",
+      "track_slot": null
+    },
+    {
+      "start_frame": 7764,
+      "end_frame": 7767,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007760_007775.jpg"
+      ],
+      "note": "Left jab/punch to head",
+      "annotated_at": "2026-12-15T03:04:04.770672+00:00",
+      "action_id": "e03e93c76234409cadb2619d59c0ef63",
+      "label": "punch_head",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8652,
+      "end_frame": 8657,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008640_008655.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008656_008671.jpg"
+      ],
+      "note": "Clinch right knee to Max Holloway's body/midsection.",
+      "annotated_at": "2026-12-15T03:04:04.785032+00:00",
+      "action_id": "80ebcbbf614349b3a4ca9c03533c9c14",
+      "label": "other_strike",
+      "fighter": "yair_rodriguez",
+      "track_slot": null
+    },
+    {
+      "start_frame": 8658,
+      "end_frame": 8666,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008656_008671.jpg"
+      ],
+      "note": "Clinch left knee attempt to Yair Rodriguez's body/thigh.",
+      "annotated_at": "2026-12-15T03:04:04.798987+00:00",
+      "action_id": "99378f6213ba4a62ad47133b59458935",
+      "label": "other_strike",
+      "fighter": "max_holloway",
+      "track_slot": null
+    }
+  ],
+  "reviewed_ranges": [
+    {
+      "start_frame": 0,
+      "end_frame": 2175,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000000_000015.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000016_000031.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000032_000047.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000048_000063.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000064_000079.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000080_000095.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000096_000111.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000112_000127.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000128_000143.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000144_000159.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000160_000175.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000176_000191.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000192_000207.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000208_000223.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000224_000239.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000240_000255.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000256_000271.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000272_000287.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000288_000303.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000304_000319.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000320_000335.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000336_000351.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000352_000367.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000368_000383.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000384_000399.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000400_000415.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000416_000431.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000432_000447.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000448_000463.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000464_000479.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000480_000495.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000496_000511.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000512_000527.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000528_000543.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000544_000559.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000560_000575.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000576_000591.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000592_000607.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000608_000623.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000624_000639.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000640_000655.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000656_000671.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000672_000687.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000688_000703.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000704_000719.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000720_000735.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000736_000751.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000752_000767.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000768_000783.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000784_000799.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000800_000815.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000816_000831.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000832_000847.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000848_000863.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000864_000879.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000880_000895.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000896_000911.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000912_000927.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000928_000943.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000944_000959.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000960_000975.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000976_000991.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_000992_001007.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001008_001023.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001024_001039.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001040_001055.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001056_001071.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001072_001087.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001088_001103.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001104_001119.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001120_001135.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001136_001151.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001152_001167.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001168_001183.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001184_001199.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001200_001215.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001216_001231.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001232_001247.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001248_001263.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001264_001279.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001280_001295.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001296_001311.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001312_001327.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001328_001343.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001344_001359.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001360_001375.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001376_001391.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001392_001407.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001408_001423.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001424_001439.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001440_001455.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001456_001471.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001472_001487.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001488_001503.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001504_001519.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001520_001535.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001536_001551.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001552_001567.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001568_001583.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001584_001599.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001600_001615.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001616_001631.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001632_001647.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001648_001663.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001664_001679.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001680_001695.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001696_001711.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001712_001727.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001728_001743.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001744_001759.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001760_001775.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001776_001791.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001792_001807.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001808_001823.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001824_001839.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001840_001855.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001856_001871.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001872_001887.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001888_001903.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001904_001919.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001920_001935.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001936_001951.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001952_001967.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001968_001983.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_001984_001999.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002000_002015.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002016_002031.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002032_002047.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002048_002063.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002064_002079.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002080_002095.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002096_002111.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002112_002127.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002128_002143.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002144_002159.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002160_002175.jpg"
+      ],
+      "note": "RGB batch reviewed frames 0..2175",
+      "annotated_at": "2026-12-15T03:04:03.069686+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 2176,
+      "end_frame": 4351,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002176_002191.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002192_002207.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002208_002223.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002224_002239.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002240_002255.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002256_002271.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002272_002287.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002288_002303.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002304_002319.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002320_002335.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002336_002351.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002352_002367.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002368_002383.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002384_002399.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002400_002415.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002416_002431.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002432_002447.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002448_002463.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002464_002479.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002480_002495.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002496_002511.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002512_002527.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002528_002543.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002544_002559.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002560_002575.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002576_002591.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002592_002607.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002608_002623.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002624_002639.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002640_002655.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002656_002671.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002672_002687.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002688_002703.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002704_002719.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002720_002735.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002736_002751.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002752_002767.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002768_002783.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002784_002799.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002800_002815.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002816_002831.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002832_002847.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002848_002863.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002864_002879.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002880_002895.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002896_002911.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002912_002927.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002928_002943.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002944_002959.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002960_002975.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002976_002991.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_002992_003007.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003008_003023.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003024_003039.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003040_003055.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003056_003071.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003072_003087.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003088_003103.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003104_003119.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003120_003135.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003136_003151.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003152_003167.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003168_003183.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003184_003199.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003200_003215.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003216_003231.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003232_003247.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003248_003263.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003264_003279.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003280_003295.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003296_003311.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003312_003327.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003328_003343.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003344_003359.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003360_003375.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003376_003391.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003392_003407.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003408_003423.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003424_003439.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003440_003455.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003456_003471.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003472_003487.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003488_003503.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003504_003519.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003520_003535.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003536_003551.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003552_003567.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003568_003583.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003584_003599.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003600_003615.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003616_003631.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003632_003647.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003648_003663.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003664_003679.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003680_003695.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003696_003711.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003712_003727.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003728_003743.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003744_003759.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003760_003775.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003776_003791.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003792_003807.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003808_003823.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003824_003839.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003840_003855.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003856_003871.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003872_003887.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003888_003903.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003904_003919.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003920_003935.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003936_003951.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003952_003967.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003968_003983.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_003984_003999.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004000_004015.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004016_004031.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004032_004047.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004048_004063.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004064_004079.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004080_004095.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004096_004111.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004112_004127.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004128_004143.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004144_004159.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004160_004175.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004176_004191.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004192_004207.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004208_004223.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004224_004239.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004240_004255.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004256_004271.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004272_004287.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004288_004303.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004304_004319.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004320_004335.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004336_004351.jpg"
+      ],
+      "note": "RGB batch reviewed frames 2176..4351",
+      "annotated_at": "2026-12-15T03:04:03.850687+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 4352,
+      "end_frame": 6527,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004352_004367.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004368_004383.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004384_004399.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004400_004415.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004416_004431.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004432_004447.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004448_004463.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004464_004479.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004480_004495.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004496_004511.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004512_004527.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004528_004543.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004544_004559.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004560_004575.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004576_004591.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004592_004607.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004608_004623.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004624_004639.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004640_004655.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004656_004671.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004672_004687.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004688_004703.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004704_004719.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004720_004735.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004736_004751.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004752_004767.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004768_004783.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004784_004799.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004800_004815.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004816_004831.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004832_004847.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004848_004863.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004864_004879.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004880_004895.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004896_004911.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004912_004927.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004928_004943.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004944_004959.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004960_004975.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004976_004991.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_004992_005007.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005008_005023.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005024_005039.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005040_005055.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005056_005071.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005072_005087.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005088_005103.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005104_005119.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005120_005135.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005136_005151.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005152_005167.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005168_005183.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005184_005199.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005200_005215.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005216_005231.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005232_005247.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005248_005263.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005264_005279.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005280_005295.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005296_005311.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005312_005327.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005328_005343.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005344_005359.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005360_005375.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005376_005391.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005392_005407.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005408_005423.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005424_005439.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005440_005455.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005456_005471.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005472_005487.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005488_005503.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005504_005519.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005520_005535.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005536_005551.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005552_005567.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005568_005583.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005584_005599.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005600_005615.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005616_005631.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005632_005647.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005648_005663.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005664_005679.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005680_005695.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005696_005711.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005712_005727.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005728_005743.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005744_005759.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005760_005775.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005776_005791.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005792_005807.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005808_005823.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005824_005839.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005840_005855.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005856_005871.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005872_005887.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005888_005903.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005904_005919.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005920_005935.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005936_005951.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005952_005967.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005968_005983.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_005984_005999.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006000_006015.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006016_006031.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006032_006047.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006048_006063.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006064_006079.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006080_006095.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006096_006111.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006112_006127.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006128_006143.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006144_006159.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006160_006175.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006176_006191.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006192_006207.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006208_006223.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006224_006239.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006240_006255.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006256_006271.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006272_006287.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006288_006303.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006304_006319.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006320_006335.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006336_006351.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006352_006367.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006368_006383.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006384_006399.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006400_006415.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006416_006431.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006432_006447.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006448_006463.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006464_006479.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006480_006495.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006496_006511.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006512_006527.jpg"
+      ],
+      "note": "RGB batch reviewed frames 4352..6527",
+      "annotated_at": "2026-12-15T03:04:04.214065+00:00",
+      "status": "reviewed"
+    },
+    {
+      "start_frame": 6528,
+      "end_frame": 8691,
+      "evidence": [
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006528_006543.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006544_006559.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006560_006575.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006576_006591.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006592_006607.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006608_006623.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006624_006639.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006640_006655.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006656_006671.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006672_006687.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006688_006703.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006704_006719.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006720_006735.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006736_006751.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006752_006767.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006768_006783.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006784_006799.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006800_006815.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006816_006831.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006832_006847.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006848_006863.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006864_006879.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006880_006895.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006896_006911.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006912_006927.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006928_006943.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006944_006959.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006960_006975.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006976_006991.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_006992_007007.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007008_007023.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007024_007039.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007040_007055.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007056_007071.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007072_007087.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007088_007103.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007104_007119.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007120_007135.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007136_007151.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007152_007167.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007168_007183.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007184_007199.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007200_007215.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007216_007231.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007232_007247.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007248_007263.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007264_007279.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007280_007295.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007296_007311.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007312_007327.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007328_007343.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007344_007359.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007360_007375.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007376_007391.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007392_007407.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007408_007423.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007424_007439.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007440_007455.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007456_007471.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007472_007487.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007488_007503.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007504_007519.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007520_007535.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007536_007551.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007552_007567.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007568_007583.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007584_007599.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007600_007615.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007616_007631.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007632_007647.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007648_007663.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007664_007679.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007680_007695.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007696_007711.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007712_007727.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007728_007743.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007744_007759.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007760_007775.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007776_007791.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007792_007807.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007808_007823.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007824_007839.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007840_007855.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007856_007871.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007872_007887.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007888_007903.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007904_007919.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007920_007935.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007936_007951.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007952_007967.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007968_007983.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_007984_007999.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008000_008015.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008016_008031.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008032_008047.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008048_008063.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008064_008079.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008080_008095.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008096_008111.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008112_008127.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008128_008143.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008144_008159.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008160_008175.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008176_008191.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008192_008207.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008208_008223.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008224_008239.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008240_008255.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008256_008271.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008272_008287.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008288_008303.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008304_008319.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008320_008335.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008336_008351.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008352_008367.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008368_008383.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008384_008399.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008400_008415.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008416_008431.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008432_008447.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008448_008463.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008464_008479.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008480_008495.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008496_008511.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008512_008527.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008528_008543.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008544_008559.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008560_008575.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008576_008591.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008592_008607.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008608_008623.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008624_008639.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008640_008655.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008656_008671.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008672_008687.jpg",
+        "output/annotation_audits/holloway_rodriguez/round5_all_frames/frames_008688_008691.jpg"
+      ],
+      "note": "RGB batch reviewed frames 6528..8691",
+      "annotated_at": "2026-12-15T03:04:04.816886+00:00",
+      "status": "reviewed"
+    }
+  ],
+  "tracking_notes": []
+}

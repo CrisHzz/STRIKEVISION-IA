@@ -1,0 +1,1274 @@
+{
+  "source_revision": 77,
+  "annotations_sha256": "a82c23b5416d80198ddc525f7de41634ef1d7ba889e2153b440c34779ecd5fbd",
+  "manifest_sha256": "690a060c413fcc674b3e6b44e1f82ccb5f9d79cf6e506ddcd205ae52ca8f22b5",
+  "video_sha256": "4a01b615bba55349114052ade6179a5c8456733fc649188743b91d59eaccdc3c",
+  "fps": 29.97002997002997,
+  "frame_count": 4226,
+  "reviewed_sheets": 265,
+  "review_range_status_counts": {
+    "reviewed": 2,
+    "ambiguous": 3
+  },
+  "frames_covered_by_review_ranges": 4226,
+  "frames_covered_by_actions": 581,
+  "frames_covered_by_both": 581,
+  "coverage_gaps": 0,
+  "class_counts": {
+    "punch_head": 48,
+    "kick_head": 5,
+    "other_strike": 9,
+    "kick_body": 6,
+    "punch_body": 4
+  },
+  "fighter_counts": {
+    "dan_hooker": {
+      "punch_head": 19,
+      "kick_head": 1,
+      "other_strike": 6,
+      "punch_body": 1
+    },
+    "edson_barboza": {
+      "punch_head": 29,
+      "kick_body": 6,
+      "punch_body": 3,
+      "kick_head": 4,
+      "other_strike": 3
+    }
+  },
+  "simultaneous_positive_pairs": 11,
+  "candidate_overlay_sheets": 125,
+  "context_margin_frames": 12,
+  "visual_annotation_complete": true,
+  "identity_audit_complete": false,
+  "training_ready": false,
+  "actions": [
+    {
+      "action_id": "06d3abd80b6d4067b61a48cbf96e462b",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "start_frame": 58,
+      "end_frame": 63,
+      "review_window": [
+        46,
+        75
+      ],
+      "overlay_sheets": [
+        "frames_000032_000047.jpg",
+        "frames_000048_000063.jpg",
+        "frames_000064_000079.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "feef2fe017e34cbf821332a6ca86efaa",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "start_frame": 70,
+      "end_frame": 76,
+      "review_window": [
+        58,
+        88
+      ],
+      "overlay_sheets": [
+        "frames_000048_000063.jpg",
+        "frames_000064_000079.jpg",
+        "frames_000080_000095.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "beb9658eda0c4a27a70cf835ef70cdb5",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "start_frame": 94,
+      "end_frame": 99,
+      "review_window": [
+        82,
+        111
+      ],
+      "overlay_sheets": [
+        "frames_000080_000095.jpg",
+        "frames_000096_000111.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "e41b21a1717e44639a23c3d0625d6c5b",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "start_frame": 131,
+      "end_frame": 134,
+      "review_window": [
+        119,
+        146
+      ],
+      "overlay_sheets": [
+        "frames_000112_000127.jpg",
+        "frames_000128_000143.jpg",
+        "frames_000144_000159.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "1f857c3486ee47c29a4d5bf18aaa95dd",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "start_frame": 131,
+      "end_frame": 134,
+      "review_window": [
+        119,
+        146
+      ],
+      "overlay_sheets": [
+        "frames_000112_000127.jpg",
+        "frames_000128_000143.jpg",
+        "frames_000144_000159.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "496936ea35be4244ba08fd25db42d3a2",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "start_frame": 134,
+      "end_frame": 138,
+      "review_window": [
+        122,
+        150
+      ],
+      "overlay_sheets": [
+        "frames_000112_000127.jpg",
+        "frames_000128_000143.jpg",
+        "frames_000144_000159.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a3cb154c70cb466ba22539e2ef94f5a8",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "start_frame": 138,
+      "end_frame": 142,
+      "review_window": [
+        126,
+        154
+      ],
+      "overlay_sheets": [
+        "frames_000112_000127.jpg",
+        "frames_000128_000143.jpg",
+        "frames_000144_000159.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "db510e091f184de59ac66d1c374df1d8",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "start_frame": 189,
+      "end_frame": 194,
+      "review_window": [
+        177,
+        206
+      ],
+      "overlay_sheets": [
+        "frames_000176_000191.jpg",
+        "frames_000192_000207.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "128ee706f61f40debbb5468a0ba9cad9",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "start_frame": 194,
+      "end_frame": 197,
+      "review_window": [
+        182,
+        209
+      ],
+      "overlay_sheets": [
+        "frames_000176_000191.jpg",
+        "frames_000192_000207.jpg",
+        "frames_000208_000223.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "52679b720029428099bdfcf0c63a62a4",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "start_frame": 198,
+      "end_frame": 202,
+      "review_window": [
+        186,
+        214
+      ],
+      "overlay_sheets": [
+        "frames_000176_000191.jpg",
+        "frames_000192_000207.jpg",
+        "frames_000208_000223.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ffdb497ebede454ea3746accf62bdc50",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "start_frame": 239,
+      "end_frame": 244,
+      "review_window": [
+        227,
+        256
+      ],
+      "overlay_sheets": [
+        "frames_000224_000239.jpg",
+        "frames_000240_000255.jpg",
+        "frames_000256_000271.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f60bbba62c734274a765bf421a7dbc1a",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "start_frame": 268,
+      "end_frame": 274,
+      "review_window": [
+        256,
+        286
+      ],
+      "overlay_sheets": [
+        "frames_000256_000271.jpg",
+        "frames_000272_000287.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "1a59b3ac00334bfeba3e373063a9104c",
+      "label": "kick_head",
+      "fighter": "dan_hooker",
+      "start_frame": 310,
+      "end_frame": 319,
+      "review_window": [
+        298,
+        331
+      ],
+      "overlay_sheets": [
+        "frames_000288_000303.jpg",
+        "frames_000304_000319.jpg",
+        "frames_000320_000335.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d30b0b573d3e400387aae00bc8460f9d",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "start_frame": 322,
+      "end_frame": 325,
+      "review_window": [
+        310,
+        337
+      ],
+      "overlay_sheets": [
+        "frames_000304_000319.jpg",
+        "frames_000320_000335.jpg",
+        "frames_000336_000351.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6dd4042c48994e17a9290be56cf8f7ad",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "start_frame": 326,
+      "end_frame": 329,
+      "review_window": [
+        314,
+        341
+      ],
+      "overlay_sheets": [
+        "frames_000304_000319.jpg",
+        "frames_000320_000335.jpg",
+        "frames_000336_000351.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "91de3833260f44b99359fe0faf351c26",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "start_frame": 329,
+      "end_frame": 332,
+      "review_window": [
+        317,
+        344
+      ],
+      "overlay_sheets": [
+        "frames_000304_000319.jpg",
+        "frames_000320_000335.jpg",
+        "frames_000336_000351.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "fab3829a114a4209ae85f38c0c4dc9d0",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "start_frame": 332,
+      "end_frame": 335,
+      "review_window": [
+        320,
+        347
+      ],
+      "overlay_sheets": [
+        "frames_000320_000335.jpg",
+        "frames_000336_000351.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "28489c5267c147b7a69158afaaf51ab5",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "start_frame": 341,
+      "end_frame": 344,
+      "review_window": [
+        329,
+        356
+      ],
+      "overlay_sheets": [
+        "frames_000320_000335.jpg",
+        "frames_000336_000351.jpg",
+        "frames_000352_000367.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "5573861e412940e395754598dc1cfb07",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "start_frame": 344,
+      "end_frame": 348,
+      "review_window": [
+        332,
+        360
+      ],
+      "overlay_sheets": [
+        "frames_000320_000335.jpg",
+        "frames_000336_000351.jpg",
+        "frames_000352_000367.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "3eefb40ee35a42a4a3aa2b7022c98cbe",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "start_frame": 583,
+      "end_frame": 589,
+      "review_window": [
+        571,
+        601
+      ],
+      "overlay_sheets": [
+        "frames_000560_000575.jpg",
+        "frames_000576_000591.jpg",
+        "frames_000592_000607.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "081975ad17694ff8a8c6667c55fdb1d9",
+      "label": "other_strike",
+      "fighter": "dan_hooker",
+      "start_frame": 980,
+      "end_frame": 988,
+      "review_window": [
+        968,
+        1000
+      ],
+      "overlay_sheets": [
+        "frames_000960_000975.jpg",
+        "frames_000976_000991.jpg",
+        "frames_000992_001007.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "e9ae7e9cd47f44f98b3cc096bbeca7df",
+      "label": "other_strike",
+      "fighter": "dan_hooker",
+      "start_frame": 1164,
+      "end_frame": 1177,
+      "review_window": [
+        1152,
+        1189
+      ],
+      "overlay_sheets": [
+        "frames_001152_001167.jpg",
+        "frames_001168_001183.jpg",
+        "frames_001184_001199.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "79161f12d8624cc88a8907f54736b2ae",
+      "label": "other_strike",
+      "fighter": "dan_hooker",
+      "start_frame": 1318,
+      "end_frame": 1336,
+      "review_window": [
+        1306,
+        1348
+      ],
+      "overlay_sheets": [
+        "frames_001296_001311.jpg",
+        "frames_001312_001327.jpg",
+        "frames_001328_001343.jpg",
+        "frames_001344_001359.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "918f52ed59154ad68ab908031e541d94",
+      "label": "other_strike",
+      "fighter": "dan_hooker",
+      "start_frame": 1395,
+      "end_frame": 1415,
+      "review_window": [
+        1383,
+        1427
+      ],
+      "overlay_sheets": [
+        "frames_001376_001391.jpg",
+        "frames_001392_001407.jpg",
+        "frames_001408_001423.jpg",
+        "frames_001424_001439.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "041bd0ffd1b04288aa8445b9eaf34b45",
+      "label": "other_strike",
+      "fighter": "dan_hooker",
+      "start_frame": 1534,
+      "end_frame": 1557,
+      "review_window": [
+        1522,
+        1569
+      ],
+      "overlay_sheets": [
+        "frames_001520_001535.jpg",
+        "frames_001536_001551.jpg",
+        "frames_001552_001567.jpg",
+        "frames_001568_001583.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c54675b7d6384795a5ca66097b0bac86",
+      "label": "other_strike",
+      "fighter": "dan_hooker",
+      "start_frame": 1593,
+      "end_frame": 1609,
+      "review_window": [
+        1581,
+        1621
+      ],
+      "overlay_sheets": [
+        "frames_001568_001583.jpg",
+        "frames_001584_001599.jpg",
+        "frames_001600_001615.jpg",
+        "frames_001616_001631.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "5211c56f99ae43a892acd55d5f8d907f",
+      "label": "kick_body",
+      "fighter": "edson_barboza",
+      "start_frame": 1817,
+      "end_frame": 1833,
+      "review_window": [
+        1805,
+        1845
+      ],
+      "overlay_sheets": [
+        "frames_001792_001807.jpg",
+        "frames_001808_001823.jpg",
+        "frames_001824_001839.jpg",
+        "frames_001840_001855.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a64abda1a4d6496c91d347ce42420628",
+      "label": "punch_body",
+      "fighter": "edson_barboza",
+      "start_frame": 1941,
+      "end_frame": 1946,
+      "review_window": [
+        1929,
+        1958
+      ],
+      "overlay_sheets": [
+        "frames_001920_001935.jpg",
+        "frames_001936_001951.jpg",
+        "frames_001952_001967.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "112f48f17a4943d2be9ff1ad2f5fc8c2",
+      "label": "kick_body",
+      "fighter": "edson_barboza",
+      "start_frame": 1953,
+      "end_frame": 1970,
+      "review_window": [
+        1941,
+        1982
+      ],
+      "overlay_sheets": [
+        "frames_001936_001951.jpg",
+        "frames_001952_001967.jpg",
+        "frames_001968_001983.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "522907868e644c98aa41b621db994965",
+      "label": "kick_body",
+      "fighter": "edson_barboza",
+      "start_frame": 2027,
+      "end_frame": 2037,
+      "review_window": [
+        2015,
+        2049
+      ],
+      "overlay_sheets": [
+        "frames_002000_002015.jpg",
+        "frames_002016_002031.jpg",
+        "frames_002032_002047.jpg",
+        "frames_002048_002063.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "2c03ef0eecf2478ea66dbf281b2b5426",
+      "label": "kick_head",
+      "fighter": "edson_barboza",
+      "start_frame": 2068,
+      "end_frame": 2079,
+      "review_window": [
+        2056,
+        2091
+      ],
+      "overlay_sheets": [
+        "frames_002048_002063.jpg",
+        "frames_002064_002079.jpg",
+        "frames_002080_002095.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "90601a59fc174525bef721160c52cc80",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "start_frame": 2087,
+      "end_frame": 2090,
+      "review_window": [
+        2075,
+        2102
+      ],
+      "overlay_sheets": [
+        "frames_002064_002079.jpg",
+        "frames_002080_002095.jpg",
+        "frames_002096_002111.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "54f8d67b9edc4cf8979258d1375d0cd7",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "start_frame": 2090,
+      "end_frame": 2095,
+      "review_window": [
+        2078,
+        2107
+      ],
+      "overlay_sheets": [
+        "frames_002064_002079.jpg",
+        "frames_002080_002095.jpg",
+        "frames_002096_002111.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "4e28ef4832904cd8839acf4c495e95e7",
+      "label": "kick_body",
+      "fighter": "edson_barboza",
+      "start_frame": 2100,
+      "end_frame": 2111,
+      "review_window": [
+        2088,
+        2123
+      ],
+      "overlay_sheets": [
+        "frames_002080_002095.jpg",
+        "frames_002096_002111.jpg",
+        "frames_002112_002127.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "11f8b6bc872e4b37b8411b8090074743",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "start_frame": 2116,
+      "end_frame": 2123,
+      "review_window": [
+        2104,
+        2135
+      ],
+      "overlay_sheets": [
+        "frames_002096_002111.jpg",
+        "frames_002112_002127.jpg",
+        "frames_002128_002143.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "1368615787ef46deb3dbd77546c3dde4",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "start_frame": 2128,
+      "end_frame": 2133,
+      "review_window": [
+        2116,
+        2145
+      ],
+      "overlay_sheets": [
+        "frames_002112_002127.jpg",
+        "frames_002128_002143.jpg",
+        "frames_002144_002159.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "cf8998467eab48068fd2a3033caf4614",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "start_frame": 2141,
+      "end_frame": 2150,
+      "review_window": [
+        2129,
+        2162
+      ],
+      "overlay_sheets": [
+        "frames_002128_002143.jpg",
+        "frames_002144_002159.jpg",
+        "frames_002160_002175.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6f7223f96df149238b22971905fd67a6",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "start_frame": 2142,
+      "end_frame": 2147,
+      "review_window": [
+        2130,
+        2159
+      ],
+      "overlay_sheets": [
+        "frames_002128_002143.jpg",
+        "frames_002144_002159.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c07d3d1c457848b5af165f91200fb0fa",
+      "label": "kick_head",
+      "fighter": "edson_barboza",
+      "start_frame": 2232,
+      "end_frame": 2248,
+      "review_window": [
+        2220,
+        2260
+      ],
+      "overlay_sheets": [
+        "frames_002208_002223.jpg",
+        "frames_002224_002239.jpg",
+        "frames_002240_002255.jpg",
+        "frames_002256_002271.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "915adcf67c0543898a8eb78964232c12",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "start_frame": 2310,
+      "end_frame": 2313,
+      "review_window": [
+        2298,
+        2325
+      ],
+      "overlay_sheets": [
+        "frames_002288_002303.jpg",
+        "frames_002304_002319.jpg",
+        "frames_002320_002335.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "82a2ea28ae2a47028db8e1f79aa9e775",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "start_frame": 2313,
+      "end_frame": 2317,
+      "review_window": [
+        2301,
+        2329
+      ],
+      "overlay_sheets": [
+        "frames_002288_002303.jpg",
+        "frames_002304_002319.jpg",
+        "frames_002320_002335.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "6d21efd5f9814483acec079d1273b9fb",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "start_frame": 2317,
+      "end_frame": 2321,
+      "review_window": [
+        2305,
+        2333
+      ],
+      "overlay_sheets": [
+        "frames_002304_002319.jpg",
+        "frames_002320_002335.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c06367809754481ab6b46ff07edd3d19",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "start_frame": 2360,
+      "end_frame": 2364,
+      "review_window": [
+        2348,
+        2376
+      ],
+      "overlay_sheets": [
+        "frames_002336_002351.jpg",
+        "frames_002352_002367.jpg",
+        "frames_002368_002383.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "1b17051a2a8146b0a8e079e65afafede",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "start_frame": 2363,
+      "end_frame": 2367,
+      "review_window": [
+        2351,
+        2379
+      ],
+      "overlay_sheets": [
+        "frames_002336_002351.jpg",
+        "frames_002352_002367.jpg",
+        "frames_002368_002383.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "05919461ef7e49db9dd62f7d31dfc748",
+      "label": "punch_body",
+      "fighter": "edson_barboza",
+      "start_frame": 2375,
+      "end_frame": 2380,
+      "review_window": [
+        2363,
+        2392
+      ],
+      "overlay_sheets": [
+        "frames_002352_002367.jpg",
+        "frames_002368_002383.jpg",
+        "frames_002384_002399.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "21c4e645bc5a47b992ff731e1e2c0412",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "start_frame": 2483,
+      "end_frame": 2488,
+      "review_window": [
+        2471,
+        2500
+      ],
+      "overlay_sheets": [
+        "frames_002464_002479.jpg",
+        "frames_002480_002495.jpg",
+        "frames_002496_002511.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "ea6bbd5efed34c7fa5a899aa33c7d09e",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "start_frame": 2487,
+      "end_frame": 2493,
+      "review_window": [
+        2475,
+        2505
+      ],
+      "overlay_sheets": [
+        "frames_002464_002479.jpg",
+        "frames_002480_002495.jpg",
+        "frames_002496_002511.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "8a4b276c20e54d87b19f23d3b91b3d69",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "start_frame": 2522,
+      "end_frame": 2527,
+      "review_window": [
+        2510,
+        2539
+      ],
+      "overlay_sheets": [
+        "frames_002496_002511.jpg",
+        "frames_002512_002527.jpg",
+        "frames_002528_002543.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "707dc7754ad143f79f35eccd3d2236e5",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "start_frame": 2538,
+      "end_frame": 2542,
+      "review_window": [
+        2526,
+        2554
+      ],
+      "overlay_sheets": [
+        "frames_002512_002527.jpg",
+        "frames_002528_002543.jpg",
+        "frames_002544_002559.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "9aedd524dd2b4970ad9d0529273ea784",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "start_frame": 2542,
+      "end_frame": 2546,
+      "review_window": [
+        2530,
+        2558
+      ],
+      "overlay_sheets": [
+        "frames_002528_002543.jpg",
+        "frames_002544_002559.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "9e74e95928f646a7aeec7e16a4446012",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "start_frame": 2548,
+      "end_frame": 2551,
+      "review_window": [
+        2536,
+        2563
+      ],
+      "overlay_sheets": [
+        "frames_002528_002543.jpg",
+        "frames_002544_002559.jpg",
+        "frames_002560_002575.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "5be7ce96fe5f46ff9f776699c3d6b994",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "start_frame": 2551,
+      "end_frame": 2555,
+      "review_window": [
+        2539,
+        2567
+      ],
+      "overlay_sheets": [
+        "frames_002528_002543.jpg",
+        "frames_002544_002559.jpg",
+        "frames_002560_002575.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "372c1aa60e304e92b779dca4864f6a67",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "start_frame": 2571,
+      "end_frame": 2579,
+      "review_window": [
+        2559,
+        2591
+      ],
+      "overlay_sheets": [
+        "frames_002544_002559.jpg",
+        "frames_002560_002575.jpg",
+        "frames_002576_002591.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "45dd17f01e9b4b9a8a31969a293c370c",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "start_frame": 2684,
+      "end_frame": 2692,
+      "review_window": [
+        2672,
+        2704
+      ],
+      "overlay_sheets": [
+        "frames_002672_002687.jpg",
+        "frames_002688_002703.jpg",
+        "frames_002704_002719.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "b64f9e8e26734d28b59558a5e20fe883",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "start_frame": 2776,
+      "end_frame": 2781,
+      "review_window": [
+        2764,
+        2793
+      ],
+      "overlay_sheets": [
+        "frames_002752_002767.jpg",
+        "frames_002768_002783.jpg",
+        "frames_002784_002799.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "48d50b63471549d09358e2bb0fd4e35b",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "start_frame": 2780,
+      "end_frame": 2785,
+      "review_window": [
+        2768,
+        2797
+      ],
+      "overlay_sheets": [
+        "frames_002768_002783.jpg",
+        "frames_002784_002799.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a6c8f23408d74fe5be39b2ea98e7dff3",
+      "label": "kick_body",
+      "fighter": "edson_barboza",
+      "start_frame": 2782,
+      "end_frame": 2792,
+      "review_window": [
+        2770,
+        2804
+      ],
+      "overlay_sheets": [
+        "frames_002768_002783.jpg",
+        "frames_002784_002799.jpg",
+        "frames_002800_002815.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "7a9771d8b6d640e2b6a2a94bfc3b5503",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "start_frame": 2868,
+      "end_frame": 2872,
+      "review_window": [
+        2856,
+        2884
+      ],
+      "overlay_sheets": [
+        "frames_002848_002863.jpg",
+        "frames_002864_002879.jpg",
+        "frames_002880_002895.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "02ef26914bd641238036ec60a1de357a",
+      "label": "kick_head",
+      "fighter": "edson_barboza",
+      "start_frame": 3017,
+      "end_frame": 3036,
+      "review_window": [
+        3005,
+        3048
+      ],
+      "overlay_sheets": [
+        "frames_002992_003007.jpg",
+        "frames_003008_003023.jpg",
+        "frames_003024_003039.jpg",
+        "frames_003040_003055.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "d8cf62590df747469cf06912a5d85f12",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "start_frame": 3133,
+      "end_frame": 3141,
+      "review_window": [
+        3121,
+        3153
+      ],
+      "overlay_sheets": [
+        "frames_003120_003135.jpg",
+        "frames_003136_003151.jpg",
+        "frames_003152_003167.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "a021866d0b114d30be4fa69a14b4bd8d",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "start_frame": 3204,
+      "end_frame": 3207,
+      "review_window": [
+        3192,
+        3219
+      ],
+      "overlay_sheets": [
+        "frames_003184_003199.jpg",
+        "frames_003200_003215.jpg",
+        "frames_003216_003231.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "f61557989dcf4ac2919a88c7ae29bda1",
+      "label": "other_strike",
+      "fighter": "edson_barboza",
+      "start_frame": 3248,
+      "end_frame": 3255,
+      "review_window": [
+        3236,
+        3267
+      ],
+      "overlay_sheets": [
+        "frames_003232_003247.jpg",
+        "frames_003248_003263.jpg",
+        "frames_003264_003279.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "27f127d9b8c2426c8ce3db40e5fe71a6",
+      "label": "other_strike",
+      "fighter": "edson_barboza",
+      "start_frame": 3287,
+      "end_frame": 3297,
+      "review_window": [
+        3275,
+        3309
+      ],
+      "overlay_sheets": [
+        "frames_003264_003279.jpg",
+        "frames_003280_003295.jpg",
+        "frames_003296_003311.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "2f517e5fb513461cb9b72b3cc150aaab",
+      "label": "other_strike",
+      "fighter": "edson_barboza",
+      "start_frame": 3404,
+      "end_frame": 3411,
+      "review_window": [
+        3392,
+        3423
+      ],
+      "overlay_sheets": [
+        "frames_003392_003407.jpg",
+        "frames_003408_003423.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "589fd5d33d994b80827f815c38f15358",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "start_frame": 3532,
+      "end_frame": 3538,
+      "review_window": [
+        3520,
+        3550
+      ],
+      "overlay_sheets": [
+        "frames_003520_003535.jpg",
+        "frames_003536_003551.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c185452b6d7a450f9aa8a1bb60a648a7",
+      "label": "punch_body",
+      "fighter": "dan_hooker",
+      "start_frame": 3537,
+      "end_frame": 3543,
+      "review_window": [
+        3525,
+        3555
+      ],
+      "overlay_sheets": [
+        "frames_003520_003535.jpg",
+        "frames_003536_003551.jpg",
+        "frames_003552_003567.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "22a460921e254d218b8e099f1201de62",
+      "label": "kick_head",
+      "fighter": "edson_barboza",
+      "start_frame": 3605,
+      "end_frame": 3622,
+      "review_window": [
+        3593,
+        3634
+      ],
+      "overlay_sheets": [
+        "frames_003584_003599.jpg",
+        "frames_003600_003615.jpg",
+        "frames_003616_003631.jpg",
+        "frames_003632_003647.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "688a85eb9ccb4eeaa00c9aa80bf6a932",
+      "label": "punch_head",
+      "fighter": "dan_hooker",
+      "start_frame": 3709,
+      "end_frame": 3713,
+      "review_window": [
+        3697,
+        3725
+      ],
+      "overlay_sheets": [
+        "frames_003696_003711.jpg",
+        "frames_003712_003727.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "fda80b0f5a4a411c850574f4f3b34e61",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "start_frame": 3713,
+      "end_frame": 3717,
+      "review_window": [
+        3701,
+        3729
+      ],
+      "overlay_sheets": [
+        "frames_003696_003711.jpg",
+        "frames_003712_003727.jpg",
+        "frames_003728_003743.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "30104cdcfaaf4c6ea9a31cea3a0d00f6",
+      "label": "punch_body",
+      "fighter": "edson_barboza",
+      "start_frame": 3723,
+      "end_frame": 3726,
+      "review_window": [
+        3711,
+        3738
+      ],
+      "overlay_sheets": [
+        "frames_003696_003711.jpg",
+        "frames_003712_003727.jpg",
+        "frames_003728_003743.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "c2fd03b280f341d8a4fb136a0f222592",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "start_frame": 3989,
+      "end_frame": 3997,
+      "review_window": [
+        3977,
+        4009
+      ],
+      "overlay_sheets": [
+        "frames_003968_003983.jpg",
+        "frames_003984_003999.jpg",
+        "frames_004000_004015.jpg"
+      ],
+      "identity_review": "pending"
+    },
+    {
+      "action_id": "e934f08284054a5d9066c6c55543c0e3",
+      "label": "kick_body",
+      "fighter": "edson_barboza",
+      "start_frame": 4003,
+      "end_frame": 4044,
+      "review_window": [
+        3991,
+        4056
+      ],
+      "overlay_sheets": [
+        "frames_003984_003999.jpg",
+        "frames_004000_004015.jpg",
+        "frames_004016_004031.jpg",
+        "frames_004032_004047.jpg",
+        "frames_004048_004063.jpg"
+      ],
+      "identity_review": "pending"
+    }
+  ],
+  "pose_sha256": "a6162ff93e3f2de457bda989c5881a92eeeab8984c72262f9de8b05e746ade32",
+  "tracking_sha256": "77c34fd278c5ee0ff9f85c1f3b1e7bd3a0539621ac5d0967aa55fefadda8f8a7",
+  "overlay_sheets_generated": 125
+}

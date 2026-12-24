@@ -1,0 +1,1830 @@
+{
+  "source_revision": 1,
+  "pose_path": "data/processed/poses_direct_actions/valentina_shevchenko_vs_joanna_jedrzejczyk_ufc_231__prqYZSDpZIA__round1/pose.jsonl",
+  "pose_sha256": "0d44b6529124b5b194ec9ab0f9092de4937e307c0c25cd2c117709f05752829f",
+  "identity_decisions_sha256": "7b62bbc6b4caccc5bac2d7864b06f77d9d7af651a121908335b32a142ca3b839",
+  "joint_exclusions_sha256": null,
+  "actions": 104,
+  "audited_context_frames": 2689,
+  "decision_record_frames": 2689,
+  "required_context_frames": 2689,
+  "unreviewed_context_frames": 0,
+  "unreviewed_identity_decisions": 0,
+  "identity_audit_complete": true,
+  "training_ready": false,
+  "identity_decisions_complete": true,
+  "identity_visual_review_complete": true,
+  "verified_anchor_frames_by_fighter": {
+    "joanna_jedrzejczyk": 0,
+    "valentina_shevchenko": 0
+  },
+  "identity_status_counts_by_fighter": {
+    "joanna_jedrzejczyk": {
+      "absent": 2689
+    },
+    "valentina_shevchenko": {
+      "absent": 2689
+    }
+  },
+  "valid_action_context_identity_slots": 7086,
+  "identity_verified_action_context_pairs": 0,
+  "identity_unverified_action_context_pairs": 7086,
+  "unresolved_identity_decisions": 0,
+  "fully_linked_action_windows": 0,
+  "joint_names": [
+    "nose",
+    "left_eye",
+    "right_eye",
+    "left_ear",
+    "right_ear",
+    "left_shoulder",
+    "right_shoulder",
+    "left_elbow",
+    "right_elbow",
+    "left_wrist",
+    "right_wrist",
+    "left_hip",
+    "right_hip",
+    "left_knee",
+    "right_knee",
+    "left_ankle",
+    "right_ankle"
+  ],
+  "axes": [
+    "action",
+    "context_frame",
+    "actor_then_opponent",
+    "joint"
+  ],
+  "coordinate_units": "original_video_pixels",
+  "results": [
+    {
+      "action_id": "r1_a0001",
+      "label": "kick_body",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 14,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 14,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 76
+      }
+    },
+    {
+      "action_id": "r1_a0002",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 11,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 11,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 70
+      }
+    },
+    {
+      "action_id": "r1_a0003",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 68
+      }
+    },
+    {
+      "action_id": "r1_a0004",
+      "label": "kick_leg",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 11,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 11,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 70
+      }
+    },
+    {
+      "action_id": "r1_a0005",
+      "label": "kick_leg",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 13,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 13,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 74
+      }
+    },
+    {
+      "action_id": "r1_a0006",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 64
+      }
+    },
+    {
+      "action_id": "r1_a0007",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 11,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 11,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 70
+      }
+    },
+    {
+      "action_id": "r1_a0008",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 64
+      }
+    },
+    {
+      "action_id": "r1_a0009",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 68
+      }
+    },
+    {
+      "action_id": "r1_a0010",
+      "label": "kick_leg",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 11,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 11,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 70
+      }
+    },
+    {
+      "action_id": "r1_a0011",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 64
+      }
+    },
+    {
+      "action_id": "r1_a0012",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 68
+      }
+    },
+    {
+      "action_id": "r1_a0013",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 66
+      }
+    },
+    {
+      "action_id": "r1_a0014",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 68
+      }
+    },
+    {
+      "action_id": "r1_a0015",
+      "label": "kick_body",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 12,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 12,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 72
+      }
+    },
+    {
+      "action_id": "r1_a0016",
+      "label": "punch_head",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 5,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 5,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 58
+      }
+    },
+    {
+      "action_id": "r1_a0017",
+      "label": "kick_body",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 62
+      }
+    },
+    {
+      "action_id": "r1_a0018",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 66
+      }
+    },
+    {
+      "action_id": "r1_a0019",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 6,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 6,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 60
+      }
+    },
+    {
+      "action_id": "r1_a0020",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 66
+      }
+    },
+    {
+      "action_id": "r1_a0021",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 66
+      }
+    },
+    {
+      "action_id": "r1_a0022",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 64
+      }
+    },
+    {
+      "action_id": "r1_a0023",
+      "label": "kick_body",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 15,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 15,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 78
+      }
+    },
+    {
+      "action_id": "r1_a0024",
+      "label": "punch_head",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 64
+      }
+    },
+    {
+      "action_id": "r1_a0025",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 66
+      }
+    },
+    {
+      "action_id": "r1_a0026",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 62
+      }
+    },
+    {
+      "action_id": "r1_a0027",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 66
+      }
+    },
+    {
+      "action_id": "r1_a0028",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 64
+      }
+    },
+    {
+      "action_id": "r1_a0029",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 62
+      }
+    },
+    {
+      "action_id": "r1_a0030",
+      "label": "kick_leg",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 68
+      }
+    },
+    {
+      "action_id": "r1_a0031",
+      "label": "punch_head",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 5,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 5,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 58
+      }
+    },
+    {
+      "action_id": "r1_a0032",
+      "label": "punch_head",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 66
+      }
+    },
+    {
+      "action_id": "r1_a0033",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 16,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 16,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 80
+      }
+    },
+    {
+      "action_id": "r1_a0034",
+      "label": "kick_body",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 17,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 17,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 82
+      }
+    },
+    {
+      "action_id": "r1_a0035",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 66
+      }
+    },
+    {
+      "action_id": "r1_a0036",
+      "label": "kick_leg",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 66
+      }
+    },
+    {
+      "action_id": "r1_a0037",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 68
+      }
+    },
+    {
+      "action_id": "r1_a0038",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 68
+      }
+    },
+    {
+      "action_id": "r1_a0039",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 64
+      }
+    },
+    {
+      "action_id": "r1_a0040",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 68
+      }
+    },
+    {
+      "action_id": "r1_a0041",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 66
+      }
+    },
+    {
+      "action_id": "r1_a0042",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 68
+      }
+    },
+    {
+      "action_id": "r1_a0043",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 66
+      }
+    },
+    {
+      "action_id": "r1_a0044",
+      "label": "punch_head",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 68
+      }
+    },
+    {
+      "action_id": "r1_a0045",
+      "label": "punch_head",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 14,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 14,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 76
+      }
+    },
+    {
+      "action_id": "r1_a0046",
+      "label": "punch_head",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 17,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 17,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 82
+      }
+    },
+    {
+      "action_id": "r1_a0047",
+      "label": "punch_head",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 66
+      }
+    },
+    {
+      "action_id": "r1_a0048",
+      "label": "punch_head",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 68
+      }
+    },
+    {
+      "action_id": "r1_a0049",
+      "label": "punch_head",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 66
+      }
+    },
+    {
+      "action_id": "r1_a0050",
+      "label": "punch_head",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 62
+      }
+    },
+    {
+      "action_id": "r1_a0051",
+      "label": "other_strike",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 62
+      }
+    },
+    {
+      "action_id": "r1_a0052",
+      "label": "other_strike",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 11,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 11,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 70
+      }
+    },
+    {
+      "action_id": "r1_a0053",
+      "label": "other_strike",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 62
+      }
+    },
+    {
+      "action_id": "r1_a0054",
+      "label": "other_strike",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 68
+      }
+    },
+    {
+      "action_id": "r1_a0055",
+      "label": "other_strike",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 66
+      }
+    },
+    {
+      "action_id": "r1_a0056",
+      "label": "other_strike",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 13,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 13,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 74
+      }
+    },
+    {
+      "action_id": "r1_a0057",
+      "label": "other_strike",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 13,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 13,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 74
+      }
+    },
+    {
+      "action_id": "r1_a0058",
+      "label": "punch_head",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 13,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 13,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 74
+      }
+    },
+    {
+      "action_id": "r1_a0059",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 11,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 11,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 70
+      }
+    },
+    {
+      "action_id": "r1_a0060",
+      "label": "kick_leg",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 11,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 11,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 70
+      }
+    },
+    {
+      "action_id": "r1_a0061",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 12,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 12,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 72
+      }
+    },
+    {
+      "action_id": "r1_a0062",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 66
+      }
+    },
+    {
+      "action_id": "r1_a0063",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 64
+      }
+    },
+    {
+      "action_id": "r1_a0064",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 64
+      }
+    },
+    {
+      "action_id": "r1_a0065",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 68
+      }
+    },
+    {
+      "action_id": "r1_a0066",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 68
+      }
+    },
+    {
+      "action_id": "r1_a0067",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 68
+      }
+    },
+    {
+      "action_id": "r1_a0068",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 11,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 11,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 70
+      }
+    },
+    {
+      "action_id": "r1_a0069",
+      "label": "kick_leg",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 15,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 15,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 78
+      }
+    },
+    {
+      "action_id": "r1_a0070",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 12,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 12,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 72
+      }
+    },
+    {
+      "action_id": "r1_a0071",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 11,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 11,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 70
+      }
+    },
+    {
+      "action_id": "r1_a0072",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 14,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 14,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 76
+      }
+    },
+    {
+      "action_id": "r1_a0073",
+      "label": "kick_leg",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 16,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 16,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 80
+      }
+    },
+    {
+      "action_id": "r1_a0074",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 12,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 12,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 72
+      }
+    },
+    {
+      "action_id": "r1_a0075",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 66
+      }
+    },
+    {
+      "action_id": "r1_a0076",
+      "label": "punch_head",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 62
+      }
+    },
+    {
+      "action_id": "r1_a0077",
+      "label": "kick_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 19,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 19,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 86
+      }
+    },
+    {
+      "action_id": "r1_a0078",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 68
+      }
+    },
+    {
+      "action_id": "r1_a0079",
+      "label": "punch_head",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 64
+      }
+    },
+    {
+      "action_id": "r1_a0080",
+      "label": "punch_head",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 66
+      }
+    },
+    {
+      "action_id": "r1_a0081",
+      "label": "kick_leg",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 68
+      }
+    },
+    {
+      "action_id": "r1_a0082",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 66
+      }
+    },
+    {
+      "action_id": "r1_a0083",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 6,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 6,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 60
+      }
+    },
+    {
+      "action_id": "r1_a0084",
+      "label": "kick_leg",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 12,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 12,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 72
+      }
+    },
+    {
+      "action_id": "r1_a0085",
+      "label": "kick_body",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 16,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 16,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 80
+      }
+    },
+    {
+      "action_id": "r1_a0086",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 66
+      }
+    },
+    {
+      "action_id": "r1_a0087",
+      "label": "punch_head",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 62
+      }
+    },
+    {
+      "action_id": "r1_a0088",
+      "label": "punch_head",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 64
+      }
+    },
+    {
+      "action_id": "r1_a0089",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 66
+      }
+    },
+    {
+      "action_id": "r1_a0090",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 64
+      }
+    },
+    {
+      "action_id": "r1_a0091",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 64
+      }
+    },
+    {
+      "action_id": "r1_a0092",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 64
+      }
+    },
+    {
+      "action_id": "r1_a0093",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 66
+      }
+    },
+    {
+      "action_id": "r1_a0094",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 66
+      }
+    },
+    {
+      "action_id": "r1_a0095",
+      "label": "punch_head",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 64
+      }
+    },
+    {
+      "action_id": "r1_a0096",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 6,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 6,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 60
+      }
+    },
+    {
+      "action_id": "r1_a0097",
+      "label": "kick_body",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 13,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 13,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 74
+      }
+    },
+    {
+      "action_id": "r1_a0098",
+      "label": "punch_head",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 11,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 11,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 70
+      }
+    },
+    {
+      "action_id": "r1_a0099",
+      "label": "punch_head",
+      "fighter": "valentina_shevchenko",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 7,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 7,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 62
+      }
+    },
+    {
+      "action_id": "r1_a0100",
+      "label": "kick_body",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 15,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 15,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 78
+      }
+    },
+    {
+      "action_id": "r1_a0101",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 68
+      }
+    },
+    {
+      "action_id": "r1_a0102",
+      "label": "kick_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 17,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 17,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 82
+      }
+    },
+    {
+      "action_id": "r1_a0103",
+      "label": "punch_head",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 8,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 8,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 64
+      }
+    },
+    {
+      "action_id": "r1_a0104",
+      "label": "kick_body",
+      "fighter": "joanna_jedrzejczyk",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 0,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 0,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.0,
+      "exclusions": {
+        "absent": 68
+      }
+    }
+  ]
+}

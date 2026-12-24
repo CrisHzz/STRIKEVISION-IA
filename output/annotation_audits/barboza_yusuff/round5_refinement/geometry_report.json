@@ -1,0 +1,273 @@
+{
+  "source_revision": 11,
+  "pose_path": "data/processed/poses_direct_actions/edson_barboza_vs_sodiq_yusuff_ufc_vegas_81__XCBnO1MZWVs__round5/pose.jsonl",
+  "pose_sha256": "71ce9e37b08d4df2c8f26869e706adf6f4c15a32b93817350ede0606c1b2d1b8",
+  "identity_decisions_sha256": "a4ff9ef45046cd3275c581e91ffe5b72d5b010dbf741ebdb53aa0b4efd110088",
+  "joint_exclusions_sha256": "72d3ee5d0d87cdf6b4d33088bd6ad4a8a6c2a90fec5021d933e7c11ce9755a93",
+  "actions": 9,
+  "audited_context_frames": 239,
+  "decision_record_frames": 239,
+  "required_context_frames": 239,
+  "unreviewed_context_frames": 0,
+  "unreviewed_identity_decisions": 0,
+  "identity_audit_complete": true,
+  "training_ready": false,
+  "identity_decisions_complete": true,
+  "identity_visual_review_complete": true,
+  "verified_anchor_frames_by_fighter": {
+    "edson_barboza": 203,
+    "sodiq_yusuff": 217
+  },
+  "identity_status_counts_by_fighter": {
+    "edson_barboza": {
+      "verified": 203,
+      "wrong_person": 23,
+      "absent": 11,
+      "duplicate": 2
+    },
+    "sodiq_yusuff": {
+      "verified": 217,
+      "wrong_person": 13,
+      "absent": 9
+    }
+  },
+  "valid_action_context_identity_slots": 578,
+  "identity_verified_action_context_pairs": 487,
+  "identity_unverified_action_context_pairs": 91,
+  "unresolved_identity_decisions": 0,
+  "fully_linked_action_windows": 2,
+  "joint_names": [
+    "nose",
+    "left_eye",
+    "right_eye",
+    "left_ear",
+    "right_ear",
+    "left_shoulder",
+    "right_shoulder",
+    "left_elbow",
+    "right_elbow",
+    "left_wrist",
+    "right_wrist",
+    "left_hip",
+    "right_hip",
+    "left_knee",
+    "right_knee",
+    "left_ankle",
+    "right_ankle"
+  ],
+  "axes": [
+    "action",
+    "context_frame",
+    "actor_then_opponent",
+    "joint"
+  ],
+  "coordinate_units": "original_video_pixels",
+  "results": [
+    {
+      "action_id": "1f660b4301bf4ab584f11b21df8fb170",
+      "label": "punch_head",
+      "fighter": "sodiq_yusuff",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 8,
+      "actor_event_frames": 13,
+      "opponent_verified_event_frames": 13,
+      "opponent_event_frames": 13,
+      "actor_joint_coverage": 0.4253393665158371,
+      "opponent_joint_coverage": 0.7737556561085973,
+      "exclusions": {
+        "joint_missing_or_low_confidence": 181,
+        "joint_implausible_segment": 2,
+        "joint_visual_exclusion": 50,
+        "joint_outside_geometry": 44,
+        "joint_temporal_jump": 1,
+        "wrong_person": 8,
+        "absent": 4,
+        "pose_invalid": 2
+      }
+    },
+    {
+      "action_id": "294cbc04e3de4ebc9c614b81b82a0dc7",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 10,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 2,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.6588235294117647,
+      "opponent_joint_coverage": 0.07058823529411765,
+      "exclusions": {
+        "joint_outside_geometry": 26,
+        "joint_missing_or_low_confidence": 127,
+        "joint_implausible_segment": 6,
+        "joint_visual_exclusion": 79,
+        "joint_temporal_jump": 1,
+        "wrong_person": 12,
+        "absent": 7,
+        "pose_invalid": 3
+      }
+    },
+    {
+      "action_id": "3bc8051704f04e4c8414bab58c708105",
+      "label": "punch_head",
+      "fighter": "sodiq_yusuff",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 2,
+      "actor_event_frames": 6,
+      "opponent_verified_event_frames": 6,
+      "opponent_event_frames": 6,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.5784313725490197,
+      "exclusions": {
+        "joint_missing_or_low_confidence": 74,
+        "joint_implausible_segment": 6,
+        "joint_visual_exclusion": 93,
+        "joint_outside_geometry": 16,
+        "wrong_person": 14,
+        "joint_temporal_jump": 1,
+        "absent": 7,
+        "pose_invalid": 6
+      }
+    },
+    {
+      "action_id": "c81a6217c1884ca0afb4ee9109cb5416",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 2,
+      "actor_event_frames": 14,
+      "opponent_verified_event_frames": 13,
+      "opponent_event_frames": 14,
+      "actor_joint_coverage": 0.0,
+      "opponent_joint_coverage": 0.5798319327731093,
+      "exclusions": {
+        "pose_invalid": 9,
+        "joint_visual_exclusion": 32,
+        "joint_missing_or_low_confidence": 162,
+        "joint_implausible_segment": 2,
+        "wrong_person": 17,
+        "joint_temporal_jump": 1,
+        "absent": 8,
+        "duplicate": 2
+      }
+    },
+    {
+      "action_id": "027809b2d0da45c782740d514e7d0e42",
+      "label": "kick_body",
+      "fighter": "edson_barboza",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 9,
+      "actor_event_frames": 9,
+      "opponent_verified_event_frames": 9,
+      "opponent_event_frames": 9,
+      "actor_joint_coverage": 0.8823529411764706,
+      "opponent_joint_coverage": 0.6339869281045751,
+      "exclusions": {
+        "joint_implausible_segment": 0,
+        "joint_visual_exclusion": 11,
+        "pose_invalid": 6,
+        "joint_missing_or_low_confidence": 174,
+        "joint_temporal_jump": 0,
+        "joint_outside_geometry": 3,
+        "wrong_person": 7
+      }
+    },
+    {
+      "action_id": "9421744d08b449aea7bf6315210ad0c7",
+      "label": "punch_head",
+      "fighter": "sodiq_yusuff",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": true,
+      "actor_verified_event_frames": 10,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 10,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.7235294117647059,
+      "opponent_joint_coverage": 0.9764705882352941,
+      "exclusions": {
+        "joint_missing_or_low_confidence": 139,
+        "joint_implausible_segment": 0,
+        "joint_visual_exclusion": 0,
+        "joint_temporal_jump": 0,
+        "joint_outside_geometry": 11
+      }
+    },
+    {
+      "action_id": "6343dc75c26c469ab99b6212ee09ce54",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": true,
+      "actor_verified_event_frames": 10,
+      "actor_event_frames": 10,
+      "opponent_verified_event_frames": 10,
+      "opponent_event_frames": 10,
+      "actor_joint_coverage": 0.5235294117647059,
+      "opponent_joint_coverage": 0.7823529411764706,
+      "exclusions": {
+        "joint_outside_geometry": 59,
+        "joint_missing_or_low_confidence": 224,
+        "joint_implausible_segment": 4,
+        "joint_visual_exclusion": 77,
+        "joint_temporal_jump": 10
+      }
+    },
+    {
+      "action_id": "3fbccbe47d854400a4ec60ed40745e61",
+      "label": "kick_head",
+      "fighter": "edson_barboza",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 26,
+      "actor_event_frames": 26,
+      "opponent_verified_event_frames": 24,
+      "opponent_event_frames": 26,
+      "actor_joint_coverage": 0.746606334841629,
+      "opponent_joint_coverage": 0.8438914027149321,
+      "exclusions": {
+        "joint_missing_or_low_confidence": 89,
+        "joint_implausible_segment": 0,
+        "joint_visual_exclusion": 37,
+        "joint_temporal_jump": 5,
+        "joint_outside_geometry": 84,
+        "absent": 2,
+        "pose_invalid": 3
+      }
+    },
+    {
+      "action_id": "f0952d3f09424dc2ab80540dbf734837",
+      "label": "punch_head",
+      "fighter": "edson_barboza",
+      "identity_audit_complete": true,
+      "decision_records_present": true,
+      "identity_review_window_fully_linked": false,
+      "actor_verified_event_frames": 10,
+      "actor_event_frames": 11,
+      "opponent_verified_event_frames": 11,
+      "opponent_event_frames": 11,
+      "actor_joint_coverage": 0.5882352941176471,
+      "opponent_joint_coverage": 0.8449197860962567,
+      "exclusions": {
+        "joint_missing_or_low_confidence": 192,
+        "joint_implausible_segment": 0,
+        "joint_visual_exclusion": 20,
+        "joint_temporal_jump": 0,
+        "joint_outside_geometry": 23,
+        "absent": 3
+      }
+    }
+  ]
+}
