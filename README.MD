@@ -1,64 +1,114 @@
 # StrikeVision
 
-StrikeVision es un proyecto preliminar de computer vision y machine learning enfocado en analizar rounds de peleas de MMA/UFC desde el striking.
+StrikeVision es un sistema modular de computer vision y deep learning supervisado para analizar el **striking** de peleas de MMA/UFC a partir de video de rounds completos.
 
-La idea principal es permitir cargar un video de un round y devolver el mismo video anotado con tracking de los dos peleadores, el referee y eventos de golpe como jabs, crosses, hooks, uppercuts, low kicks, body kicks y head kicks.
+El pipeline detecta y rastrea a los dos peleadores (excluyendo al referee), estima su pose y clasifica temporalmente cada golpe. El objetivo final es devolver el round anotado con eventos de golpe y métricas por peleador.
 
-El proyecto busca construir un sistema modular que combine deteccion de personas, tracking, pose estimation, clasificacion temporal de acciones y MLOps para versionar datos, experimentos y modelos.
+Alcance actual: solo striking. Grappling, clinch prolongado, control en piso y análisis completo de peleas están fuera de alcance por ahora.
 
-Por ahora el alcance esta cerrado a striking. Grappling, clinch prolongado, control en piso y analisis completo de peleas quedan fuera de la primera version.
+## Estado actual del proyecto
+
+El proyecto pasó de un prototipo de detección binaria de golpes a un flujo completo de **reconocimiento de acciones sobre pose** con anotación asistida por agentes de IA y refinamiento auditado.
+
+| Pieza | Estado |
+| --- | --- |
+| Detección + tracking de peleadores | `PersonDetector` UFC (YOLO-seg + ByteTrack), excluye referee |
+| Pose estimation | Pipeline por peleador sobre los tracks, ver sección *Pose estimation* |
+| Clasificador de acciones | `TCN` temporal sobre pose, 6 clases: `punch_head`, `punch_body`, `kick_leg`, `kick_body`, `kick_head`, `other_strike` |
+| Modelo en producción candidata | **`v5`** (`production_candidate`) |
+| Anotación | Directa sobre video completo, con auditoría de identidad y de articulaciones (`action_strikes_direct_v1`) |
+| Siguiente etapa | Entrenar `v6-alpha` y ejecutar el plan de mejora ([`docs/plan-finetuning.md`](docs/plan-finetuning.md)) |
+
+### Métricas de `v5`
+
+Promedio de 3 folds (detalle en [`docs/MODEL_REGISTRY.md`](docs/MODEL_REGISTRY.md)):
+
+- `primary_macro_f1`: `0.3634`
+- `all_class_macro_f1`: `0.3064`
+- `primary_macro_AP`: `0.2816`
+- `punch_head` F1 en fold 0: `0.5915`
+
+El registro oficial de versiones (`v2` a `v5`) está en [`configs/models/model_registry.json`](configs/models/model_registry.json).
+
+## Flujo de datos y anotación
+
+Desde `v5` la anotación ya no es manual por ventanas: se hace sobre el round completo en varias pasadas.
+
+```text
+Video de round (data/splits)
+  -> hojas 4x4 de 16 cuadros consecutivos (scripts/annotation/extract_direct_review_sheets.py)
+  -> anotación directa RGB de acciones            -> data/annotations/action_strikes_direct_v1/<pelea>__round<N>.json
+  -> pose por peleador                            -> data/processed/poses_direct_actions/<pelea>__round<N>
+  -> refinamiento v4:
+       auditoría visual de identidad              -> identity_decisions.json
+       auditoría de articulaciones (Pass 1 + detalle) -> joint_exclusions.json
+       máscaras de geometría                      -> geometry_masks.npz
+       validación                                 -> v4_validation.json / v4_validation_masked_context.json
+  -> entrenamiento con supervisión enmascarada (src/ufc_tracker/action_recognition/dataset.py)
+```
+
+Cada acción queda en uno de dos niveles: utilizable en **modo estricto** (identidad y articulaciones verificadas) o utilizable bajo **supervisión enmascarada** (se enmascaran las articulaciones dudosas y el contexto no verificado).
+
+Cada round refinado genera un reporte en `output/reports/direct_actions/<pelea>/`, y cada pelea completa su `consolidado.md`.
+
+Documentos de referencia:
+
+- [`docs/STRIKE-ANNOTATION-CONTRACT.md`](docs/STRIKE-ANNOTATION-CONTRACT.md): formato de las anotaciones.
+- [`docs/Plan de refinamiento post Autoanotacion.md`](docs/Plan%20de%20refinamiento%20post%20Autoanotacion.md): flujo de refinamiento.
+- [`docs/PLAN-ANOTACION-DIRECTA-FIGHTS-REMAINING-MIXED.md`](docs/PLAN-ANOTACION-DIRECTA-FIGHTS-REMAINING-MIXED.md): cola de peleas por anotar.
+- [`docs/PROMPT-AGENTE-STRIKEVISION.md`](docs/PROMPT-AGENTE-STRIKEVISION.md): prompt del agente de anotación.
+
+## Estructura del repositorio
+
+```text
+src/ufc_tracker/
+  action_recognition/   dataset, features, modelos TCN, entrenamiento, inferencia, métricas
+  annotations/          contratos y utilidades de anotación directa
+  detection/            detector de personas
+  tracking/             tracking y exportación de tracks de peleadores
+  pose/                 estimación de pose
+  ml/                   registro de modelos
+  strike/               detector binario strike/no-strike (etapa anterior)
+  ui/                   apps Gradio y Streamlit
+  services/             servicios compartidos de la UI
+scripts/
+  annotation/           extracción de hojas, refinamiento v4, máscaras, validación
+  data/                 manifiestos de splits, descarga y corte de video
+  ml/                   pose pipeline, entrenamiento e inferencia, comparación de candidatos
+configs/                datasets, entrenamiento y registro de modelos (v1 a v5)
+data/                   splits (DVC), anotaciones, metadata, poses procesadas
+docs/                   planes, contrato de anotación y registro de modelos
+tests/                  pruebas
+```
 
 ## Laboratorio web local
 
-El proyecto incluye dos páginas locales para subir un round y probar progresivamente el pipeline:
+El proyecto incluye apps locales para probar el pipeline:
 
-- **Gradio**: interfaz principal para experimentación con video y modelos ML.
-- **Streamlit**: alternativa para dashboards, métricas y exploración de resultados.
-
-Actualmente implementan inspección de metadata y el Pipeline visual V0, que lee, anota y reconstruye
-el video. Detection, tracking, pose y clasificación se conectarán progresivamente al mismo servicio
-compartido.
-
-Ejecutar Gradio:
+- **Gradio**: interfaz principal para video y modelos. Incluye la app de inferencia de acciones y las apps de anotación en `src/ufc_tracker/ui/`.
+- **Streamlit**: alternativa para dashboards y exploración de resultados.
 
 ```powershell
 conda activate strikevision
 python -m ufc_tracker.ui.gradio_app
-```
-
-Ejecutar Streamlit:
-
-```powershell
-conda activate strikevision
 streamlit run src/ufc_tracker/ui/streamlit_app.py
 ```
 
-Para probar el clasificador actual, consulta
-[`docs/STRIKE-GRADIO-TESTER.md`](docs/STRIKE-GRADIO-TESTER.md).
+Para probar el clasificador consulta [`docs/STRIKE-GRADIO-TESTER.md`](docs/STRIKE-GRADIO-TESTER.md).
 
 ## Pose estimation
 
-La etapa de pose usa **MediaPipe Pose Landmarker** sobre los crops generados por el
-`PersonDetector@production` existente. El detector YOLO-seg + ByteTrack identifica los
-peleadores y excluye al referee; MediaPipe agrega hombros, codos, muñecas, caderas,
-rodillas y tobillos en coordenadas del frame original.
-
-Flujo:
+La pose se estima por peleador sobre los tracks del `PersonDetector` (YOLO-seg + ByteTrack), en coordenadas del frame original.
 
 ```text
 Round de video
   -> PersonDetector UFC + ByteTrack
   -> fragmentos fighter_track_<id>
-  -> MediaPipe Pose Landmarker
+  -> estimador de pose
   -> tracking.jsonl + pose.jsonl + pose_preview.mp4 + métricas
 ```
 
-El notebook de desarrollo es
-[`notebooks/pose-estimation/pose-estimation.ipynb`](notebooks/pose-estimation/pose-estimation.ipynb).
-Permite seleccionar cualquier round desde `splits_manifest.csv`, ejecutar primero 300 frames,
-inspeccionar métricas y después procesar el round completo.
-
-Ejecutar el pipeline genérico desde PowerShell:
+Pipeline genérico:
 
 ```powershell
 conda activate strikevision
@@ -74,155 +124,71 @@ python scripts/ml/run_pose_pipeline.py `
   --video "data/splits/<categoria>/<round>.mp4"
 ```
 
-Por defecto los artefactos se guardan en:
+Artefactos por defecto en `data/processed/poses/<video_stem>/`: `tracking.jsonl`, `pose.jsonl`, `pose_preview.mp4`, `pose_metrics.json`, `run_metadata.json`. Para las anotaciones directas se usa la configuración `configs/app/pose_pipeline_direct_actions.yaml` y la salida va a `data/processed/poses_direct_actions/`.
 
-```text
-data/processed/poses/<video_stem>/
-  tracking.jsonl
-  pose.jsonl
-  pose_preview.mp4
-  pose_metrics.json
-  run_metadata.json
-```
+Métricas principales: `pose_coverage`, `required_keypoint_availability`, `required_keypoint_temporal_continuity` y `mean_inference_ms_per_visible_frame`.
 
-Interpretación de métricas:
+## Entrenamiento y modelos
 
-- `pose_coverage`: proporción de observaciones visibles con al menos cuatro keypoints esenciales.
-- `required_keypoint_availability`: disponibilidad individual de muñecas, codos, rodillas y tobillos.
-- `required_keypoint_temporal_continuity`: continuidad de cada articulación entre frames consecutivos.
-- `mean_inference_ms_per_visible_frame`: latencia media de pose por peleador visible.
+Las configuraciones viven en `configs/models/`: `action_recognition_v<N>.yaml` (dataset) y `action_training_v<N>.yaml` (entrenamiento), de `v1` a `v5`. Los checkpoints se registran en `configs/models/model_registry.json` con su hash y métricas.
 
-Después de revisar el preview, el resultado puede versionarse directamente con DVC:
+Scripts útiles en `scripts/ml/`:
 
-```powershell
-python scripts/ml/run_pose_pipeline.py `
-  --video "data/splits/<categoria>/<round>.mp4" `
-  --dvc-add
-```
+- `run_action_recognition.py`: entrenamiento y evaluación.
+- `prepare_action_recognition_dataset.py`: construcción del dataset.
+- `compare_action_candidates.py` y `summarize_action_tournament.py`: comparación de candidatos.
+- `run_action_inference_app.py`: app de inferencia.
 
-El script crea un puntero en `data/metadata/pose_<video_stem>.dvc`. Git guarda el puntero,
-la configuración y el código; DVC guarda los JSONL, métricas y video derivados.
+Plan de mejora vigente ([`docs/plan-finetuning.md`](docs/plan-finetuning.md)): cerrar la brecha de negativos, features biomecánicas, modernización de entrenamiento y arquitectura temporal, fusión pose + RGB y rediseño de `other_strike`.
 
 ## Entorno de desarrollo
 
-El entorno principal del proyecto esta definido con Conda + pip y esta limitado al
-pipeline local que se usa actualmente:
+Hay dos entornos Conda independientes:
 
-- `environment.yml`: crea el entorno `strikevision` con Python 3.11, pip, ffmpeg, git y graphviz.
-- `requirements.txt`: instala computer vision, ML clasico, MLflow, DVC, interfaces locales y testing.
-- `requirements-azure.txt`: agrega Azure Blob Storage y Azure Machine Learning solo al preparar el despliegue.
-
-### Crear el entorno Conda
-
-Primero instala Miniconda, Anaconda o Miniforge. Luego, desde la raiz del proyecto:
+- `environment.yml` crea `strikevision`: pose, anotación, interfaces locales, MLflow y DVC.
+- `environment-strike-ml.yml` crea `strikevision_ML`: entrenamiento e inferencia de acciones (`requirements-strike-ml.txt`, `torch` CPU). No lo mezcles con el entorno de pose y anotación.
 
 ```powershell
 conda env create -f environment.yml
 conda activate strikevision
-python -m pip check
-```
-
-Si ya existe el entorno y quieres actualizarlo:
-
-```powershell
-conda env update -f environment.yml --prune
-conda activate strikevision
-python -m pip check
-```
-
-### Instalar el paquete del proyecto
-
-El codigo fuente vive en `src/ufc_tracker` y se instala en modo editable para que los imports (`from ufc_tracker... import ...`) funcionen desde scripts, notebooks y tests:
-
-```powershell
 python -m pip install -e .
+python -m pip check
 ```
-
-Esto se hace una sola vez por entorno. Si creas el entorno Conda de nuevo, vuelve a ejecutarlo.
-
-### Verificar librerias principales
 
 ```powershell
-python -c "import cv2; print('OpenCV:', cv2.__version__)"
-python -c "import sklearn; print('scikit-learn:', sklearn.__version__)"
-python -c "import mlflow; print('MLflow:', mlflow.__version__)"
-python -c "import dvc.version; print('DVC:', dvc.version.__version__)"
+conda env create -f environment-strike-ml.yml
+conda activate strikevision_ML
 ```
 
-### Relacion con DVC, MLflow y Azure
+El paquete `src/ufc_tracker` se instala en modo editable para que funcionen los imports desde scripts, notebooks y tests. Si recreas el entorno, vuelve a ejecutar `python -m pip install -e .`.
 
-Uso esperado:
+## Versionado de datos con DVC
 
-```text
-DVC -> versionar videos, rounds, features y datasets.
-MLflow -> registrar experimentos, metricas, parametros y modelos.
-Azure Blob Storage -> remote futuro de DVC.
-Azure ML / MLflow -> tracking y model registry futuro.
-```
-
-El entorno local usa DVC/MLflow sin instalar SDK de nube. Cuando llegue el despliegue,
-las integraciones se agregan sobre el mismo entorno:
-
-```powershell
-python -m pip install -r requirements-azure.txt
-```
-
-Asi Azure sigue siendo el destino previsto, pero no aumenta el peso ni la complejidad
-del desarrollo local antes de necesitarlo.
-
-## Versionado local de datos con DVC
-
-Los videos de `data/splits` estan versionados con DVC por categoria de pelea:
-
-```text
-data/splits/aggressive_men.dvc
-data/splits/aggressive_women.dvc
-data/splits/low_kicks_men.dvc
-data/splits/low_kicks_women.dvc
-data/splits/normal_men.dvc
-data/splits/passive_men.dvc
-data/splits/passive_women.dvc
-data/splits/striking_light_grappling_men.dvc
-```
-
-El remote local temporal esta en:
-
-```text
-C:\Users\Cristian\Documents\dvc-remotes\strikevision
-```
+Los videos de `data/splits` están versionados con DVC por categoría (punteros `data/splits/<categoria>.dvc`). El remote local está en `C:\Users\Cristian\Documents\dvc-remotes\strikevision`.
 
 La metadata del dataset se genera con:
 
 ```powershell
-conda activate strikevision
 python scripts/data/build_splits_manifest.py
 ```
 
-Archivos generados:
+Genera `data/metadata/splits_manifest.csv`, `splits_manifest.json` y `splits_summary_by_category.csv`.
 
-```text
-data/metadata/splits_manifest.csv
-data/metadata/splits_manifest.json
-data/metadata/splits_summary_by_category.csv
-```
-
-Estos archivos registran categoria, etiqueta, pelea, round, duracion, FPS, resolucion, codec, tamano, ruta y bandera de calidad de duracion.
-
-Para actualizar DVC despues de agregar o cambiar videos:
+Para versionar videos nuevos:
 
 ```powershell
-conda activate strikevision
 python scripts/data/build_splits_manifest.py
-
-dvc add data/splits/aggressive_men data/splits/aggressive_women data/splits/low_kicks_men data/splits/low_kicks_women data/splits/normal_men data/splits/passive_men data/splits/passive_women data/splits/striking_light_grappling_men
+dvc add data/splits/<categoria>
 dvc push
 ```
 
-Luego guardar en Git solo los punteros y metadata:
+En Git solo van punteros `.dvc` y metadata; los `.mp4` no deben entrar a Git. Las poses procesadas (`data/processed/**`) están en `.gitignore`.
 
-```powershell
-git add .dvc .dvcignore .gitignore data/splits/*.dvc data/splits/.gitignore data/metadata scripts/data/build_splits_manifest.py
-git commit -m "Version dataset splits with DVC"
+Las anotaciones de `data/annotations/action_strikes_direct_v1/` y los artefactos de refinamiento de `output/annotation_audits/<pelea>/` (identidad, exclusiones, máscaras y validación) alimentan el entrenamiento y se versionan en Git. Las imágenes intermedias de auditoría se purgan al cerrar cada round.
+
+## Uso de DVC y MLflow
+
+```text
+DVC -> versionar videos, rounds, features y datasets.
+MLflow -> registrar experimentos, métricas, parámetros y modelos.
 ```
-
-Los `.mp4` no deben entrar a Git. Git guarda punteros `.dvc`; DVC guarda los archivos pesados en el remote local y mas adelante en Azure Blob Storage.
