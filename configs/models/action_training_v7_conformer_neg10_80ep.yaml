@@ -1,0 +1,72 @@
+schema_version: pose_experiment_v1
+dataset_root: data/processed/datasets/action_recognition_v7
+output_root: outputs/action-recognition-v7-conformer-neg10-80ep
+seed: 20261021
+negative_to_positive_ratio: 10.0
+feature_extraction:
+  steps: 32
+  context_seconds: 0.8
+  version: biomechanics_v1
+training:
+  max_epochs: 80
+  patience: 20
+  lr_scheduler: cosine
+  min_lr: 1.0e-05
+runs:
+  v7_conformer_neg10_80ep_fold0:
+    name: conformer
+    compress_biomechanics: false
+    legacy_pose_input: true
+    loss:
+      name: asl
+      gamma_positive: 0.0
+      gamma_negative: 2.0
+      negative_clip: 0.05
+      use_pos_weight: true
+    augmentation:
+      mirror_probability: 0.5
+      jitter_steps: 2
+      speed_range:
+      - 0.85
+      - 1.15
+      joint_dropout: 0.04
+      frame_dropout: 0.03
+      noise_std: 0.005
+  v7_conformer_neg10_80ep_fold1:
+    name: conformer
+    compress_biomechanics: false
+    legacy_pose_input: true
+    loss:
+      name: asl
+      gamma_positive: 0.0
+      gamma_negative: 2.0
+      negative_clip: 0.05
+      use_pos_weight: true
+    augmentation:
+      mirror_probability: 0.5
+      jitter_steps: 2
+      speed_range:
+      - 0.85
+      - 1.15
+      joint_dropout: 0.04
+      frame_dropout: 0.03
+      noise_std: 0.005
+  v7_conformer_neg10_80ep_fold2:
+    name: conformer
+    compress_biomechanics: false
+    legacy_pose_input: true
+    loss:
+      name: asl
+      gamma_positive: 0.0
+      gamma_negative: 2.0
+      negative_clip: 0.05
+      use_pos_weight: true
+    augmentation:
+      mirror_probability: 0.5
+      jitter_steps: 2
+      speed_range:
+      - 0.85
+      - 1.15
+      joint_dropout: 0.04
+      frame_dropout: 0.03
+      noise_std: 0.005

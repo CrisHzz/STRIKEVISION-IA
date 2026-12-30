@@ -4,7 +4,9 @@ import numpy as np
 import torch
 
 from ufc_tracker.action_recognition.metrics import multilabel_metrics, optimize_thresholds
-from ufc_tracker.action_recognition.models import AttentivePoseTCN, CompactSTGCN, PoseTCN, masked_bce_with_logits
+from ufc_tracker.action_recognition.models import (
+    AttentivePoseTCN, CompactSTGCN, PoseConformer, PoseTCN, build_torch_model, masked_bce_with_logits,
+)
 from ufc_tracker.action_recognition.training import _binary_threshold, _evaluate_hierarchical, _hierarchical_loss
 
 
@@ -62,3 +64,50 @@ def test_hierarchical_evaluation_scores_techniques_after_action_gate():
     assert 0.2 < threshold <= 0.8
     assert gated["classes"]["punch_head"]["f1"] == 1
     assert gated["primary_macro_f1"] >= ungated["primary_macro_f1"]
+
+
+def test_conformer_handles_partial_empty_masks_and_variable_lengths():
+    for steps in (8, 32, 48):
+        features = torch.randn((3, steps, 206))
+        mask = torch.ones((3, steps), dtype=torch.bool)
+        mask[1, steps // 2:] = False
+        mask[2, :] = False
+        model = build_torch_model("conformer", 206, 6, channels=16, blocks=2, dropout=0.1)
+        assert isinstance(model, PoseConformer)
+        output = model(features, mask)
+        assert output.shape == (3, 6)
+        assert torch.isfinite(output).all()
+
+
+def test_conformer_backward_and_3d_opponent_mask_invariance():
+    torch.manual_seed(0)
+    features = torch.randn((2, 12, 206))
+    features[:, :, 205] = 0.0
+    mask_3d = torch.ones((2, 12, 2), dtype=torch.bool)
+    mask_3d[0, 6:, 0] = False
+    mask_3d[0, 6:, 1] = False
+    mask_3d[1, :, 1] = False
+
+    model = PoseConformer(206, 6, channels=16, blocks=2, dropout=0.0)
+    model.eval()
+    baseline = model(features, mask_3d)
+    perturbed = features.clone()
+    perturbed[0, 6:, :] = 999.0
+    after = model(perturbed, mask_3d)
+    assert torch.allclose(baseline[0], after[0], atol=1e-5)
+
+    model.train()
+    out = model(features, mask_3d)
+    loss = out.sum()
+    loss.backward()
+    grads = [p.grad for p in model.parameters() if p.requires_grad]
+    assert all(g is not None and torch.isfinite(g).all() for g in grads)
+
+
+def test_conformer_rejects_invalid_hyperparameters():
+    import pytest
+
+    with pytest.raises(ValueError, match="divisible"):
+        PoseConformer(206, 6, channels=18, num_heads=4)
+    with pytest.raises(ValueError, match="odd"):
+        PoseConformer(206, 6, channels=16, num_heads=4, conv_kernel=4)

@@ -43,6 +43,34 @@ def _crop(frame: np.ndarray, bbox: list[float] | tuple[float, ...] | None) -> np
     return frame[top:bottom, left:right]
 
 
+def _interaction_bbox(
+    attacker_bbox: list[float] | tuple[float, ...] | None,
+    opponent_bbox: list[float] | tuple[float, ...] | None,
+    *,
+    max_expansion_factor: float = 2.6,
+) -> tuple[float, float, float, float] | None:
+    """Return attacker+opponent union box capped against far-away/referee outliers."""
+    if attacker_bbox is None:
+        return None
+    ax1, ay1, ax2, ay2 = (float(value) for value in attacker_bbox)
+    if ax2 <= ax1 or ay2 <= ay1:
+        return None
+    if opponent_bbox is None:
+        return (ax1, ay1, ax2, ay2)
+    ox1, oy1, ox2, oy2 = (float(value) for value in opponent_bbox)
+    if ox2 <= ox1 or oy2 <= oy1:
+        return (ax1, ay1, ax2, ay2)
+    ux1, uy1, ux2, uy2 = min(ax1, ox1), min(ay1, oy1), max(ax2, ox2), max(ay2, oy2)
+    aw, ah = ax2 - ax1, ay2 - ay1
+    if (ux2 - ux1) > aw * max_expansion_factor or (uy2 - uy1) > ah * max_expansion_factor:
+        return (ax1, ay1, ax2, ay2)
+    return (ux1, uy1, ux2, uy2)
+
+
+def _opponent_id(attacker_id: str) -> str:
+    return "2" if str(attacker_id) == "1" else "1"
+
+
 def _sampled_indices(
     sample: dict[str, Any], spec: PoseFeatureSpec, steps: int = 13, max_frame_index: int | None = None,
 ) -> np.ndarray:
@@ -53,7 +81,13 @@ def _sampled_indices(
     return np.rint(np.linspace(start, end, steps)).astype(int)
 
 
-def iter_attacker_clips(root: Path, samples: list[dict[str, Any]], spec: PoseFeatureSpec) -> Iterator[tuple[dict[str, Any], torch.Tensor]]:
+def iter_attacker_clips(
+    root: Path,
+    samples: list[dict[str, Any]],
+    spec: PoseFeatureSpec,
+    *,
+    interaction_crop: bool = False,
+) -> Iterator[tuple[dict[str, Any], torch.Tensor]]:
     """Decode each source video sequentially once and retain only requested crops."""
     grouped: dict[str, list[dict[str, Any]]] = {}
     for sample in samples:
@@ -84,8 +118,16 @@ def iter_attacker_clips(root: Path, samples: list[dict[str, Any]], spec: PoseFea
                     break
                 for task_index, position in by_frame.get(frame_index, []):
                     sample, _ = bounded_tasks[task_index]
-                    pose = pose_index.get((frame_index, str(sample["attacker"])))
-                    crop = None if pose is None or not pose.get("visible") else _crop(frame, pose.get("bbox_xyxy"))
+                    attacker_id = str(sample["attacker"])
+                    pose = pose_index.get((frame_index, attacker_id))
+                    if pose is None or not pose.get("visible"):
+                        continue
+                    bbox = pose.get("bbox_xyxy")
+                    if interaction_crop:
+                        opp_pose = pose_index.get((frame_index, _opponent_id(attacker_id)))
+                        opp_bbox = opp_pose.get("bbox_xyxy") if opp_pose is not None and opp_pose.get("visible") else None
+                        bbox = _interaction_bbox(bbox, opp_bbox)
+                    crop = _crop(frame, bbox)
                     if crop is not None:
                         crops[task_index][position] = letterbox(cv2.cvtColor(crop, cv2.COLOR_BGR2RGB))
         finally:
@@ -96,38 +138,64 @@ def iter_attacker_clips(root: Path, samples: list[dict[str, Any]], spec: PoseFea
             yield sample, clip_tensor(frames)  # type: ignore[arg-type]
 
 
-def build_x3d_embeddings(root: Path, samples: list[dict[str, Any]], destination: Path, spec: PoseFeatureSpec, batch_size: int = 2) -> dict[str, Any]:
-    """Cache frozen embeddings; this is extraction only, never X3D fine-tuning."""
+def build_x3d_embeddings(
+    root: Path,
+    samples: list[dict[str, Any]],
+    destination: Path,
+    spec: PoseFeatureSpec,
+    batch_size: int = 2,
+    *,
+    interaction_crop: bool = False,
+) -> dict[str, Any]:
+    """Cache X3D-S embeddings (attacker-only or attacker+opponent interaction crop)."""
     root, destination = Path(root), Path(destination)
+    device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     config = yaml.safe_load((root / "configs/models/strike_x3d_s.yaml").read_text(encoding="utf-8"))
     extractor = config["extractor"]
-    model = build_model(root / extractor["weights_path"], extractor["weights_sha256"]).eval()
+    model = build_model(root / extractor["weights_path"], extractor["weights_sha256"]).to(device).eval()
     selected, vectors, pending_samples, pending_tensors = [], [], [], []
+
     def flush() -> None:
         if not pending_tensors:
             return
         with torch.no_grad():
-            vectors.extend(model.embeddings(torch.stack(pending_tensors)).numpy())
-        selected.extend(pending_samples); pending_samples.clear(); pending_tensors.clear()
-    for sample, tensor in iter_attacker_clips(root, samples, spec):
-        pending_samples.append(sample); pending_tensors.append(tensor)
+            batch = torch.stack(pending_tensors).to(device)
+            vectors.extend(model.embeddings(batch).cpu().numpy())
+        selected.extend(pending_samples)
+        pending_samples.clear()
+        pending_tensors.clear()
+
+    for sample, tensor in iter_attacker_clips(root, samples, spec, interaction_crop=interaction_crop):
+        pending_samples.append(sample)
+        pending_tensors.append(tensor)
         if len(pending_tensors) >= batch_size:
             flush()
     flush()
     if not selected:
-        raise ValueError("No RGB clips had a complete attacker crop")
+        raise ValueError("No RGB clips had a complete crop")
     destination.parent.mkdir(parents=True, exist_ok=True)
     temporary = destination.with_suffix(destination.suffix + ".tmp")
     try:
         with temporary.open("wb") as stream:
-            np.savez_compressed(stream, embeddings=np.asarray(vectors, dtype=np.float32),
-                                target=np.asarray([sample["target"] for sample in selected], dtype=np.float32),
-                                target_mask=np.asarray([sample["target_mask"] for sample in selected], dtype=bool))
+            np.savez_compressed(
+                stream,
+                embeddings=np.asarray(vectors, dtype=np.float32),
+                target=np.asarray([sample["target"] for sample in selected], dtype=np.float32),
+                target_mask=np.asarray([sample["target_mask"] for sample in selected], dtype=bool),
+            )
         temporary.replace(destination)
     finally:
         temporary.unlink(missing_ok=True)
-    metadata = {"schema_version": "action_x3d_embeddings_v1", "sample_ids": [sample["sample_id"] for sample in selected],
-                "requested_samples": len(samples), "embedded_samples": len(selected), "feature_spec": spec.__dict__,
-                "embedding_dim": int(np.asarray(vectors).shape[1]), "batch_size": batch_size}
+    metadata = {
+        "schema_version": "action_x3d_embeddings_v2" if interaction_crop else "action_x3d_embeddings_v1",
+        "crop_mode": "interaction_union" if interaction_crop else "attacker_only",
+        "device": str(device),
+        "sample_ids": [sample["sample_id"] for sample in selected],
+        "requested_samples": len(samples),
+        "embedded_samples": len(selected),
+        "feature_spec": spec.__dict__,
+        "embedding_dim": int(np.asarray(vectors).shape[1]),
+        "batch_size": batch_size,
+    }
     destination.with_suffix(".json").write_text(json.dumps(metadata, indent=2), encoding="utf-8")
     return metadata

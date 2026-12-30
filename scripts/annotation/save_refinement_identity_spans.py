@@ -126,7 +126,7 @@ def commit(round_number, ranges, fight='i', replace_unresolved=False, replace_re
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--round', type=int, choices=range(1, 6), required=True)
-    parser.add_argument('--fight', choices=('i', 'ii', 'bh', 'bf', 'bf2', 'by', 'cd', 'ci', 'hr', 'fd', 'th', 'db2', 'sj', 'jk'), default='i')
+    parser.add_argument('--fight', choices=('i', 'ii', 'bh', 'bf', 'bf2', 'by', 'cd', 'ci', 'hr', 'fd', 'th', 'db2', 'sj', 'jk', 'ns2'), default='i')
     parser.add_argument(
         '--replace-unresolved', action='store_true',
         help='replace only generated not-individually-reviewed placeholders with inspected decisions',

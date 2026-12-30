@@ -1,0 +1,36 @@
+schema_version: pose_experiment_v1
+dataset_root: data/processed/datasets/action_recognition_v6_alpha
+output_root: outputs/action-recognition-v6-m2m3
+seed: 20261021
+negative_to_positive_ratio: 2.0
+feature_extraction:
+  steps: 32
+  context_seconds: 0.8
+  version: biomechanics_v1
+training:
+  max_epochs: 50
+  patience: 6
+runs:
+  v6_m2_tcn:
+    name: tcn
+    compress_biomechanics: true
+  v6_m2m3_attentive_tcn: &attentive_run
+    name: attentive_tcn
+    compress_biomechanics: true
+    loss:
+      name: asl
+      gamma_positive: 0.0
+      gamma_negative: 2.0
+      negative_clip: 0.05
+      use_pos_weight: true
+    augmentation:
+      mirror_probability: 0.5
+      jitter_steps: 2
+      speed_range: [0.85, 1.15]
+      joint_dropout: 0.04
+      frame_dropout: 0.03
+      noise_std: 0.005
+  v6_m3_attentive_tcn:
+    <<: *attentive_run
+    compress_biomechanics: false
+    legacy_pose_input: true

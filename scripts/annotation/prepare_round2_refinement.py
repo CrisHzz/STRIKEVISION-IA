@@ -35,10 +35,12 @@ BASE_TH = ROOT / 'output/annotation_audits/thompson_holland'
 BASE_DB2 = ROOT / 'output/annotation_audits/dillashaw_barao_ii'
 BASE_SJ = ROOT / 'output/annotation_audits/shevchenko_joanna'
 BASE_JK = ROOT / 'output/annotation_audits/joanna_kowalkiewicz'
+BASE_NS2 = ROOT / 'output/annotation_audits/nunes_shevchenko_2'
 STEM_TH = 'stephen_thompson_vs_kevin_holland_ufc_orlando__9yv28rKSYpY'
 STEM_DB2 = 'tj_dillashaw_vs_renan_barao_ii_ufc_on_fox_16__Z1EQ3DkkswE'
 STEM_SJ = 'valentina_shevchenko_vs_joanna_jedrzejczyk_ufc_231__prqYZSDpZIA'
 STEM_JK = 'joanna_jedrzejczyk_vs_karolina_kowalkiewicz_ufc_205__cvpzcWDjSrc'
+STEM_NS2 = 'nunes_shevchenko_2__nunes_vs_shevchenko_2__passive_women'
 FIGHT_FIGHTERS = {
     'i': ('Max Holloway', 'Alexander Volkanovski'),
     'ii': ('Max Holloway', 'Alexander Volkanovski'),
@@ -54,6 +56,7 @@ FIGHT_FIGHTERS = {
     'db2': ('tj_dillashaw', 'renan_barao'),
     'sj': ('valentina_shevchenko', 'joanna_jedrzejczyk'),
     'jk': ('joanna_jedrzejczyk', 'karolina_kowalkiewicz'),
+    'ns2': ('amanda_nunes', 'valentina_shevchenko'),
 }
 EDGES = (
     ('left_shoulder', 'right_shoulder'), ('left_hip', 'right_hip'),
@@ -182,6 +185,14 @@ def round_paths(round_number, fight='i'):
             ROOT / 'data/processed/poses_direct_actions' / stem,
             BASE_JK / f'{round_name}_all_frames',
             BASE_JK / f'{round_name}_refinement',
+            ROOT / 'data/annotations/action_strikes_direct_v1' / f'{stem}.json',
+        )
+    if fight == 'ns2':
+        stem = f'{STEM_NS2}_{round_name}'
+        return (
+            ROOT / 'data/processed/poses_direct_actions' / stem,
+            BASE_NS2 / f'{round_name}_all_frames',
+            BASE_NS2 / f'{round_name}_refinement',
             ROOT / 'data/annotations/action_strikes_direct_v1' / f'{stem}.json',
         )
     if fight != 'i':
@@ -354,7 +365,7 @@ def main(inventory_only=False, round_number=2, fight='i'):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--round', type=int, choices=range(1, 6), default=2)
-    parser.add_argument('--fight', choices=('i', 'ii', 'bh', 'bf', 'bf2', 'by', 'cd', 'ci', 'hr', 'fd', 'th', 'db2', 'sj', 'jk'), default='i')
+    parser.add_argument('--fight', choices=('i', 'ii', 'bh', 'bf', 'bf2', 'by', 'cd', 'ci', 'hr', 'fd', 'th', 'db2', 'sj', 'jk', 'ns2'), default='i')
     parser.add_argument('--inventory-only', action='store_true')
     args = parser.parse_args()
     main(args.inventory_only, args.round, args.fight)

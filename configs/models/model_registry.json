@@ -1,9 +1,12 @@
 {
   "schema_version": "strikevision_action_model_registry_v1",
   "model_family": "ActionRecognitionTCN",
-  "updated_at": "2026-11-20",
+  "updated_at": "2026-12-27",
   "benchmark_validation_fold0": {
-    "validation_fights": ["aldo_font", "fiziev_bahamondes"],
+    "validation_fights": [
+      "aldo_font",
+      "fiziev_bahamondes"
+    ],
     "validation_samples": 1149,
     "class_support": {
       "punch_head": 270,
@@ -59,7 +62,7 @@
       "validation_samples_fold0": 1149,
       "metrics_fold0": {
         "primary_macro_f1": 0.3528,
-        "all_class_macro_f1": 0.2940,
+        "all_class_macro_f1": 0.294,
         "primary_macro_average_precision": 0.2784,
         "per_class_f1": {
           "punch_head": 0.5714,
@@ -110,7 +113,7 @@
       "metrics_fold0": {
         "primary_macro_f1": 0.3651,
         "all_class_macro_f1": 0.3043,
-        "primary_macro_average_precision": 0.2550,
+        "primary_macro_average_precision": 0.255,
         "per_class_f1": {
           "punch_head": 0.5929,
           "punch_body": 0.2549,
@@ -127,7 +130,7 @@
     {
       "version": "v5",
       "run_id": "tcn-v4-vh1-and-vh2-all-classes-fold0..2",
-      "stage": "production_candidate",
+      "stage": "archived",
       "annotation_methodology": "ai_agent_assisted_direct_v1_multipass_identity_and_joint_audit",
       "dataset_config": "configs/models/action_recognition_v5.yaml",
       "train_samples_by_fold": {
@@ -148,7 +151,7 @@
           "punch_head": 0.5915,
           "punch_body": 0.3867,
           "kick_leg": 0.4035,
-          "kick_body": 0.2080,
+          "kick_body": 0.208,
           "kick_head": 0.3182,
           "other_strike": 0.0367
         },
@@ -158,7 +161,7 @@
           "kick_leg": 0.3142,
           "kick_body": 0.1165,
           "kick_head": 0.1865,
-          "other_strike": 0.0130
+          "other_strike": 0.013
         }
       },
       "metrics_mean_3_folds": {
@@ -166,8 +169,8 @@
         "all_class_macro_f1": 0.3064,
         "primary_macro_average_precision": 0.2816,
         "per_class_f1": {
-          "punch_head": 0.5890,
-          "punch_body": 0.2570,
+          "punch_head": 0.589,
+          "punch_body": 0.257,
           "kick_leg": 0.4147,
           "kick_body": 0.2925,
           "kick_head": 0.2638,
@@ -188,10 +191,756 @@
         "fold2": {
           "checkpoint_sha256_prefix": "b6d7233865b4",
           "report_sha256_prefix": "5fd10a38723e",
-          "primary_macro_f1": 0.3450
+          "primary_macro_f1": 0.345
         }
       },
       "notes": "Combina corpus base + VH-I (770) + VH-II (862) en todas las 6 clases. Mejor primary_macro_f1 (0.3816) y primary_macro_AP (0.3033) en Fold 0, validado por primera vez en los 3 folds."
+    },
+    {
+      "version": "v6-alpha-night",
+      "run_id": "v6_m3_attentive_tcn_hardneg_fold0..2",
+      "stage": "archived",
+      "annotation_methodology": "direct_v1_plus_ns2_r1_plus_mined_hard_no_strike_3872_attentive_tcn_asl",
+      "dataset_config": "configs/models/action_recognition_v6.yaml",
+      "training_config": "configs/models/action_training_v6_m3_hardneg.yaml",
+      "train_samples_by_fold": {
+        "fold0": 14380,
+        "fold1": 13819,
+        "fold2": 14410
+      },
+      "validation_samples_by_fold": {
+        "fold0": 1149,
+        "fold1": 1710,
+        "fold2": 1119
+      },
+      "metrics_fold0": {
+        "primary_macro_f1": 0.4659,
+        "all_class_macro_f1": 0.4027,
+        "primary_macro_average_precision": 0.3781,
+        "per_class_f1": {
+          "punch_head": 0.6443,
+          "punch_body": 0.349,
+          "kick_leg": 0.4706,
+          "kick_body": 0.4156,
+          "kick_head": 0.45,
+          "other_strike": 0.087
+        },
+        "per_class_ap": {
+          "punch_head": 0.6405,
+          "punch_body": 0.2429,
+          "kick_leg": 0.3272,
+          "kick_body": 0.311,
+          "kick_head": 0.3691,
+          "other_strike": 0.0416
+        }
+      },
+      "metrics_mean_3_folds": {
+        "primary_macro_f1": 0.4513,
+        "all_class_macro_f1": 0.389,
+        "primary_macro_average_precision": 0.3545,
+        "per_class_f1": {
+          "punch_head": 0.6124,
+          "punch_body": 0.2541,
+          "kick_leg": 0.5118,
+          "kick_body": 0.4362,
+          "kick_head": 0.4418,
+          "other_strike": 0.0775
+        }
+      },
+      "folds": {
+        "fold0": {
+          "checkpoint_sha256_prefix": "446c4c45ec5c",
+          "report_sha256_prefix": "a59b25880721",
+          "primary_macro_f1": 0.4659,
+          "all_class_macro_f1": 0.4027,
+          "primary_macro_average_precision": 0.3781
+        },
+        "fold1": {
+          "checkpoint_sha256_prefix": "3caf6cc2a72f",
+          "report_sha256_prefix": "0ed5a08a1f14",
+          "primary_macro_f1": 0.4435,
+          "all_class_macro_f1": 0.3717,
+          "primary_macro_average_precision": 0.339
+        },
+        "fold2": {
+          "checkpoint_sha256_prefix": "6acb36e79808",
+          "report_sha256_prefix": "612935d7b709",
+          "primary_macro_f1": 0.4444,
+          "all_class_macro_f1": 0.3925,
+          "primary_macro_average_precision": 0.3464
+        }
+      },
+      "metrics_locked_test": {
+        "test_samples": 6951,
+        "test_fights": [
+          "adesanya_pereira_1",
+          "topuria_holloway"
+        ],
+        "primary_macro_average_precision": 0.2038,
+        "primary_macro_f1_oof_thr": 0.2899,
+        "all_class_macro_f1_oof_thr": 0.2415,
+        "primary_macro_f1_oracle_diag": 0.3137,
+        "per_fight_ap": {
+          "adesanya_pereira_1": 0.1851,
+          "topuria_holloway": 0.2529
+        },
+        "report_path": "outputs/action-recognition-v6-test-gate/v5_vs_v6_locked_test.json",
+        "report_sha256_prefix": "cfd0eab4c1c7"
+      },
+      "notes": "PROMOVIDO a production_candidate el 2026-12-27 tras ganar el gate en test fijo (adesanya_pereira_1 + topuria_holloway, n=6,951): AP=0.2038 (+0.0697 vs v5 0.1341, +52%), F1(OOF thr)=0.2899 (+0.1103 vs v5 0.1796, +61%). Supera tambi\u00e9n a v6-x3d-ft-fast-oof (AP=0.1798, F1=0.2489). Snapshot pose-only (AttentivePoseTCN + augmentation + ASL sobre 206 features originales + 3,872 hard no_strike minados + nunes_shevchenko_2 R1)."
+    },
+    {
+      "version": "v6-alpha-night-fusion",
+      "run_id": "v6_alpha_night_fusion_strict_oof_fold0..2",
+      "stage": "staging",
+      "annotation_methodology": "v6_alpha_night_pose_plus_x3ds_interaction_rgb_ap_gated_strict_oof",
+      "dataset_config": "configs/models/action_recognition_v6.yaml",
+      "training_config": "configs/models/action_training_v6_m3_hardneg.yaml",
+      "pose_base_version": "v6-alpha-night",
+      "per_class_alpha": {
+        "punch_head": 0.35,
+        "punch_body": 0.0,
+        "kick_leg": 0.0,
+        "kick_body": 0.0,
+        "kick_head": 0.5,
+        "other_strike": 0.5
+      },
+      "artifacts": {
+        "rgb_probe_pt": "outputs/action-recognition-v6-fusion/v6_alpha_night_fusion_fold0/rgb_probe.pt",
+        "rgb_probe_sha256_prefix": "6fab8229290d",
+        "rgb_embeddings_npz": "outputs/action-recognition-v6-fusion/fold0/x3d_interaction_embeddings.npz",
+        "rgb_embeddings_sha256_prefix": "44504c9d26cc",
+        "oof_validation_report": "outputs/action-recognition-v6-fusion/oof_validation_report.json",
+        "oof_validation_report_sha256_prefix": "6eabfc402da5",
+        "fold0_report": "outputs/action-recognition-v6-fusion/v6_alpha_night_fusion_fold0/report.json",
+        "fold0_report_sha256_prefix": "7b12aab0dcc5",
+        "pose_checkpoints": {
+          "fold0": "outputs/action-recognition-v6-m3-hardneg/v6_m3_attentive_tcn/candidate.pt",
+          "fold1": "outputs/action-recognition-v6-m3-hardneg/v6_m3_attentive_tcn_fold1/candidate.pt",
+          "fold2": "outputs/action-recognition-v6-m3-hardneg/v6_m3_attentive_tcn_fold2/candidate.pt"
+        },
+        "summary_markdown": "output/reports/v6_alpha_night_fusion_oof.md"
+      },
+      "metrics_fold0": {
+        "primary_macro_f1": 0.4865,
+        "all_class_macro_f1": 0.4372,
+        "primary_macro_average_precision": 0.3966,
+        "per_class_f1": {
+          "punch_head": 0.6859,
+          "punch_body": 0.349,
+          "kick_leg": 0.4706,
+          "kick_body": 0.4156,
+          "kick_head": 0.5116,
+          "other_strike": 0.1905
+        },
+        "per_class_ap": {
+          "punch_head": 0.6789,
+          "punch_body": 0.2429,
+          "kick_leg": 0.3272,
+          "kick_body": 0.311,
+          "kick_head": 0.4229,
+          "other_strike": 0.065
+        }
+      },
+      "metrics_mean_3_folds": {
+        "primary_macro_f1": 0.4584,
+        "all_class_macro_f1": 0.3994,
+        "primary_macro_average_precision": 0.3645,
+        "per_class_f1": {
+          "punch_head": 0.6299,
+          "punch_body": 0.2541,
+          "kick_leg": 0.5118,
+          "kick_body": 0.4362,
+          "kick_head": 0.4602,
+          "other_strike": 0.1043
+        },
+        "per_class_ap": {
+          "punch_head": 0.5983,
+          "punch_body": 0.1507,
+          "kick_leg": 0.3822,
+          "kick_body": 0.3431,
+          "kick_head": 0.3484,
+          "other_strike": 0.0354
+        }
+      },
+      "folds": {
+        "fold0": {
+          "rgb_coverage_train": 11701,
+          "rgb_coverage_val": 849,
+          "val_samples": 1149,
+          "primary_macro_f1": 0.4865,
+          "all_class_macro_f1": 0.4372,
+          "primary_macro_average_precision": 0.3966
+        },
+        "fold1": {
+          "rgb_coverage_train": 9386,
+          "rgb_coverage_val": 598,
+          "val_samples": 1710,
+          "primary_macro_f1": 0.4472,
+          "all_class_macro_f1": 0.375,
+          "primary_macro_average_precision": 0.3535
+        },
+        "fold2": {
+          "rgb_coverage_train": 9892,
+          "rgb_coverage_val": 370,
+          "val_samples": 1119,
+          "primary_macro_f1": 0.4416,
+          "all_class_macro_f1": 0.386,
+          "primary_macro_average_precision": 0.3435
+        }
+      },
+      "notes": "Validado out-of-fold en Folds 0, 1 y 2 con pesos strict (punch_head=0.35, kick_head=0.50, other_strike=0.50, resto=0.00). Supera a v6-alpha-night en las 3 m\u00e9tricas globales (+0.0071 primary F1, +0.0104 all-class F1, +0.0100 AP) y supera a v5 por +0.0950 primary_macro_f1. Pendiente gate final en test fijo antes de promover."
+    },
+    {
+      "version": "v6-x3d-ft-fast",
+      "run_id": "v6_x3d_ft_fast_fold0",
+      "stage": "staging",
+      "annotation_methodology": "v6_alpha_night_pose_plus_x3ds_block4_finetuned_fp16_fast_subset_ap_gated",
+      "dataset_config": "configs/models/action_recognition_v6.yaml",
+      "pose_base_version": "v6-alpha-night",
+      "train_clips_rgb_ft": 3660,
+      "val_clips_rgb_ft": 849,
+      "per_class_alpha": {
+        "punch_head": 0.25,
+        "punch_body": 0.0,
+        "kick_leg": 0.15,
+        "kick_body": 0.1,
+        "kick_head": 0.4,
+        "other_strike": 0.6
+      },
+      "artifacts": {
+        "x3d_ft_checkpoint_pt": "outputs/action-recognition-v6-x3d-ft-fast/fold0/x3d_ft_best.pt",
+        "x3d_ft_checkpoint_sha256_prefix": "618cda20a252",
+        "fold0_report": "outputs/action-recognition-v6-x3d-ft-fast/fold0/report.json",
+        "fold0_report_sha256_prefix": "68aa2d68c5fe",
+        "crop_cache_dir": "outputs/action-recognition-v6-x3d-ft-fast/fold0/crop_cache",
+        "summary_markdown": "output/reports/v6_x3d_ft_fast_fold0.md"
+      },
+      "metrics_fold0": {
+        "primary_macro_f1": 0.4931,
+        "all_class_macro_f1": 0.4365,
+        "primary_macro_average_precision": 0.4059,
+        "per_class_f1": {
+          "punch_head": 0.6678,
+          "punch_body": 0.349,
+          "kick_leg": 0.4627,
+          "kick_body": 0.4304,
+          "kick_head": 0.5556,
+          "other_strike": 0.1538
+        },
+        "per_class_ap": {
+          "punch_head": 0.6675,
+          "punch_body": 0.2429,
+          "kick_leg": 0.3308,
+          "kick_body": 0.3468,
+          "kick_head": 0.4418,
+          "other_strike": 0.0792
+        }
+      },
+      "rgb_only_ft_metrics_covered_val": {
+        "primary_macro_f1": 0.3759,
+        "all_class_macro_f1": 0.3549,
+        "primary_macro_average_precision": 0.2668
+      },
+      "notes": "Fine-tuning parcial r\u00e1pido de X3D-S (blocks.4 + head, 3,660 clips balanceados, FP16 AMP en RTX 3060). Nuevo r\u00e9cord en Fold 0: primary_macro_f1=0.4931 (+0.0272 vs v6-alpha-night, +0.0066 vs fusion strict), primary_AP=0.4059 (+0.0278 vs v6-alpha-night). Standalone RGB subi\u00f3 +5.58 pts (0.3201->0.3759). Pendiente validar OOF en Folds 1 y 2 antes de promover."
+    },
+    {
+      "version": "v6-triple-f0",
+      "run_id": "v6_triple_pose_frozen_ft_fold0",
+      "stage": "staging",
+      "annotation_methodology": "triple_ensemble_v6_alpha_night_pose_plus_frozen_x3ds_plus_ft_x3ds_ap_gated",
+      "weights_per_class": {
+        "punch_head": {
+          "pose": 0.6,
+          "frozen_rgb": 0.4,
+          "ft_rgb": 0.0
+        },
+        "punch_body": {
+          "pose": 1.0,
+          "frozen_rgb": 0.0,
+          "ft_rgb": 0.0
+        },
+        "kick_leg": {
+          "pose": 0.8,
+          "frozen_rgb": 0.0,
+          "ft_rgb": 0.2
+        },
+        "kick_body": {
+          "pose": 0.9,
+          "frozen_rgb": 0.0,
+          "ft_rgb": 0.1
+        },
+        "kick_head": {
+          "pose": 0.3,
+          "frozen_rgb": 0.5,
+          "ft_rgb": 0.2
+        },
+        "other_strike": {
+          "pose": 0.3,
+          "frozen_rgb": 0.5,
+          "ft_rgb": 0.2
+        }
+      },
+      "metrics_fold0": {
+        "primary_macro_f1": 0.4893,
+        "all_class_macro_f1": 0.4469,
+        "primary_macro_average_precision": 0.4123,
+        "per_class_f1": {
+          "punch_head": 0.6783,
+          "punch_body": 0.349,
+          "kick_leg": 0.4306,
+          "kick_body": 0.4304,
+          "kick_head": 0.5581,
+          "other_strike": 0.2353
+        },
+        "per_class_ap": {
+          "punch_head": 0.6788,
+          "punch_body": 0.2429,
+          "kick_leg": 0.3291,
+          "kick_body": 0.3468,
+          "kick_head": 0.4639,
+          "other_strike": 0.103
+        }
+      },
+      "report_path": "outputs/action-recognition-v6-triple/fold0/report.json",
+      "report_sha256_prefix": "d94fd6a3c0e0",
+      "notes": "Ensamble triple AP-gated en Fold 0 (Pose v6-alpha-night + Frozen X3D-S + Fine-tuned X3D-S). Pesos elegidos en Fold 0; pendiente validaci\u00f3n OOF en Folds 1 y 2 y gate en test fijo antes de promover."
+    },
+    {
+      "version": "v6-x3d-b3b4-asl",
+      "run_id": "v6_x3d_b3b4_asl_fold0",
+      "stage": "staging",
+      "annotation_methodology": "v6_alpha_night_pose_plus_x3ds_blocks3_4_asl_hflip_ap_gated",
+      "per_class_alpha": {
+        "punch_head": 0.4,
+        "punch_body": 0.25,
+        "kick_leg": 0.2,
+        "kick_body": 0.1,
+        "kick_head": 0.6,
+        "other_strike": 0.6
+      },
+      "metrics_fold0": {
+        "primary_macro_f1": 0.4871,
+        "all_class_macro_f1": 0.4326,
+        "primary_macro_average_precision": 0.4075,
+        "per_class_f1": {
+          "punch_head": 0.6633,
+          "punch_body": 0.3478,
+          "kick_leg": 0.4559,
+          "kick_body": 0.4267,
+          "kick_head": 0.5417,
+          "other_strike": 0.16
+        },
+        "per_class_ap": {
+          "punch_head": 0.6708,
+          "punch_body": 0.2438,
+          "kick_leg": 0.328,
+          "kick_body": 0.346,
+          "kick_head": 0.4489,
+          "other_strike": 0.0711
+        }
+      },
+      "rgb_only_metrics_covered_val": {
+        "primary_macro_f1": 0.3697,
+        "all_class_macro_f1": 0.3415,
+        "primary_macro_average_precision": 0.2629
+      },
+      "checkpoint_sha256_prefix": "8e43cf81f725",
+      "report_sha256_prefix": "d4e85dfa1465",
+      "notes": "Fine-tuning de X3D-S blocks.3+4 con flip horizontal RGB + ASL + cosine LR en RTX 3060 sobre crop_cache (0 decodificaci\u00f3n)."
+    },
+    {
+      "version": "v6-x3d-ft-fast-oof",
+      "run_id": "v6_x3d_ft_fast_strict_oof_fold0..2",
+      "stage": "staging",
+      "annotation_methodology": "v6_alpha_night_pose_plus_x3ds_block4_finetuned_fp16_strict_oof_fold0_alphas",
+      "dataset_config": "configs/models/action_recognition_v6.yaml",
+      "pose_base_version": "v6-alpha-night",
+      "per_class_alpha": {
+        "punch_head": 0.25,
+        "punch_body": 0.0,
+        "kick_leg": 0.15,
+        "kick_body": 0.1,
+        "kick_head": 0.4,
+        "other_strike": 0.6
+      },
+      "metrics_mean_3_folds": {
+        "primary_macro_f1": 0.4652,
+        "all_class_macro_f1": 0.4028,
+        "primary_macro_average_precision": 0.3748,
+        "per_class_f1": {
+          "punch_head": 0.6297,
+          "punch_body": 0.2541,
+          "kick_leg": 0.5096,
+          "kick_body": 0.4408,
+          "kick_head": 0.4917,
+          "other_strike": 0.0908
+        },
+        "per_class_ap": {
+          "punch_head": 0.6126,
+          "punch_body": 0.1507,
+          "kick_leg": 0.3576,
+          "kick_body": 0.3832,
+          "kick_head": 0.37,
+          "other_strike": 0.0412
+        }
+      },
+      "folds": {
+        "fold0": {
+          "val_clips_covered_rgb": 849,
+          "val_total": 1149,
+          "primary_macro_f1": 0.4931,
+          "all_class_macro_f1": 0.4365,
+          "primary_macro_average_precision": 0.4059,
+          "checkpoint_sha256_prefix": "618cda20a252"
+        },
+        "fold1": {
+          "val_clips_covered_rgb": 1385,
+          "val_total": 1710,
+          "primary_macro_f1": 0.448,
+          "all_class_macro_f1": 0.3791,
+          "primary_macro_average_precision": 0.3586,
+          "checkpoint_sha256_prefix": "5a0e1e359774"
+        },
+        "fold2": {
+          "val_clips_covered_rgb": 922,
+          "val_total": 1119,
+          "primary_macro_f1": 0.4545,
+          "all_class_macro_f1": 0.3926,
+          "primary_macro_average_precision": 0.3599,
+          "checkpoint_sha256_prefix": "925f86611471"
+        }
+      },
+      "oof_validation_report": "outputs/action-recognition-v6-x3d-ft-fast/oof_validation_report.json",
+      "oof_validation_report_sha256_prefix": "46c4dd252ca7",
+      "notes": "Validaci\u00f3n OOF estricta en Folds 0, 1 y 2 re-entrenando X3D-S blocks.4 en cada fold y aplicando los alphas congelados de Fold 0."
+    },
+    {
+      "version": "v6-neg6",
+      "run_id": "v6_m3_attentive_tcn_neg6_fold0..2",
+      "stage": "archived",
+      "annotation_methodology": "direct_v1_plus_ns2_r1_plus_mined_hard_no_strike_3872_attentive_tcn_asl_neg6",
+      "dataset_config": "configs/models/action_recognition_v6.yaml",
+      "training_config": "configs/models/action_training_v6_m3_hardneg_neg6.yaml",
+      "metrics_mean_3_folds": {
+        "primary_macro_f1": 0.4195,
+        "all_class_macro_f1": 0.3537,
+        "primary_macro_average_precision": 0.3119
+      },
+      "metrics_locked_test": {
+        "test_samples": 6951,
+        "primary_macro_average_precision": 0.2293,
+        "primary_macro_f1_oof_thr": 0.294,
+        "all_class_macro_f1_oof_thr": 0.245,
+        "primary_macro_f1_oracle_diag": 0.3206,
+        "per_fight_ap": {
+          "adesanya_pereira_1": 0.1934,
+          "topuria_holloway": 0.3016
+        },
+        "report_path": "outputs/action-recognition-v6-test-gate/v6_neg6_3f_and_neg10_f0.json",
+        "report_sha256_prefix": "ae01939eebd0"
+      },
+      "folds": {
+        "fold0": {
+          "checkpoint_sha256_prefix": "1878d65952af",
+          "val_primary_macro_f1": 0.4708,
+          "val_all_class_macro_f1": 0.3947,
+          "val_primary_macro_average_precision": 0.3673
+        },
+        "fold1": {
+          "checkpoint_sha256_prefix": "55e417f565e4",
+          "val_primary_macro_f1": 0.3927,
+          "val_all_class_macro_f1": 0.3288,
+          "val_primary_macro_average_precision": 0.283
+        },
+        "fold2": {
+          "checkpoint_sha256_prefix": "77c485529533",
+          "val_primary_macro_f1": 0.395,
+          "val_all_class_macro_f1": 0.3375,
+          "val_primary_macro_average_precision": 0.2855
+        }
+      },
+      "notes": "PROMOVIDO a production_candidate el 2026-12-27 tras superar a v6-alpha-night en test fijo (n=6,951): AP=0.2293 (+0.0255 vs 0.2038, +71% vs v5 0.1341), F1(OOF thr)=0.2940 (+0.0041 vs 0.2899, +64% vs v5 0.1796). punch_head F1=0.4292 (+0.0466), kick_leg AP=0.2512 (+0.0614), kick_head P=0.667."
+    },
+    {
+      "version": "v6-neg10",
+      "run_id": "v6_m3_attentive_tcn_neg10_fold0..2",
+      "stage": "archived",
+      "annotation_methodology": "direct_v1_plus_ns2_r1_plus_mined_hard_no_strike_3872_attentive_tcn_asl_neg10",
+      "dataset_config": "configs/models/action_recognition_v6.yaml",
+      "training_config": "configs/models/action_training_v6_m3_hardneg_neg10.yaml",
+      "metrics_mean_3_folds": {
+        "primary_macro_f1": 0.3949,
+        "all_class_macro_f1": 0.3313,
+        "primary_macro_average_precision": 0.2948
+      },
+      "metrics_locked_test": {
+        "test_samples": 6951,
+        "primary_macro_average_precision": 0.2464,
+        "primary_macro_f1_oof_thr": 0.3219,
+        "all_class_macro_f1_oof_thr": 0.2691,
+        "primary_macro_f1_oracle_diag": 0.357,
+        "per_fight_ap": {
+          "adesanya_pereira_1": 0.2093,
+          "topuria_holloway": 0.3015
+        },
+        "report_path": "outputs/action-recognition-v6-test-gate/v6_neg10_3f_report.json",
+        "report_sha256_prefix": "0aadf7dd59b1"
+      },
+      "folds": {
+        "fold0": {
+          "checkpoint_sha256_prefix": "6285f720900b",
+          "val_primary_macro_f1": 0.4493,
+          "val_all_class_macro_f1": 0.3753,
+          "val_primary_macro_average_precision": 0.3619
+        },
+        "fold1": {
+          "checkpoint_sha256_prefix": "176bf76150f9",
+          "val_primary_macro_f1": 0.3512,
+          "val_all_class_macro_f1": 0.2936,
+          "val_primary_macro_average_precision": 0.2253
+        },
+        "fold2": {
+          "checkpoint_sha256_prefix": "3f4d9d5ca167",
+          "val_primary_macro_f1": 0.3843,
+          "val_all_class_macro_f1": 0.3249,
+          "val_primary_macro_average_precision": 0.2973
+        }
+      },
+      "notes": "PROMOVIDO a production_candidate el 2026-12-27 tras romper nuevo record en test fijo (n=6,951): AP=0.2464 (+0.0171 vs v6-neg6 0.2293, +84% vs v5 0.1341), F1(OOF thr)=0.3219 (+0.0279 vs 0.2940, +79% vs v5 0.1796), F1(oracle)=0.3570. Mejora tambien punch_body (+78% AP) y kick_body (+5.6 pts F1)."
+    },
+    {
+      "version": "v6.1-neg10",
+      "run_id": "v6_1_attentive_tcn_neg10_fold0..2",
+      "stage": "staging",
+      "annotation_methodology": "direct_v1_plus_ns2_r1_plus_clean_filtered_hard_no_strike_3445_attentive_tcn_asl_neg10",
+      "dataset_config": "configs/models/action_recognition_v6_1.yaml",
+      "training_config": "configs/models/action_training_v6_1_neg10.yaml",
+      "metrics_mean_3_folds": {
+        "primary_macro_f1": 0.3857,
+        "all_class_macro_f1": 0.3268,
+        "primary_macro_average_precision": 0.2731
+      },
+      "metrics_locked_test": {
+        "test_samples": 6951,
+        "primary_macro_average_precision": 0.2342,
+        "primary_macro_f1_oof_thr": 0.3045,
+        "all_class_macro_f1_oof_thr": 0.2538,
+        "primary_macro_f1_oracle_diag": 0.3331,
+        "per_fight_ap": {
+          "adesanya_pereira_1": 0.201,
+          "topuria_holloway": 0.2914
+        },
+        "report_path": "outputs/action-recognition-v6-test-gate/v6_1_neg10_3f_report.json",
+        "report_sha256_prefix": "b8ab5eda14c6"
+      },
+      "folds": {
+        "fold0": {
+          "checkpoint_sha256_prefix": "9370ffda59c2",
+          "val_primary_macro_f1": 0.4223,
+          "val_all_class_macro_f1": 0.3582,
+          "val_primary_macro_average_precision": 0.295
+        },
+        "fold1": {
+          "checkpoint_sha256_prefix": "b029d9b2ebb7",
+          "val_primary_macro_f1": 0.3597,
+          "val_all_class_macro_f1": 0.3008,
+          "val_primary_macro_average_precision": 0.2523
+        },
+        "fold2": {
+          "checkpoint_sha256_prefix": "f5f655b0b24b",
+          "val_primary_macro_f1": 0.3751,
+          "val_all_class_macro_f1": 0.3213,
+          "val_primary_macro_average_precision": 0.2721
+        }
+      },
+      "notes": "AttentivePoseTCN + augmentation + ASL (neg_ratio=10.0) sobre v6.1 (hard_no_strike re-minado con filtros de cortes/teleports/bordes/wrong_person, n=3445). Evaluado en test fijo (n=6,951) con cero test peeking. Staging pendiente de revision vs v6-neg10."
+    },
+    {
+      "version": "v6-conformer-neg10",
+      "run_id": "v6_m3_conformer_neg10_fold0..2",
+      "stage": "archived",
+      "annotation_methodology": "direct_v1_plus_ns2_r1_plus_mined_hard_no_strike_3872_pose_conformer_asl_neg10",
+      "dataset_config": "configs/models/action_recognition_v6.yaml",
+      "training_config": "configs/models/action_training_v6_m3_conformer_neg10.yaml",
+      "metrics_mean_3_folds": {
+        "primary_macro_f1": 0.4383,
+        "all_class_macro_f1": 0.3693,
+        "primary_macro_average_precision": 0.3324
+      },
+      "metrics_locked_test": {
+        "test_samples": 6951,
+        "primary_macro_average_precision": 0.2873,
+        "primary_macro_f1_oof_thr": 0.3303,
+        "all_class_macro_f1_oof_thr": 0.2752,
+        "primary_macro_f1_oracle_diag": 0.4074,
+        "per_fight_ap": {
+          "adesanya_pereira_1": 0.2387,
+          "topuria_holloway": 0.3704
+        },
+        "report_path": "outputs/action-recognition-v6-test-gate/v6_conformer_neg10_3f_report.json",
+        "report_sha256_prefix": "3a93399b415f"
+      },
+      "folds": {
+        "fold0": {
+          "checkpoint_sha256_prefix": "c2b501ecfd26",
+          "val_primary_macro_f1": 0.4597,
+          "val_all_class_macro_f1": 0.3888,
+          "val_primary_macro_average_precision": 0.3379
+        },
+        "fold1": {
+          "checkpoint_sha256_prefix": "636e506d438f",
+          "val_primary_macro_f1": 0.4089,
+          "val_all_class_macro_f1": 0.3434,
+          "val_primary_macro_average_precision": 0.2983
+        },
+        "fold2": {
+          "checkpoint_sha256_prefix": "4dc7435edf18",
+          "val_primary_macro_f1": 0.4464,
+          "val_all_class_macro_f1": 0.3757,
+          "val_primary_macro_average_precision": 0.3609
+        }
+      },
+      "notes": "PROMOVIDO a production_candidate el 2026-12-27 tras romper todos los records en test fijo (n=6,951): AP=0.2873 (+0.0406 vs v6-neg10 0.2467, +114% vs v5 0.1341), F1(OOF thr)=0.3303, F1(oracle)=0.4074. punch_head AP=0.5297 (+0.1431) y F1=0.5296 (+0.0923). Las 5 clases principales superaron a v6-neg10 en AP."
+    },
+    {
+      "version": "v6-tcn-conformer-neg10",
+      "run_id": "v6_m3_tcn_plus_conformer_neg10_6ckpt",
+      "stage": "staging",
+      "annotation_methodology": "ensemble_mean_3f_attentive_pose_tcn_plus_3f_pose_conformer_asl_neg10",
+      "dataset_config": "configs/models/action_recognition_v6.yaml",
+      "training_config": "configs/models/action_training_v6_m3_conformer_neg10.yaml",
+      "metrics_locked_test": {
+        "test_samples": 6951,
+        "primary_macro_average_precision": 0.2855,
+        "primary_macro_f1_oof_thr": 0.3357,
+        "all_class_macro_f1_oof_thr": 0.2798,
+        "primary_macro_f1_oracle_diag": 0.3939,
+        "per_fight_ap": {
+          "adesanya_pereira_1": 0.2417,
+          "topuria_holloway": 0.3502
+        },
+        "report_path": "outputs/action-recognition-v6-test-gate/v6_conformer_neg10_3f_report.json",
+        "report_sha256_prefix": "3a93399b415f"
+      },
+      "notes": "Ensamble de 6 checkpoints (promedio simple de probabilidades y umbrales OOF): 3 folds v6-neg10 (AttentivePoseTCN) + 3 folds v6-conformer-neg10 (PoseConformer), cero test peeking. Staging pendiente de revision vs v6-neg10."
+    },
+    {
+      "version": "v6-conformer-neg10-80ep",
+      "run_id": "v6_m3_conformer_neg10_80ep_fold0..2",
+      "stage": "production_candidate",
+      "annotation_methodology": "direct_v1_plus_ns2_r1_plus_mined_hard_no_strike_3872_pose_conformer_asl_neg10_80ep_cosine",
+      "dataset_config": "configs/models/action_recognition_v6.yaml",
+      "training_config": "configs/models/action_training_v6_m3_conformer_neg10_80ep.yaml",
+      "metrics_mean_3_folds": {
+        "primary_macro_f1": 0.4447,
+        "all_class_macro_f1": 0.3751,
+        "primary_macro_average_precision": 0.3604
+      },
+      "metrics_locked_test": {
+        "test_samples": 6951,
+        "primary_macro_average_precision": 0.3107,
+        "primary_macro_f1_oof_thr": 0.3691,
+        "all_class_macro_f1_oof_thr": 0.3076,
+        "primary_macro_f1_oracle_diag": 0.3939,
+        "per_fight_ap": {
+          "adesanya_pereira_1": 0.2625,
+          "topuria_holloway": 0.3857
+        },
+        "calibrated_oof_temp_per_fold_avg": {
+          "primary_macro_average_precision": 0.3108,
+          "primary_macro_f1_oof_thr": 0.3471,
+          "nll": 0.1214,
+          "ece": 0.0804
+        },
+        "calibrated_oof_platt_mean_logit": {
+          "primary_macro_average_precision": 0.309,
+          "primary_macro_f1_oof_thr": 0.3601,
+          "nll": 0.0364,
+          "ece": 0.006
+        },
+        "report_path": "outputs/action-recognition-v6-test-gate/v6_conformer_neg10_80ep_3f_report.json",
+        "report_sha256_prefix": "28b926ad99eb"
+      },
+      "folds": {
+        "fold0": {
+          "checkpoint_sha256_prefix": "f7c9d524036f",
+          "epochs_completed": 80,
+          "best_epoch": 64,
+          "val_primary_macro_f1": 0.4773,
+          "val_all_class_macro_f1": 0.4032,
+          "val_primary_macro_average_precision": 0.3836
+        },
+        "fold1": {
+          "checkpoint_sha256_prefix": "0f275ec71c50",
+          "epochs_completed": 55,
+          "best_epoch": 35,
+          "val_primary_macro_f1": 0.4056,
+          "val_all_class_macro_f1": 0.342,
+          "val_primary_macro_average_precision": 0.2694
+        },
+        "fold2": {
+          "checkpoint_sha256_prefix": "9214113c20ed",
+          "epochs_completed": 80,
+          "best_epoch": 66,
+          "val_primary_macro_f1": 0.4513,
+          "val_all_class_macro_f1": 0.38,
+          "val_primary_macro_average_precision": 0.4283
+        }
+      },
+      "notes": "PROMOVIDO a production_candidate el 2026-12-28 tras romper todos los records en test fijo (n=6,951): AP=0.3107 (+0.0234 vs 50ep 0.2873, +132% vs v5 0.1341), F1(OOF thr)=0.3691 (+0.0388 vs 0.3303, +105% vs v5 0.1796), Event F1(cov)=0.3770, mAP@0.1(cov)=0.3352, FP/min primario(cov)=7.02 bajo temp_pf_nms."
+    },
+    {
+      "version": "v6-conformer-neg10-combo6",
+      "run_id": "v6_m3_conformer_neg10_50ep_plus_80ep_6ckpt",
+      "stage": "staging",
+      "annotation_methodology": "ensemble_mean_3f_pose_conformer_50ep_plus_3f_pose_conformer_80ep_cosine_asl_neg10",
+      "dataset_config": "configs/models/action_recognition_v6.yaml",
+      "training_config": "configs/models/action_training_v6_m3_conformer_neg10_80ep.yaml",
+      "metrics_locked_test": {
+        "test_samples": 6951,
+        "primary_macro_average_precision": 0.3126,
+        "primary_macro_f1_oof_thr": 0.3419,
+        "all_class_macro_f1_oof_thr": 0.2849,
+        "primary_macro_f1_oracle_diag": 0.4031,
+        "per_fight_ap": {
+          "adesanya_pereira_1": 0.2607,
+          "topuria_holloway": 0.3919
+        },
+        "calibrated_oof_temp_per_fold_avg": {
+          "primary_macro_average_precision": 0.3128,
+          "primary_macro_f1_oof_thr": 0.3154,
+          "nll": 0.1109,
+          "ece": 0.0728
+        },
+        "calibrated_oof_platt_mean_logit": {
+          "primary_macro_average_precision": 0.3024,
+          "primary_macro_f1_oof_thr": 0.3456,
+          "nll": 0.0358,
+          "ece": 0.0055
+        },
+        "report_path": "outputs/action-recognition-v6-test-gate/v6_conformer_neg10_80ep_3f_report.json",
+        "report_sha256_prefix": "28b926ad99eb"
+      },
+      "notes": "Ensamble de 6 checkpoints PoseConformer (3 folds v6-conformer-neg10 50ep + 3 folds v6-conformer-neg10-80ep cosine), cero test peeking. Staging pendiente de revision vs v6-conformer-neg10 (production_candidate)."
+    },
+    {
+      "version": "v7-conformer-neg10-80ep",
+      "run_id": "v7_conformer_neg10_80ep_fold0..2",
+      "stage": "staging",
+      "annotation_methodology": "v6_plus_ns2_r2r5_plus_fg_r1r3_plus_oz_r1r2_plus_aldo_stephens_munhoz_holloway_pettis_pose_conformer_asl_neg10_80ep_cosine",
+      "dataset_config": "data/processed/datasets/action_recognition_v7/report.json",
+      "training_config": "configs/models/action_training_v7_conformer_neg10_80ep.yaml",
+      "metrics_locked_test": {
+        "test_samples": 6951,
+        "primary_macro_average_precision": 0.2915,
+        "primary_macro_f1_oof_thr": 0.3308,
+        "all_class_macro_f1_oof_thr": 0.2757,
+        "primary_macro_f1_oracle_diag": 0.373,
+        "report_path": "outputs/action-recognition-v6-test-gate/v7_conformer_neg10_80ep_3f_report.json",
+        "report_sha256_prefix": "f58d92281cb7"
+      },
+      "notes": "v7 PoseConformer (80ep cosine, neg=10.0) con +16 rounds nuevos (ns2 R2-5, fg R1-3, oz R1-2, aldo_stephens, aldo_munhoz, holloway_pettis). Staging pendiente de revision vs v6-conformer-neg10-80ep."
     }
   ]
 }
